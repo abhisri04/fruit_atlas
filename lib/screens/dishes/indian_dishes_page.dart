@@ -12,6 +12,7 @@ import '../../widgets/circular_progress_widget.dart';
 import '../../widgets/dish_artwork.dart';
 import '../../widgets/dish_dietary_indicator.dart';
 import '../../widgets/empty_state.dart';
+import '../../widgets/log_photo_tile.dart';
 
 typedef DishProgress = Map<String, ItemActionProgress>;
 
@@ -842,6 +843,11 @@ class _DishDetailPageState extends State<DishDetailPage> {
                         )
                         .toList(),
                   ),
+                  if (state.tried)
+                    LogPhotoTile(
+                      key: ValueKey('dish-photo-${dish.id}'),
+                      reference: 'dish:${dish.id}',
+                    ),
                   if (widget.dishes.length > 1) ...[
                     const SizedBox(height: 24),
                     const Center(

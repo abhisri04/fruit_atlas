@@ -38,7 +38,10 @@ class LifeMoment {
 class LifeTimelineService {
   final GlobalSearchService search;
   LifeTimelineService({GlobalSearchService? search})
-    : search = search ?? GlobalSearchService();
+    : search = search ?? (_shared ??= GlobalSearchService());
+
+  /// The catalogue index is the same every time, so load it once.
+  static GlobalSearchService? _shared;
 
   /// Things you can untick: if you did, they leave the timeline too.
   static const _untickable = {

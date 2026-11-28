@@ -76,12 +76,15 @@ class _LogPhotoTileState extends State<LogPhotoTile> {
   Widget build(BuildContext context) {
     final p = photo;
     if (p == null) {
-      return ListTile(
-        key: const ValueKey('log-photo-add'),
-        dense: true,
-        leading: const Icon(Icons.add_a_photo_outlined),
-        title: const Text('Add a photo (optional)'),
-        onTap: _choose,
+      return Material(
+        type: MaterialType.transparency,
+        child: ListTile(
+          key: const ValueKey('log-photo-add'),
+          dense: true,
+          leading: const Icon(Icons.add_a_photo_outlined),
+          title: const Text('Add a photo (optional)'),
+          onTap: _choose,
+        ),
       );
     }
     return Padding(

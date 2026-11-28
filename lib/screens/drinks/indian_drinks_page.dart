@@ -7,6 +7,7 @@ import '../../services/progress_service.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/circular_progress_widget.dart';
 import '../../widgets/empty_state.dart';
+import '../../widgets/log_photo_tile.dart';
 
 String drinkLabel(String value) => value
     .split('_')
@@ -528,6 +529,7 @@ class _DrinkDetailPageState extends State<DrinkDetailPage> {
               ),
             ],
           ),
+          if (progress.tried) LogPhotoTile(reference: 'drink:${drink.id}'),
         ],
       ),
     );

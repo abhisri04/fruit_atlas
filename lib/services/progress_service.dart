@@ -720,6 +720,10 @@ class ProgressService {
       '${date.month.toString().padLeft(2, '0')}-'
       '${date.day.toString().padLeft(2, '0')}';
 
+  /// The reference prefix a checklist logs under ("hobby", "nut"), if any.
+  static String? completionPrefixFor(String? progressKey) =>
+      progressKey == null ? null : _completionPrefixForProgressKey(progressKey);
+
   static String? _completionPrefixForProgressKey(String progressKey) =>
       switch (progressKey) {
         _completedYogaPoseIdsKey => 'yoga',

@@ -42,6 +42,7 @@ import '../../widgets/challenge_icon.dart';
 import '../../widgets/skill_ladder.dart';
 import '../../widgets/hobby_start_button.dart';
 import '../../widgets/fruit_image.dart';
+import '../../widgets/log_photo_tile.dart';
 
 class ChecklistItemDetailsPage extends StatefulWidget {
   final Challenge challenge;
@@ -1191,6 +1192,13 @@ class _ChecklistItemDetailsPageState extends State<ChecklistItemDetailsPage> {
                             : 'Use the checkbox when you have completed this item.',
                       ),
                     ),
+                  ),
+                if (ProgressService.completionPrefixFor(
+                      widget.challenge.progressKey,
+                    )
+                    case final prefix? when isCompleted)
+                  Card(
+                    child: LogPhotoTile(reference: '$prefix:${widget.item.id}'),
                   ),
                 if (widget.challenge.itemType == 'perfume' ||
                     widget.challenge.itemType == 'attar') ...[

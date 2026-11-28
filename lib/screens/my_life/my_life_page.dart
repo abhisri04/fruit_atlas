@@ -23,6 +23,8 @@ import '../../widgets/category_icon.dart';
 import '../saved/saved_page.dart';
 import '../share/share_studio_page.dart';
 import 'life_timeline_view.dart';
+import 'month_recap_page.dart';
+import 'world_passport_page.dart';
 import '../../widgets/achievement_card.dart';
 import '../../widgets/progress_card.dart';
 import '../../widgets/empty_state.dart';
@@ -314,7 +316,35 @@ class _MyLifePageState extends State<MyLifePage> {
           ],
         ),
       ),
-      const SizedBox(height: 24),
+      const SizedBox(height: 8),
+      Card(
+        child: ListTile(
+          key: const ValueKey('my-life-world-passport-entry'),
+          leading: const Icon(Icons.public),
+          title: const Text('World Passport'),
+          subtitle: const Text('Countries you have tasted, made and visited'),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () => Navigator.push(
+            context,
+            MaterialPageRoute(builder: (_) => const WorldPassportPage()),
+          ),
+        ),
+      ),
+      const SizedBox(height: 8),
+      Card(
+        child: ListTile(
+          key: const ValueKey('my-life-recap-entry'),
+          leading: const Icon(Icons.calendar_month_outlined),
+          title: const Text('Monthly recap'),
+          subtitle: const Text('Your month as a card to keep or share'),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () => Navigator.push(
+            context,
+            MaterialPageRoute(builder: (_) => const MonthRecapPage()),
+          ),
+        ),
+      ),
+      const SizedBox(height: 16),
       const Text(
         'Progress by category',
         style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800),

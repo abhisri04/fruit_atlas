@@ -40,6 +40,7 @@ import '../dishes/indian_dishes_page.dart';
 import '../drinks/indian_drinks_page.dart';
 import '../books/book_detail_page.dart';
 import '../jyotirlinga/jyotirlinga_details_page.dart';
+import '../../widgets/memories_card.dart';
 
 // HOME PAGE
 // ================================================================
@@ -388,6 +389,7 @@ class _HomePageState extends State<HomePage> {
               const SizedBox(height: 18),
               if (game != null)
                 Reveal(index: 1, child: QuestCard(quest: game.quest)),
+              const MemoriesCard(padding: EdgeInsets.only(top: 18)),
               const SizedBox(height: 24),
               Reveal(
                 index: 3,

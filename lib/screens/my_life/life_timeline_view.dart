@@ -8,6 +8,8 @@ import '../../services/log_photo_service.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/challenge_icon.dart';
 import '../../widgets/empty_state.dart';
+import '../../widgets/memories_card.dart';
+import 'month_recap_page.dart';
 
 const _months = [
   'January', 'February', 'March', 'April', 'May', 'June', //
@@ -88,6 +90,10 @@ class _LifeTimelineViewState extends State<LifeTimelineView> {
       key: const ValueKey('life-timeline'),
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
+        MemoriesCard(
+          service: service,
+          padding: const EdgeInsets.only(bottom: 14),
+        ),
         Text(
           '${all.length} ${all.length == 1 ? 'moment' : 'moments'} · '
           '$firsts ${firsts == 1 ? 'first' : 'firsts'}',
@@ -135,6 +141,24 @@ class _LifeTimelineViewState extends State<LifeTimelineView> {
                 Text(
                   '${list.length} ${list.length == 1 ? 'moment' : 'moments'}',
                   style: const TextStyle(color: AppColors.muted, fontSize: 12),
+                ),
+                IconButton(
+                  key: ValueKey(
+                    'month-recap-${list.first.date.year}-${list.first.date.month}',
+                  ),
+                  tooltip: 'Recap for $month',
+                  visualDensity: VisualDensity.compact,
+                  icon: const Icon(Icons.auto_awesome_outlined, size: 20),
+                  onPressed: () => Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => MonthRecapPage(
+                        year: list.first.date.year,
+                        month: list.first.date.month,
+                        service: service,
+                      ),
+                    ),
+                  ),
                 ),
               ],
             ),
