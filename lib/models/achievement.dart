@@ -445,6 +445,41 @@ class Achievement {
     ),
   ];
 
+  static const brewAchievements = [
+    Achievement(
+      id: 'brew_first',
+      title: 'First Sip',
+      description: 'Try your first tea or coffee.',
+      threshold: 1,
+      challengeId: 'world_teas_coffees',
+      iconIdentifier: 'brew',
+    ),
+    Achievement(
+      id: 'brew_ten',
+      title: 'Cup Collector',
+      description: 'Try 10 teas and coffees.',
+      threshold: 10,
+      challengeId: 'world_teas_coffees',
+      iconIdentifier: 'brew',
+    ),
+    Achievement(
+      id: 'brew_twenty_five',
+      title: 'Tea & Coffee Traveller',
+      description: 'Try 25 teas and coffees.',
+      threshold: 25,
+      challengeId: 'world_teas_coffees',
+      iconIdentifier: 'explore',
+    ),
+    Achievement(
+      id: 'brew_forty',
+      title: 'World in a Cup',
+      description: 'Try 40 teas and coffees.',
+      threshold: 40,
+      challengeId: 'world_teas_coffees',
+      iconIdentifier: 'trophy',
+    ),
+  ];
+
   static const collectingAchievements = [
     Achievement(
       id: 'collecting_first',
@@ -674,6 +709,7 @@ class Achievement {
       'make_something' => makingAchievements,
       'taste_world_nuts' => nutAchievements,
       'mix_drinks' => mixAchievements,
+      'world_teas_coffees' => brewAchievements,
       'explore_garden_skills' => gardenSkillAchievements,
       'explore_garden_visits' => gardenVisitAchievements,
       'explore_indian_states' => indiaStatesChallengeAchievements,

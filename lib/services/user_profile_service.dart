@@ -19,6 +19,7 @@ abstract final class Interests {
       'taste_world_nuts',
       'explore_indian_drinks',
       'mix_drinks',
+      'world_teas_coffees',
     ]),
     Interest('garden', 'Plants & gardening', ['garden_hub']),
     Interest('wellness', 'Yoga & wellness', ['learn_yoga_poses']),

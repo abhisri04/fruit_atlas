@@ -127,6 +127,12 @@ void main() {
         start: 'Start smelling',
         continueLabel: 'Smell another',
       ),
+      'world_teas_coffees': (
+        shortTitle: 'Teas & Coffees',
+        verb: 'tried',
+        start: 'Start sipping',
+        continueLabel: 'Try another cup',
+      ),
       'mix_drinks': (
         shortTitle: 'Mix Drinks',
         verb: 'made',

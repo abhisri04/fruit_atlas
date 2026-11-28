@@ -126,6 +126,8 @@ class _WorldPassportPageState extends State<WorldPassportPage> {
                                 Text('Tasted: ${c.nuts.join(', ')}'),
                               if (c.drinks.isNotEmpty)
                                 Text('Made: ${c.drinks.join(', ')}'),
+                              if (c.brews.isNotEmpty)
+                                Text('Sipped: ${c.brews.join(', ')}'),
                               if (c.travelled)
                                 const Text('Travelled around India'),
                             ],

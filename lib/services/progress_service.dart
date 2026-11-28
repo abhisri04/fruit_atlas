@@ -740,6 +740,7 @@ class ProgressService {
         'completed_nut_ids' => 'nut',
         'completed_nut_kind_ids' => 'nutkind',
         'completed_mixed_drink_ids' => 'mix',
+        'completed_brew_ids' => 'brew',
         'completed_garden_skill_ids' => 'gardenskill',
         'completed_garden_visit_ids' => 'gardenvisit',
         _ => null,

@@ -8,6 +8,7 @@ import '../screens/dishes/indian_dishes_page.dart';
 import '../screens/drinks/indian_drinks_page.dart';
 import '../screens/books/books_page.dart';
 import '../screens/hubs/category_hub_page.dart';
+import '../screens/brews/brews_page.dart';
 import '../screens/mixed_drinks/mixed_drinks_page.dart';
 import '../screens/nuts/nuts_page.dart';
 import '../services/challenge_groups.dart';
@@ -30,6 +31,7 @@ Future<void> openChallenge(BuildContext context, Challenge challenge) async {
           'map_checklist' => JyotirlingaChallengePage(challenge: challenge),
           'nut_atlas' => NutsPage(challenge: challenge),
           'drink_maker' => MixedDrinksPage(challenge: challenge),
+          'brew_atlas' => BrewsPage(challenge: challenge),
           'checklist' || 'checklist_with_details' =>
             GenericChecklistChallengePage(challenge: challenge),
           _ => null,

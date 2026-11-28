@@ -1,4 +1,5 @@
 import '../models/world_country.dart';
+import 'brew_service.dart';
 import 'drink_mix_service.dart';
 import 'nut_service.dart';
 import 'state_travel_service.dart';
@@ -8,12 +9,14 @@ class PassportCountry {
   final WorldCountry country;
   final List<String> nuts;
   final List<String> drinks;
+  final List<String> brews;
   final bool travelled;
   final DateTime? firstAt;
   const PassportCountry({
     required this.country,
     this.nuts = const [],
     this.drinks = const [],
+    this.brews = const [],
     this.travelled = false,
     this.firstAt,
   });
@@ -23,6 +26,8 @@ class PassportCountry {
     if (nuts.isNotEmpty) '${nuts.length} ${nuts.length == 1 ? 'nut' : 'nuts'}',
     if (drinks.isNotEmpty)
       '${drinks.length} ${drinks.length == 1 ? 'drink' : 'drinks'}',
+    if (brews.isNotEmpty)
+      '${brews.length} ${brews.length == 1 ? 'cup' : 'cups'}',
     if (travelled) 'travelled',
   ].join(' · ');
 }
@@ -57,6 +62,9 @@ abstract final class WorldPassportService {
     final book = await DrinkMixService.book();
     final made = await DrinkMixService.madeIds();
     final records = await DrinkMixService.made();
+    final brewAtlas = await BrewService.atlas();
+    final brewTried = await BrewService.triedIds();
+    final brewTastings = await BrewService.tastings();
     final travel = StateTravelService();
     var travelled = false;
     try {
@@ -90,6 +98,13 @@ abstract final class WorldPassportService {
       (drinks[d.country] ??= []).add(d.name);
       reach(d.country, records[d.id]?.at);
     }
+    final brews = <String, List<String>>{};
+    for (final b in brewAtlas.brews) {
+      if (!brewTried.contains(b.id)) continue;
+      names[b.country] = brewAtlas.country(b.country);
+      (brews[b.country] ??= []).add(b.name);
+      reach(b.country, brewTastings[b.id]?.at);
+    }
     if (travelled) names['IN'] ??= const WorldCountry('IN', 'India', 'Asia');
 
     final list = [
@@ -98,6 +113,7 @@ abstract final class WorldPassportService {
           country: country,
           nuts: nuts[code] ?? const [],
           drinks: drinks[code] ?? const [],
+          brews: brews[code] ?? const [],
           travelled: code == 'IN' && travelled,
           firstAt: first[code],
         ),
