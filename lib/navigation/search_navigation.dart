@@ -16,6 +16,7 @@ import '../screens/discover/category_details_page.dart';
 import '../screens/district/district_details_page.dart';
 import '../screens/fruit/fruit_details_page.dart';
 import '../screens/brews/brew_detail_page.dart';
+import '../screens/heritage/heritage_detail_page.dart';
 import '../screens/mixed_drinks/mixed_drink_detail_page.dart';
 import '../screens/nuts/nut_detail_page.dart';
 import '../screens/fruit/variety_details_page.dart';
@@ -76,6 +77,8 @@ Future<void> openSearchResult(
     Item item when challenge?.presentationType == 'nut_atlas' => NutDetailPage(
       nutId: item.id,
     ),
+    Item item when challenge?.presentationType == 'heritage_trail' =>
+      HeritageDetailPage(siteId: item.id),
     Item item when challenge?.presentationType == 'brew_atlas' =>
       BrewDetailPage(brewId: item.id),
     Item item when challenge?.presentationType == 'drink_maker' =>

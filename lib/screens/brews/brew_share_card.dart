@@ -67,7 +67,9 @@ class BrewMapCard extends StatelessWidget {
           fit: BoxFit.scaleDown,
           alignment: Alignment.centerLeft,
           child: Text(
-            n == 0 ? 'Ready for a first cup' : '$n ${n == 1 ? 'cup' : 'cups'} tried',
+            n == 0
+                ? 'Ready for a first cup'
+                : '$n ${n == 1 ? 'cup' : 'cups'} tried',
             style: style(story ? 36 : 28, weight: FontWeight.w900),
           ),
         ),

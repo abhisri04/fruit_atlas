@@ -1,0 +1,2274 @@
+{
+  "challenge_id": "india_heritage_sites",
+  "version": 1,
+  "listed_up_to": 2025,
+  "regions": [
+    "North",
+    "West",
+    "South",
+    "East",
+    "Central",
+    "Northeast"
+  ],
+  "eras": [
+    "Ancient (before 600 CE)",
+    "Medieval (600 to 1700)",
+    "Modern (after 1700)"
+  ],
+  "kinds": [
+    "Cultural",
+    "Natural",
+    "Mixed"
+  ],
+  "items": [
+    {
+      "id": "heritage_taj_mahal",
+      "challenge_id": "india_heritage_sites",
+      "name": "Taj Mahal",
+      "category": "Cultural",
+      "filter_group": "North",
+      "about": "Shah Jahan's white marble tomb for Mumtaz Mahal, perfectly mirrored on both sides.",
+      "aliases": [],
+      "howToSteps": [
+        "The first view through the great gateway",
+        "Sunrise, when the marble turns pink",
+        "Sunset from Mehtab Bagh across the river",
+        "The flower inlay of coloured stones"
+      ],
+      "keywords": [
+        "taj mahal",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "uttar pradesh"
+      ],
+      "metadata": {
+        "State": "Uttar Pradesh",
+        "Listed": "1983",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Agra",
+        "Best time": "October to March",
+        "Time to spend": "2 to 3 hours"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1983,
+        "states": [
+          "uttar_pradesh"
+        ],
+        "state_names": [
+          "Uttar Pradesh"
+        ],
+        "region": "North",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Agra",
+        "season": "October to March",
+        "time": "2 to 3 hours",
+        "highlights": [
+          "The first view through the great gateway",
+          "Sunrise, when the marble turns pink",
+          "Sunset from Mehtab Bagh across the river",
+          "The flower inlay of coloured stones"
+        ],
+        "fact": "It's closed on Fridays, when the mosque inside is used for prayers."
+      }
+    },
+    {
+      "id": "heritage_agra_fort",
+      "challenge_id": "india_heritage_sites",
+      "name": "Agra Fort",
+      "category": "Cultural",
+      "filter_group": "North",
+      "about": "A red sandstone fort-city of the Mughals, with marble palaces inside its walls.",
+      "aliases": [],
+      "howToSteps": [
+        "Diwan-i-Khas, the hall of private audience",
+        "Musamman Burj, with its view of the Taj",
+        "Jahangiri Mahal"
+      ],
+      "keywords": [
+        "agra fort",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "uttar pradesh"
+      ],
+      "metadata": {
+        "State": "Uttar Pradesh",
+        "Listed": "1983",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Agra",
+        "Best time": "October to March",
+        "Time to spend": "2 hours"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1983,
+        "states": [
+          "uttar_pradesh"
+        ],
+        "state_names": [
+          "Uttar Pradesh"
+        ],
+        "region": "North",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Agra",
+        "season": "October to March",
+        "time": "2 hours",
+        "highlights": [
+          "Diwan-i-Khas, the hall of private audience",
+          "Musamman Burj, with its view of the Taj",
+          "Jahangiri Mahal"
+        ],
+        "fact": "Shah Jahan spent his last years held here, looking across the river at the Taj."
+      }
+    },
+    {
+      "id": "heritage_fatehpur_sikri",
+      "challenge_id": "india_heritage_sites",
+      "name": "Fatehpur Sikri",
+      "category": "Cultural",
+      "filter_group": "North",
+      "about": "Akbar's red sandstone capital, built in the 1570s and almost perfectly preserved.",
+      "aliases": [],
+      "howToSteps": [
+        "Buland Darwaza, the towering gate",
+        "Panch Mahal's five storeys of pillars",
+        "Salim Chishti's marble tomb, where people tie threads for wishes"
+      ],
+      "keywords": [
+        "fatehpur sikri",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "uttar pradesh"
+      ],
+      "metadata": {
+        "State": "Uttar Pradesh",
+        "Listed": "1986",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Agra",
+        "Best time": "October to March",
+        "Time to spend": "3 hours"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1986,
+        "states": [
+          "uttar_pradesh"
+        ],
+        "state_names": [
+          "Uttar Pradesh"
+        ],
+        "region": "North",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Agra",
+        "season": "October to March",
+        "time": "3 hours",
+        "highlights": [
+          "Buland Darwaza, the towering gate",
+          "Panch Mahal's five storeys of pillars",
+          "Salim Chishti's marble tomb, where people tie threads for wishes"
+        ],
+        "fact": "It was abandoned after about 14 years, probably because the water ran out."
+      }
+    },
+    {
+      "id": "heritage_ajanta_caves",
+      "challenge_id": "india_heritage_sites",
+      "name": "Ajanta Caves",
+      "category": "Cultural",
+      "filter_group": "West",
+      "about": "Thirty Buddhist caves cut into a cliff, with some of the oldest surviving paintings in India.",
+      "aliases": [
+        "Ajintha"
+      ],
+      "howToSteps": [
+        "Painted Jataka stories in Cave 1 and 2",
+        "The Padmapani Bodhisattva painting",
+        "The horseshoe-shaped gorge from the viewpoint"
+      ],
+      "keywords": [
+        "ajanta caves",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "maharashtra"
+      ],
+      "metadata": {
+        "Also called": "Ajintha",
+        "State": "Maharashtra",
+        "Listed": "1983",
+        "Type": "Cultural",
+        "Era": "Ancient (before 600 CE)",
+        "Nearest city": "Chhatrapati Sambhajinagar",
+        "Best time": "June to March (lush in the monsoon)",
+        "Time to spend": "Half a day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1983,
+        "states": [
+          "maharashtra"
+        ],
+        "state_names": [
+          "Maharashtra"
+        ],
+        "region": "West",
+        "era": "Ancient (before 600 CE)",
+        "gateway": "Chhatrapati Sambhajinagar",
+        "season": "June to March (lush in the monsoon)",
+        "time": "Half a day",
+        "highlights": [
+          "Painted Jataka stories in Cave 1 and 2",
+          "The Padmapani Bodhisattva painting",
+          "The horseshoe-shaped gorge from the viewpoint"
+        ],
+        "fact": "A British officer hunting a tiger came across the caves in 1819. They're closed on Mondays."
+      }
+    },
+    {
+      "id": "heritage_ellora_caves",
+      "challenge_id": "india_heritage_sites",
+      "name": "Ellora Caves",
+      "category": "Cultural",
+      "filter_group": "West",
+      "about": "Thirty-four caves of three faiths carved over five centuries.",
+      "aliases": [
+        "Verul"
+      ],
+      "howToSteps": [
+        "Kailasa temple, carved from a single rock",
+        "Buddhist, Hindu and Jain caves side by side",
+        "The view of Kailasa from the cliff above"
+      ],
+      "keywords": [
+        "ellora caves",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "maharashtra"
+      ],
+      "metadata": {
+        "Also called": "Verul",
+        "State": "Maharashtra",
+        "Listed": "1983",
+        "Type": "Cultural",
+        "Era": "Ancient (before 600 CE)",
+        "Nearest city": "Chhatrapati Sambhajinagar",
+        "Best time": "June to March",
+        "Time to spend": "Half a day to a day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1983,
+        "states": [
+          "maharashtra"
+        ],
+        "state_names": [
+          "Maharashtra"
+        ],
+        "region": "West",
+        "era": "Ancient (before 600 CE)",
+        "gateway": "Chhatrapati Sambhajinagar",
+        "season": "June to March",
+        "time": "Half a day to a day",
+        "highlights": [
+          "Kailasa temple, carved from a single rock",
+          "Buddhist, Hindu and Jain caves side by side",
+          "The view of Kailasa from the cliff above"
+        ],
+        "fact": "Kailasa was carved from the top down, out of one mountain of rock. Closed on Tuesdays."
+      }
+    },
+    {
+      "id": "heritage_elephanta_caves",
+      "challenge_id": "india_heritage_sites",
+      "name": "Elephanta Caves",
+      "category": "Cultural",
+      "filter_group": "West",
+      "about": "Shiva cave temples on an island in Mumbai harbour.",
+      "aliases": [],
+      "howToSteps": [
+        "The giant three-faced Sadashiva",
+        "The ferry ride across the harbour"
+      ],
+      "keywords": [
+        "elephanta caves",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "maharashtra"
+      ],
+      "metadata": {
+        "State": "Maharashtra",
+        "Listed": "1987",
+        "Type": "Cultural",
+        "Era": "Ancient (before 600 CE)",
+        "Nearest city": "Mumbai (ferry from the Gateway of India)",
+        "Best time": "November to March",
+        "Time to spend": "Half a day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1987,
+        "states": [
+          "maharashtra"
+        ],
+        "state_names": [
+          "Maharashtra"
+        ],
+        "region": "West",
+        "era": "Ancient (before 600 CE)",
+        "gateway": "Mumbai (ferry from the Gateway of India)",
+        "season": "November to March",
+        "time": "Half a day",
+        "highlights": [
+          "The giant three-faced Sadashiva",
+          "The ferry ride across the harbour"
+        ],
+        "fact": "The Portuguese named the island after a stone elephant they found here."
+      }
+    },
+    {
+      "id": "heritage_group_of_monuments_at_mahabalipuram",
+      "challenge_id": "india_heritage_sites",
+      "name": "Group of Monuments at Mahabalipuram",
+      "category": "Cultural",
+      "filter_group": "South",
+      "about": "Pallava temples and rock carvings by the sea, from the 7th and 8th centuries.",
+      "aliases": [
+        "Mamallapuram"
+      ],
+      "howToSteps": [
+        "The Shore Temple at sunrise",
+        "Arjuna's Penance, a huge carved rock face",
+        "The Five Rathas",
+        "Krishna's Butter Ball, a boulder that seems about to roll"
+      ],
+      "keywords": [
+        "group of monuments at mahabalipuram",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "tamil nadu"
+      ],
+      "metadata": {
+        "Also called": "Mamallapuram",
+        "State": "Tamil Nadu",
+        "Listed": "1984",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Chennai",
+        "Best time": "November to February",
+        "Time to spend": "A day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1984,
+        "states": [
+          "tamil_nadu"
+        ],
+        "state_names": [
+          "Tamil Nadu"
+        ],
+        "region": "South",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Chennai",
+        "season": "November to February",
+        "time": "A day",
+        "highlights": [
+          "The Shore Temple at sunrise",
+          "Arjuna's Penance, a huge carved rock face",
+          "The Five Rathas",
+          "Krishna's Butter Ball, a boulder that seems about to roll"
+        ],
+        "fact": "The balancing boulder has stayed put for over 1,200 years, despite attempts to move it."
+      }
+    },
+    {
+      "id": "heritage_sun_temple_konark",
+      "challenge_id": "india_heritage_sites",
+      "name": "Sun Temple, Konark",
+      "category": "Cultural",
+      "filter_group": "East",
+      "about": "A 13th-century temple built as the Sun god's giant chariot.",
+      "aliases": [],
+      "howToSteps": [
+        "The 24 carved stone wheels",
+        "The seven horses pulling the chariot",
+        "The Konark Dance Festival in December"
+      ],
+      "keywords": [
+        "sun temple, konark",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "odisha"
+      ],
+      "metadata": {
+        "State": "Odisha",
+        "Listed": "1984",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Puri or Bhubaneswar",
+        "Best time": "October to March",
+        "Time to spend": "2 to 3 hours"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1984,
+        "states": [
+          "odisha"
+        ],
+        "state_names": [
+          "Odisha"
+        ],
+        "region": "East",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Puri or Bhubaneswar",
+        "season": "October to March",
+        "time": "2 to 3 hours",
+        "highlights": [
+          "The 24 carved stone wheels",
+          "The seven horses pulling the chariot",
+          "The Konark Dance Festival in December"
+        ],
+        "fact": "The carved wheels work as sundials: you can tell the time from their shadows."
+      }
+    },
+    {
+      "id": "heritage_churches_and_convents_of_goa",
+      "challenge_id": "india_heritage_sites",
+      "name": "Churches and Convents of Goa",
+      "category": "Cultural",
+      "filter_group": "West",
+      "about": "Old Goa's grand churches, from when it was the capital of Portuguese India.",
+      "aliases": [],
+      "howToSteps": [
+        "Basilica of Bom Jesus",
+        "Se Cathedral and its Golden Bell",
+        "The Church of St Francis of Assisi"
+      ],
+      "keywords": [
+        "churches and convents of goa",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "goa"
+      ],
+      "metadata": {
+        "State": "Goa",
+        "Listed": "1986",
+        "Type": "Cultural",
+        "Era": "Modern (after 1700)",
+        "Nearest city": "Panaji",
+        "Best time": "November to February",
+        "Time to spend": "Half a day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1986,
+        "states": [
+          "goa"
+        ],
+        "state_names": [
+          "Goa"
+        ],
+        "region": "West",
+        "era": "Modern (after 1700)",
+        "gateway": "Panaji",
+        "season": "November to February",
+        "time": "Half a day",
+        "highlights": [
+          "Basilica of Bom Jesus",
+          "Se Cathedral and its Golden Bell",
+          "The Church of St Francis of Assisi"
+        ],
+        "fact": "The Basilica of Bom Jesus holds the remains of St Francis Xavier."
+      }
+    },
+    {
+      "id": "heritage_group_of_monuments_at_hampi",
+      "challenge_id": "india_heritage_sites",
+      "name": "Group of Monuments at Hampi",
+      "category": "Cultural",
+      "filter_group": "South",
+      "about": "The ruins of Vijayanagara among giant boulders, once one of the richest cities on earth.",
+      "aliases": [],
+      "howToSteps": [
+        "The stone chariot at Vittala temple",
+        "Virupaksha temple, still in worship",
+        "Sunset from Hemakuta hill",
+        "A coracle ride on the Tungabhadra"
+      ],
+      "keywords": [
+        "group of monuments at hampi",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "karnataka"
+      ],
+      "metadata": {
+        "State": "Karnataka",
+        "Listed": "1986",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Hosapete",
+        "Best time": "October to February",
+        "Time to spend": "2 to 3 days"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1986,
+        "states": [
+          "karnataka"
+        ],
+        "state_names": [
+          "Karnataka"
+        ],
+        "region": "South",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Hosapete",
+        "season": "October to February",
+        "time": "2 to 3 days",
+        "highlights": [
+          "The stone chariot at Vittala temple",
+          "Virupaksha temple, still in worship",
+          "Sunset from Hemakuta hill",
+          "A coracle ride on the Tungabhadra"
+        ],
+        "fact": "Around 1500 it was one of the largest cities in the world."
+      }
+    },
+    {
+      "id": "heritage_khajuraho_group_of_monuments",
+      "challenge_id": "india_heritage_sites",
+      "name": "Khajuraho Group of Monuments",
+      "category": "Cultural",
+      "filter_group": "Central",
+      "about": "Chandela temples from around 1000 CE, covered in sculpture.",
+      "aliases": [],
+      "howToSteps": [
+        "Kandariya Mahadeva temple",
+        "The finely carved sculptures of daily life",
+        "The evening light and sound show"
+      ],
+      "keywords": [
+        "khajuraho group of monuments",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "madhya pradesh"
+      ],
+      "metadata": {
+        "State": "Madhya Pradesh",
+        "Listed": "1986",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Khajuraho",
+        "Best time": "October to March",
+        "Time to spend": "A day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1986,
+        "states": [
+          "madhya_pradesh"
+        ],
+        "state_names": [
+          "Madhya Pradesh"
+        ],
+        "region": "Central",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Khajuraho",
+        "season": "October to March",
+        "time": "A day",
+        "highlights": [
+          "Kandariya Mahadeva temple",
+          "The finely carved sculptures of daily life",
+          "The evening light and sound show"
+        ],
+        "fact": "About 25 of the original 85 or so temples survive."
+      }
+    },
+    {
+      "id": "heritage_great_living_chola_temples",
+      "challenge_id": "india_heritage_sites",
+      "name": "Great Living Chola Temples",
+      "category": "Cultural",
+      "filter_group": "South",
+      "about": "Three great temples of the Chola kings, still in daily worship.",
+      "aliases": [],
+      "howToSteps": [
+        "Brihadisvara temple in Thanjavur",
+        "Gangaikondacholapuram",
+        "Airavatesvara temple at Darasuram, with its musical steps"
+      ],
+      "keywords": [
+        "great living chola temples",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "tamil nadu"
+      ],
+      "metadata": {
+        "State": "Tamil Nadu",
+        "Listed": "1987",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Thanjavur",
+        "Best time": "October to March",
+        "Time to spend": "1 to 2 days"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1987,
+        "states": [
+          "tamil_nadu"
+        ],
+        "state_names": [
+          "Tamil Nadu"
+        ],
+        "region": "South",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Thanjavur",
+        "season": "October to March",
+        "time": "1 to 2 days",
+        "highlights": [
+          "Brihadisvara temple in Thanjavur",
+          "Gangaikondacholapuram",
+          "Airavatesvara temple at Darasuram, with its musical steps"
+        ],
+        "fact": "They're called 'living' because worship has never stopped in a thousand years."
+      }
+    },
+    {
+      "id": "heritage_group_of_monuments_at_pattadakal",
+      "challenge_id": "india_heritage_sites",
+      "name": "Group of Monuments at Pattadakal",
+      "category": "Cultural",
+      "filter_group": "South",
+      "about": "Chalukya temples where north and south Indian temple styles meet.",
+      "aliases": [],
+      "howToSteps": [
+        "Virupaksha temple",
+        "Northern and southern temple styles side by side"
+      ],
+      "keywords": [
+        "group of monuments at pattadakal",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "karnataka"
+      ],
+      "metadata": {
+        "State": "Karnataka",
+        "Listed": "1987",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Badami",
+        "Best time": "October to March",
+        "Time to spend": "Half a day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1987,
+        "states": [
+          "karnataka"
+        ],
+        "state_names": [
+          "Karnataka"
+        ],
+        "region": "South",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Badami",
+        "season": "October to March",
+        "time": "Half a day",
+        "highlights": [
+          "Virupaksha temple",
+          "Northern and southern temple styles side by side"
+        ],
+        "fact": "Chalukya kings were crowned here."
+      }
+    },
+    {
+      "id": "heritage_buddhist_monuments_at_sanchi",
+      "challenge_id": "india_heritage_sites",
+      "name": "Buddhist Monuments at Sanchi",
+      "category": "Cultural",
+      "filter_group": "Central",
+      "about": "India's oldest stone stupas, on a quiet hilltop.",
+      "aliases": [],
+      "howToSteps": [
+        "The Great Stupa",
+        "The four carved gateways"
+      ],
+      "keywords": [
+        "buddhist monuments at sanchi",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "madhya pradesh"
+      ],
+      "metadata": {
+        "State": "Madhya Pradesh",
+        "Listed": "1989",
+        "Type": "Cultural",
+        "Era": "Ancient (before 600 CE)",
+        "Nearest city": "Bhopal",
+        "Best time": "October to March",
+        "Time to spend": "Half a day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1989,
+        "states": [
+          "madhya_pradesh"
+        ],
+        "state_names": [
+          "Madhya Pradesh"
+        ],
+        "region": "Central",
+        "era": "Ancient (before 600 CE)",
+        "gateway": "Bhopal",
+        "season": "October to March",
+        "time": "Half a day",
+        "highlights": [
+          "The Great Stupa",
+          "The four carved gateways"
+        ],
+        "fact": "Emperor Ashoka started the Great Stupa in the 3rd century BCE."
+      }
+    },
+    {
+      "id": "heritage_humayun_s_tomb",
+      "challenge_id": "india_heritage_sites",
+      "name": "Humayun's Tomb",
+      "category": "Cultural",
+      "filter_group": "North",
+      "about": "A red sandstone and marble garden tomb, the first of its kind in India.",
+      "aliases": [],
+      "howToSteps": [
+        "The tomb in its four-part garden",
+        "Isa Khan's tomb next door"
+      ],
+      "keywords": [
+        "humayun's tomb",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "delhi"
+      ],
+      "metadata": {
+        "State": "Delhi",
+        "Listed": "1993",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Delhi",
+        "Best time": "October to March",
+        "Time to spend": "2 hours"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1993,
+        "states": [
+          "delhi"
+        ],
+        "state_names": [
+          "Delhi"
+        ],
+        "region": "North",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Delhi",
+        "season": "October to March",
+        "time": "2 hours",
+        "highlights": [
+          "The tomb in its four-part garden",
+          "Isa Khan's tomb next door"
+        ],
+        "fact": "Its design inspired the Taj Mahal decades later."
+      }
+    },
+    {
+      "id": "heritage_qutb_minar_and_its_monuments",
+      "challenge_id": "india_heritage_sites",
+      "name": "Qutb Minar and its Monuments",
+      "category": "Cultural",
+      "filter_group": "North",
+      "about": "Delhi's soaring brick minaret and the ruins around it.",
+      "aliases": [],
+      "howToSteps": [
+        "The fluted minaret",
+        "The Iron Pillar",
+        "Alai Darwaza"
+      ],
+      "keywords": [
+        "qutb minar and its monuments",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "delhi"
+      ],
+      "metadata": {
+        "State": "Delhi",
+        "Listed": "1993",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Delhi",
+        "Best time": "October to March",
+        "Time to spend": "2 hours"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1993,
+        "states": [
+          "delhi"
+        ],
+        "state_names": [
+          "Delhi"
+        ],
+        "region": "North",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Delhi",
+        "season": "October to March",
+        "time": "2 hours",
+        "highlights": [
+          "The fluted minaret",
+          "The Iron Pillar",
+          "Alai Darwaza"
+        ],
+        "fact": "The Iron Pillar has barely rusted in about 1,600 years."
+      }
+    },
+    {
+      "id": "heritage_mountain_railways_of_india",
+      "challenge_id": "india_heritage_sites",
+      "name": "Mountain Railways of India",
+      "category": "Cultural",
+      "filter_group": "East",
+      "about": "Three narrow-gauge railways that climb into the hills, still running.",
+      "aliases": [],
+      "howToSteps": [
+        "The Darjeeling toy train's Batasia Loop",
+        "The Nilgiri rack railway's climb",
+        "The Kalka–Shimla line's 100-plus tunnels"
+      ],
+      "keywords": [
+        "mountain railways of india",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "west bengal",
+        "tamil nadu",
+        "himachal pradesh"
+      ],
+      "metadata": {
+        "State": "West Bengal, Tamil Nadu, Himachal Pradesh",
+        "Listed": "1999",
+        "Type": "Cultural",
+        "Era": "Modern (after 1700)",
+        "Nearest city": "Darjeeling, Ooty or Shimla",
+        "Best time": "March to June, September to November",
+        "Time to spend": "A day per railway"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 1999,
+        "states": [
+          "west_bengal",
+          "tamil_nadu",
+          "himachal_pradesh"
+        ],
+        "state_names": [
+          "West Bengal",
+          "Tamil Nadu",
+          "Himachal Pradesh"
+        ],
+        "region": "East",
+        "era": "Modern (after 1700)",
+        "gateway": "Darjeeling, Ooty or Shimla",
+        "season": "March to June, September to November",
+        "time": "A day per railway",
+        "highlights": [
+          "The Darjeeling toy train's Batasia Loop",
+          "The Nilgiri rack railway's climb",
+          "The Kalka–Shimla line's 100-plus tunnels"
+        ],
+        "fact": "The Darjeeling Himalayan Railway opened in 1881."
+      }
+    },
+    {
+      "id": "heritage_mahabodhi_temple_complex",
+      "challenge_id": "india_heritage_sites",
+      "name": "Mahabodhi Temple Complex",
+      "category": "Cultural",
+      "filter_group": "East",
+      "about": "The temple at Bodh Gaya where the Buddha found enlightenment.",
+      "aliases": [],
+      "howToSteps": [
+        "The Bodhi tree",
+        "The Vajrasana, the diamond throne",
+        "Monks chanting at dusk"
+      ],
+      "keywords": [
+        "mahabodhi temple complex",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "bihar"
+      ],
+      "metadata": {
+        "State": "Bihar",
+        "Listed": "2002",
+        "Type": "Cultural",
+        "Era": "Ancient (before 600 CE)",
+        "Nearest city": "Gaya",
+        "Best time": "October to March",
+        "Time to spend": "Half a day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2002,
+        "states": [
+          "bihar"
+        ],
+        "state_names": [
+          "Bihar"
+        ],
+        "region": "East",
+        "era": "Ancient (before 600 CE)",
+        "gateway": "Gaya",
+        "season": "October to March",
+        "time": "Half a day",
+        "highlights": [
+          "The Bodhi tree",
+          "The Vajrasana, the diamond throne",
+          "Monks chanting at dusk"
+        ],
+        "fact": "The Bodhi tree here grew from a descendant of the original tree."
+      }
+    },
+    {
+      "id": "heritage_rock_shelters_of_bhimbetka",
+      "challenge_id": "india_heritage_sites",
+      "name": "Rock Shelters of Bhimbetka",
+      "category": "Cultural",
+      "filter_group": "Central",
+      "about": "Rock shelters with paintings left by people over thousands of years.",
+      "aliases": [],
+      "howToSteps": [
+        "Paintings of dancers, hunters and animals",
+        "The 'Zoo Rock' shelter"
+      ],
+      "keywords": [
+        "rock shelters of bhimbetka",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "madhya pradesh"
+      ],
+      "metadata": {
+        "State": "Madhya Pradesh",
+        "Listed": "2003",
+        "Type": "Cultural",
+        "Era": "Ancient (before 600 CE)",
+        "Nearest city": "Bhopal",
+        "Best time": "July to March",
+        "Time to spend": "Half a day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2003,
+        "states": [
+          "madhya_pradesh"
+        ],
+        "state_names": [
+          "Madhya Pradesh"
+        ],
+        "region": "Central",
+        "era": "Ancient (before 600 CE)",
+        "gateway": "Bhopal",
+        "season": "July to March",
+        "time": "Half a day",
+        "highlights": [
+          "Paintings of dancers, hunters and animals",
+          "The 'Zoo Rock' shelter"
+        ],
+        "fact": "Some of the paintings are around 10,000 years old."
+      }
+    },
+    {
+      "id": "heritage_champaner_pavagadh_archaeological_park",
+      "challenge_id": "india_heritage_sites",
+      "name": "Champaner-Pavagadh Archaeological Park",
+      "category": "Cultural",
+      "filter_group": "West",
+      "about": "A 15th-century city frozen in time at the foot of a holy hill.",
+      "aliases": [],
+      "howToSteps": [
+        "Jami Masjid's carved windows",
+        "The ropeway up Pavagadh hill"
+      ],
+      "keywords": [
+        "champaner-pavagadh archaeological park",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "gujarat"
+      ],
+      "metadata": {
+        "State": "Gujarat",
+        "Listed": "2004",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Vadodara",
+        "Best time": "October to March",
+        "Time to spend": "A day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2004,
+        "states": [
+          "gujarat"
+        ],
+        "state_names": [
+          "Gujarat"
+        ],
+        "region": "West",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Vadodara",
+        "season": "October to March",
+        "time": "A day",
+        "highlights": [
+          "Jami Masjid's carved windows",
+          "The ropeway up Pavagadh hill"
+        ],
+        "fact": "It's one of the few pre-Mughal Islamic cities left almost unchanged."
+      }
+    },
+    {
+      "id": "heritage_chhatrapati_shivaji_terminus",
+      "challenge_id": "india_heritage_sites",
+      "name": "Chhatrapati Shivaji Terminus",
+      "category": "Cultural",
+      "filter_group": "West",
+      "about": "A Victorian Gothic railway station mixed with Indian details.",
+      "aliases": [
+        "CST",
+        "Victoria Terminus"
+      ],
+      "howToSteps": [
+        "The central dome",
+        "The station lit up at night"
+      ],
+      "keywords": [
+        "chhatrapati shivaji terminus",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "maharashtra"
+      ],
+      "metadata": {
+        "Also called": "CST, Victoria Terminus",
+        "State": "Maharashtra",
+        "Listed": "2004",
+        "Type": "Cultural",
+        "Era": "Modern (after 1700)",
+        "Nearest city": "Mumbai",
+        "Best time": "November to February",
+        "Time to spend": "1 hour"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2004,
+        "states": [
+          "maharashtra"
+        ],
+        "state_names": [
+          "Maharashtra"
+        ],
+        "region": "West",
+        "era": "Modern (after 1700)",
+        "gateway": "Mumbai",
+        "season": "November to February",
+        "time": "1 hour",
+        "highlights": [
+          "The central dome",
+          "The station lit up at night"
+        ],
+        "fact": "It's still one of India's busiest stations. It used to be called Victoria Terminus."
+      }
+    },
+    {
+      "id": "heritage_red_fort_complex",
+      "challenge_id": "india_heritage_sites",
+      "name": "Red Fort Complex",
+      "category": "Cultural",
+      "filter_group": "North",
+      "about": "Shah Jahan's red sandstone palace-fort in Old Delhi.",
+      "aliases": [
+        "Lal Qila"
+      ],
+      "howToSteps": [
+        "Lahori Gate",
+        "Diwan-i-Aam",
+        "The evening sound and light show"
+      ],
+      "keywords": [
+        "red fort complex",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "delhi"
+      ],
+      "metadata": {
+        "Also called": "Lal Qila",
+        "State": "Delhi",
+        "Listed": "2007",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Delhi",
+        "Best time": "October to March",
+        "Time to spend": "2 to 3 hours"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2007,
+        "states": [
+          "delhi"
+        ],
+        "state_names": [
+          "Delhi"
+        ],
+        "region": "North",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Delhi",
+        "season": "October to March",
+        "time": "2 to 3 hours",
+        "highlights": [
+          "Lahori Gate",
+          "Diwan-i-Aam",
+          "The evening sound and light show"
+        ],
+        "fact": "The Prime Minister hoists the flag here every Independence Day."
+      }
+    },
+    {
+      "id": "heritage_jantar_mantar_jaipur",
+      "challenge_id": "india_heritage_sites",
+      "name": "Jantar Mantar, Jaipur",
+      "category": "Cultural",
+      "filter_group": "West",
+      "about": "Stone astronomy instruments built by Maharaja Jai Singh II in the 1730s.",
+      "aliases": [],
+      "howToSteps": [
+        "The giant Samrat Yantra sundial",
+        "Your own zodiac sign's instrument"
+      ],
+      "keywords": [
+        "jantar mantar, jaipur",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "rajasthan"
+      ],
+      "metadata": {
+        "State": "Rajasthan",
+        "Listed": "2010",
+        "Type": "Cultural",
+        "Era": "Modern (after 1700)",
+        "Nearest city": "Jaipur",
+        "Best time": "October to March",
+        "Time to spend": "1 to 2 hours"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2010,
+        "states": [
+          "rajasthan"
+        ],
+        "state_names": [
+          "Rajasthan"
+        ],
+        "region": "West",
+        "era": "Modern (after 1700)",
+        "gateway": "Jaipur",
+        "season": "October to March",
+        "time": "1 to 2 hours",
+        "highlights": [
+          "The giant Samrat Yantra sundial",
+          "Your own zodiac sign's instrument"
+        ],
+        "fact": "The big sundial tells the time to within a couple of seconds."
+      }
+    },
+    {
+      "id": "heritage_hill_forts_of_rajasthan",
+      "challenge_id": "india_heritage_sites",
+      "name": "Hill Forts of Rajasthan",
+      "category": "Cultural",
+      "filter_group": "West",
+      "about": "Six great forts of the Rajput kingdoms, on hills and in the desert.",
+      "aliases": [],
+      "howToSteps": [
+        "Kumbhalgarh's great wall",
+        "Chittorgarh's towers",
+        "Jaisalmer's living fort"
+      ],
+      "keywords": [
+        "hill forts of rajasthan",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "rajasthan"
+      ],
+      "metadata": {
+        "State": "Rajasthan",
+        "Listed": "2013",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Chittorgarh, Kumbhalgarh, Ranthambore, Gagron, Amer or Jaisalmer",
+        "Best time": "October to March",
+        "Time to spend": "A day per fort"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2013,
+        "states": [
+          "rajasthan"
+        ],
+        "state_names": [
+          "Rajasthan"
+        ],
+        "region": "West",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Chittorgarh, Kumbhalgarh, Ranthambore, Gagron, Amer or Jaisalmer",
+        "season": "October to March",
+        "time": "A day per fort",
+        "highlights": [
+          "Kumbhalgarh's great wall",
+          "Chittorgarh's towers",
+          "Jaisalmer's living fort"
+        ],
+        "fact": "Kumbhalgarh's wall runs for about 36 km, one of the longest walls in the world."
+      }
+    },
+    {
+      "id": "heritage_rani_ki_vav",
+      "challenge_id": "india_heritage_sites",
+      "name": "Rani-ki-Vav",
+      "category": "Cultural",
+      "filter_group": "West",
+      "about": "An 11th-century stepwell built like an upside-down temple.",
+      "aliases": [],
+      "howToSteps": [
+        "Seven levels of carved steps",
+        "Over 500 sculptures"
+      ],
+      "keywords": [
+        "rani-ki-vav",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "gujarat"
+      ],
+      "metadata": {
+        "State": "Gujarat",
+        "Listed": "2014",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Patan",
+        "Best time": "October to March",
+        "Time to spend": "2 hours"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2014,
+        "states": [
+          "gujarat"
+        ],
+        "state_names": [
+          "Gujarat"
+        ],
+        "region": "West",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Patan",
+        "season": "October to March",
+        "time": "2 hours",
+        "highlights": [
+          "Seven levels of carved steps",
+          "Over 500 sculptures"
+        ],
+        "fact": "It lay buried under silt for centuries until it was dug out in the last century."
+      }
+    },
+    {
+      "id": "heritage_nalanda_mahavihara",
+      "challenge_id": "india_heritage_sites",
+      "name": "Nalanda Mahavihara",
+      "category": "Cultural",
+      "filter_group": "East",
+      "about": "The ruins of one of the world's first great universities.",
+      "aliases": [],
+      "howToSteps": [
+        "The monastery ruins",
+        "The great temple's stupa"
+      ],
+      "keywords": [
+        "nalanda mahavihara",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "bihar"
+      ],
+      "metadata": {
+        "State": "Bihar",
+        "Listed": "2016",
+        "Type": "Cultural",
+        "Era": "Ancient (before 600 CE)",
+        "Nearest city": "Rajgir",
+        "Best time": "October to March",
+        "Time to spend": "Half a day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2016,
+        "states": [
+          "bihar"
+        ],
+        "state_names": [
+          "Bihar"
+        ],
+        "region": "East",
+        "era": "Ancient (before 600 CE)",
+        "gateway": "Rajgir",
+        "season": "October to March",
+        "time": "Half a day",
+        "highlights": [
+          "The monastery ruins",
+          "The great temple's stupa"
+        ],
+        "fact": "Students came here from across Asia; the traveller Xuanzang studied here."
+      }
+    },
+    {
+      "id": "heritage_capitol_complex_chandigarh",
+      "challenge_id": "india_heritage_sites",
+      "name": "Capitol Complex, Chandigarh",
+      "category": "Cultural",
+      "filter_group": "North",
+      "about": "Le Corbusier's bold concrete government buildings for a new city.",
+      "aliases": [],
+      "howToSteps": [
+        "The Open Hand Monument",
+        "The Assembly and High Court buildings"
+      ],
+      "keywords": [
+        "capitol complex, chandigarh",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "chandigarh"
+      ],
+      "metadata": {
+        "State": "Chandigarh",
+        "Listed": "2016",
+        "Type": "Cultural",
+        "Era": "Modern (after 1700)",
+        "Nearest city": "Chandigarh",
+        "Best time": "October to March",
+        "Time to spend": "Half a day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2016,
+        "states": [
+          "chandigarh"
+        ],
+        "state_names": [
+          "Chandigarh"
+        ],
+        "region": "North",
+        "era": "Modern (after 1700)",
+        "gateway": "Chandigarh",
+        "season": "October to March",
+        "time": "Half a day",
+        "highlights": [
+          "The Open Hand Monument",
+          "The Assembly and High Court buildings"
+        ],
+        "fact": "It's part of one listing of 17 Le Corbusier works across 7 countries."
+      }
+    },
+    {
+      "id": "heritage_historic_city_of_ahmedabad",
+      "challenge_id": "india_heritage_sites",
+      "name": "Historic City of Ahmedabad",
+      "category": "Cultural",
+      "filter_group": "West",
+      "about": "A walled city of wooden houses, lanes and mosques founded in 1411.",
+      "aliases": [],
+      "howToSteps": [
+        "A morning heritage walk through the pols",
+        "Sidi Saiyyed's stone tree window",
+        "Jama Masjid"
+      ],
+      "keywords": [
+        "historic city of ahmedabad",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "gujarat"
+      ],
+      "metadata": {
+        "State": "Gujarat",
+        "Listed": "2017",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Ahmedabad",
+        "Best time": "November to February",
+        "Time to spend": "A day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2017,
+        "states": [
+          "gujarat"
+        ],
+        "state_names": [
+          "Gujarat"
+        ],
+        "region": "West",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Ahmedabad",
+        "season": "November to February",
+        "time": "A day",
+        "highlights": [
+          "A morning heritage walk through the pols",
+          "Sidi Saiyyed's stone tree window",
+          "Jama Masjid"
+        ],
+        "fact": "It was the first city in India to be listed as a World Heritage City."
+      }
+    },
+    {
+      "id": "heritage_victorian_gothic_and_art_deco_ensembles_of_mumbai",
+      "challenge_id": "india_heritage_sites",
+      "name": "Victorian Gothic and Art Deco Ensembles of Mumbai",
+      "category": "Cultural",
+      "filter_group": "West",
+      "about": "Two building styles facing each other across one green in South Mumbai.",
+      "aliases": [],
+      "howToSteps": [
+        "Standing on the Oval Maidan between the two styles",
+        "Marine Drive's Art Deco buildings"
+      ],
+      "keywords": [
+        "victorian gothic and art deco ensembles of mumbai",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "maharashtra"
+      ],
+      "metadata": {
+        "State": "Maharashtra",
+        "Listed": "2018",
+        "Type": "Cultural",
+        "Era": "Modern (after 1700)",
+        "Nearest city": "Mumbai",
+        "Best time": "November to February",
+        "Time to spend": "Half a day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2018,
+        "states": [
+          "maharashtra"
+        ],
+        "state_names": [
+          "Maharashtra"
+        ],
+        "region": "West",
+        "era": "Modern (after 1700)",
+        "gateway": "Mumbai",
+        "season": "November to February",
+        "time": "Half a day",
+        "highlights": [
+          "Standing on the Oval Maidan between the two styles",
+          "Marine Drive's Art Deco buildings"
+        ],
+        "fact": "Mumbai has one of the largest collections of Art Deco buildings in the world."
+      }
+    },
+    {
+      "id": "heritage_jaipur_city",
+      "challenge_id": "india_heritage_sites",
+      "name": "Jaipur City",
+      "category": "Cultural",
+      "filter_group": "West",
+      "about": "The planned Pink City, laid out in a grid in 1727.",
+      "aliases": [
+        "Pink City"
+      ],
+      "howToSteps": [
+        "Hawa Mahal",
+        "City Palace",
+        "The old city bazaars"
+      ],
+      "keywords": [
+        "jaipur city",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "rajasthan"
+      ],
+      "metadata": {
+        "Also called": "Pink City",
+        "State": "Rajasthan",
+        "Listed": "2019",
+        "Type": "Cultural",
+        "Era": "Modern (after 1700)",
+        "Nearest city": "Jaipur",
+        "Best time": "October to March",
+        "Time to spend": "2 days"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2019,
+        "states": [
+          "rajasthan"
+        ],
+        "state_names": [
+          "Rajasthan"
+        ],
+        "region": "West",
+        "era": "Modern (after 1700)",
+        "gateway": "Jaipur",
+        "season": "October to March",
+        "time": "2 days",
+        "highlights": [
+          "Hawa Mahal",
+          "City Palace",
+          "The old city bazaars"
+        ],
+        "fact": "It was painted pink in 1876 to welcome the Prince of Wales."
+      }
+    },
+    {
+      "id": "heritage_dholavira",
+      "challenge_id": "india_heritage_sites",
+      "name": "Dholavira",
+      "category": "Cultural",
+      "filter_group": "West",
+      "about": "A Harappan city in the salt desert, about 5,000 years old.",
+      "aliases": [],
+      "howToSteps": [
+        "The great water reservoirs",
+        "Walking the white Rann of Kutch nearby"
+      ],
+      "keywords": [
+        "dholavira",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "gujarat"
+      ],
+      "metadata": {
+        "State": "Gujarat",
+        "Listed": "2021",
+        "Type": "Cultural",
+        "Era": "Ancient (before 600 CE)",
+        "Nearest city": "Bhuj",
+        "Best time": "November to February",
+        "Time to spend": "A day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2021,
+        "states": [
+          "gujarat"
+        ],
+        "state_names": [
+          "Gujarat"
+        ],
+        "region": "West",
+        "era": "Ancient (before 600 CE)",
+        "gateway": "Bhuj",
+        "season": "November to February",
+        "time": "A day",
+        "highlights": [
+          "The great water reservoirs",
+          "Walking the white Rann of Kutch nearby"
+        ],
+        "fact": "One of the world's earliest signboards, with ten Indus letters, was found here."
+      }
+    },
+    {
+      "id": "heritage_ramappa_temple",
+      "challenge_id": "india_heritage_sites",
+      "name": "Ramappa Temple",
+      "category": "Cultural",
+      "filter_group": "South",
+      "about": "A 13th-century Kakatiya temple of fine carving.",
+      "aliases": [
+        "Kakatiya Rudreshwara Temple"
+      ],
+      "howToSteps": [
+        "The dancing figures on the brackets",
+        "Bricks light enough to float"
+      ],
+      "keywords": [
+        "ramappa temple",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "telangana"
+      ],
+      "metadata": {
+        "Also called": "Kakatiya Rudreshwara Temple",
+        "State": "Telangana",
+        "Listed": "2021",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Warangal",
+        "Best time": "October to March",
+        "Time to spend": "Half a day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2021,
+        "states": [
+          "telangana"
+        ],
+        "state_names": [
+          "Telangana"
+        ],
+        "region": "South",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Warangal",
+        "season": "October to March",
+        "time": "Half a day",
+        "highlights": [
+          "The dancing figures on the brackets",
+          "Bricks light enough to float"
+        ],
+        "fact": "It's named after its sculptor, Ramappa."
+      }
+    },
+    {
+      "id": "heritage_santiniketan",
+      "challenge_id": "india_heritage_sites",
+      "name": "Santiniketan",
+      "category": "Cultural",
+      "filter_group": "East",
+      "about": "Rabindranath Tagore's school and university in the countryside.",
+      "aliases": [],
+      "howToSteps": [
+        "Visva-Bharati's open-air classes",
+        "Poush Mela in December"
+      ],
+      "keywords": [
+        "santiniketan",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "west bengal"
+      ],
+      "metadata": {
+        "State": "West Bengal",
+        "Listed": "2023",
+        "Type": "Cultural",
+        "Era": "Modern (after 1700)",
+        "Nearest city": "Bolpur",
+        "Best time": "November to February",
+        "Time to spend": "A day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2023,
+        "states": [
+          "west_bengal"
+        ],
+        "state_names": [
+          "West Bengal"
+        ],
+        "region": "East",
+        "era": "Modern (after 1700)",
+        "gateway": "Bolpur",
+        "season": "November to February",
+        "time": "A day",
+        "highlights": [
+          "Visva-Bharati's open-air classes",
+          "Poush Mela in December"
+        ],
+        "fact": "Tagore started a school here under the trees in 1901."
+      }
+    },
+    {
+      "id": "heritage_sacred_ensembles_of_the_hoysalas",
+      "challenge_id": "india_heritage_sites",
+      "name": "Sacred Ensembles of the Hoysalas",
+      "category": "Cultural",
+      "filter_group": "South",
+      "about": "Hoysala temples carved in soapstone, as fine as jewellery.",
+      "aliases": [],
+      "howToSteps": [
+        "Chennakeshava temple at Belur",
+        "Hoysaleswara temple at Halebidu",
+        "Somanathapura's star-shaped temple"
+      ],
+      "keywords": [
+        "sacred ensembles of the hoysalas",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "karnataka"
+      ],
+      "metadata": {
+        "State": "Karnataka",
+        "Listed": "2023",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Hassan",
+        "Best time": "October to March",
+        "Time to spend": "A day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2023,
+        "states": [
+          "karnataka"
+        ],
+        "state_names": [
+          "Karnataka"
+        ],
+        "region": "South",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Hassan",
+        "season": "October to March",
+        "time": "A day",
+        "highlights": [
+          "Chennakeshava temple at Belur",
+          "Hoysaleswara temple at Halebidu",
+          "Somanathapura's star-shaped temple"
+        ],
+        "fact": "Soapstone is soft when cut and hardens over time, allowing such detail."
+      }
+    },
+    {
+      "id": "heritage_moidams_of_the_ahom_dynasty",
+      "challenge_id": "india_heritage_sites",
+      "name": "Moidams of the Ahom Dynasty",
+      "category": "Cultural",
+      "filter_group": "Northeast",
+      "about": "Royal burial mounds of the Ahom kings, who ruled Assam for 600 years.",
+      "aliases": [],
+      "howToSteps": [
+        "The grassy burial mounds of Charaideo"
+      ],
+      "keywords": [
+        "moidams of the ahom dynasty",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "assam"
+      ],
+      "metadata": {
+        "State": "Assam",
+        "Listed": "2024",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Sivasagar",
+        "Best time": "October to April",
+        "Time to spend": "Half a day"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2024,
+        "states": [
+          "assam"
+        ],
+        "state_names": [
+          "Assam"
+        ],
+        "region": "Northeast",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Sivasagar",
+        "season": "October to April",
+        "time": "Half a day",
+        "highlights": [
+          "The grassy burial mounds of Charaideo"
+        ],
+        "fact": "They're called the 'pyramids of Assam'."
+      }
+    },
+    {
+      "id": "heritage_maratha_military_landscapes",
+      "challenge_id": "india_heritage_sites",
+      "name": "Maratha Military Landscapes",
+      "category": "Cultural",
+      "filter_group": "West",
+      "about": "Twelve hill, sea and island forts of the Maratha kingdom.",
+      "aliases": [],
+      "howToSteps": [
+        "Raigad, where Shivaji was crowned",
+        "Sindhudurg sea fort",
+        "Gingee fort in Tamil Nadu"
+      ],
+      "keywords": [
+        "maratha military landscapes",
+        "unesco",
+        "world heritage",
+        "cultural",
+        "maharashtra",
+        "tamil nadu"
+      ],
+      "metadata": {
+        "State": "Maharashtra, Tamil Nadu",
+        "Listed": "2025",
+        "Type": "Cultural",
+        "Era": "Medieval (600 to 1700)",
+        "Nearest city": "Raigad, Pune or Malvan",
+        "Best time": "October to February",
+        "Time to spend": "A day per fort"
+      },
+      "site": {
+        "kind": "Cultural",
+        "year": 2025,
+        "states": [
+          "maharashtra",
+          "tamil_nadu"
+        ],
+        "state_names": [
+          "Maharashtra",
+          "Tamil Nadu"
+        ],
+        "region": "West",
+        "era": "Medieval (600 to 1700)",
+        "gateway": "Raigad, Pune or Malvan",
+        "season": "October to February",
+        "time": "A day per fort",
+        "highlights": [
+          "Raigad, where Shivaji was crowned",
+          "Sindhudurg sea fort",
+          "Gingee fort in Tamil Nadu"
+        ],
+        "fact": "Chhatrapati Shivaji Maharaj was crowned at Raigad in 1674."
+      }
+    },
+    {
+      "id": "heritage_kaziranga_national_park",
+      "challenge_id": "india_heritage_sites",
+      "name": "Kaziranga National Park",
+      "category": "Natural",
+      "filter_group": "Northeast",
+      "about": "Grasslands and swamps along the Brahmaputra, home of the one-horned rhino.",
+      "aliases": [],
+      "howToSteps": [
+        "Spotting one-horned rhinos",
+        "An elephant or jeep safari",
+        "Wild water buffalo"
+      ],
+      "keywords": [
+        "kaziranga national park",
+        "unesco",
+        "world heritage",
+        "natural",
+        "assam"
+      ],
+      "metadata": {
+        "State": "Assam",
+        "Listed": "1985",
+        "Type": "Natural",
+        "Nearest city": "Jorhat or Guwahati",
+        "Best time": "November to April",
+        "Time to spend": "2 days"
+      },
+      "site": {
+        "kind": "Natural",
+        "year": 1985,
+        "states": [
+          "assam"
+        ],
+        "state_names": [
+          "Assam"
+        ],
+        "region": "Northeast",
+        "era": null,
+        "gateway": "Jorhat or Guwahati",
+        "season": "November to April",
+        "time": "2 days",
+        "highlights": [
+          "Spotting one-horned rhinos",
+          "An elephant or jeep safari",
+          "Wild water buffalo"
+        ],
+        "fact": "About two-thirds of the world's one-horned rhinos live here. It closes in the monsoon."
+      }
+    },
+    {
+      "id": "heritage_keoladeo_national_park",
+      "challenge_id": "india_heritage_sites",
+      "name": "Keoladeo National Park",
+      "category": "Natural",
+      "filter_group": "West",
+      "about": "A wetland filled with migrating birds every winter.",
+      "aliases": [
+        "Bharatpur Bird Sanctuary"
+      ],
+      "howToSteps": [
+        "Birdwatching by cycle-rickshaw",
+        "Painted storks and pelicans in winter"
+      ],
+      "keywords": [
+        "keoladeo national park",
+        "unesco",
+        "world heritage",
+        "natural",
+        "rajasthan"
+      ],
+      "metadata": {
+        "Also called": "Bharatpur Bird Sanctuary",
+        "State": "Rajasthan",
+        "Listed": "1985",
+        "Type": "Natural",
+        "Nearest city": "Bharatpur",
+        "Best time": "October to February",
+        "Time to spend": "A day"
+      },
+      "site": {
+        "kind": "Natural",
+        "year": 1985,
+        "states": [
+          "rajasthan"
+        ],
+        "state_names": [
+          "Rajasthan"
+        ],
+        "region": "West",
+        "era": null,
+        "gateway": "Bharatpur",
+        "season": "October to February",
+        "time": "A day",
+        "highlights": [
+          "Birdwatching by cycle-rickshaw",
+          "Painted storks and pelicans in winter"
+        ],
+        "fact": "It was once a duck-hunting reserve of the Maharajas of Bharatpur."
+      }
+    },
+    {
+      "id": "heritage_manas_wildlife_sanctuary",
+      "challenge_id": "india_heritage_sites",
+      "name": "Manas Wildlife Sanctuary",
+      "category": "Natural",
+      "filter_group": "Northeast",
+      "about": "Forests and grasslands at the foot of the Himalayas.",
+      "aliases": [],
+      "howToSteps": [
+        "Golden langurs",
+        "Wild buffalo",
+        "A rafting trip on the Manas river"
+      ],
+      "keywords": [
+        "manas wildlife sanctuary",
+        "unesco",
+        "world heritage",
+        "natural",
+        "assam"
+      ],
+      "metadata": {
+        "State": "Assam",
+        "Listed": "1985",
+        "Type": "Natural",
+        "Nearest city": "Guwahati",
+        "Best time": "November to April",
+        "Time to spend": "2 days"
+      },
+      "site": {
+        "kind": "Natural",
+        "year": 1985,
+        "states": [
+          "assam"
+        ],
+        "state_names": [
+          "Assam"
+        ],
+        "region": "Northeast",
+        "era": null,
+        "gateway": "Guwahati",
+        "season": "November to April",
+        "time": "2 days",
+        "highlights": [
+          "Golden langurs",
+          "Wild buffalo",
+          "A rafting trip on the Manas river"
+        ],
+        "fact": "It joins Royal Manas park across the border in Bhutan."
+      }
+    },
+    {
+      "id": "heritage_sundarbans_national_park",
+      "challenge_id": "india_heritage_sites",
+      "name": "Sundarbans National Park",
+      "category": "Natural",
+      "filter_group": "East",
+      "about": "The largest mangrove forest in the world, where tigers swim.",
+      "aliases": [],
+      "howToSteps": [
+        "A boat safari through the creeks",
+        "Watching for tigers on the banks"
+      ],
+      "keywords": [
+        "sundarbans national park",
+        "unesco",
+        "world heritage",
+        "natural",
+        "west bengal"
+      ],
+      "metadata": {
+        "State": "West Bengal",
+        "Listed": "1987",
+        "Type": "Natural",
+        "Nearest city": "Kolkata",
+        "Best time": "September to March",
+        "Time to spend": "2 to 3 days"
+      },
+      "site": {
+        "kind": "Natural",
+        "year": 1987,
+        "states": [
+          "west_bengal"
+        ],
+        "state_names": [
+          "West Bengal"
+        ],
+        "region": "East",
+        "era": null,
+        "gateway": "Kolkata",
+        "season": "September to March",
+        "time": "2 to 3 days",
+        "highlights": [
+          "A boat safari through the creeks",
+          "Watching for tigers on the banks"
+        ],
+        "fact": "The forest's name may come from the sundari tree that grows here."
+      }
+    },
+    {
+      "id": "heritage_nanda_devi_and_valley_of_flowers",
+      "challenge_id": "india_heritage_sites",
+      "name": "Nanda Devi and Valley of Flowers",
+      "category": "Natural",
+      "filter_group": "North",
+      "about": "A high Himalayan valley that bursts into flower each monsoon.",
+      "aliases": [],
+      "howToSteps": [
+        "Hundreds of alpine flowers in bloom",
+        "Views of Nanda Devi"
+      ],
+      "keywords": [
+        "nanda devi and valley of flowers",
+        "unesco",
+        "world heritage",
+        "natural",
+        "uttarakhand"
+      ],
+      "metadata": {
+        "State": "Uttarakhand",
+        "Listed": "1988",
+        "Type": "Natural",
+        "Nearest city": "Joshimath (Govindghat for the valley)",
+        "Best time": "July to September for flowers",
+        "Time to spend": "3 to 4 days with the trek"
+      },
+      "site": {
+        "kind": "Natural",
+        "year": 1988,
+        "states": [
+          "uttarakhand"
+        ],
+        "state_names": [
+          "Uttarakhand"
+        ],
+        "region": "North",
+        "era": null,
+        "gateway": "Joshimath (Govindghat for the valley)",
+        "season": "July to September for flowers",
+        "time": "3 to 4 days with the trek",
+        "highlights": [
+          "Hundreds of alpine flowers in bloom",
+          "Views of Nanda Devi"
+        ],
+        "fact": "A mountaineer stumbled on the Valley of Flowers in 1931 and made it famous."
+      }
+    },
+    {
+      "id": "heritage_western_ghats",
+      "challenge_id": "india_heritage_sites",
+      "name": "Western Ghats",
+      "category": "Natural",
+      "filter_group": "South",
+      "about": "The long chain of hills along India's west coast, full of rainforest.",
+      "aliases": [],
+      "howToSteps": [
+        "Kaas plateau's flowers after the monsoon",
+        "Silent Valley's rainforest",
+        "Lion-tailed macaques in Agumbe"
+      ],
+      "keywords": [
+        "western ghats",
+        "unesco",
+        "world heritage",
+        "natural",
+        "karnataka",
+        "kerala",
+        "tamil nadu",
+        "maharashtra",
+        "goa",
+        "gujarat"
+      ],
+      "metadata": {
+        "State": "Karnataka, Kerala, Tamil Nadu, Maharashtra, Goa, Gujarat",
+        "Listed": "2012",
+        "Type": "Natural",
+        "Nearest city": "Many places, from Mahabaleshwar to Munnar",
+        "Best time": "June to February",
+        "Time to spend": "As long as you like"
+      },
+      "site": {
+        "kind": "Natural",
+        "year": 2012,
+        "states": [
+          "karnataka",
+          "kerala",
+          "tamil_nadu",
+          "maharashtra",
+          "goa",
+          "gujarat"
+        ],
+        "state_names": [
+          "Karnataka",
+          "Kerala",
+          "Tamil Nadu",
+          "Maharashtra",
+          "Goa",
+          "Gujarat"
+        ],
+        "region": "South",
+        "era": null,
+        "gateway": "Many places, from Mahabaleshwar to Munnar",
+        "season": "June to February",
+        "time": "As long as you like",
+        "highlights": [
+          "Kaas plateau's flowers after the monsoon",
+          "Silent Valley's rainforest",
+          "Lion-tailed macaques in Agumbe"
+        ],
+        "fact": "The Western Ghats are older than the Himalayas."
+      }
+    },
+    {
+      "id": "heritage_great_himalayan_national_park",
+      "challenge_id": "india_heritage_sites",
+      "name": "Great Himalayan National Park",
+      "category": "Natural",
+      "filter_group": "North",
+      "about": "High forests and meadows in Himachal, reached only on foot.",
+      "aliases": [],
+      "howToSteps": [
+        "Trekking through alpine meadows",
+        "Looking out for the western tragopan bird"
+      ],
+      "keywords": [
+        "great himalayan national park",
+        "unesco",
+        "world heritage",
+        "natural",
+        "himachal pradesh"
+      ],
+      "metadata": {
+        "State": "Himachal Pradesh",
+        "Listed": "2014",
+        "Type": "Natural",
+        "Nearest city": "Kullu",
+        "Best time": "April to June, September to November",
+        "Time to spend": "3 days or more"
+      },
+      "site": {
+        "kind": "Natural",
+        "year": 2014,
+        "states": [
+          "himachal_pradesh"
+        ],
+        "state_names": [
+          "Himachal Pradesh"
+        ],
+        "region": "North",
+        "era": null,
+        "gateway": "Kullu",
+        "season": "April to June, September to November",
+        "time": "3 days or more",
+        "highlights": [
+          "Trekking through alpine meadows",
+          "Looking out for the western tragopan bird"
+        ],
+        "fact": "No roads go inside: you explore it only by trekking."
+      }
+    },
+    {
+      "id": "heritage_khangchendzonga_national_park",
+      "challenge_id": "india_heritage_sites",
+      "name": "Khangchendzonga National Park",
+      "category": "Mixed",
+      "filter_group": "Northeast",
+      "about": "Glaciers, forests and sacred lakes around the world's third-highest mountain.",
+      "aliases": [],
+      "howToSteps": [
+        "The trek to Dzongri",
+        "Views of Kangchenjunga",
+        "Monasteries along the way"
+      ],
+      "keywords": [
+        "khangchendzonga national park",
+        "unesco",
+        "world heritage",
+        "mixed",
+        "sikkim"
+      ],
+      "metadata": {
+        "State": "Sikkim",
+        "Listed": "2016",
+        "Type": "Mixed",
+        "Nearest city": "Yuksom",
+        "Best time": "March to May, October to November",
+        "Time to spend": "5 days or more with a trek"
+      },
+      "site": {
+        "kind": "Mixed",
+        "year": 2016,
+        "states": [
+          "sikkim"
+        ],
+        "state_names": [
+          "Sikkim"
+        ],
+        "region": "Northeast",
+        "era": null,
+        "gateway": "Yuksom",
+        "season": "March to May, October to November",
+        "time": "5 days or more with a trek",
+        "highlights": [
+          "The trek to Dzongri",
+          "Views of Kangchenjunga",
+          "Monasteries along the way"
+        ],
+        "fact": "It was India's first 'mixed' site, listed for both nature and culture."
+      }
+    }
+  ]
+}

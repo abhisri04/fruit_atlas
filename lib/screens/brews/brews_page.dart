@@ -202,7 +202,12 @@ class _BrewsPageState extends State<BrewsPage> {
         ],
       );
     }
-    return _list(context, a, header, section == 'Teas' ? Brew.tea : Brew.coffee);
+    return _list(
+      context,
+      a,
+      header,
+      section == 'Teas' ? Brew.tea : Brew.coffee,
+    );
   }
 
   Widget _list(
@@ -270,7 +275,8 @@ class _BrewsPageState extends State<BrewsPage> {
                     key: const ValueKey('brews-caffeine-free'),
                     avatar: const Icon(Icons.bedtime_outlined, size: 18),
                     label: const Text('Caffeine-free'),
-                    selected: filters.caffeine.length == 1 &&
+                    selected:
+                        filters.caffeine.length == 1 &&
                         filters.caffeine.contains('None'),
                     onSelected: (on) => setState(
                       () => filters = BrewFilters(
@@ -599,19 +605,17 @@ class BrewCountryView extends StatelessWidget {
           if (atlas.countries.values.any((c) => c.continent == continent)) ...[
             Text(
               continent,
-              style: Theme.of(
-                context,
-              ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800),
+              style: Theme.of(context).textTheme.titleMedium
+                  ?.copyWith(fontWeight: FontWeight.w800),
             ),
             const SizedBox(height: 8),
             Wrap(
               spacing: 8,
               runSpacing: 8,
               children: [
-                for (final c
-                    in atlas.countries.values.where(
-                      (c) => c.continent == continent,
-                    ))
+                for (final c in atlas.countries.values.where(
+                  (c) => c.continent == continent,
+                ))
                   ActionChip(
                     key: ValueKey('brew-country-${c.code}'),
                     avatar: Text(c.flag),
@@ -647,9 +651,8 @@ class BrewCountryView extends StatelessWidget {
             Text(
               '${c.flag}  ${c.name}',
               key: ValueKey('brew-country-title-${c.code}'),
-              style: Theme.of(
-                context,
-              ).textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w800),
+              style: Theme.of(context).textTheme.headlineSmall
+                  ?.copyWith(fontWeight: FontWeight.w800),
             ),
             const SizedBox(height: 14),
             for (final b in _from(c.code))

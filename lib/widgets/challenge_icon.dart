@@ -9,6 +9,7 @@ IconData challengeIcon(String identifier) => switch (identifier) {
   'nut' => Icons.spa_outlined,
   'mix' => Icons.local_bar_outlined,
   'brew' => Icons.emoji_food_beverage_outlined,
+  'heritage' => Icons.account_balance_outlined,
   'state' => Icons.map_outlined,
   'book' => Icons.menu_book_outlined,
   'perfume' => Icons.local_florist_outlined,

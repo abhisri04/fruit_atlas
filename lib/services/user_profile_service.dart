@@ -12,7 +12,10 @@ class Interest {
 abstract final class Interests {
   static const all = <Interest>[
     Interest('hobbies', 'Trying hobbies', ['try_easy_hobbies']),
-    Interest('travel', 'Travel', ['explore_indian_states']),
+    Interest('travel', 'Travel', [
+      'explore_indian_states',
+      'india_heritage_sites',
+    ]),
     Interest('food', 'Food & drinks', [
       'explore_indian_dishes',
       'taste_fruits_of_india',

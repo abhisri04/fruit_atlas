@@ -148,7 +148,10 @@ class _BrewDetailPageState extends State<BrewDetailPage> {
                 const SizedBox(height: 14),
                 _triedCard(),
                 const SizedBox(height: 18),
-                Text(b.about, style: const TextStyle(fontSize: 16, height: 1.5)),
+                Text(
+                  b.about,
+                  style: const TextStyle(fontSize: 16, height: 1.5),
+                ),
                 const SizedBox(height: 18),
                 _brewGuide(b),
                 _section(

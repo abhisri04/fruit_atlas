@@ -127,6 +127,12 @@ void main() {
         start: 'Start smelling',
         continueLabel: 'Smell another',
       ),
+      'india_heritage_sites': (
+        shortTitle: 'Heritage Sites',
+        verb: 'visited',
+        start: 'Start your trail',
+        continueLabel: 'Plan the next one',
+      ),
       'world_teas_coffees': (
         shortTitle: 'Teas & Coffees',
         verb: 'tried',

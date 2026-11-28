@@ -187,6 +187,7 @@ flutter:
     - assets/data/nuts.json
     - assets/data/mixed_drinks.json
     - assets/data/brews.json
+    - assets/data/heritage_sites.json
     - assets/data/garden_plants.json
     - assets/data/garden_skills.json
     - assets/data/garden_visits.json

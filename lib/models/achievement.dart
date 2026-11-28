@@ -480,6 +480,41 @@ class Achievement {
     ),
   ];
 
+  static const heritageAchievements = [
+    Achievement(
+      id: 'heritage_first',
+      title: 'First Heritage Stamp',
+      description: 'Visit your first World Heritage Site.',
+      threshold: 1,
+      challengeId: 'india_heritage_sites',
+      iconIdentifier: 'heritage',
+    ),
+    Achievement(
+      id: 'heritage_five',
+      title: 'Heritage Hunter',
+      description: 'Visit 5 World Heritage Sites.',
+      threshold: 5,
+      challengeId: 'india_heritage_sites',
+      iconIdentifier: 'heritage',
+    ),
+    Achievement(
+      id: 'heritage_fifteen',
+      title: 'Time Traveller',
+      description: 'Visit 15 World Heritage Sites.',
+      threshold: 15,
+      challengeId: 'india_heritage_sites',
+      iconIdentifier: 'explore',
+    ),
+    Achievement(
+      id: 'heritage_thirty',
+      title: 'India\'s Storyteller',
+      description: 'Visit 30 World Heritage Sites.',
+      threshold: 30,
+      challengeId: 'india_heritage_sites',
+      iconIdentifier: 'trophy',
+    ),
+  ];
+
   static const collectingAchievements = [
     Achievement(
       id: 'collecting_first',
@@ -710,6 +745,7 @@ class Achievement {
       'taste_world_nuts' => nutAchievements,
       'mix_drinks' => mixAchievements,
       'world_teas_coffees' => brewAchievements,
+      'india_heritage_sites' => heritageAchievements,
       'explore_garden_skills' => gardenSkillAchievements,
       'explore_garden_visits' => gardenVisitAchievements,
       'explore_indian_states' => indiaStatesChallengeAchievements,
