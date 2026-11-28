@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/mixed_drink.dart';
+import 'log_photo_service.dart';
 import 'progress_service.dart';
 
 /// When you made a drink, and an optional note ("for Diwali night").
@@ -73,6 +74,7 @@ abstract final class DrinkMixService {
     } else {
       ids.remove(id);
       all.remove(id);
+      await LogPhotoService.remove('mix:$id');
     }
     await ProgressService.setChallengeItemIds(progressKey, ids);
     await _saveMade(all);

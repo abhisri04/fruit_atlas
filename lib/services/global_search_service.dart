@@ -28,6 +28,8 @@ class GlobalSearchService {
   IndianDrinksCatalogue? drinksCatalogue;
   BookCatalogue? booksCatalogue;
   List<SearchResult> _index = [];
+  Map<String, SearchResult> _byId = {};
+  Map<String, SearchResult> _byItemId = {};
   Future<void>? _loading;
   Future<void> load() => _loading ??= _load().catchError((Object error) {
     _loading = null;
@@ -283,6 +285,26 @@ class GlobalSearchService {
       );
     }
     _index = {for (final result in results) result.id: result}.values.toList();
+    _byId = {for (final r in _index) r.id: r};
+    _byItemId = {};
+    for (final type in [SearchEntityType.item, SearchEntityType.subItem]) {
+      for (final r in _index.where((r) => r.entityType == type)) {
+        _byItemId.putIfAbsent(r.id.split(':').last, () => r);
+      }
+    }
+  }
+
+  /// What a logged reference such as "nut:nut_cashew" points to, if
+  /// anything. Call [load] first.
+  SearchResult? resolveReference(String reference) {
+    final split = reference.indexOf(':');
+    if (split < 0) return null;
+    final prefix = reference.substring(0, split);
+    final id = reference.substring(split + 1);
+    return switch (prefix) {
+      'experience' || 'district' => _byId[reference],
+      _ => _byItemId[id],
+    };
   }
 
   /// Rank once per candidate. Short queries never scan descriptions/metadata.

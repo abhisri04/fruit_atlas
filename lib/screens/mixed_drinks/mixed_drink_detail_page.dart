@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../models/mixed_drink.dart';
 import '../../services/drink_mix_service.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/log_photo_tile.dart';
 import '../../widgets/reward_animations.dart';
 import 'mix_widgets.dart';
 
@@ -370,6 +371,7 @@ class _MixedDrinkDetailPageState extends State<MixedDrinkDetailPage> {
             ),
             onTap: _editNote,
           ),
+        if (made) LogPhotoTile(reference: 'mix:${widget.drinkId}'),
       ],
     ),
   );

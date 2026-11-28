@@ -662,6 +662,22 @@ class ProgressService {
         .toSet();
   }
 
+  /// Every dated activity, oldest first: (day, "nut:nut_cashew").
+  static Future<List<(DateTime, String)>> getActivityEvents() async {
+    final events = <(DateTime, String)>[];
+    for (final event in await _getCompletedIds(_activityEventsKey)) {
+      final split = event.indexOf('|');
+      if (split < 0) continue;
+      final date = DateTime.tryParse(event.substring(0, split));
+      if (date != null) events.add((date, event.substring(split + 1)));
+    }
+    events.sort((a, b) {
+      final byDate = a.$1.compareTo(b.$1);
+      return byDate != 0 ? byDate : a.$2.compareTo(b.$2);
+    });
+    return events;
+  }
+
   /// Days with any activity, ever. Only grows, so it never feels like a loss.
   static Future<int> getActiveDayCount() async =>
       (await _getCompletedIds(_activityDatesKey)).length;

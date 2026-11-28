@@ -22,6 +22,7 @@ import '../../widgets/category_progress_ring.dart';
 import '../../widgets/category_icon.dart';
 import '../saved/saved_page.dart';
 import '../share/share_studio_page.dart';
+import 'life_timeline_view.dart';
 import '../../widgets/achievement_card.dart';
 import '../../widgets/progress_card.dart';
 import '../../widgets/empty_state.dart';
@@ -271,12 +272,7 @@ class _MyLifePageState extends State<MyLifePage> {
                   if (selectedTab == 0) _buildOverview(game),
                   if (selectedTab == 1) _buildStats(),
                   if (selectedTab == 2) _buildAchievements(),
-                  if (selectedTab == 3)
-                    const EmptyState(
-                      icon: Icons.calendar_month_outlined,
-                      title: 'Your timeline starts here',
-                      message: 'Activity history will appear when completion dates are available.',
-                    ),
+                  if (selectedTab == 3) const LifeTimelineView(),
                 ],
               ),
             ),

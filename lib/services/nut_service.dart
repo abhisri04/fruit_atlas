@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/nut.dart';
+import 'log_photo_service.dart';
 import 'progress_service.dart';
 
 /// When and where you tasted a nut.
@@ -77,6 +78,7 @@ abstract final class NutService {
     } else {
       ids.remove(id);
       all.remove(id);
+      await LogPhotoService.remove('nut:$id');
     }
     await ProgressService.setChallengeItemIds(progressKey, ids);
     await _saveTastings(all);

@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../models/nut.dart';
 import '../../services/nut_service.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/log_photo_tile.dart';
 import '../../widgets/reward_animations.dart';
 import 'nuts_page.dart';
 
@@ -308,6 +309,7 @@ class _NutDetailPageState extends State<NutDetailPage> {
             ),
             onTap: _editNote,
           ),
+        if (tried) LogPhotoTile(reference: 'nut:${widget.nutId}'),
       ],
     ),
   );
