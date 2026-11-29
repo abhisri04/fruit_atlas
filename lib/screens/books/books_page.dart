@@ -6,6 +6,8 @@ import '../../services/books_repository.dart';
 import '../../services/progress_service.dart';
 import '../../theme/app_colors.dart';
 import 'book_browse_pages.dart';
+import '../../widgets/share_kit.dart';
+import '../../widgets/category_share_cards.dart';
 
 class BooksPage extends StatefulWidget {
   const BooksPage({super.key});
@@ -41,6 +43,34 @@ class _BooksPageState extends State<BooksPage> {
   Future<void> open(Widget page) async {
     await Navigator.push(context, MaterialPageRoute(builder: (_) => page));
     await load();
+  }
+
+  Future<void> _share(BookCatalogue data) {
+    final read = [
+      for (final b in data.books)
+        if (progress[b.id]?.isRead ?? false) b,
+    ];
+    final authors = {for (final b in read) b.primaryAuthorDisplay}.length;
+    final languages = {for (final b in read) ...?progress[b.id]?.readLanguages}
+        .length;
+    final n = read.length;
+    return openShareCard(
+      context,
+      title: 'Share my bookshelf',
+      fileName: 'my-bookshelf.png',
+      shareText:
+          "I've read $n great ${n == 1 ? 'book' : 'books'}. Made with UPLYFA.",
+      empty: n == 0,
+      emptyLabel: 'Read a book to share',
+      card: (format, branding) => BooksShareCard(
+        format: format,
+        branding: branding,
+        titles: [for (final b in read) b.canonicalTitle],
+        total: data.books.length,
+        authors: authors,
+        languages: languages,
+      ),
+    );
   }
 
   @override
@@ -103,7 +133,17 @@ class _BooksPageState extends State<BooksPage> {
         .toList();
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Books')),
+      appBar: AppBar(
+        title: const Text('Books'),
+        actions: [
+          IconButton(
+            key: const ValueKey('books-share'),
+            tooltip: 'Share',
+            icon: const Icon(Icons.ios_share),
+            onPressed: () => _share(data),
+          ),
+        ],
+      ),
       body: RefreshIndicator(
         onRefresh: load,
         child: ListView(

@@ -10,6 +10,12 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:fruit_atlas/models/bird.dart';
+import 'package:fruit_atlas/models/my_garden.dart';
+import 'package:fruit_atlas/models/trip.dart';
+import 'package:fruit_atlas/screens/garden/my_garden_share_page.dart';
+import 'package:fruit_atlas/screens/travel/trip_detail_page.dart';
+import 'package:fruit_atlas/widgets/category_share_cards.dart';
+import 'package:fruit_atlas/widgets/share_kit.dart';
 import 'package:fruit_atlas/models/brew.dart';
 import 'package:fruit_atlas/models/heritage_site.dart';
 import 'package:fruit_atlas/models/mixed_drink.dart';
@@ -142,6 +148,96 @@ void main() {
           phrases.languages.first.phrases[1].id,
         }),
       ),
+      'collection': (f) => CollectionShareCard(
+        format: f,
+        title: 'My Yoga Poses',
+        subtitle: 'Learn Yoga Poses',
+        theme: themeFor(const Color(0xFF7A5BD6), Icons.self_improvement),
+        done: const [
+          'Mountain Pose',
+          'Tree Pose',
+          'Cobra Pose',
+          'Child Pose',
+          'Downward-Facing Dog',
+        ],
+        total: 132,
+        verb: 'learned',
+        noun: 'pose',
+        nouns: 'poses',
+        kinds: 3,
+      ),
+      'fruits': (f) => IndiaMapShareCard(
+        format: f,
+        title: 'My Fruits of India',
+        subtitle: 'Fruits I have tasted, and the states that grow them',
+        theme: themeFor(const Color(0xFFEF8A2B), Icons.eco_outlined),
+        regions: regions,
+        states: const {
+          'maharashtra',
+          'kerala',
+          'uttar_pradesh',
+          'assam',
+          'karnataka',
+          'tamil_nadu',
+          'gujarat',
+        },
+        ratio: 26 / 115,
+        ringTitle: '26 fruits tasted',
+        ringDetail: 'grown across 7 states',
+        stats: const [
+          ShareStat('26', 'Fruits'),
+          ShareStat('9', 'Varieties'),
+          ShareStat('7', 'States'),
+        ],
+      ),
+      'books': (f) => BooksShareCard(
+        format: f,
+        titles: const [
+          'Godaan',
+          'Malgudi Days',
+          'The Guide',
+          'Gitanjali',
+          'Train to Pakistan',
+          'Pride and Prejudice',
+          'The Little Prince',
+          'Wings of Fire',
+          'Raag Darbari',
+        ],
+        total: 1000,
+        authors: 8,
+        languages: 2,
+      ),
+      'garden': (f) => MyGardenShareCard(
+        format: f,
+        garden: MyGarden(
+          plants: {
+            for (final (i, n) in [
+              'Tulsi',
+              'Tomato',
+              'Chilli',
+              'Money plant',
+              'Rose',
+            ].indexed)
+              '$i': GardenPlant(
+                id: '$i',
+                name: n,
+                type: 'Herbs',
+                addedAt: DateTime(2026, 6, 1),
+              ),
+          },
+          logs: const [],
+        ),
+      ),
+      'trip': (f) => TripShareCard(
+        format: f,
+        trip: Trip(
+          id: 't',
+          title: 'Kerala & Goa trip',
+          stateIds: const ['kerala', 'goa'],
+          start: DateTime(2026, 10, 3),
+          days: 9,
+        ),
+      ),
       'world': (f) => WorldPassportCard(
         format: f,
         branding: const ShareBrandingConfig(),
@@ -188,7 +284,12 @@ void main() {
             ),
           ),
         );
-        await tester.pump();
+        for (var i = 0; i < 6; i++) {
+          await tester.runAsync(
+            () => Future<void>.delayed(const Duration(milliseconds: 50)),
+          );
+          await tester.pump();
+        }
         FlutterError.onError = old;
         for (final e in errors.toSet()) {
           // ignore: avoid_print

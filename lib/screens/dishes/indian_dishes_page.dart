@@ -13,6 +13,9 @@ import '../../widgets/dish_artwork.dart';
 import '../../widgets/dish_dietary_indicator.dart';
 import '../../widgets/empty_state.dart';
 import '../../widgets/log_photo_tile.dart';
+import '../../widgets/share_kit.dart';
+import '../../widgets/category_share_cards.dart';
+import '../../services/india_map_repository.dart';
 
 typedef DishProgress = Map<String, ItemActionProgress>;
 
@@ -68,6 +71,50 @@ class _IndianDishesPageState extends State<IndianDishesPage> {
     await _load();
   }
 
+  Future<void> _share(IndianDishesCatalogue data) async {
+    final regions = await IndiaMapRepository.load();
+    if (!mounted) return;
+    final tried = [
+      for (final d in data.dishes)
+        if (progress[d.id]?.tried ?? false) d,
+    ];
+    final cooked = data.dishes
+        .where((d) => progress[d.id]?.cooked ?? false)
+        .length;
+    final states = IndianDishesRepository.triedLocationIds(
+      data.dishes,
+      progress,
+    );
+    final n = tried.length;
+    await openShareCard(
+      context,
+      title: 'Share my food map',
+      fileName: 'my-indian-food-map.png',
+      shareText:
+          "I've tasted $n Indian dishes from ${states.length} states and UTs. Made with UPLYFA.",
+      empty: n == 0,
+      emptyLabel: 'Taste a dish to share',
+      card: (format, branding) => IndiaMapShareCard(
+        format: format,
+        branding: branding,
+        title: 'My Indian Food Map',
+        subtitle: 'Dishes I have tasted from across India',
+        theme: themeFor(const Color(0xFFD9662B), Icons.ramen_dining_outlined),
+        regions: regions,
+        states: states,
+        ratio: data.dishes.isEmpty ? 0 : n / data.dishes.length,
+        ringTitle: '$n ${n == 1 ? 'dish' : 'dishes'} tasted',
+        ringDetail: 'from ${states.length} states and UTs',
+        fallback: [for (final d in tried) d.name],
+        stats: [
+          ShareStat('$n', 'Tasted'),
+          ShareStat('$cooked', 'Cooked'),
+          ShareStat('${states.length}', 'States & UTs'),
+        ],
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final data = catalogue;
@@ -112,7 +159,17 @@ class _IndianDishesPageState extends State<IndianDishesPage> {
         )
         .length;
     return Scaffold(
-      appBar: AppBar(title: Text(data.category.name)),
+      appBar: AppBar(
+        title: Text(data.category.name),
+        actions: [
+          IconButton(
+            key: const ValueKey('dishes-share'),
+            tooltip: 'Share',
+            icon: const Icon(Icons.ios_share),
+            onPressed: () => _share(data),
+          ),
+        ],
+      ),
       body: RefreshIndicator(
         onRefresh: _load,
         child: ListView(

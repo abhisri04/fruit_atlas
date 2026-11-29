@@ -13,6 +13,8 @@ import '../../widgets/filter_chip_group.dart';
 import '../../widgets/fruit_image.dart';
 import '../fruit/fruit_details_page.dart';
 import 'experience_details_page.dart';
+import '../../widgets/share_kit.dart';
+import '../../widgets/category_share_cards.dart';
 
 /// Renders any Context -> Section -> Collection configuration while keeping
 /// completion attached to the canonical Fruit or Experience record.
@@ -86,6 +88,41 @@ class _ExperienceCollectionPageState extends State<ExperienceCollectionPage> {
           ? completedIds.contains(id)
           : !completedIds.contains(id));
 
+  Future<void> _share() {
+    final c = widget.collection;
+    final done = isFruit
+        ? [
+            for (final f in widget.fruits)
+              if (completedIds.contains(f.id)) f.name,
+          ]
+        : [
+            for (final e in widget.experiences)
+              if (completedIds.contains(e.id)) e.title,
+          ];
+    return openShareCard(
+      context,
+      title: 'Share ${c.title}',
+      fileName: 'my-${c.id}.png',
+      shareText:
+          "I've ${c.completionVerb} ${done.length} of ${c.contextName}'s ${c.title.toLowerCase()}. Made with UPLYFA.",
+      empty: done.isEmpty,
+      emptyLabel: 'Tick one off to share',
+      card: (format, branding) => CollectionShareCard(
+        format: format,
+        branding: branding,
+        title: '${c.contextName} ${c.title}',
+        subtitle: c.description,
+        theme: themeFor(
+          const Color(0xFF3D7FB0),
+          experienceCollectionIcon(c.iconIdentifier),
+        ),
+        done: done,
+        total: total,
+        verb: c.completionVerb,
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final fruits = widget.fruits.where((item) => visible(item.id)).toList();
@@ -103,6 +140,14 @@ class _ExperienceCollectionPageState extends State<ExperienceCollectionPage> {
         title: Text(
           '${widget.collection.contextName} ${widget.collection.title}',
         ),
+        actions: [
+          IconButton(
+            key: const ValueKey('experience-share'),
+            tooltip: 'Share',
+            icon: const Icon(Icons.ios_share),
+            onPressed: _share,
+          ),
+        ],
       ),
       body: CustomScrollView(
         slivers: [

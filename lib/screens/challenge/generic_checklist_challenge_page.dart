@@ -25,6 +25,8 @@ import '../../widgets/reveal.dart';
 import '../../widgets/hobby_finder_entry.dart';
 import '../../theme/app_spacing.dart';
 import 'checklist_item_details_page.dart';
+import '../../widgets/share_kit.dart';
+import '../../widgets/category_share_cards.dart';
 
 class GenericChecklistChallengePage extends StatefulWidget {
   final Challenge challenge;
@@ -155,6 +157,45 @@ class _GenericChecklistChallengePageState
           _ => 'To Explore',
         };
 
+  Future<void> _share() {
+    final c = widget.challenge;
+    final done = [
+      for (final item in items)
+        if (completedIds.contains(item.id)) item,
+    ];
+    final kinds = {
+      for (final item in done)
+        if (item.category?.isNotEmpty == true) item.category!,
+    }.length;
+    final n = done.length;
+    return openShareCard(
+      context,
+      title: 'Share my ${c.compactTitle}',
+      fileName: 'my-${c.id}.png',
+      shareText:
+          "I've ${c.progressVerb} $n ${n == 1 ? c.singularNoun ?? 'thing' : c.pluralNoun ?? 'things'} "
+          'in ${c.name}. Made with UPLYFA.',
+      empty: done.isEmpty,
+      emptyLabel: 'Tick something off to share',
+      card: (format, branding) => CollectionShareCard(
+        format: format,
+        branding: branding,
+        title: 'My ${c.compactTitle}',
+        subtitle: c.name,
+        theme: themeFor(
+          AppColors.categoryAccent(c.categoryId),
+          challengeIcon(c.iconIdentifier),
+        ),
+        done: [for (final item in done.reversed) item.name],
+        total: items.length,
+        verb: c.progressVerb,
+        noun: c.singularNoun ?? 'thing',
+        nouns: c.pluralNoun ?? 'things',
+        kinds: kinds,
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     if (widget.challenge.itemType == 'yoga_pose') {
@@ -191,7 +232,15 @@ class _GenericChecklistChallengePageState
     return Scaffold(
       appBar: AppBar(
         toolbarHeight: 48,
-        actions: [SavedChallengeButton(challengeId: widget.challenge.id)],
+        actions: [
+          IconButton(
+            key: const ValueKey('collection-share'),
+            tooltip: 'Share',
+            icon: const Icon(Icons.ios_share),
+            onPressed: _share,
+          ),
+          SavedChallengeButton(challengeId: widget.challenge.id),
+        ],
       ),
       body: isLoading
           ? const Center(child: CircularProgressIndicator())
@@ -394,7 +443,15 @@ class _GenericChecklistChallengePageState
     return Scaffold(
       appBar: AppBar(
         title: const Text('Yoga Poses'),
-        actions: [SavedChallengeButton(challengeId: widget.challenge.id)],
+        actions: [
+          IconButton(
+            key: const ValueKey('collection-share'),
+            tooltip: 'Share',
+            icon: const Icon(Icons.ios_share),
+            onPressed: _share,
+          ),
+          SavedChallengeButton(challengeId: widget.challenge.id),
+        ],
       ),
       body: isLoading
           ? const Center(child: CircularProgressIndicator())

@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 
 import '../models/share_branding_config.dart';
 import '../services/india_map_repository.dart';
+import 'card_share_page.dart';
 import 'india_passport_map.dart';
 import '../models/share_highlight.dart';
 
@@ -1012,4 +1013,262 @@ class _IndiaPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(_IndiaPainter old) => true;
+}
+
+/// Themes for the older categories, built from one accent colour.
+ShareTheme themeFor(Color accent, IconData icon) => ShareTheme(
+  background: [
+    Color.lerp(accent, Colors.white, .92)!,
+    Color.lerp(accent, Colors.white, .74)!,
+  ],
+  ink: Color.lerp(accent, Colors.black, .72)!,
+  accent: Color.lerp(accent, Colors.black, .12)!,
+  soft: Color.lerp(accent, Colors.white, .62)!,
+  scenery: [
+    const Color(0xFFF2B35C),
+    Color.lerp(accent, Colors.white, .55)!,
+    Color.lerp(accent, Colors.black, .1)!,
+    Color.lerp(accent, Colors.white, .9)!,
+  ],
+  icon: icon,
+);
+
+/// Open the share preview for a card.
+Future<void> openShareCard(
+  BuildContext context, {
+  required String title,
+  required String fileName,
+  required String shareText,
+  required bool empty,
+  required String emptyLabel,
+  required Widget Function(ShareCardFormat format, ShareBrandingConfig branding)
+  card,
+}) => Navigator.push(
+  context,
+  MaterialPageRoute(
+    builder: (_) => CardSharePage(
+      title: title,
+      fileName: fileName,
+      shareText: shareText,
+      emptyLabel: empty ? emptyLabel : null,
+      card: card,
+    ),
+  ),
+);
+
+/// A shelf of book spines, one for each book read.
+class BookShelfHero extends StatelessWidget {
+  final List<String> titles;
+  final ShareTheme theme;
+  final int max;
+  const BookShelfHero({
+    super.key,
+    required this.titles,
+    required this.theme,
+    this.max = 14,
+  });
+
+  static const _perShelf = 7;
+
+  @override
+  Widget build(BuildContext context) {
+    if (titles.isEmpty) {
+      return Center(child: Icon(theme.icon, size: 64, color: theme.soft));
+    }
+    final colors = [
+      theme.accent,
+      theme.ink,
+      theme.scenery[2],
+      const Color(0xFF3F6E8C),
+      const Color(0xFF8C3F4E),
+      const Color(0xFF5E7A3A),
+    ];
+    return LayoutBuilder(
+      builder: (context, box) {
+        final perShelf = (box.maxWidth / 38).floor().clamp(3, _perShelf);
+        final spine = min(34.0, box.maxWidth / perShelf - 4);
+        final shown = titles.take(max).toList();
+        final shelves = (shown.length / perShelf).ceil();
+        final shelfHeight = min(box.maxHeight / shelves, 170.0);
+        return Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            for (var s = 0; s < shelves; s++)
+              SizedBox(
+                height: shelfHeight,
+                child: Column(
+                  children: [
+                    Expanded(
+                      child: Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        crossAxisAlignment: CrossAxisAlignment.end,
+                        children: [
+                          for (final (i, t)
+                              in shown
+                                  .skip(s * perShelf)
+                                  .take(perShelf)
+                                  .indexed)
+                            Container(
+                              width: spine,
+                              height:
+                                  (shelfHeight - 12) *
+                                  (.72 + ((i * 37 + s * 11) % 28) / 100),
+                              margin: const EdgeInsets.symmetric(horizontal: 2),
+                              decoration: BoxDecoration(
+                                color: colors[(i + s * 3) % colors.length],
+                                borderRadius: BorderRadius.circular(3),
+                              ),
+                              padding: const EdgeInsets.symmetric(vertical: 8),
+                              child: RotatedBox(
+                                quarterTurns: 3,
+                                child: Center(
+                                  child: Text(
+                                    t,
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: const TextStyle(
+                                      inherit: false,
+                                      fontFamily: 'Roboto',
+                                      fontSize: 11,
+                                      fontWeight: FontWeight.w800,
+                                      color: Colors.white,
+                                    ),
+                                  ),
+                                ),
+                              ),
+                            ),
+                        ],
+                      ),
+                    ),
+                    Container(
+                      height: 6,
+                      margin: const EdgeInsets.symmetric(horizontal: 10),
+                      decoration: BoxDecoration(
+                        color: theme.ink.withValues(alpha: .55),
+                        borderRadius: BorderRadius.circular(3),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+          ],
+        );
+      },
+    );
+  }
+}
+
+/// A row of pots, one plant growing in each.
+class GardenSceneHero extends StatelessWidget {
+  final int plants;
+  final List<String> names;
+  final ShareTheme theme;
+  const GardenSceneHero({
+    super.key,
+    required this.plants,
+    required this.names,
+    required this.theme,
+  });
+
+  @override
+  Widget build(BuildContext context) => Stack(
+    children: [
+      Positioned.fill(
+        child: CustomPaint(painter: _GardenPainter(plants, theme)),
+      ),
+      Positioned(
+        left: 0,
+        right: 0,
+        top: 4,
+        child: Wrap(
+          alignment: WrapAlignment.center,
+          spacing: 6,
+          runSpacing: 6,
+          children: [
+            for (final n in names.take(6))
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                decoration: BoxDecoration(
+                  color: Colors.white.withValues(alpha: .85),
+                  borderRadius: BorderRadius.circular(20),
+                ),
+                child: Text(
+                  n,
+                  style: TextStyle(
+                    inherit: false,
+                    fontFamily: 'Roboto',
+                    fontSize: 10,
+                    fontWeight: FontWeight.w800,
+                    color: theme.ink,
+                  ),
+                ),
+              ),
+          ],
+        ),
+      ),
+    ],
+  );
+}
+
+class _GardenPainter extends CustomPainter {
+  final int plants;
+  final ShareTheme theme;
+  const _GardenPainter(this.plants, this.theme);
+
+  @override
+  void paint(Canvas canvas, Size s) {
+    final n = plants.clamp(1, 8);
+    final r = Random(5);
+    final pot = Paint()..color = const Color(0xFFC27A4A);
+    final rim = Paint()..color = const Color(0xFFA8623A);
+    final stem = Paint()
+      ..color = theme.accent
+      ..strokeWidth = 3
+      ..strokeCap = StrokeCap.round;
+    final leaf = Paint()..color = theme.accent;
+    final leafLight = Paint()..color = theme.scenery[1];
+    final w = s.width / n;
+    final potW = min(w * .62, 70.0);
+    final potH = potW * .8;
+    final ground = s.height * .95;
+    for (var i = 0; i < n; i++) {
+      final cx = w * (i + .5);
+      final top = ground - potH;
+      final body = Path()
+        ..moveTo(cx - potW / 2, top)
+        ..lineTo(cx + potW / 2, top)
+        ..lineTo(cx + potW * .38, ground)
+        ..lineTo(cx - potW * .38, ground)
+        ..close();
+      final height = s.height * (.25 + r.nextDouble() * .25);
+      canvas.drawLine(Offset(cx, top), Offset(cx, top - height), stem);
+      for (var j = 0; j < 3; j++) {
+        final y = top - height * (.3 + j * .3);
+        final side = j.isEven ? 1 : -1;
+        canvas.drawOval(
+          Rect.fromCenter(
+            center: Offset(cx + side * potW * .22, y),
+            width: potW * .42,
+            height: potW * .2,
+          ),
+          j == 1 ? leafLight : leaf,
+        );
+      }
+      if (i.isEven) {
+        canvas.drawCircle(
+          Offset(cx, top - height),
+          potW * .12,
+          Paint()..color = const Color(0xFFF2B35C),
+        );
+      }
+      canvas.drawPath(body, pot);
+      canvas.drawRect(
+        Rect.fromLTWH(cx - potW * .55, top - 6, potW * 1.1, 8),
+        rim,
+      );
+    }
+  }
+
+  @override
+  bool shouldRepaint(_GardenPainter old) => old.plants != plants;
 }

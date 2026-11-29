@@ -11,6 +11,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/india_passport_map.dart';
 import 'trip_edit_page.dart';
 import 'trips_page.dart';
+import '../../widgets/share_kit.dart';
 
 /// One trip: photo, dates, places, the memory, and a share card.
 class TripDetailPage extends StatefulWidget {
@@ -361,6 +362,7 @@ class _TripSharePageState extends State<TripSharePage> {
   );
 }
 
+/// One trip as a card: the map of where you went, and your photo.
 class TripShareCard extends StatelessWidget {
   final Trip trip;
   final ShareCardFormat format;
@@ -372,110 +374,52 @@ class TripShareCard extends StatelessWidget {
     this.branding = const ShareBrandingConfig(),
   });
 
+  static final theme = themeFor(
+    const Color(0xFF2B6CB0),
+    Icons.luggage_outlined,
+  );
+
   @override
   Widget build(BuildContext context) {
-    final story = format == ShareCardFormat.story;
-    TextStyle style(double size, {FontWeight weight = FontWeight.w500}) =>
-        TextStyle(
-          inherit: false,
-          fontFamily: 'Roboto',
-          fontSize: size,
-          fontWeight: weight,
-          height: 1.25,
-          color: Colors.white,
-        );
-    return AspectRatio(
-      aspectRatio: story ? 9 / 16 : 1,
-      child: FittedBox(
-        fit: BoxFit.contain,
-        child: SizedBox(
-          width: 360,
-          height: story ? 640 : 360,
-          child: ClipRRect(
-            borderRadius: BorderRadius.circular(18),
-            child: ColoredBox(
-              color: AppColors.navy,
-              child: Padding(
-                padding: const EdgeInsets.all(20),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Row(
-                      children: [
-                        const Icon(
-                          Icons.luggage_outlined,
-                          size: 18,
-                          color: AppColors.gold,
-                        ),
-                        const SizedBox(width: 6),
-                        Text(
-                          'My trip',
-                          style: style(13, weight: FontWeight.w800),
-                        ),
-                      ],
-                    ),
-                    SizedBox(height: story ? 14 : 8),
-                    if (trip.photoId != null && story) ...[
-                      LayoutBuilder(
-                        builder: (context, c) => TripPhoto(
-                          photoId: trip.photoId,
-                          width: c.maxWidth,
-                          height: 180,
-                          radius: 14,
-                        ),
-                      ),
-                      const SizedBox(height: 14),
-                    ],
-                    Text(
-                      trip.title,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                      style: style(story ? 28 : 22, weight: FontWeight.w900),
-                    ),
-                    const SizedBox(height: 4),
-                    Text(
-                      '${tripRange(trip)} · '
-                      '${trip.days == 1 ? '1 day' : '${trip.days} days'}',
-                      style: style(13)
-                          .copyWith(color: Colors.white.withValues(alpha: .8)),
-                    ),
-                    const SizedBox(height: 10),
-                    Expanded(
-                      child: TripMap(
-                        stateIds: trip.stateIds,
-                        background: AppColors.navyRaised,
-                      ),
-                    ),
-                    const SizedBox(height: 10),
-                    Text(
-                      trip.stateIds
-                          .map(IndiaLocationRegistry.nameFor)
-                          .join(' · '),
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                      style: style(
-                        13,
-                        weight: FontWeight.w700,
-                      ).copyWith(color: AppColors.gold),
-                    ),
-                    const SizedBox(height: 10),
-                    Center(
-                      child: Text(
-                        'Made with ${branding.appName} · ${branding.tagline}',
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: style(
-                          10,
-                        ).copyWith(color: Colors.white.withValues(alpha: .6)),
-                      ),
-                    ),
-                  ],
+    final states = trip.stateIds.length;
+    return VisualShareCard(
+      format: format,
+      branding: branding,
+      theme: theme,
+      title: trip.title,
+      subtitle: tripRange(trip),
+      ringTitle: trip.days == 1 ? '1 day' : '${trip.days} days',
+      ringDetail: trip.stateIds.map(IndiaLocationRegistry.nameFor).join(' · '),
+      hero: (story) => Column(
+        children: [
+          if (trip.photoId != null && story) ...[
+            Expanded(
+              flex: 4,
+              child: LayoutBuilder(
+                builder: (context, c) => TripPhoto(
+                  photoId: trip.photoId,
+                  width: c.maxWidth,
+                  height: c.maxHeight,
+                  radius: 14,
                 ),
               ),
             ),
+            const SizedBox(height: 8),
+          ],
+          Expanded(
+            flex: 5,
+            child: TripMap(
+              stateIds: trip.stateIds,
+              background: Colors.transparent,
+            ),
           ),
-        ),
+        ],
       ),
+      stats: [
+        ShareStat('${trip.days}', trip.days == 1 ? 'Day' : 'Days'),
+        ShareStat('$states', states == 1 ? 'State or UT' : 'States & UTs'),
+        ShareStat('${trip.start.year}', 'Year'),
+      ],
     );
   }
 }
