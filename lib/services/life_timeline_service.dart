@@ -8,6 +8,7 @@ import 'log_photo_service.dart';
 import 'nut_service.dart';
 import 'progress_service.dart';
 import 'sky_service.dart';
+import 'spice_service.dart';
 
 /// One thing you did on one day: tasted a nut, made a drink, read a book.
 class LifeMoment {
@@ -57,6 +58,8 @@ class LifeTimelineService {
     'heritage': 'completed_heritage_ids',
     'bird': 'completed_bird_ids',
     'sky': 'completed_sky_ids',
+    'spice': 'completed_spice_ids',
+    'phrase': 'completed_phrase_ids',
     'yoga': 'completed_yoga_pose_ids',
     'game': 'completed_game_ids',
     'perfume': 'completed_perfume_ids',
@@ -90,6 +93,7 @@ class LifeTimelineService {
     final heritageNotes = await HeritageService.visits();
     final birdNotes = await BirdService.sightings();
     final skyNotes = await SkyService.sightings();
+    final spiceNotes = await SpiceService.uses();
     final stillDone = <String, Set<String>>{};
     for (final MapEntry(:key, :value) in _untickable.entries) {
       stillDone[key] = await ProgressService.getChallengeItemIds(value);
@@ -131,6 +135,7 @@ class LifeTimelineService {
         'heritage' => heritageNotes[id]?.note,
         'bird' => birdNotes[id]?.note,
         'sky' => skyNotes[id]?.note,
+        'spice' => spiceNotes[id]?.note,
         _ => null,
       };
       moments.add(

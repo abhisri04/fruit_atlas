@@ -1,0 +1,1600 @@
+{
+  "challenge_id": "learn_phrases",
+  "version": 1,
+  "phrase_keys": [
+    {
+      "key": "hello",
+      "english": "Hello"
+    },
+    {
+      "key": "thank_you",
+      "english": "Thank you"
+    },
+    {
+      "key": "how_are_you",
+      "english": "How are you?"
+    },
+    {
+      "key": "your_name",
+      "english": "What is your name?"
+    },
+    {
+      "key": "delicious",
+      "english": "Very tasty!"
+    },
+    {
+      "key": "see_you",
+      "english": "See you again"
+    }
+  ],
+  "items": [
+    {
+      "id": "phrase_hindi",
+      "challenge_id": "learn_phrases",
+      "name": "Hindi",
+      "category": "Devanagari",
+      "filter_group": "Language",
+      "about": "Hindi is spoken by more people in India than any other language.",
+      "aliases": [
+        "हिन्दी"
+      ],
+      "howToSteps": [
+        "Hello: Namaste",
+        "Thank you: Dhanyavaad",
+        "How are you?: Aap kaise hain?",
+        "What is your name?: Aapka naam kya hai?",
+        "Very tasty!: Bahut swaadisht!",
+        "See you again: Phir milenge"
+      ],
+      "keywords": [
+        "hindi",
+        "language",
+        "phrase",
+        "hello",
+        "thank you"
+      ],
+      "metadata": {
+        "Script": "Devanagari",
+        "Spoken in": "Across North and Central India"
+      },
+      "sub_items": [
+        {
+          "id": "phrase_hindi__hello",
+          "name": "Hello in Hindi",
+          "description": "Namaste (नमस्ते)"
+        },
+        {
+          "id": "phrase_hindi__thank_you",
+          "name": "Thank you in Hindi",
+          "description": "Dhanyavaad (धन्यवाद)"
+        },
+        {
+          "id": "phrase_hindi__how_are_you",
+          "name": "How are you? in Hindi",
+          "description": "Aap kaise hain? (आप कैसे हैं?)"
+        },
+        {
+          "id": "phrase_hindi__your_name",
+          "name": "What is your name? in Hindi",
+          "description": "Aapka naam kya hai? (आपका नाम क्या है?)"
+        },
+        {
+          "id": "phrase_hindi__delicious",
+          "name": "Very tasty! in Hindi",
+          "description": "Bahut swaadisht! (बहुत स्वादिष्ट!)"
+        },
+        {
+          "id": "phrase_hindi__see_you",
+          "name": "See you again in Hindi",
+          "description": "Phir milenge (फिर मिलेंगे)"
+        }
+      ],
+      "language": {
+        "own_name": "हिन्दी",
+        "script": "Devanagari",
+        "where": "Across North and Central India",
+        "fact": "Hindi is spoken by more people in India than any other language.",
+        "phrases": [
+          {
+            "id": "phrase_hindi__hello",
+            "key": "hello",
+            "english": "Hello",
+            "script_text": "नमस्ते",
+            "said": "Namaste"
+          },
+          {
+            "id": "phrase_hindi__thank_you",
+            "key": "thank_you",
+            "english": "Thank you",
+            "script_text": "धन्यवाद",
+            "said": "Dhanyavaad"
+          },
+          {
+            "id": "phrase_hindi__how_are_you",
+            "key": "how_are_you",
+            "english": "How are you?",
+            "script_text": "आप कैसे हैं?",
+            "said": "Aap kaise hain?"
+          },
+          {
+            "id": "phrase_hindi__your_name",
+            "key": "your_name",
+            "english": "What is your name?",
+            "script_text": "आपका नाम क्या है?",
+            "said": "Aapka naam kya hai?"
+          },
+          {
+            "id": "phrase_hindi__delicious",
+            "key": "delicious",
+            "english": "Very tasty!",
+            "script_text": "बहुत स्वादिष्ट!",
+            "said": "Bahut swaadisht!"
+          },
+          {
+            "id": "phrase_hindi__see_you",
+            "key": "see_you",
+            "english": "See you again",
+            "script_text": "फिर मिलेंगे",
+            "said": "Phir milenge"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phrase_bengali",
+      "challenge_id": "learn_phrases",
+      "name": "Bengali",
+      "category": "Bengali",
+      "filter_group": "Language",
+      "about": "India's national anthem was written in Bengali, by Rabindranath Tagore.",
+      "aliases": [
+        "বাংলা"
+      ],
+      "howToSteps": [
+        "Hello: Nomoshkar",
+        "Thank you: Dhonnobad",
+        "How are you?: Kemon achhen?",
+        "What is your name?: Apnar naam ki?",
+        "Very tasty!: Khub sushadu!",
+        "See you again: Abar dekha hobe"
+      ],
+      "keywords": [
+        "bengali",
+        "language",
+        "phrase",
+        "hello",
+        "thank you"
+      ],
+      "metadata": {
+        "Script": "Bengali",
+        "Spoken in": "West Bengal, Tripura and Assam's Barak Valley"
+      },
+      "sub_items": [
+        {
+          "id": "phrase_bengali__hello",
+          "name": "Hello in Bengali",
+          "description": "Nomoshkar (নমস্কার)"
+        },
+        {
+          "id": "phrase_bengali__thank_you",
+          "name": "Thank you in Bengali",
+          "description": "Dhonnobad (ধন্যবাদ)"
+        },
+        {
+          "id": "phrase_bengali__how_are_you",
+          "name": "How are you? in Bengali",
+          "description": "Kemon achhen? (কেমন আছেন?)"
+        },
+        {
+          "id": "phrase_bengali__your_name",
+          "name": "What is your name? in Bengali",
+          "description": "Apnar naam ki? (আপনার নাম কী?)"
+        },
+        {
+          "id": "phrase_bengali__delicious",
+          "name": "Very tasty! in Bengali",
+          "description": "Khub sushadu! (খুব সুস্বাদু!)"
+        },
+        {
+          "id": "phrase_bengali__see_you",
+          "name": "See you again in Bengali",
+          "description": "Abar dekha hobe (আবার দেখা হবে)"
+        }
+      ],
+      "language": {
+        "own_name": "বাংলা",
+        "script": "Bengali",
+        "where": "West Bengal, Tripura and Assam's Barak Valley",
+        "fact": "India's national anthem was written in Bengali, by Rabindranath Tagore.",
+        "phrases": [
+          {
+            "id": "phrase_bengali__hello",
+            "key": "hello",
+            "english": "Hello",
+            "script_text": "নমস্কার",
+            "said": "Nomoshkar"
+          },
+          {
+            "id": "phrase_bengali__thank_you",
+            "key": "thank_you",
+            "english": "Thank you",
+            "script_text": "ধন্যবাদ",
+            "said": "Dhonnobad"
+          },
+          {
+            "id": "phrase_bengali__how_are_you",
+            "key": "how_are_you",
+            "english": "How are you?",
+            "script_text": "কেমন আছেন?",
+            "said": "Kemon achhen?"
+          },
+          {
+            "id": "phrase_bengali__your_name",
+            "key": "your_name",
+            "english": "What is your name?",
+            "script_text": "আপনার নাম কী?",
+            "said": "Apnar naam ki?"
+          },
+          {
+            "id": "phrase_bengali__delicious",
+            "key": "delicious",
+            "english": "Very tasty!",
+            "script_text": "খুব সুস্বাদু!",
+            "said": "Khub sushadu!"
+          },
+          {
+            "id": "phrase_bengali__see_you",
+            "key": "see_you",
+            "english": "See you again",
+            "script_text": "আবার দেখা হবে",
+            "said": "Abar dekha hobe"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phrase_marathi",
+      "challenge_id": "learn_phrases",
+      "name": "Marathi",
+      "category": "Devanagari",
+      "filter_group": "Language",
+      "about": "Marathi has one of the oldest written traditions in India, going back over a thousand years.",
+      "aliases": [
+        "मराठी"
+      ],
+      "howToSteps": [
+        "Hello: Namaskar",
+        "Thank you: Dhanyavaad",
+        "How are you?: Tumhi kase aahat?",
+        "What is your name?: Tumcha naav kay aahe?",
+        "Very tasty!: Khup chavishta!",
+        "See you again: Punha bhetu"
+      ],
+      "keywords": [
+        "marathi",
+        "language",
+        "phrase",
+        "hello",
+        "thank you"
+      ],
+      "metadata": {
+        "Script": "Devanagari",
+        "Spoken in": "Maharashtra and Goa"
+      },
+      "sub_items": [
+        {
+          "id": "phrase_marathi__hello",
+          "name": "Hello in Marathi",
+          "description": "Namaskar (नमस्कार)"
+        },
+        {
+          "id": "phrase_marathi__thank_you",
+          "name": "Thank you in Marathi",
+          "description": "Dhanyavaad (धन्यवाद)"
+        },
+        {
+          "id": "phrase_marathi__how_are_you",
+          "name": "How are you? in Marathi",
+          "description": "Tumhi kase aahat? (तुम्ही कसे आहात?)"
+        },
+        {
+          "id": "phrase_marathi__your_name",
+          "name": "What is your name? in Marathi",
+          "description": "Tumcha naav kay aahe? (तुमचं नाव काय आहे?)"
+        },
+        {
+          "id": "phrase_marathi__delicious",
+          "name": "Very tasty! in Marathi",
+          "description": "Khup chavishta! (खूप चविष्ट!)"
+        },
+        {
+          "id": "phrase_marathi__see_you",
+          "name": "See you again in Marathi",
+          "description": "Punha bhetu (पुन्हा भेटू)"
+        }
+      ],
+      "language": {
+        "own_name": "मराठी",
+        "script": "Devanagari",
+        "where": "Maharashtra and Goa",
+        "fact": "Marathi has one of the oldest written traditions in India, going back over a thousand years.",
+        "phrases": [
+          {
+            "id": "phrase_marathi__hello",
+            "key": "hello",
+            "english": "Hello",
+            "script_text": "नमस्कार",
+            "said": "Namaskar"
+          },
+          {
+            "id": "phrase_marathi__thank_you",
+            "key": "thank_you",
+            "english": "Thank you",
+            "script_text": "धन्यवाद",
+            "said": "Dhanyavaad"
+          },
+          {
+            "id": "phrase_marathi__how_are_you",
+            "key": "how_are_you",
+            "english": "How are you?",
+            "script_text": "तुम्ही कसे आहात?",
+            "said": "Tumhi kase aahat?"
+          },
+          {
+            "id": "phrase_marathi__your_name",
+            "key": "your_name",
+            "english": "What is your name?",
+            "script_text": "तुमचं नाव काय आहे?",
+            "said": "Tumcha naav kay aahe?"
+          },
+          {
+            "id": "phrase_marathi__delicious",
+            "key": "delicious",
+            "english": "Very tasty!",
+            "script_text": "खूप चविष्ट!",
+            "said": "Khup chavishta!"
+          },
+          {
+            "id": "phrase_marathi__see_you",
+            "key": "see_you",
+            "english": "See you again",
+            "script_text": "पुन्हा भेटू",
+            "said": "Punha bhetu"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phrase_gujarati",
+      "challenge_id": "learn_phrases",
+      "name": "Gujarati",
+      "category": "Gujarati",
+      "filter_group": "Language",
+      "about": "Gujarati script has no line along the top, unlike Hindi.",
+      "aliases": [
+        "ગુજરાતી"
+      ],
+      "howToSteps": [
+        "Hello: Namaste",
+        "Thank you: Aabhaar",
+        "How are you?: Kem chho?",
+        "What is your name?: Tamaru naam shu chhe?",
+        "Very tasty!: Khub swaadisht!",
+        "See you again: Aavjo"
+      ],
+      "keywords": [
+        "gujarati",
+        "language",
+        "phrase",
+        "hello",
+        "thank you"
+      ],
+      "metadata": {
+        "Script": "Gujarati",
+        "Spoken in": "Gujarat, Dadra and Nagar Haveli, and Daman and Diu"
+      },
+      "sub_items": [
+        {
+          "id": "phrase_gujarati__hello",
+          "name": "Hello in Gujarati",
+          "description": "Namaste (નમસ્તે)"
+        },
+        {
+          "id": "phrase_gujarati__thank_you",
+          "name": "Thank you in Gujarati",
+          "description": "Aabhaar (આભાર)"
+        },
+        {
+          "id": "phrase_gujarati__how_are_you",
+          "name": "How are you? in Gujarati",
+          "description": "Kem chho? (કેમ છો?)"
+        },
+        {
+          "id": "phrase_gujarati__your_name",
+          "name": "What is your name? in Gujarati",
+          "description": "Tamaru naam shu chhe? (તમારું નામ શું છે?)"
+        },
+        {
+          "id": "phrase_gujarati__delicious",
+          "name": "Very tasty! in Gujarati",
+          "description": "Khub swaadisht! (ખૂબ સ્વાદિષ્ટ!)"
+        },
+        {
+          "id": "phrase_gujarati__see_you",
+          "name": "See you again in Gujarati",
+          "description": "Aavjo (આવજો)"
+        }
+      ],
+      "language": {
+        "own_name": "ગુજરાતી",
+        "script": "Gujarati",
+        "where": "Gujarat, Dadra and Nagar Haveli, and Daman and Diu",
+        "fact": "Gujarati script has no line along the top, unlike Hindi.",
+        "phrases": [
+          {
+            "id": "phrase_gujarati__hello",
+            "key": "hello",
+            "english": "Hello",
+            "script_text": "નમસ્તે",
+            "said": "Namaste"
+          },
+          {
+            "id": "phrase_gujarati__thank_you",
+            "key": "thank_you",
+            "english": "Thank you",
+            "script_text": "આભાર",
+            "said": "Aabhaar"
+          },
+          {
+            "id": "phrase_gujarati__how_are_you",
+            "key": "how_are_you",
+            "english": "How are you?",
+            "script_text": "કેમ છો?",
+            "said": "Kem chho?"
+          },
+          {
+            "id": "phrase_gujarati__your_name",
+            "key": "your_name",
+            "english": "What is your name?",
+            "script_text": "તમારું નામ શું છે?",
+            "said": "Tamaru naam shu chhe?"
+          },
+          {
+            "id": "phrase_gujarati__delicious",
+            "key": "delicious",
+            "english": "Very tasty!",
+            "script_text": "ખૂબ સ્વાદિષ્ટ!",
+            "said": "Khub swaadisht!"
+          },
+          {
+            "id": "phrase_gujarati__see_you",
+            "key": "see_you",
+            "english": "See you again",
+            "script_text": "આવજો",
+            "said": "Aavjo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phrase_punjabi",
+      "challenge_id": "learn_phrases",
+      "name": "Punjabi",
+      "category": "Gurmukhi",
+      "filter_group": "Language",
+      "about": "Punjabi is a tonal language: the pitch of a word can change its meaning.",
+      "aliases": [
+        "ਪੰਜਾਬੀ"
+      ],
+      "howToSteps": [
+        "Hello: Sat Sri Akal",
+        "Thank you: Dhanvaad",
+        "How are you?: Tusi kiven ho?",
+        "What is your name?: Tuhada naam ki hai?",
+        "Very tasty!: Bahut suaad!",
+        "See you again: Pher milange"
+      ],
+      "keywords": [
+        "punjabi",
+        "language",
+        "phrase",
+        "hello",
+        "thank you"
+      ],
+      "metadata": {
+        "Script": "Gurmukhi",
+        "Spoken in": "Punjab, and parts of Haryana, Delhi and Chandigarh"
+      },
+      "sub_items": [
+        {
+          "id": "phrase_punjabi__hello",
+          "name": "Hello in Punjabi",
+          "description": "Sat Sri Akal (ਸਤ ਸ੍ਰੀ ਅਕਾਲ)"
+        },
+        {
+          "id": "phrase_punjabi__thank_you",
+          "name": "Thank you in Punjabi",
+          "description": "Dhanvaad (ਧੰਨਵਾਦ)"
+        },
+        {
+          "id": "phrase_punjabi__how_are_you",
+          "name": "How are you? in Punjabi",
+          "description": "Tusi kiven ho? (ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?)"
+        },
+        {
+          "id": "phrase_punjabi__your_name",
+          "name": "What is your name? in Punjabi",
+          "description": "Tuhada naam ki hai? (ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?)"
+        },
+        {
+          "id": "phrase_punjabi__delicious",
+          "name": "Very tasty! in Punjabi",
+          "description": "Bahut suaad! (ਬਹੁਤ ਸੁਆਦ!)"
+        },
+        {
+          "id": "phrase_punjabi__see_you",
+          "name": "See you again in Punjabi",
+          "description": "Pher milange (ਫੇਰ ਮਿਲਾਂਗੇ)"
+        }
+      ],
+      "language": {
+        "own_name": "ਪੰਜਾਬੀ",
+        "script": "Gurmukhi",
+        "where": "Punjab, and parts of Haryana, Delhi and Chandigarh",
+        "fact": "Punjabi is a tonal language: the pitch of a word can change its meaning.",
+        "phrases": [
+          {
+            "id": "phrase_punjabi__hello",
+            "key": "hello",
+            "english": "Hello",
+            "script_text": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ",
+            "said": "Sat Sri Akal"
+          },
+          {
+            "id": "phrase_punjabi__thank_you",
+            "key": "thank_you",
+            "english": "Thank you",
+            "script_text": "ਧੰਨਵਾਦ",
+            "said": "Dhanvaad"
+          },
+          {
+            "id": "phrase_punjabi__how_are_you",
+            "key": "how_are_you",
+            "english": "How are you?",
+            "script_text": "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+            "said": "Tusi kiven ho?"
+          },
+          {
+            "id": "phrase_punjabi__your_name",
+            "key": "your_name",
+            "english": "What is your name?",
+            "script_text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+            "said": "Tuhada naam ki hai?"
+          },
+          {
+            "id": "phrase_punjabi__delicious",
+            "key": "delicious",
+            "english": "Very tasty!",
+            "script_text": "ਬਹੁਤ ਸੁਆਦ!",
+            "said": "Bahut suaad!"
+          },
+          {
+            "id": "phrase_punjabi__see_you",
+            "key": "see_you",
+            "english": "See you again",
+            "script_text": "ਫੇਰ ਮਿਲਾਂਗੇ",
+            "said": "Pher milange"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phrase_tamil",
+      "challenge_id": "learn_phrases",
+      "name": "Tamil",
+      "category": "Tamil",
+      "filter_group": "Language",
+      "about": "Tamil is one of the oldest living languages in the world, with poems over 2,000 years old.",
+      "aliases": [
+        "தமிழ்"
+      ],
+      "howToSteps": [
+        "Hello: Vanakkam",
+        "Thank you: Nandri",
+        "How are you?: Eppadi irukkeenga?",
+        "What is your name?: Ungal peyar enna?",
+        "Very tasty!: Romba suvaiya irukku!",
+        "See you again: Poyittu varen"
+      ],
+      "keywords": [
+        "tamil",
+        "language",
+        "phrase",
+        "hello",
+        "thank you"
+      ],
+      "metadata": {
+        "Script": "Tamil",
+        "Spoken in": "Tamil Nadu and Puducherry"
+      },
+      "sub_items": [
+        {
+          "id": "phrase_tamil__hello",
+          "name": "Hello in Tamil",
+          "description": "Vanakkam (வணக்கம்)"
+        },
+        {
+          "id": "phrase_tamil__thank_you",
+          "name": "Thank you in Tamil",
+          "description": "Nandri (நன்றி)"
+        },
+        {
+          "id": "phrase_tamil__how_are_you",
+          "name": "How are you? in Tamil",
+          "description": "Eppadi irukkeenga? (எப்படி இருக்கீங்க?)"
+        },
+        {
+          "id": "phrase_tamil__your_name",
+          "name": "What is your name? in Tamil",
+          "description": "Ungal peyar enna? (உங்கள் பெயர் என்ன?)"
+        },
+        {
+          "id": "phrase_tamil__delicious",
+          "name": "Very tasty! in Tamil",
+          "description": "Romba suvaiya irukku! (ரொம்ப சுவையா இருக்கு!)"
+        },
+        {
+          "id": "phrase_tamil__see_you",
+          "name": "See you again in Tamil",
+          "description": "Poyittu varen (போயிட்டு வரேன்)"
+        }
+      ],
+      "language": {
+        "own_name": "தமிழ்",
+        "script": "Tamil",
+        "where": "Tamil Nadu and Puducherry",
+        "fact": "Tamil is one of the oldest living languages in the world, with poems over 2,000 years old.",
+        "phrases": [
+          {
+            "id": "phrase_tamil__hello",
+            "key": "hello",
+            "english": "Hello",
+            "script_text": "வணக்கம்",
+            "said": "Vanakkam"
+          },
+          {
+            "id": "phrase_tamil__thank_you",
+            "key": "thank_you",
+            "english": "Thank you",
+            "script_text": "நன்றி",
+            "said": "Nandri"
+          },
+          {
+            "id": "phrase_tamil__how_are_you",
+            "key": "how_are_you",
+            "english": "How are you?",
+            "script_text": "எப்படி இருக்கீங்க?",
+            "said": "Eppadi irukkeenga?"
+          },
+          {
+            "id": "phrase_tamil__your_name",
+            "key": "your_name",
+            "english": "What is your name?",
+            "script_text": "உங்கள் பெயர் என்ன?",
+            "said": "Ungal peyar enna?"
+          },
+          {
+            "id": "phrase_tamil__delicious",
+            "key": "delicious",
+            "english": "Very tasty!",
+            "script_text": "ரொம்ப சுவையா இருக்கு!",
+            "said": "Romba suvaiya irukku!"
+          },
+          {
+            "id": "phrase_tamil__see_you",
+            "key": "see_you",
+            "english": "See you again",
+            "script_text": "போயிட்டு வரேன்",
+            "said": "Poyittu varen"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phrase_telugu",
+      "challenge_id": "learn_phrases",
+      "name": "Telugu",
+      "category": "Telugu",
+      "filter_group": "Language",
+      "about": "Because so many of its words end in vowels, Telugu has been called the 'Italian of the East'.",
+      "aliases": [
+        "తెలుగు"
+      ],
+      "howToSteps": [
+        "Hello: Namaskaram",
+        "Thank you: Dhanyavaadaalu",
+        "How are you?: Ela unnaru?",
+        "What is your name?: Mee peru emiti?",
+        "Very tasty!: Chaala ruchiga undi!",
+        "See you again: Malli kaluddaam"
+      ],
+      "keywords": [
+        "telugu",
+        "language",
+        "phrase",
+        "hello",
+        "thank you"
+      ],
+      "metadata": {
+        "Script": "Telugu",
+        "Spoken in": "Andhra Pradesh and Telangana"
+      },
+      "sub_items": [
+        {
+          "id": "phrase_telugu__hello",
+          "name": "Hello in Telugu",
+          "description": "Namaskaram (నమస్కారం)"
+        },
+        {
+          "id": "phrase_telugu__thank_you",
+          "name": "Thank you in Telugu",
+          "description": "Dhanyavaadaalu (ధన్యవాదాలు)"
+        },
+        {
+          "id": "phrase_telugu__how_are_you",
+          "name": "How are you? in Telugu",
+          "description": "Ela unnaru? (ఎలా ఉన్నారు?)"
+        },
+        {
+          "id": "phrase_telugu__your_name",
+          "name": "What is your name? in Telugu",
+          "description": "Mee peru emiti? (మీ పేరు ఏమిటి?)"
+        },
+        {
+          "id": "phrase_telugu__delicious",
+          "name": "Very tasty! in Telugu",
+          "description": "Chaala ruchiga undi! (చాలా రుచిగా ఉంది!)"
+        },
+        {
+          "id": "phrase_telugu__see_you",
+          "name": "See you again in Telugu",
+          "description": "Malli kaluddaam (మళ్ళీ కలుద్దాం)"
+        }
+      ],
+      "language": {
+        "own_name": "తెలుగు",
+        "script": "Telugu",
+        "where": "Andhra Pradesh and Telangana",
+        "fact": "Because so many of its words end in vowels, Telugu has been called the 'Italian of the East'.",
+        "phrases": [
+          {
+            "id": "phrase_telugu__hello",
+            "key": "hello",
+            "english": "Hello",
+            "script_text": "నమస్కారం",
+            "said": "Namaskaram"
+          },
+          {
+            "id": "phrase_telugu__thank_you",
+            "key": "thank_you",
+            "english": "Thank you",
+            "script_text": "ధన్యవాదాలు",
+            "said": "Dhanyavaadaalu"
+          },
+          {
+            "id": "phrase_telugu__how_are_you",
+            "key": "how_are_you",
+            "english": "How are you?",
+            "script_text": "ఎలా ఉన్నారు?",
+            "said": "Ela unnaru?"
+          },
+          {
+            "id": "phrase_telugu__your_name",
+            "key": "your_name",
+            "english": "What is your name?",
+            "script_text": "మీ పేరు ఏమిటి?",
+            "said": "Mee peru emiti?"
+          },
+          {
+            "id": "phrase_telugu__delicious",
+            "key": "delicious",
+            "english": "Very tasty!",
+            "script_text": "చాలా రుచిగా ఉంది!",
+            "said": "Chaala ruchiga undi!"
+          },
+          {
+            "id": "phrase_telugu__see_you",
+            "key": "see_you",
+            "english": "See you again",
+            "script_text": "మళ్ళీ కలుద్దాం",
+            "said": "Malli kaluddaam"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phrase_kannada",
+      "challenge_id": "learn_phrases",
+      "name": "Kannada",
+      "category": "Kannada",
+      "filter_group": "Language",
+      "about": "Kannada writers have won more Jnanpith Awards, India's top literary prize, than writers in most languages.",
+      "aliases": [
+        "ಕನ್ನಡ"
+      ],
+      "howToSteps": [
+        "Hello: Namaskara",
+        "Thank you: Dhanyavaadagalu",
+        "How are you?: Hegiddira?",
+        "What is your name?: Nimma hesaru enu?",
+        "Very tasty!: Tumba ruchiyaagide!",
+        "See you again: Matte sigona"
+      ],
+      "keywords": [
+        "kannada",
+        "language",
+        "phrase",
+        "hello",
+        "thank you"
+      ],
+      "metadata": {
+        "Script": "Kannada",
+        "Spoken in": "Karnataka"
+      },
+      "sub_items": [
+        {
+          "id": "phrase_kannada__hello",
+          "name": "Hello in Kannada",
+          "description": "Namaskara (ನಮಸ್ಕಾರ)"
+        },
+        {
+          "id": "phrase_kannada__thank_you",
+          "name": "Thank you in Kannada",
+          "description": "Dhanyavaadagalu (ಧನ್ಯವಾದಗಳು)"
+        },
+        {
+          "id": "phrase_kannada__how_are_you",
+          "name": "How are you? in Kannada",
+          "description": "Hegiddira? (ಹೇಗಿದ್ದೀರಾ?)"
+        },
+        {
+          "id": "phrase_kannada__your_name",
+          "name": "What is your name? in Kannada",
+          "description": "Nimma hesaru enu? (ನಿಮ್ಮ ಹೆಸರು ಏನು?)"
+        },
+        {
+          "id": "phrase_kannada__delicious",
+          "name": "Very tasty! in Kannada",
+          "description": "Tumba ruchiyaagide! (ತುಂಬಾ ರುಚಿಯಾಗಿದೆ!)"
+        },
+        {
+          "id": "phrase_kannada__see_you",
+          "name": "See you again in Kannada",
+          "description": "Matte sigona (ಮತ್ತೆ ಸಿಗೋಣ)"
+        }
+      ],
+      "language": {
+        "own_name": "ಕನ್ನಡ",
+        "script": "Kannada",
+        "where": "Karnataka",
+        "fact": "Kannada writers have won more Jnanpith Awards, India's top literary prize, than writers in most languages.",
+        "phrases": [
+          {
+            "id": "phrase_kannada__hello",
+            "key": "hello",
+            "english": "Hello",
+            "script_text": "ನಮಸ್ಕಾರ",
+            "said": "Namaskara"
+          },
+          {
+            "id": "phrase_kannada__thank_you",
+            "key": "thank_you",
+            "english": "Thank you",
+            "script_text": "ಧನ್ಯವಾದಗಳು",
+            "said": "Dhanyavaadagalu"
+          },
+          {
+            "id": "phrase_kannada__how_are_you",
+            "key": "how_are_you",
+            "english": "How are you?",
+            "script_text": "ಹೇಗಿದ್ದೀರಾ?",
+            "said": "Hegiddira?"
+          },
+          {
+            "id": "phrase_kannada__your_name",
+            "key": "your_name",
+            "english": "What is your name?",
+            "script_text": "ನಿಮ್ಮ ಹೆಸರು ಏನು?",
+            "said": "Nimma hesaru enu?"
+          },
+          {
+            "id": "phrase_kannada__delicious",
+            "key": "delicious",
+            "english": "Very tasty!",
+            "script_text": "ತುಂಬಾ ರುಚಿಯಾಗಿದೆ!",
+            "said": "Tumba ruchiyaagide!"
+          },
+          {
+            "id": "phrase_kannada__see_you",
+            "key": "see_you",
+            "english": "See you again",
+            "script_text": "ಮತ್ತೆ ಸಿಗೋಣ",
+            "said": "Matte sigona"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phrase_malayalam",
+      "challenge_id": "learn_phrases",
+      "name": "Malayalam",
+      "category": "Malayalam",
+      "filter_group": "Language",
+      "about": "'Malayalam' reads the same backwards and forwards in English letters.",
+      "aliases": [
+        "മലയാളം"
+      ],
+      "howToSteps": [
+        "Hello: Namaskaram",
+        "Thank you: Nanni",
+        "How are you?: Sukhamaano?",
+        "What is your name?: Ningalude peru enthaanu?",
+        "Very tasty!: Nalla ruchiyundu!",
+        "See you again: Pinne kaanaam"
+      ],
+      "keywords": [
+        "malayalam",
+        "language",
+        "phrase",
+        "hello",
+        "thank you"
+      ],
+      "metadata": {
+        "Script": "Malayalam",
+        "Spoken in": "Kerala and Lakshadweep"
+      },
+      "sub_items": [
+        {
+          "id": "phrase_malayalam__hello",
+          "name": "Hello in Malayalam",
+          "description": "Namaskaram (നമസ്കാരം)"
+        },
+        {
+          "id": "phrase_malayalam__thank_you",
+          "name": "Thank you in Malayalam",
+          "description": "Nanni (നന്ദി)"
+        },
+        {
+          "id": "phrase_malayalam__how_are_you",
+          "name": "How are you? in Malayalam",
+          "description": "Sukhamaano? (സുഖമാണോ?)"
+        },
+        {
+          "id": "phrase_malayalam__your_name",
+          "name": "What is your name? in Malayalam",
+          "description": "Ningalude peru enthaanu? (നിങ്ങളുടെ പേര് എന്താണ്?)"
+        },
+        {
+          "id": "phrase_malayalam__delicious",
+          "name": "Very tasty! in Malayalam",
+          "description": "Nalla ruchiyundu! (നല്ല രുചിയുണ്ട്!)"
+        },
+        {
+          "id": "phrase_malayalam__see_you",
+          "name": "See you again in Malayalam",
+          "description": "Pinne kaanaam (പിന്നെ കാണാം)"
+        }
+      ],
+      "language": {
+        "own_name": "മലയാളം",
+        "script": "Malayalam",
+        "where": "Kerala and Lakshadweep",
+        "fact": "'Malayalam' reads the same backwards and forwards in English letters.",
+        "phrases": [
+          {
+            "id": "phrase_malayalam__hello",
+            "key": "hello",
+            "english": "Hello",
+            "script_text": "നമസ്കാരം",
+            "said": "Namaskaram"
+          },
+          {
+            "id": "phrase_malayalam__thank_you",
+            "key": "thank_you",
+            "english": "Thank you",
+            "script_text": "നന്ദി",
+            "said": "Nanni"
+          },
+          {
+            "id": "phrase_malayalam__how_are_you",
+            "key": "how_are_you",
+            "english": "How are you?",
+            "script_text": "സുഖമാണോ?",
+            "said": "Sukhamaano?"
+          },
+          {
+            "id": "phrase_malayalam__your_name",
+            "key": "your_name",
+            "english": "What is your name?",
+            "script_text": "നിങ്ങളുടെ പേര് എന്താണ്?",
+            "said": "Ningalude peru enthaanu?"
+          },
+          {
+            "id": "phrase_malayalam__delicious",
+            "key": "delicious",
+            "english": "Very tasty!",
+            "script_text": "നല്ല രുചിയുണ്ട്!",
+            "said": "Nalla ruchiyundu!"
+          },
+          {
+            "id": "phrase_malayalam__see_you",
+            "key": "see_you",
+            "english": "See you again",
+            "script_text": "പിന്നെ കാണാം",
+            "said": "Pinne kaanaam"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phrase_odia",
+      "challenge_id": "learn_phrases",
+      "name": "Odia",
+      "category": "Odia",
+      "filter_group": "Language",
+      "about": "Odia letters are round because they were first written on palm leaves, which straight lines would tear.",
+      "aliases": [
+        "ଓଡ଼ିଆ"
+      ],
+      "howToSteps": [
+        "Hello: Namaskar",
+        "Thank you: Dhanyabaad",
+        "How are you?: Aapana kemiti achhanti?",
+        "What is your name?: Aapananka naa kana?",
+        "Very tasty!: Bahut swaadishta!",
+        "See you again: Puni dekha heba"
+      ],
+      "keywords": [
+        "odia",
+        "language",
+        "phrase",
+        "hello",
+        "thank you"
+      ],
+      "metadata": {
+        "Script": "Odia",
+        "Spoken in": "Odisha"
+      },
+      "sub_items": [
+        {
+          "id": "phrase_odia__hello",
+          "name": "Hello in Odia",
+          "description": "Namaskar (ନମସ୍କାର)"
+        },
+        {
+          "id": "phrase_odia__thank_you",
+          "name": "Thank you in Odia",
+          "description": "Dhanyabaad (ଧନ୍ୟବାଦ)"
+        },
+        {
+          "id": "phrase_odia__how_are_you",
+          "name": "How are you? in Odia",
+          "description": "Aapana kemiti achhanti? (ଆପଣ କେମିତି ଅଛନ୍ତି?)"
+        },
+        {
+          "id": "phrase_odia__your_name",
+          "name": "What is your name? in Odia",
+          "description": "Aapananka naa kana? (ଆପଣଙ୍କ ନାଁ କଣ?)"
+        },
+        {
+          "id": "phrase_odia__delicious",
+          "name": "Very tasty! in Odia",
+          "description": "Bahut swaadishta! (ବହୁତ ସ୍ୱାଦିଷ୍ଟ!)"
+        },
+        {
+          "id": "phrase_odia__see_you",
+          "name": "See you again in Odia",
+          "description": "Puni dekha heba (ପୁଣି ଦେଖା ହେବ)"
+        }
+      ],
+      "language": {
+        "own_name": "ଓଡ଼ିଆ",
+        "script": "Odia",
+        "where": "Odisha",
+        "fact": "Odia letters are round because they were first written on palm leaves, which straight lines would tear.",
+        "phrases": [
+          {
+            "id": "phrase_odia__hello",
+            "key": "hello",
+            "english": "Hello",
+            "script_text": "ନମସ୍କାର",
+            "said": "Namaskar"
+          },
+          {
+            "id": "phrase_odia__thank_you",
+            "key": "thank_you",
+            "english": "Thank you",
+            "script_text": "ଧନ୍ୟବାଦ",
+            "said": "Dhanyabaad"
+          },
+          {
+            "id": "phrase_odia__how_are_you",
+            "key": "how_are_you",
+            "english": "How are you?",
+            "script_text": "ଆପଣ କେମିତି ଅଛନ୍ତି?",
+            "said": "Aapana kemiti achhanti?"
+          },
+          {
+            "id": "phrase_odia__your_name",
+            "key": "your_name",
+            "english": "What is your name?",
+            "script_text": "ଆପଣଙ୍କ ନାଁ କଣ?",
+            "said": "Aapananka naa kana?"
+          },
+          {
+            "id": "phrase_odia__delicious",
+            "key": "delicious",
+            "english": "Very tasty!",
+            "script_text": "ବହୁତ ସ୍ୱାଦିଷ୍ଟ!",
+            "said": "Bahut swaadishta!"
+          },
+          {
+            "id": "phrase_odia__see_you",
+            "key": "see_you",
+            "english": "See you again",
+            "script_text": "ପୁଣି ଦେଖା ହେବ",
+            "said": "Puni dekha heba"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phrase_urdu",
+      "challenge_id": "learn_phrases",
+      "name": "Urdu",
+      "category": "Perso-Arabic (Nastaliq)",
+      "filter_group": "Language",
+      "about": "Urdu is written right to left, and its poetry, like ghazals, is loved across India.",
+      "aliases": [
+        "اردو"
+      ],
+      "howToSteps": [
+        "Hello: Assalam-o-alaikum",
+        "Thank you: Shukriya",
+        "How are you?: Aap kaise hain?",
+        "What is your name?: Aap ka naam kya hai?",
+        "Very tasty!: Bahut lazeez!",
+        "See you again: Phir milenge"
+      ],
+      "keywords": [
+        "urdu",
+        "language",
+        "phrase",
+        "hello",
+        "thank you"
+      ],
+      "metadata": {
+        "Script": "Perso-Arabic (Nastaliq)",
+        "Spoken in": "Across India, especially Telangana, Uttar Pradesh, Bihar and Jammu & Kashmir"
+      },
+      "sub_items": [
+        {
+          "id": "phrase_urdu__hello",
+          "name": "Hello in Urdu",
+          "description": "Assalam-o-alaikum (السلام علیکم)"
+        },
+        {
+          "id": "phrase_urdu__thank_you",
+          "name": "Thank you in Urdu",
+          "description": "Shukriya (شکریہ)"
+        },
+        {
+          "id": "phrase_urdu__how_are_you",
+          "name": "How are you? in Urdu",
+          "description": "Aap kaise hain? (آپ کیسے ہیں؟)"
+        },
+        {
+          "id": "phrase_urdu__your_name",
+          "name": "What is your name? in Urdu",
+          "description": "Aap ka naam kya hai? (آپ کا نام کیا ہے؟)"
+        },
+        {
+          "id": "phrase_urdu__delicious",
+          "name": "Very tasty! in Urdu",
+          "description": "Bahut lazeez! (بہت لذیذ!)"
+        },
+        {
+          "id": "phrase_urdu__see_you",
+          "name": "See you again in Urdu",
+          "description": "Phir milenge (پھر ملیں گے)"
+        }
+      ],
+      "language": {
+        "own_name": "اردو",
+        "script": "Perso-Arabic (Nastaliq)",
+        "where": "Across India, especially Telangana, Uttar Pradesh, Bihar and Jammu & Kashmir",
+        "fact": "Urdu is written right to left, and its poetry, like ghazals, is loved across India.",
+        "phrases": [
+          {
+            "id": "phrase_urdu__hello",
+            "key": "hello",
+            "english": "Hello",
+            "script_text": "السلام علیکم",
+            "said": "Assalam-o-alaikum"
+          },
+          {
+            "id": "phrase_urdu__thank_you",
+            "key": "thank_you",
+            "english": "Thank you",
+            "script_text": "شکریہ",
+            "said": "Shukriya"
+          },
+          {
+            "id": "phrase_urdu__how_are_you",
+            "key": "how_are_you",
+            "english": "How are you?",
+            "script_text": "آپ کیسے ہیں؟",
+            "said": "Aap kaise hain?"
+          },
+          {
+            "id": "phrase_urdu__your_name",
+            "key": "your_name",
+            "english": "What is your name?",
+            "script_text": "آپ کا نام کیا ہے؟",
+            "said": "Aap ka naam kya hai?"
+          },
+          {
+            "id": "phrase_urdu__delicious",
+            "key": "delicious",
+            "english": "Very tasty!",
+            "script_text": "بہت لذیذ!",
+            "said": "Bahut lazeez!"
+          },
+          {
+            "id": "phrase_urdu__see_you",
+            "key": "see_you",
+            "english": "See you again",
+            "script_text": "پھر ملیں گے",
+            "said": "Phir milenge"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phrase_assamese",
+      "challenge_id": "learn_phrases",
+      "name": "Assamese",
+      "category": "Assamese",
+      "filter_group": "Language",
+      "about": "Assamese uses the letter 'x' for a soft 'h' sound, as in 'Axom', its own name for Assam.",
+      "aliases": [
+        "অসমীয়া"
+      ],
+      "howToSteps": [
+        "Hello: Nomoskar",
+        "Thank you: Dhonyobad",
+        "How are you?: Apuni kene ase?",
+        "What is your name?: Apunar naam ki?",
+        "Very tasty!: Bor xuadi!",
+        "See you again: Aakou lag paam"
+      ],
+      "keywords": [
+        "assamese",
+        "language",
+        "phrase",
+        "hello",
+        "thank you"
+      ],
+      "metadata": {
+        "Script": "Assamese",
+        "Spoken in": "Assam"
+      },
+      "sub_items": [
+        {
+          "id": "phrase_assamese__hello",
+          "name": "Hello in Assamese",
+          "description": "Nomoskar (নমস্কাৰ)"
+        },
+        {
+          "id": "phrase_assamese__thank_you",
+          "name": "Thank you in Assamese",
+          "description": "Dhonyobad (ধন্যবাদ)"
+        },
+        {
+          "id": "phrase_assamese__how_are_you",
+          "name": "How are you? in Assamese",
+          "description": "Apuni kene ase? (আপুনি কেনে আছে?)"
+        },
+        {
+          "id": "phrase_assamese__your_name",
+          "name": "What is your name? in Assamese",
+          "description": "Apunar naam ki? (আপোনাৰ নাম কি?)"
+        },
+        {
+          "id": "phrase_assamese__delicious",
+          "name": "Very tasty! in Assamese",
+          "description": "Bor xuadi! (বৰ সোৱাদী!)"
+        },
+        {
+          "id": "phrase_assamese__see_you",
+          "name": "See you again in Assamese",
+          "description": "Aakou lag paam (আকৌ লগ পাম)"
+        }
+      ],
+      "language": {
+        "own_name": "অসমীয়া",
+        "script": "Assamese",
+        "where": "Assam",
+        "fact": "Assamese uses the letter 'x' for a soft 'h' sound, as in 'Axom', its own name for Assam.",
+        "phrases": [
+          {
+            "id": "phrase_assamese__hello",
+            "key": "hello",
+            "english": "Hello",
+            "script_text": "নমস্কাৰ",
+            "said": "Nomoskar"
+          },
+          {
+            "id": "phrase_assamese__thank_you",
+            "key": "thank_you",
+            "english": "Thank you",
+            "script_text": "ধন্যবাদ",
+            "said": "Dhonyobad"
+          },
+          {
+            "id": "phrase_assamese__how_are_you",
+            "key": "how_are_you",
+            "english": "How are you?",
+            "script_text": "আপুনি কেনে আছে?",
+            "said": "Apuni kene ase?"
+          },
+          {
+            "id": "phrase_assamese__your_name",
+            "key": "your_name",
+            "english": "What is your name?",
+            "script_text": "আপোনাৰ নাম কি?",
+            "said": "Apunar naam ki?"
+          },
+          {
+            "id": "phrase_assamese__delicious",
+            "key": "delicious",
+            "english": "Very tasty!",
+            "script_text": "বৰ সোৱাদী!",
+            "said": "Bor xuadi!"
+          },
+          {
+            "id": "phrase_assamese__see_you",
+            "key": "see_you",
+            "english": "See you again",
+            "script_text": "আকৌ লগ পাম",
+            "said": "Aakou lag paam"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phrase_nepali",
+      "challenge_id": "learn_phrases",
+      "name": "Nepali",
+      "category": "Devanagari",
+      "filter_group": "Language",
+      "about": "Nepali is an official language of Sikkim.",
+      "aliases": [
+        "नेपाली"
+      ],
+      "howToSteps": [
+        "Hello: Namaste",
+        "Thank you: Dhanyabaad",
+        "How are you?: Tapailai kasto chha?",
+        "What is your name?: Tapaiko naam ke ho?",
+        "Very tasty!: Dherai mitho!",
+        "See you again: Pheri bhetaula"
+      ],
+      "keywords": [
+        "nepali",
+        "language",
+        "phrase",
+        "hello",
+        "thank you"
+      ],
+      "metadata": {
+        "Script": "Devanagari",
+        "Spoken in": "Sikkim, and the Darjeeling hills of West Bengal"
+      },
+      "sub_items": [
+        {
+          "id": "phrase_nepali__hello",
+          "name": "Hello in Nepali",
+          "description": "Namaste (नमस्ते)"
+        },
+        {
+          "id": "phrase_nepali__thank_you",
+          "name": "Thank you in Nepali",
+          "description": "Dhanyabaad (धन्यवाद)"
+        },
+        {
+          "id": "phrase_nepali__how_are_you",
+          "name": "How are you? in Nepali",
+          "description": "Tapailai kasto chha? (तपाईंलाई कस्तो छ?)"
+        },
+        {
+          "id": "phrase_nepali__your_name",
+          "name": "What is your name? in Nepali",
+          "description": "Tapaiko naam ke ho? (तपाईंको नाम के हो?)"
+        },
+        {
+          "id": "phrase_nepali__delicious",
+          "name": "Very tasty! in Nepali",
+          "description": "Dherai mitho! (धेरै मीठो!)"
+        },
+        {
+          "id": "phrase_nepali__see_you",
+          "name": "See you again in Nepali",
+          "description": "Pheri bhetaula (फेरि भेटौँला)"
+        }
+      ],
+      "language": {
+        "own_name": "नेपाली",
+        "script": "Devanagari",
+        "where": "Sikkim, and the Darjeeling hills of West Bengal",
+        "fact": "Nepali is an official language of Sikkim.",
+        "phrases": [
+          {
+            "id": "phrase_nepali__hello",
+            "key": "hello",
+            "english": "Hello",
+            "script_text": "नमस्ते",
+            "said": "Namaste"
+          },
+          {
+            "id": "phrase_nepali__thank_you",
+            "key": "thank_you",
+            "english": "Thank you",
+            "script_text": "धन्यवाद",
+            "said": "Dhanyabaad"
+          },
+          {
+            "id": "phrase_nepali__how_are_you",
+            "key": "how_are_you",
+            "english": "How are you?",
+            "script_text": "तपाईंलाई कस्तो छ?",
+            "said": "Tapailai kasto chha?"
+          },
+          {
+            "id": "phrase_nepali__your_name",
+            "key": "your_name",
+            "english": "What is your name?",
+            "script_text": "तपाईंको नाम के हो?",
+            "said": "Tapaiko naam ke ho?"
+          },
+          {
+            "id": "phrase_nepali__delicious",
+            "key": "delicious",
+            "english": "Very tasty!",
+            "script_text": "धेरै मीठो!",
+            "said": "Dherai mitho!"
+          },
+          {
+            "id": "phrase_nepali__see_you",
+            "key": "see_you",
+            "english": "See you again",
+            "script_text": "फेरि भेटौँला",
+            "said": "Pheri bhetaula"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phrase_sanskrit",
+      "challenge_id": "learn_phrases",
+      "name": "Sanskrit",
+      "category": "Devanagari",
+      "filter_group": "Language",
+      "about": "Many Indian languages took words from Sanskrit, so you'll recognise some already.",
+      "aliases": [
+        "संस्कृतम्"
+      ],
+      "howToSteps": [
+        "Hello: Namaste",
+        "Thank you: Dhanyavaadah",
+        "How are you?: Katham asti bhavaan?",
+        "What is your name?: Bhavatah naama kim?",
+        "Very tasty!: Ateeva swaadu!",
+        "See you again: Punah milaamah"
+      ],
+      "keywords": [
+        "sanskrit",
+        "language",
+        "phrase",
+        "hello",
+        "thank you"
+      ],
+      "metadata": {
+        "Script": "Devanagari",
+        "Spoken in": "Studied across India; spoken in a few villages like Mattur in Karnataka"
+      },
+      "sub_items": [
+        {
+          "id": "phrase_sanskrit__hello",
+          "name": "Hello in Sanskrit",
+          "description": "Namaste (नमस्ते)"
+        },
+        {
+          "id": "phrase_sanskrit__thank_you",
+          "name": "Thank you in Sanskrit",
+          "description": "Dhanyavaadah (धन्यवादः)"
+        },
+        {
+          "id": "phrase_sanskrit__how_are_you",
+          "name": "How are you? in Sanskrit",
+          "description": "Katham asti bhavaan? (कथम् अस्ति भवान्?)"
+        },
+        {
+          "id": "phrase_sanskrit__your_name",
+          "name": "What is your name? in Sanskrit",
+          "description": "Bhavatah naama kim? (भवतः नाम किम्?)"
+        },
+        {
+          "id": "phrase_sanskrit__delicious",
+          "name": "Very tasty! in Sanskrit",
+          "description": "Ateeva swaadu! (अतीव स्वादु!)"
+        },
+        {
+          "id": "phrase_sanskrit__see_you",
+          "name": "See you again in Sanskrit",
+          "description": "Punah milaamah (पुनः मिलामः)"
+        }
+      ],
+      "language": {
+        "own_name": "संस्कृतम्",
+        "script": "Devanagari",
+        "where": "Studied across India; spoken in a few villages like Mattur in Karnataka",
+        "fact": "Many Indian languages took words from Sanskrit, so you'll recognise some already.",
+        "phrases": [
+          {
+            "id": "phrase_sanskrit__hello",
+            "key": "hello",
+            "english": "Hello",
+            "script_text": "नमस्ते",
+            "said": "Namaste"
+          },
+          {
+            "id": "phrase_sanskrit__thank_you",
+            "key": "thank_you",
+            "english": "Thank you",
+            "script_text": "धन्यवादः",
+            "said": "Dhanyavaadah"
+          },
+          {
+            "id": "phrase_sanskrit__how_are_you",
+            "key": "how_are_you",
+            "english": "How are you?",
+            "script_text": "कथम् अस्ति भवान्?",
+            "said": "Katham asti bhavaan?"
+          },
+          {
+            "id": "phrase_sanskrit__your_name",
+            "key": "your_name",
+            "english": "What is your name?",
+            "script_text": "भवतः नाम किम्?",
+            "said": "Bhavatah naama kim?"
+          },
+          {
+            "id": "phrase_sanskrit__delicious",
+            "key": "delicious",
+            "english": "Very tasty!",
+            "script_text": "अतीव स्वादु!",
+            "said": "Ateeva swaadu!"
+          },
+          {
+            "id": "phrase_sanskrit__see_you",
+            "key": "see_you",
+            "english": "See you again",
+            "script_text": "पुनः मिलामः",
+            "said": "Punah milaamah"
+          }
+        ]
+      }
+    }
+  ]
+}

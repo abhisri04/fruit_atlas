@@ -67,7 +67,8 @@ class GamificationService {
           item.startsWith('nut:') ||
           item.startsWith('nutkind:') ||
           item.startsWith('mix:') ||
-          item.startsWith('brew:'),
+          item.startsWith('brew:') ||
+          item.startsWith('spice:'),
     );
     final worldComplete = todayActivity.any(
       (item) =>
@@ -89,6 +90,7 @@ class GamificationService {
           item.startsWith('heritage:') ||
           item.startsWith('bird:') ||
           item.startsWith('sky:') ||
+          item.startsWith('phrase:') ||
           item.startsWith('jyotirlinga:'),
     );
     final questComplete = foodComplete && worldComplete;

@@ -69,9 +69,11 @@ const _suggestionOrder = [
   'taste_world_nuts',
   'mix_drinks',
   'world_teas_coffees',
+  'world_spices',
   'india_heritage_sites',
   'india_birds',
   'night_sky',
+  'learn_phrases',
   'visit_12_jyotirlingas',
   'explore_indian_drinks',
 ];

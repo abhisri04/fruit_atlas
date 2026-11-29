@@ -18,6 +18,8 @@ import '../screens/fruit/fruit_details_page.dart';
 import '../screens/birds/bird_detail_page.dart';
 import '../screens/brews/brew_detail_page.dart';
 import '../screens/night_sky/sky_detail_page.dart';
+import '../screens/phrases/phrases_page.dart';
+import '../screens/spices/spice_detail_page.dart';
 import '../screens/heritage/heritage_detail_page.dart';
 import '../screens/mixed_drinks/mixed_drink_detail_page.dart';
 import '../screens/nuts/nut_detail_page.dart';
@@ -79,6 +81,11 @@ Future<void> openSearchResult(
     Item item when challenge?.presentationType == 'nut_atlas' => NutDetailPage(
       nutId: item.id,
     ),
+    Item item when challenge?.presentationType == 'phrase_book' => LanguagePage(
+      languageId: item.id,
+    ),
+    Item item when challenge?.presentationType == 'spice_atlas' =>
+      SpiceDetailPage(spiceId: item.id),
     Item item when challenge?.presentationType == 'night_sky' => SkyDetailPage(
       sightId: item.id,
     ),
@@ -95,6 +102,10 @@ Future<void> openSearchResult(
       challenge: challenge,
       item: item,
     ),
+    SubItem _
+        when challenge?.presentationType == 'phrase_book' &&
+            result.parent is Item =>
+      LanguagePage(languageId: (result.parent as Item).id),
     SubItem _
         when challenge?.presentationType == 'nut_atlas' &&
             result.parent is Item =>

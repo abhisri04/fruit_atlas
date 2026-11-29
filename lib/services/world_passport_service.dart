@@ -1,6 +1,7 @@
 import '../models/world_country.dart';
 import 'brew_service.dart';
 import 'drink_mix_service.dart';
+import 'spice_service.dart';
 import 'nut_service.dart';
 import 'state_travel_service.dart';
 
@@ -10,6 +11,7 @@ class PassportCountry {
   final List<String> nuts;
   final List<String> drinks;
   final List<String> brews;
+  final List<String> spices;
   final bool travelled;
   final DateTime? firstAt;
   const PassportCountry({
@@ -17,6 +19,7 @@ class PassportCountry {
     this.nuts = const [],
     this.drinks = const [],
     this.brews = const [],
+    this.spices = const [],
     this.travelled = false,
     this.firstAt,
   });
@@ -28,6 +31,8 @@ class PassportCountry {
       '${drinks.length} ${drinks.length == 1 ? 'drink' : 'drinks'}',
     if (brews.isNotEmpty)
       '${brews.length} ${brews.length == 1 ? 'cup' : 'cups'}',
+    if (spices.isNotEmpty)
+      '${spices.length} ${spices.length == 1 ? 'spice' : 'spices'}',
     if (travelled) 'travelled',
   ].join(' · ');
 }
@@ -65,6 +70,9 @@ abstract final class WorldPassportService {
     final brewAtlas = await BrewService.atlas();
     final brewTried = await BrewService.triedIds();
     final brewTastings = await BrewService.tastings();
+    final spiceAtlas = await SpiceService.atlas();
+    final spiceUsed = await SpiceService.usedIds();
+    final spiceUses = await SpiceService.uses();
     final travel = StateTravelService();
     var travelled = false;
     try {
@@ -105,6 +113,15 @@ abstract final class WorldPassportService {
       (brews[b.country] ??= []).add(b.name);
       reach(b.country, brewTastings[b.id]?.at);
     }
+    final spices = <String, List<String>>{};
+    for (final s in spiceAtlas.all) {
+      if (!spiceUsed.contains(s.id)) continue;
+      for (final code in s.native) {
+        names[code] = spiceAtlas.country(code);
+        (spices[code] ??= []).add(s.name);
+        reach(code, spiceUses[s.id]?.at);
+      }
+    }
     if (travelled) names['IN'] ??= const WorldCountry('IN', 'India', 'Asia');
 
     final list = [
@@ -114,6 +131,7 @@ abstract final class WorldPassportService {
           nuts: nuts[code] ?? const [],
           drinks: drinks[code] ?? const [],
           brews: brews[code] ?? const [],
+          spices: spices[code] ?? const [],
           travelled: code == 'IN' && travelled,
           firstAt: first[code],
         ),

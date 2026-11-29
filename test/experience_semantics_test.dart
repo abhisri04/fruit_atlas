@@ -127,6 +127,18 @@ void main() {
         start: 'Start smelling',
         continueLabel: 'Smell another',
       ),
+      'learn_phrases': (
+        shortTitle: 'Phrases',
+        verb: 'learned',
+        start: 'Say hello',
+        continueLabel: 'Learn another',
+      ),
+      'world_spices': (
+        shortTitle: 'Spices',
+        verb: 'cooked with',
+        start: 'Start cooking',
+        continueLabel: 'Try another spice',
+      ),
       'night_sky': (
         shortTitle: 'Night Sky',
         verb: 'seen',

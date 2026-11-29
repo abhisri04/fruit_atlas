@@ -585,6 +585,76 @@ class Achievement {
     ),
   ];
 
+  static const spiceAchievements = [
+    Achievement(
+      id: 'spice_first',
+      title: 'First Tadka',
+      description: 'Cook with your first spice.',
+      threshold: 1,
+      challengeId: 'world_spices',
+      iconIdentifier: 'spice',
+    ),
+    Achievement(
+      id: 'spice_ten',
+      title: 'Masala Maker',
+      description: 'Cook with 10 spices or blends.',
+      threshold: 10,
+      challengeId: 'world_spices',
+      iconIdentifier: 'spice',
+    ),
+    Achievement(
+      id: 'spice_twenty_five',
+      title: 'Spice Trader',
+      description: 'Cook with 25 spices or blends.',
+      threshold: 25,
+      challengeId: 'world_spices',
+      iconIdentifier: 'explore',
+    ),
+    Achievement(
+      id: 'spice_forty',
+      title: 'Spice Route Explorer',
+      description: 'Cook with 40 spices or blends.',
+      threshold: 40,
+      challengeId: 'world_spices',
+      iconIdentifier: 'trophy',
+    ),
+  ];
+
+  static const phraseAchievements = [
+    Achievement(
+      id: 'phrase_first',
+      title: 'First Words',
+      description: 'Learn your first phrase.',
+      threshold: 1,
+      challengeId: 'learn_phrases',
+      iconIdentifier: 'phrase',
+    ),
+    Achievement(
+      id: 'phrase_ten',
+      title: 'Getting Chatty',
+      description: 'Learn 10 phrases.',
+      threshold: 10,
+      challengeId: 'learn_phrases',
+      iconIdentifier: 'phrase',
+    ),
+    Achievement(
+      id: 'phrase_thirty',
+      title: 'Word Traveller',
+      description: 'Learn 30 phrases.',
+      threshold: 30,
+      challengeId: 'learn_phrases',
+      iconIdentifier: 'explore',
+    ),
+    Achievement(
+      id: 'phrase_sixty',
+      title: 'Speaks India',
+      description: 'Learn 60 phrases.',
+      threshold: 60,
+      challengeId: 'learn_phrases',
+      iconIdentifier: 'trophy',
+    ),
+  ];
+
   static const collectingAchievements = [
     Achievement(
       id: 'collecting_first',
@@ -818,6 +888,8 @@ class Achievement {
       'india_heritage_sites' => heritageAchievements,
       'india_birds' => birdAchievements,
       'night_sky' => skyAchievements,
+      'world_spices' => spiceAchievements,
+      'learn_phrases' => phraseAchievements,
       'explore_garden_skills' => gardenSkillAchievements,
       'explore_garden_visits' => gardenVisitAchievements,
       'explore_indian_states' => indiaStatesChallengeAchievements,

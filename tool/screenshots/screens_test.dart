@@ -23,6 +23,9 @@ import 'package:fruit_atlas/screens/my_life/life_timeline_view.dart';
 import 'package:fruit_atlas/screens/my_life/world_passport_page.dart';
 import 'package:fruit_atlas/screens/night_sky/night_sky_page.dart';
 import 'package:fruit_atlas/screens/night_sky/sky_detail_page.dart';
+import 'package:fruit_atlas/screens/phrases/phrases_page.dart';
+import 'package:fruit_atlas/screens/spices/spice_detail_page.dart';
+import 'package:fruit_atlas/screens/spices/spices_page.dart';
 import 'package:fruit_atlas/services/asset_data_service.dart';
 import 'package:fruit_atlas/theme/app_theme.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -200,6 +203,26 @@ void main() {
           child: LifeTimelineView(),
         ),
       ),
+    );
+    await shoot(
+      tester,
+      'spices',
+      () async => SpicesPage(challenge: await challenge('world_spices')),
+    );
+    await shoot(
+      tester,
+      'spice_blend',
+      () async => const SpiceDetailPage(spiceId: 'spice_garam_masala'),
+    );
+    await shoot(
+      tester,
+      'phrases',
+      () async => PhrasesPage(challenge: await challenge('learn_phrases')),
+    );
+    await shoot(
+      tester,
+      'language',
+      () async => const LanguagePage(languageId: 'phrase_tamil'),
     );
     // Large text: the same pages with text at 130%.
     await shoot(
