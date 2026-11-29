@@ -4,6 +4,7 @@ import '../../models/mixed_drink.dart';
 import '../../services/drink_mix_service.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_spacing.dart';
+import '../../widgets/item_picture.dart';
 
 const _months = [
   'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', //
@@ -113,7 +114,10 @@ class DrinkTile extends StatelessWidget {
         type: MaterialType.transparency,
         child: ListTile(
           onTap: onTap,
-          leading: DrinkBadge(drink: drink),
+          leading: ItemPicture(
+            reference: 'mix:${drink.id}',
+            fallback: DrinkBadge(drink: drink),
+          ),
           title: Text(
             drink.name,
             maxLines: 1,

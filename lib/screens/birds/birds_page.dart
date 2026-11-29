@@ -15,6 +15,7 @@ import '../../widgets/progress_card.dart';
 import '../../widgets/saved_challenge_button.dart';
 import 'bird_detail_page.dart';
 import 'bird_share_card.dart';
+import '../../widgets/item_picture.dart';
 
 const monthNames = [
   'January', 'February', 'March', 'April', 'May', 'June', //
@@ -507,7 +508,11 @@ class BirdTile extends StatelessWidget {
       type: MaterialType.transparency,
       child: ListTile(
         onTap: onTap,
-        leading: BirdBadge(bird: bird),
+        leading: ItemPicture(
+          reference: 'bird:${bird.id}',
+          photoId: bird.id,
+          fallback: BirdBadge(bird: bird),
+        ),
         title: Text(
           '${bird.name} · ${bird.local}',
           maxLines: 1,

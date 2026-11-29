@@ -20,6 +20,9 @@ abstract final class LogPhotoService {
               const [])
           .toSet();
 
+  /// The photo if it is already loaded, without waiting.
+  static Uint8List? cached(String reference) => _cache[reference];
+
   static Future<Uint8List?> photo(String reference) async {
     final cached = _cache[reference];
     if (cached != null) return cached;

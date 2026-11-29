@@ -7,6 +7,7 @@ import '../../widgets/log_photo_tile.dart';
 import '../../widgets/reward_animations.dart';
 import '../heritage/heritage_detail_page.dart';
 import 'birds_page.dart';
+import '../../widgets/item_picture.dart';
 
 String birdDate(DateTime d) =>
     '${d.day} ${monthNames[d.month - 1].substring(0, 3)} ${d.year}';
@@ -92,7 +93,13 @@ class _BirdDetailPageState extends State<BirdDetailPage> {
           : ListView(
               padding: const EdgeInsets.fromLTRB(20, 0, 20, 32),
               children: [
-                Center(child: BirdBadge(bird: b, size: 72)),
+                Center(
+                  child: ItemPicture.hero(
+                    reference: 'bird:${widget.birdId}',
+                    photoId: widget.birdId,
+                    fallback: BirdBadge(bird: b, size: 72),
+                  ),
+                ),
                 const SizedBox(height: 14),
                 Text(
                   b.name,

@@ -6,6 +6,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/log_photo_tile.dart';
 import '../../widgets/reward_animations.dart';
 import 'nuts_page.dart';
+import '../../widgets/item_picture.dart';
 
 const _months = [
   'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', //
@@ -99,7 +100,12 @@ class _NutDetailPageState extends State<NutDetailPage> {
           : ListView(
               padding: const EdgeInsets.fromLTRB(20, 0, 20, 32),
               children: [
-                Center(child: NutBadge(kind: nut.kind, size: 72)),
+                Center(
+                  child: ItemPicture.hero(
+                    reference: 'nut:${widget.nutId}',
+                    fallback: NutBadge(kind: nut.kind, size: 72),
+                  ),
+                ),
                 const SizedBox(height: 14),
                 Text(
                   nut.name,

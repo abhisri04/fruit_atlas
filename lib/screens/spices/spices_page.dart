@@ -15,6 +15,7 @@ import '../../widgets/progress_card.dart';
 import '../../widgets/saved_challenge_button.dart';
 import 'spice_detail_page.dart';
 import 'spice_share_card.dart';
+import '../../widgets/item_picture.dart';
 
 /// Spices of the World: where each spice comes from, how to use it, the
 /// blends it goes into, and your own spice box.
@@ -327,16 +328,19 @@ class SpiceTile extends StatelessWidget {
         type: MaterialType.transparency,
         child: ListTile(
           onTap: onTap,
-          leading: Container(
-            width: 40,
-            height: 40,
-            decoration: BoxDecoration(
-              color: color.withValues(alpha: .12),
-              borderRadius: BorderRadius.circular(13),
-            ),
-            child: Icon(
-              spice.isBlend ? Icons.blender_outlined : Icons.spa_outlined,
-              color: color,
+          leading: ItemPicture(
+            reference: 'spice:${spice.id}',
+            fallback: Container(
+              width: 40,
+              height: 40,
+              decoration: BoxDecoration(
+                color: color.withValues(alpha: .12),
+                borderRadius: BorderRadius.circular(13),
+              ),
+              child: Icon(
+                spice.isBlend ? Icons.blender_outlined : Icons.spa_outlined,
+                color: color,
+              ),
             ),
           ),
           title: Text(

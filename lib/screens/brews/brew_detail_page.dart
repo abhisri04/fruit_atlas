@@ -9,6 +9,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/log_photo_tile.dart';
 import '../../widgets/reward_animations.dart';
 import 'brews_page.dart';
+import '../../widgets/item_picture.dart';
 
 const _months = [
   'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', //
@@ -99,7 +100,12 @@ class _BrewDetailPageState extends State<BrewDetailPage> {
           : ListView(
               padding: const EdgeInsets.fromLTRB(20, 0, 20, 32),
               children: [
-                Center(child: BrewBadge(brew: b, size: 72)),
+                Center(
+                  child: ItemPicture.hero(
+                    reference: 'brew:${widget.brewId}',
+                    fallback: BrewBadge(brew: b, size: 72),
+                  ),
+                ),
                 const SizedBox(height: 14),
                 Text(
                   b.name,

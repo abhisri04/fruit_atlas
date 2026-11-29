@@ -15,6 +15,7 @@ import '../../widgets/progress_card.dart';
 import '../../widgets/saved_challenge_button.dart';
 import 'sky_detail_page.dart';
 import 'sky_share_card.dart';
+import '../../widgets/item_picture.dart';
 
 /// Night Sky: tonight's Moon, what's up this month, the yearly sky calendar,
 /// dark-sky places, and your own list of what you've seen.
@@ -427,14 +428,17 @@ class SkyTile extends StatelessWidget {
       type: MaterialType.transparency,
       child: ListTile(
         onTap: onTap,
-        leading: Container(
-          width: 40,
-          height: 40,
-          decoration: BoxDecoration(
-            color: const Color(0xFF34406A).withValues(alpha: .12),
-            borderRadius: BorderRadius.circular(13),
+        leading: ItemPicture(
+          reference: 'sky:${sight.id}',
+          fallback: Container(
+            width: 40,
+            height: 40,
+            decoration: BoxDecoration(
+              color: const Color(0xFF34406A).withValues(alpha: .12),
+              borderRadius: BorderRadius.circular(13),
+            ),
+            child: Icon(iconFor(sight.kind), color: const Color(0xFF34406A)),
           ),
-          child: Icon(iconFor(sight.kind), color: const Color(0xFF34406A)),
         ),
         title: Text(
           sight.local.isEmpty || sight.local == sight.name

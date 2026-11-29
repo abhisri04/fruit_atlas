@@ -15,6 +15,7 @@ import '../../widgets/saved_challenge_button.dart';
 import 'nut_detail_page.dart';
 import 'nut_quiz.dart';
 import 'nut_share_page.dart';
+import '../../widgets/item_picture.dart';
 
 /// What the filter sheet can narrow the list by.
 class NutFilters {
@@ -360,7 +361,10 @@ class NutTile extends StatelessWidget {
         type: MaterialType.transparency,
         child: ListTile(
           onTap: onTap,
-          leading: NutBadge(kind: nut.kind),
+          leading: ItemPicture(
+            reference: 'nut:${nut.id}',
+            fallback: NutBadge(kind: nut.kind),
+          ),
           title: Text(
             '${nut.name}$aka',
             maxLines: 1,

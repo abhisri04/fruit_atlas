@@ -6,6 +6,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/log_photo_tile.dart';
 import '../../widgets/reward_animations.dart';
 import 'mix_widgets.dart';
+import '../../widgets/item_picture.dart';
 
 /// One drink: the recipe for as many glasses as you need, where it's from,
 /// how to make it zero-proof, and your own "made it".
@@ -103,7 +104,12 @@ class _MixedDrinkDetailPageState extends State<MixedDrinkDetailPage> {
           : ListView(
               padding: const EdgeInsets.fromLTRB(20, 0, 20, 32),
               children: [
-                Center(child: DrinkBadge(drink: d, size: 72)),
+                Center(
+                  child: ItemPicture.hero(
+                    reference: 'mix:${widget.drinkId}',
+                    fallback: DrinkBadge(drink: d, size: 72),
+                  ),
+                ),
                 const SizedBox(height: 14),
                 Text(
                   d.name,

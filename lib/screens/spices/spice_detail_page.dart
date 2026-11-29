@@ -6,6 +6,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/log_photo_tile.dart';
 import '../../widgets/reward_animations.dart';
 import 'spices_page.dart';
+import '../../widgets/item_picture.dart';
 
 const _months = [
   'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', //
@@ -105,17 +106,20 @@ class _SpiceDetailPageState extends State<SpiceDetailPage> {
               padding: const EdgeInsets.fromLTRB(20, 0, 20, 32),
               children: [
                 Center(
-                  child: Container(
-                    width: 72,
-                    height: 72,
-                    decoration: BoxDecoration(
-                      color: SpiceTile.color.withValues(alpha: .12),
-                      borderRadius: BorderRadius.circular(24),
-                    ),
-                    child: Icon(
-                      s.isBlend ? Icons.blender_outlined : Icons.spa_outlined,
-                      size: 40,
-                      color: SpiceTile.color,
+                  child: ItemPicture.hero(
+                    reference: 'spice:${widget.spiceId}',
+                    fallback: Container(
+                      width: 72,
+                      height: 72,
+                      decoration: BoxDecoration(
+                        color: SpiceTile.color.withValues(alpha: .12),
+                        borderRadius: BorderRadius.circular(24),
+                      ),
+                      child: Icon(
+                        s.isBlend ? Icons.blender_outlined : Icons.spa_outlined,
+                        size: 40,
+                        color: SpiceTile.color,
+                      ),
                     ),
                   ),
                 ),

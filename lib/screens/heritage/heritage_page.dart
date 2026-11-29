@@ -16,6 +16,7 @@ import '../../widgets/progress_card.dart';
 import '../../widgets/saved_challenge_button.dart';
 import 'heritage_detail_page.dart';
 import 'heritage_share_card.dart';
+import '../../widgets/item_picture.dart';
 
 /// What the filter sheet can narrow the list by.
 class HeritageFilters {
@@ -513,7 +514,11 @@ class HeritageTile extends StatelessWidget {
       type: MaterialType.transparency,
       child: ListTile(
         onTap: onTap,
-        leading: HeritageBadge(site: site),
+        leading: ItemPicture(
+          reference: 'heritage:${site.id}',
+          photoId: site.id,
+          fallback: HeritageBadge(site: site),
+        ),
         title: Text(
           site.name,
           maxLines: 2,

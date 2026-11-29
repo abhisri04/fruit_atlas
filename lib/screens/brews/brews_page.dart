@@ -15,6 +15,7 @@ import '../../widgets/progress_card.dart';
 import '../../widgets/saved_challenge_button.dart';
 import 'brew_detail_page.dart';
 import 'brew_share_card.dart';
+import '../../widgets/item_picture.dart';
 
 /// What the filter sheet can narrow the list by.
 class BrewFilters {
@@ -540,7 +541,10 @@ class BrewTile extends StatelessWidget {
         type: MaterialType.transparency,
         child: ListTile(
           onTap: onTap,
-          leading: BrewBadge(brew: brew),
+          leading: ItemPicture(
+            reference: 'brew:${brew.id}',
+            fallback: BrewBadge(brew: brew),
+          ),
           title: Text(
             brew.name,
             maxLines: 1,

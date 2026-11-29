@@ -6,6 +6,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/log_photo_tile.dart';
 import '../../widgets/reward_animations.dart';
 import 'night_sky_page.dart';
+import '../../widgets/item_picture.dart';
 
 String skyDate(DateTime d) =>
     '${d.day} ${monthNames[d.month - 1].substring(0, 3)} ${d.year}';
@@ -91,17 +92,20 @@ class _SkyDetailPageState extends State<SkyDetailPage> {
               padding: const EdgeInsets.fromLTRB(20, 0, 20, 32),
               children: [
                 Center(
-                  child: Container(
-                    width: 72,
-                    height: 72,
-                    decoration: BoxDecoration(
-                      color: const Color(0xFF34406A).withValues(alpha: .12),
-                      borderRadius: BorderRadius.circular(24),
-                    ),
-                    child: Icon(
-                      SkyTile.iconFor(s.kind),
-                      size: 40,
-                      color: const Color(0xFF34406A),
+                  child: ItemPicture.hero(
+                    reference: 'sky:${widget.sightId}',
+                    fallback: Container(
+                      width: 72,
+                      height: 72,
+                      decoration: BoxDecoration(
+                        color: const Color(0xFF34406A).withValues(alpha: .12),
+                        borderRadius: BorderRadius.circular(24),
+                      ),
+                      child: Icon(
+                        SkyTile.iconFor(s.kind),
+                        size: 40,
+                        color: const Color(0xFF34406A),
+                      ),
                     ),
                   ),
                 ),

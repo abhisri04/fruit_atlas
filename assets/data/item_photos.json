@@ -1,0 +1,526 @@
+{
+ "bird_house_sparrow": {
+  "image": "assets/images/birds/bird_house_sparrow.webp",
+  "credit": "Rhododendrites · CC BY-SA 4.0"
+ },
+ "bird_common_myna": {
+  "image": "assets/images/birds/bird_common_myna.webp",
+  "credit": "Tisha Mukherjee · CC BY-SA 4.0"
+ },
+ "bird_house_crow": {
+  "image": "assets/images/birds/bird_house_crow.webp",
+  "credit": "GerifalteDelSabana · CC BY-SA 4.0"
+ },
+ "bird_rock_pigeon": {
+  "image": "assets/images/birds/bird_rock_pigeon.webp",
+  "credit": "Luc Viatour · CC BY-SA 3.0"
+ },
+ "bird_rose_ringed_parakeet": {
+  "image": "assets/images/birds/bird_rose_ringed_parakeet.webp",
+  "credit": "Tisha Mukherjee · CC BY-SA 4.0"
+ },
+ "bird_asian_koel": {
+  "image": "assets/images/birds/bird_asian_koel.webp",
+  "credit": "Tisha Mukherjee · CC BY-SA 4.0"
+ },
+ "bird_red_vented_bulbul": {
+  "image": "assets/images/birds/bird_red_vented_bulbul.webp",
+  "credit": "Sangyam adventurer · CC BY-SA 4.0"
+ },
+ "bird_red_whiskered_bulbul": {
+  "image": "assets/images/birds/bird_red_whiskered_bulbul.webp",
+  "credit": "Giles Laurent · CC BY-SA 4.0"
+ },
+ "bird_oriental_magpie_robin": {
+  "image": "assets/images/birds/bird_oriental_magpie_robin.webp",
+  "credit": "Charles J. Sharp · CC BY-SA 4.0"
+ },
+ "bird_indian_robin": {
+  "image": "assets/images/birds/bird_indian_robin.webp",
+  "credit": "Mildeep · CC BY-SA 4.0"
+ },
+ "bird_purple_sunbird": {
+  "image": "assets/images/birds/bird_purple_sunbird.webp",
+  "credit": "Giles Laurent · CC BY-SA 4.0"
+ },
+ "bird_common_tailorbird": {
+  "image": "assets/images/birds/bird_common_tailorbird.webp",
+  "credit": "Charles J. Sharp · CC BY-SA 4.0"
+ },
+ "bird_spotted_owlet": {
+  "image": "assets/images/birds/bird_spotted_owlet.webp",
+  "credit": "Giles Laurent · CC BY-SA 4.0"
+ },
+ "bird_coppersmith_barbet": {
+  "image": "assets/images/birds/bird_coppersmith_barbet.webp",
+  "credit": "Tisha Mukherjee · CC BY-SA 4.0"
+ },
+ "bird_indian_grey_hornbill": {
+  "image": "assets/images/birds/bird_indian_grey_hornbill.webp",
+  "credit": "Tisha Mukherjee · CC BY-SA 4.0"
+ },
+ "bird_black_drongo": {
+  "image": "assets/images/birds/bird_black_drongo.webp",
+  "credit": "Tisha Mukherjee · CC BY-SA 4.0"
+ },
+ "bird_greater_coucal": {
+  "image": "assets/images/birds/bird_greater_coucal.webp",
+  "credit": "Charles J. Sharp · CC BY-SA 4.0"
+ },
+ "bird_jungle_babbler": {
+  "image": "assets/images/birds/bird_jungle_babbler.webp",
+  "credit": "Giles Laurent · CC BY-SA 4.0"
+ },
+ "bird_ashy_prinia": {
+  "image": "assets/images/birds/bird_ashy_prinia.webp",
+  "credit": "Tisha Mukherjee · CC BY-SA 4.0"
+ },
+ "bird_laughing_dove": {
+  "image": "assets/images/birds/bird_laughing_dove.webp",
+  "credit": "Giles Laurent · CC BY-SA 4.0"
+ },
+ "bird_white_throated_kingfisher": {
+  "image": "assets/images/birds/bird_white_throated_kingfisher.webp",
+  "credit": "Giles Laurent · CC BY-SA 4.0"
+ },
+ "bird_common_kingfisher": {
+  "image": "assets/images/birds/bird_common_kingfisher.webp",
+  "credit": "Alexis Lours · CC BY 4.0"
+ },
+ "bird_pied_kingfisher": {
+  "image": "assets/images/birds/bird_pied_kingfisher.webp",
+  "credit": "Charles J. Sharp · CC BY-SA 4.0"
+ },
+ "bird_indian_pond_heron": {
+  "image": "assets/images/birds/bird_indian_pond_heron.webp",
+  "credit": "Tisha Mukherjee · CC BY-SA 4.0"
+ },
+ "bird_cattle_egret": {
+  "image": "assets/images/birds/bird_cattle_egret.webp",
+  "credit": "Giles Laurent · CC BY-SA 4.0"
+ },
+ "bird_little_egret": {
+  "image": "assets/images/birds/bird_little_egret.webp",
+  "credit": "Laitche · CC BY-SA 4.0"
+ },
+ "bird_grey_heron": {
+  "image": "assets/images/birds/bird_grey_heron.webp",
+  "credit": "Alexis Lours · CC BY 4.0"
+ },
+ "bird_little_cormorant": {
+  "image": "assets/images/birds/bird_little_cormorant.webp",
+  "credit": "Giles Laurent · CC BY-SA 4.0"
+ },
+ "bird_oriental_darter": {
+  "image": "assets/images/birds/bird_oriental_darter.webp",
+  "credit": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would · CC BY-SA 4.0"
+ },
+ "bird_white_breasted_waterhen": {
+  "image": "assets/images/birds/bird_white_breasted_waterhen.webp",
+  "credit": "JJ Harrison (https://tiny.jjharrison.com.au/t/zpppq3u5TIMicNgw) · CC BY-SA 4.0"
+ },
+ "bird_red_wattled_lapwing": {
+  "image": "assets/images/birds/bird_red_wattled_lapwing.webp",
+  "credit": "Umang Jung Thapa · CC BY-SA 4.0"
+ },
+ "bird_black_winged_stilt": {
+  "image": "assets/images/birds/bird_black_winged_stilt.webp",
+  "credit": "Ryzhkov Sergey · CC BY-SA 4.0"
+ },
+ "bird_indian_spot_billed_duck": {
+  "image": "assets/images/birds/bird_indian_spot_billed_duck.webp",
+  "credit": "Giles Laurent · CC BY-SA 4.0"
+ },
+ "bird_painted_stork": {
+  "image": "assets/images/birds/bird_painted_stork.webp",
+  "credit": "JJ Harrison (https://www.jjharrison.com.au/) · CC BY 3.0"
+ },
+ "bird_asian_openbill": {
+  "image": "assets/images/birds/bird_asian_openbill.webp",
+  "credit": "Vengolis · CC BY-SA 4.0"
+ },
+ "bird_black_headed_ibis": {
+  "image": "assets/images/birds/bird_black_headed_ibis.webp",
+  "credit": "Kingshuk Mondal · CC BY 4.0"
+ },
+ "bird_sarus_crane": {
+  "image": "assets/images/birds/bird_sarus_crane.webp",
+  "credit": "Giles Laurent · CC BY-SA 4.0"
+ },
+ "bird_greater_flamingo": {
+  "image": "assets/images/birds/bird_greater_flamingo.webp",
+  "credit": "Giles Laurent · CC BY-SA 4.0"
+ },
+ "bird_bar_headed_goose": {
+  "image": "assets/images/birds/bird_bar_headed_goose.webp",
+  "credit": "Tisha Mukherjee · CC BY-SA 4.0"
+ },
+ "bird_northern_pintail": {
+  "image": "assets/images/birds/bird_northern_pintail.webp",
+  "credit": "Frank Schulenburg · CC BY-SA 4.0"
+ },
+ "bird_brown_headed_gull": {
+  "image": "assets/images/birds/bird_brown_headed_gull.webp",
+  "credit": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would · CC BY-SA 4.0"
+ },
+ "bird_indian_skimmer": {
+  "image": "assets/images/birds/bird_indian_skimmer.webp",
+  "credit": "Davidvraju · CC BY-SA 4.0"
+ },
+ "bird_black_kite": {
+  "image": "assets/images/birds/bird_black_kite.webp",
+  "credit": "Tim Sträter · CC BY 2.0"
+ },
+ "bird_shikra": {
+  "image": "assets/images/birds/bird_shikra.webp",
+  "credit": "Satdeep Gill · CC BY 4.0"
+ },
+ "bird_brahminy_kite": {
+  "image": "assets/images/birds/bird_brahminy_kite.webp",
+  "credit": "Tisha Mukherjee · CC BY-SA 4.0"
+ },
+ "bird_crested_serpent_eagle": {
+  "image": "assets/images/birds/bird_crested_serpent_eagle.webp",
+  "credit": "Mildeep · CC BY-SA 4.0"
+ },
+ "bird_osprey": {
+  "image": "assets/images/birds/bird_osprey.webp",
+  "credit": "Chuck Homler / Focus On Wildlife · CC BY-SA 4.0"
+ },
+ "bird_indian_vulture": {
+  "image": "assets/images/birds/bird_indian_vulture.webp",
+  "credit": "Yann (talk) · CC BY-SA 4.0"
+ },
+ "bird_peregrine_falcon": {
+  "image": "assets/images/birds/bird_peregrine_falcon.webp",
+  "credit": "Shiv's fotografia · CC BY 4.0"
+ },
+ "bird_amur_falcon": {
+  "image": "assets/images/birds/bird_amur_falcon.webp",
+  "credit": "Touhid biplob · CC BY-SA 4.0"
+ },
+ "bird_barn_owl": {
+  "image": "assets/images/birds/bird_barn_owl.webp",
+  "credit": "Carlos Delgado · CC BY-SA 4.0"
+ },
+ "bird_indian_eagle_owl": {
+  "image": "assets/images/birds/bird_indian_eagle_owl.webp",
+  "credit": "Supradai · CC BY 4.0"
+ },
+ "bird_indian_peafowl": {
+  "image": "assets/images/birds/bird_indian_peafowl.webp",
+  "credit": "Rohit Sharma (some additional editing by Cart) · CC BY 4.0"
+ },
+ "bird_red_junglefowl": {
+  "image": "assets/images/birds/bird_red_junglefowl.webp",
+  "credit": "Philip Pikart · CC BY-SA 4.0"
+ },
+ "bird_great_hornbill": {
+  "image": "assets/images/birds/bird_great_hornbill.webp",
+  "credit": "Dasrath Shrestha Beejukchhen (Bablu) · CC0"
+ },
+ "bird_malabar_grey_hornbill": {
+  "image": "assets/images/birds/bird_malabar_grey_hornbill.webp",
+  "credit": "Rohitjahnavi · CC BY-SA 4.0"
+ },
+ "bird_indian_paradise_flycatcher": {
+  "image": "assets/images/birds/bird_indian_paradise_flycatcher.webp",
+  "credit": "Prasan Shrestha · CC BY-SA 4.0"
+ },
+ "bird_malabar_whistling_thrush": {
+  "image": "assets/images/birds/bird_malabar_whistling_thrush.webp",
+  "credit": "PJeganathan · CC BY-SA 4.0"
+ },
+ "bird_asian_fairy_bluebird": {
+  "image": "assets/images/birds/bird_asian_fairy_bluebird.webp",
+  "credit": "Jishnu Narayanan · CC BY-SA 4.0"
+ },
+ "bird_indian_golden_oriole": {
+  "image": "assets/images/birds/bird_indian_golden_oriole.webp",
+  "credit": "Mildeep · CC BY-SA 4.0"
+ },
+ "bird_greater_racket_tailed_drongo": {
+  "image": "assets/images/birds/bird_greater_racket_tailed_drongo.webp",
+  "credit": "Md shahanshah bappy · CC BY-SA 4.0"
+ },
+ "bird_indian_pitta": {
+  "image": "assets/images/birds/bird_indian_pitta.webp",
+  "credit": "Mahmudul Bari · CC BY-SA 4.0"
+ },
+ "bird_black_rumped_flameback": {
+  "image": "assets/images/birds/bird_black_rumped_flameback.webp",
+  "credit": "MahmudHasan10 · CC BY-SA 4.0"
+ },
+ "bird_sri_lanka_frogmouth": {
+  "image": "assets/images/birds/bird_sri_lanka_frogmouth.webp",
+  "credit": "Shanthanu Bhardwaj · CC BY-SA 3.0"
+ },
+ "bird_asian_emerald_dove": {
+  "image": "assets/images/birds/bird_asian_emerald_dove.webp",
+  "credit": "Tisha Mukherjee · CC BY-SA 4.0"
+ },
+ "bird_indian_roller": {
+  "image": "assets/images/birds/bird_indian_roller.webp",
+  "credit": "Charles J. Sharp · CC BY-SA 4.0"
+ },
+ "bird_green_bee_eater": {
+  "image": "assets/images/birds/bird_green_bee_eater.webp",
+  "credit": "Giles Laurent · CC BY-SA 4.0"
+ },
+ "bird_baya_weaver": {
+  "image": "assets/images/birds/bird_baya_weaver.webp",
+  "credit": "Tisha Mukherjee · CC BY-SA 4.0"
+ },
+ "bird_common_hoopoe": {
+  "image": "assets/images/birds/bird_common_hoopoe.webp",
+  "credit": "IgorG88 · CC BY-SA 4.0"
+ },
+ "bird_grey_francolin": {
+  "image": "assets/images/birds/bird_grey_francolin.webp",
+  "credit": "Tisha Mukherjee · CC BY-SA 4.0"
+ },
+ "bird_indian_silverbill": {
+  "image": "assets/images/birds/bird_indian_silverbill.webp",
+  "credit": "Mildeep · CC BY-SA 4.0"
+ },
+ "bird_rosy_starling": {
+  "image": "assets/images/birds/bird_rosy_starling.webp",
+  "credit": "Tisha Mukherjee · CC BY-SA 4.0"
+ },
+ "bird_bluethroat": {
+  "image": "assets/images/birds/bird_bluethroat.webp",
+  "credit": "Charles J. Sharp · CC BY-SA 4.0"
+ },
+ "bird_great_indian_bustard": {
+  "image": "assets/images/birds/bird_great_indian_bustard.webp",
+  "credit": "Original: SVKMBFLY; this edit: MPF · CC BY-SA 4.0"
+ },
+ "bird_himalayan_monal": {
+  "image": "assets/images/birds/bird_himalayan_monal.webp",
+  "credit": "Pratap Gurung · CC BY-SA 4.0"
+ },
+ "bird_western_tragopan": {
+  "image": "assets/images/birds/bird_western_tragopan.webp",
+  "credit": "PJeganathan · CC BY-SA 4.0"
+ },
+ "bird_blood_pheasant": {
+  "image": "assets/images/birds/bird_blood_pheasant.webp",
+  "credit": "Dibyendu Ash · CC BY-SA 4.0"
+ },
+ "bird_lammergeier": {
+  "image": "assets/images/birds/bird_lammergeier.webp",
+  "credit": "Wilfredor · CC0"
+ },
+ "bird_red_billed_blue_magpie": {
+  "image": "assets/images/birds/bird_red_billed_blue_magpie.webp",
+  "credit": "Charles Lam from Hong Kong, China · CC BY-SA 2.0"
+ },
+ "bird_himalayan_bulbul": {
+  "image": "assets/images/birds/bird_himalayan_bulbul.webp",
+  "credit": "Mildeep · CC BY-SA 4.0"
+ },
+ "bird_verditer_flycatcher": {
+  "image": "assets/images/birds/bird_verditer_flycatcher.webp",
+  "credit": "Sumita Roy Dutta · CC BY-SA 4.0"
+ },
+ "bird_fire_tailed_sunbird": {
+  "image": "assets/images/birds/bird_fire_tailed_sunbird.webp",
+  "credit": "Sangyam adventurer · CC BY-SA 4.0"
+ },
+ "bird_black_necked_crane": {
+  "image": "assets/images/birds/bird_black_necked_crane.webp",
+  "credit": "Sumeetmoghe · CC BY-SA 4.0"
+ },
+ "bird_white_bellied_sea_eagle": {
+  "image": "assets/images/birds/bird_white_bellied_sea_eagle.webp",
+  "credit": "Tisha Mukherjee · CC BY-SA 4.0"
+ },
+ "bird_nicobar_pigeon": {
+  "image": "assets/images/birds/bird_nicobar_pigeon.webp",
+  "credit": "ziggypop74 · CC BY 4.0"
+ },
+ "bird_narcondam_hornbill": {
+  "image": "assets/images/birds/bird_narcondam_hornbill.webp",
+  "credit": "Rohit Naniwadekar · CC BY 4.0"
+ },
+ "bird_mangrove_whistler": {
+  "image": "assets/images/birds/bird_mangrove_whistler.webp",
+  "credit": "Sultan Ahmed 09 · CC0"
+ },
+ "heritage_taj_mahal": {
+  "image": "assets/images/heritage/heritage_taj_mahal.webp",
+  "credit": "Antrix3 · CC BY-SA 4.0"
+ },
+ "heritage_agra_fort": {
+  "image": "assets/images/heritage/heritage_agra_fort.webp",
+  "credit": "Jakub Hałun · CC BY-SA 4.0"
+ },
+ "heritage_fatehpur_sikri": {
+  "image": "assets/images/heritage/heritage_fatehpur_sikri.webp",
+  "credit": "Sharvarism · CC BY-SA 4.0"
+ },
+ "heritage_ajanta_caves": {
+  "image": "assets/images/heritage/heritage_ajanta_caves.webp",
+  "credit": "Dey.sandip · CC BY-SA 3.0"
+ },
+ "heritage_ellora_caves": {
+  "image": "assets/images/heritage/heritage_ellora_caves.webp",
+  "credit": "Kunal Mukherjee from Cambridge, US · CC BY-SA 2.0"
+ },
+ "heritage_elephanta_caves": {
+  "image": "assets/images/heritage/heritage_elephanta_caves.webp",
+  "credit": "Ingo Mehling · CC BY-SA 4.0"
+ },
+ "heritage_group_of_monuments_at_mahabalipuram": {
+  "image": "assets/images/heritage/heritage_group_of_monuments_at_mahabalipuram.webp",
+  "credit": "Vyacheslav Argenberg · CC BY 4.0"
+ },
+ "heritage_sun_temple_konark": {
+  "image": "assets/images/heritage/heritage_sun_temple_konark.webp",
+  "credit": "Joydeep · CC BY-SA 4.0"
+ },
+ "heritage_churches_and_convents_of_goa": {
+  "image": "assets/images/heritage/heritage_churches_and_convents_of_goa.webp",
+  "credit": "Vyacheslav Argenberg · CC BY 4.0"
+ },
+ "heritage_group_of_monuments_at_hampi": {
+  "image": "assets/images/heritage/heritage_group_of_monuments_at_hampi.webp",
+  "credit": "Vyacheslav Argenberg · CC BY 4.0"
+ },
+ "heritage_khajuraho_group_of_monuments": {
+  "image": "assets/images/heritage/heritage_khajuraho_group_of_monuments.webp",
+  "credit": "Rohit Sharma · CC BY-SA 4.0"
+ },
+ "heritage_great_living_chola_temples": {
+  "image": "assets/images/heritage/heritage_great_living_chola_temples.webp",
+  "credit": "Original:  Rainer Halama\nDerivative work:  UnpetitproleX · CC BY-SA 4.0"
+ },
+ "heritage_group_of_monuments_at_pattadakal": {
+  "image": "assets/images/heritage/heritage_group_of_monuments_at_pattadakal.webp",
+  "credit": "Nithin bolar k · CC BY-SA 3.0"
+ },
+ "heritage_buddhist_monuments_at_sanchi": {
+  "image": "assets/images/heritage/heritage_buddhist_monuments_at_sanchi.webp",
+  "credit": "iMahesh · CC BY-SA 4.0"
+ },
+ "heritage_humayun_s_tomb": {
+  "image": "assets/images/heritage/heritage_humayun_s_tomb.webp",
+  "credit": "Jakub Hałun · CC BY-SA 4.0"
+ },
+ "heritage_qutb_minar_and_its_monuments": {
+  "image": "assets/images/heritage/heritage_qutb_minar_and_its_monuments.webp",
+  "credit": "Athulvis · CC BY-SA 4.0"
+ },
+ "heritage_mountain_railways_of_india": {
+  "image": "assets/images/heritage/heritage_mountain_railways_of_india.webp",
+  "credit": "Syed Sajidul Islam · CC BY-SA 4.0"
+ },
+ "heritage_mahabodhi_temple_complex": {
+  "image": "assets/images/heritage/heritage_mahabodhi_temple_complex.webp",
+  "credit": "Rohit Sharma · CC BY-SA 4.0"
+ },
+ "heritage_rock_shelters_of_bhimbetka": {
+  "image": "assets/images/heritage/heritage_rock_shelters_of_bhimbetka.webp",
+  "credit": "Bernard Gagnon · CC BY-SA 3.0"
+ },
+ "heritage_champaner_pavagadh_archaeological_park": {
+  "image": "assets/images/heritage/heritage_champaner_pavagadh_archaeological_park.webp",
+  "credit": "Phso2 · CC BY 3.0"
+ },
+ "heritage_chhatrapati_shivaji_terminus": {
+  "image": "assets/images/heritage/heritage_chhatrapati_shivaji_terminus.webp",
+  "credit": "Joe Ravi · CC BY-SA 3.0"
+ },
+ "heritage_red_fort_complex": {
+  "image": "assets/images/heritage/heritage_red_fort_complex.webp",
+  "credit": "Biswarup Ganguly · CC BY 3.0"
+ },
+ "heritage_jantar_mantar_jaipur": {
+  "image": "assets/images/heritage/heritage_jantar_mantar_jaipur.webp",
+  "credit": "Sudipta Maulik · CC BY-SA 4.0"
+ },
+ "heritage_hill_forts_of_rajasthan": {
+  "image": "assets/images/heritage/heritage_hill_forts_of_rajasthan.webp",
+  "credit": "Jakub Hałun · CC BY-SA 4.0"
+ },
+ "heritage_rani_ki_vav": {
+  "image": "assets/images/heritage/heritage_rani_ki_vav.webp",
+  "credit": "Bernard Gagnon · CC BY-SA 3.0"
+ },
+ "heritage_nalanda_mahavihara": {
+  "image": "assets/images/heritage/heritage_nalanda_mahavihara.webp",
+  "credit": "Sumitsurai · CC BY-SA 4.0"
+ },
+ "heritage_capitol_complex_chandigarh": {
+  "image": "assets/images/heritage/heritage_capitol_complex_chandigarh.webp",
+  "credit": "UnpetitproleX · CC BY-SA 4.0"
+ },
+ "heritage_historic_city_of_ahmedabad": {
+  "image": "assets/images/heritage/heritage_historic_city_of_ahmedabad.webp",
+  "credit": "Bernard Gagnon · CC BY-SA 3.0"
+ },
+ "heritage_victorian_gothic_and_art_deco_ensembles_of_mumbai": {
+  "image": "assets/images/heritage/heritage_victorian_gothic_and_art_deco_ensembles_of_mumbai.webp",
+  "credit": "Nikkul (talk) · CC BY-SA 3.0"
+ },
+ "heritage_jaipur_city": {
+  "image": "assets/images/heritage/heritage_jaipur_city.webp",
+  "credit": "Chainwit. · CC BY-SA 4.0"
+ },
+ "heritage_dholavira": {
+  "image": "assets/images/heritage/heritage_dholavira.webp",
+  "credit": "Lalit Gajjer · CC BY-SA 4.0"
+ },
+ "heritage_ramappa_temple": {
+  "image": "assets/images/heritage/heritage_ramappa_temple.webp",
+  "credit": "Rangan Datta Wiki · CC BY-SA 4.0"
+ },
+ "heritage_santiniketan": {
+  "image": "assets/images/heritage/heritage_santiniketan.webp",
+  "credit": "Biswarup Ganguly · CC BY 3.0"
+ },
+ "heritage_sacred_ensembles_of_the_hoysalas": {
+  "image": "assets/images/heritage/heritage_sacred_ensembles_of_the_hoysalas.webp",
+  "credit": "Rohit Sharma · CC BY-SA 4.0"
+ },
+ "heritage_moidams_of_the_ahom_dynasty": {
+  "image": "assets/images/heritage/heritage_moidams_of_the_ahom_dynasty.webp",
+  "credit": "Rangan Datta Wiki · CC BY-SA 4.0"
+ },
+ "heritage_maratha_military_landscapes": {
+  "image": "assets/images/heritage/heritage_maratha_military_landscapes.webp",
+  "credit": "Shirsathdurgesh21 · CC BY-SA 4.0"
+ },
+ "heritage_kaziranga_national_park": {
+  "image": "assets/images/heritage/heritage_kaziranga_national_park.webp",
+  "credit": "Tisha Mukherjee · CC BY-SA 4.0"
+ },
+ "heritage_keoladeo_national_park": {
+  "image": "assets/images/heritage/heritage_keoladeo_national_park.webp",
+  "credit": "DC10DD · CC0"
+ },
+ "heritage_manas_wildlife_sanctuary": {
+  "image": "assets/images/heritage/heritage_manas_wildlife_sanctuary.webp",
+  "credit": "Drashokk · CC BY-SA 4.0"
+ },
+ "heritage_sundarbans_national_park": {
+  "image": "assets/images/heritage/heritage_sundarbans_national_park.webp",
+  "credit": "Kingshuk Mondal · CC BY 4.0"
+ },
+ "heritage_nanda_devi_and_valley_of_flowers": {
+  "image": "assets/images/heritage/heritage_nanda_devi_and_valley_of_flowers.webp",
+  "credit": "Original:  Rohit Sharma\nDerivative work:  UnpetitproleX · CC BY-SA 4.0"
+ },
+ "heritage_western_ghats": {
+  "image": "assets/images/heritage/heritage_western_ghats.webp",
+  "credit": "GowthamNR · CC BY-SA 4.0"
+ },
+ "heritage_great_himalayan_national_park": {
+  "image": "assets/images/heritage/heritage_great_himalayan_national_park.webp",
+  "credit": "Suresh Karia · CC BY-SA 4.0"
+ },
+ "heritage_khangchendzonga_national_park": {
+  "image": "assets/images/heritage/heritage_khangchendzonga_national_park.webp",
+  "credit": "Istiakuddin Ahmed · CC BY 4.0"
+ }
+}
