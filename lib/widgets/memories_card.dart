@@ -5,6 +5,7 @@ import '../screens/my_life/month_recap_page.dart';
 import '../screens/my_life/year_review_page.dart';
 import '../services/life_memories.dart';
 import '../services/life_timeline_service.dart';
+import '../services/progress_service.dart';
 import '../services/year_review.dart';
 import '../theme/app_colors.dart';
 
@@ -14,11 +15,15 @@ class MemoriesCard extends StatefulWidget {
   final LifeTimelineService? service;
   final DateTime? today;
   final EdgeInsets padding;
+
+  /// How long to wait after Home has drawn before loading.
+  final Duration startDelay;
   const MemoriesCard({
     super.key,
     this.service,
     this.today,
     this.padding = EdgeInsets.zero,
+    this.startDelay = const Duration(milliseconds: 600),
   });
 
   @override
@@ -41,6 +46,16 @@ class _MemoriesCardState extends State<MemoriesCard> {
 
   Future<void> _load() async {
     try {
+      // The full timeline needs the whole catalogue, which is slow to load.
+      // Check the dates first, and only load it when there's something to
+      // show, after Home has drawn.
+      final events = await ProgressService.getActivityEvents();
+      if (!LifeMemories.worthLoading(events, today)) return;
+      await WidgetsBinding.instance.endOfFrame;
+      if (widget.startDelay > Duration.zero) {
+        await Future<void>.delayed(widget.startDelay);
+      }
+      if (!mounted) return;
       final moments = await service.load();
       if (!mounted) return;
       setState(() {

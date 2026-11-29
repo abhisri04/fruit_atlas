@@ -103,6 +103,19 @@ void main() {
     expect(LifeMemories.recapToOffer(moments, DateTime(2027, 2, 2)), isNull);
   });
 
+  test('Home only loads the full timeline when there is something to show', () {
+    final events = [(DateTime(2025, 11, 28), 'nut:nut_cashew')];
+    // A year ago today: worth loading.
+    expect(LifeMemories.worthLoading(events, DateTime(2026, 11, 28)), isTrue);
+    // An ordinary day mid-month: skip the slow load.
+    expect(LifeMemories.worthLoading(events, DateTime(2026, 11, 20)), isFalse);
+    // Early in the month (recap) or late December (year): worth loading.
+    expect(LifeMemories.worthLoading(events, DateTime(2026, 12, 3)), isTrue);
+    expect(LifeMemories.worthLoading(events, DateTime(2026, 12, 20)), isTrue);
+    // Nothing logged yet: never.
+    expect(LifeMemories.worthLoading(const [], DateTime(2026, 12, 3)), isFalse);
+  });
+
   test('the world passport gathers countries from nuts and drinks', () async {
     final p = await WorldPassportService.load();
     final codes = p.countries.map((c) => c.country.code).toSet();
@@ -174,7 +187,12 @@ void main() {
     await tester.pumpWidget(
       MaterialApp(
         theme: AppTheme.light,
-        home: Scaffold(body: MemoriesCard(today: DateTime(2026, 11, 28))),
+        home: Scaffold(
+          body: MemoriesCard(
+            today: DateTime(2026, 11, 28),
+            startDelay: Duration.zero,
+          ),
+        ),
       ),
     );
     await _settle(tester, find.byKey(const ValueKey('memories-on-this-day')));
@@ -191,7 +209,12 @@ void main() {
     await tester.pumpWidget(
       MaterialApp(
         theme: AppTheme.light,
-        home: Scaffold(body: MemoriesCard(today: DateTime(2026, 12, 3))),
+        home: Scaffold(
+          body: MemoriesCard(
+            today: DateTime(2026, 12, 3),
+            startDelay: Duration.zero,
+          ),
+        ),
       ),
     );
     await _settle(tester, find.byKey(const ValueKey('memories-recap')));
@@ -206,7 +229,12 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     await tester.pumpWidget(
       MaterialApp(
-        home: Scaffold(body: MemoriesCard(today: DateTime(2026, 11, 28))),
+        home: Scaffold(
+          body: MemoriesCard(
+            today: DateTime(2026, 11, 28),
+            startDelay: Duration.zero,
+          ),
+        ),
       ),
     );
     await _settle(tester, find.byKey(const ValueKey('never')));

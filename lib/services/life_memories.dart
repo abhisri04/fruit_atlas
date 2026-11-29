@@ -79,6 +79,22 @@ abstract final class LifeMemories {
     newCountries: newCountries,
   );
 
+  /// Whether anything could show today, judged from dates alone, so the
+  /// slow full timeline is only loaded when it's needed.
+  static bool worthLoading(List<(DateTime, String)> events, DateTime today) {
+    if (events.isEmpty) return false;
+    final yearWindow =
+        (today.month == 12 && today.day >= 15) || today.month == 1;
+    final recapWindow = today.day <= 7;
+    final sameDay = events.any(
+      (e) =>
+          e.$1.month == today.month &&
+          e.$1.day == today.day &&
+          e.$1.year < today.year,
+    );
+    return sameDay || yearWindow || recapWindow;
+  }
+
   /// What you did on this date in earlier years, most recent year first.
   static List<LifeMoment> onThisDay(List<LifeMoment> moments, DateTime today) =>
       [

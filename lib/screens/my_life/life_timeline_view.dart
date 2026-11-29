@@ -92,6 +92,7 @@ class _LifeTimelineViewState extends State<LifeTimelineView> {
       children: [
         MemoriesCard(
           service: service,
+          startDelay: Duration.zero,
           padding: const EdgeInsets.only(bottom: 14),
         ),
         Text(

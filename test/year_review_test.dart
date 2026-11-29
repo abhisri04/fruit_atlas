@@ -115,7 +115,12 @@ void main() {
     await tester.pumpWidget(
       MaterialApp(
         theme: AppTheme.light,
-        home: Scaffold(body: MemoriesCard(today: DateTime(2026, 12, 20))),
+        home: Scaffold(
+          body: MemoriesCard(
+            today: DateTime(2026, 12, 20),
+            startDelay: Duration.zero,
+          ),
+        ),
       ),
     );
     await _settle(tester, find.byKey(const ValueKey('memories-year')));
