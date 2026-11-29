@@ -203,14 +203,14 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      expect(find.text('UPLYFA · Experience more.'), findsOneWidget);
+      expect(find.text('Made with UPLYFA'), findsOneWidget);
 
       final mango = find.byKey(const ValueKey('share-item-fruit:FR001'));
       await tester.ensureVisible(mango);
       await tester.tap(mango);
       await tester.pumpAndSettle();
       expect(find.text('1 / 12 selected'), findsOneWidget);
-      expect(find.text('1 completed experiences'), findsOneWidget);
+      expect(find.text('1 highlight'), findsOneWidget);
 
       final clear = find.byKey(const ValueKey('share-clear-all'));
       await tester.ensureVisible(clear);
@@ -264,19 +264,19 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      expect(find.text('0 completed experiences'), findsOneWidget);
+      expect(find.text('Pick your highlights'), findsOneWidget);
 
       final auto = find.text('Auto');
       await tester.ensureVisible(auto);
       await tester.tap(auto);
       await tester.pumpAndSettle();
-      expect(find.text('3 completed experiences'), findsOneWidget);
+      expect(find.text('3 highlights'), findsOneWidget);
 
       final manual = find.text('Pick myself');
       await tester.ensureVisible(manual);
       await tester.tap(manual);
       await tester.pumpAndSettle();
-      expect(find.text('0 completed experiences'), findsOneWidget);
+      expect(find.text('Pick your highlights'), findsOneWidget);
     });
   });
 }

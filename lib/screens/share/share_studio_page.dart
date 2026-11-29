@@ -3,7 +3,6 @@ import '../../services/state_travel_service.dart';
 import '../garden/my_garden_share_page.dart';
 import '../travel/trips_page.dart';
 import 'india_passport_share_page.dart';
-import '../../widgets/dish_artwork.dart';
 
 import 'package:flutter/material.dart';
 import 'package:share_plus/share_plus.dart';
@@ -12,6 +11,7 @@ import '../../models/share_highlight.dart';
 import '../../models/app_branding.dart';
 import '../../services/share_studio_service.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/share_kit.dart';
 
 class ShareStudioPage extends StatefulWidget {
   final List<ShareHighlightItem>? completedItems;
@@ -30,6 +30,7 @@ class ShareStudioPage extends StatefulWidget {
 }
 
 class _ShareStudioPageState extends State<ShareStudioPage> {
+  final boundary = GlobalKey();
   ShareHighlightController? controller;
   String query = '';
   ShareHighlightCategory? category;
@@ -259,8 +260,8 @@ class _ShareStudioPageState extends State<ShareStudioPage> {
             ),
             child: AspectRatio(
               aspectRatio: value.format == ShareCardFormat.story ? 9 / 16 : 1,
-              child: AnimatedSwitcher(
-                duration: const Duration(milliseconds: 240),
+              child: RepaintBoundary(
+                key: boundary,
                 child: _HighlightsPreview(
                   key: ValueKey(
                     '${value.mode.name}-${value.format.name}-${value.previewItems.map((item) => item.reference).join(',')}',
@@ -336,17 +337,26 @@ class _ShareStudioPageState extends State<ShareStudioPage> {
 
   Future<void> _share(ShareHighlightController value) async {
     final lines = value.previewItems.map((item) => '• ${item.title}');
-    await SharePlus.instance.share(
-      ShareParams(
-        text: [
-          'My journey highlights',
-          '',
-          ...lines,
-          '',
-          AppBranding.shareSignature,
-        ].join('\n'),
-      ),
-    );
+    final text = [
+      'My journey highlights',
+      '',
+      ...lines,
+      '',
+      AppBranding.shareSignature,
+    ].join('\n');
+    try {
+      await WidgetsBinding.instance.endOfFrame;
+      if (!mounted) return;
+      final box = context.findRenderObject() as RenderBox;
+      await widget.service.shareCard(
+        boundaryKey: boundary,
+        text: text,
+        origin: box.localToGlobal(Offset.zero) & box.size,
+        fileName: 'my-highlights.png',
+      );
+    } catch (_) {
+      await SharePlus.instance.share(ShareParams(text: text));
+    }
   }
 }
 
@@ -446,134 +456,38 @@ class _HighlightsPreview extends StatelessWidget {
     this.onAutoFill,
   });
 
+  static final theme = themeFor(AppColors.primary, Icons.auto_awesome);
+
   @override
   Widget build(BuildContext context) {
-    return Container(
+    final n = items.length;
+    final parts = {for (final i in items) i.category}.length;
+    return KeyedSubtree(
       key: const ValueKey('share-highlights-preview'),
-      padding: EdgeInsets.all(format == ShareCardFormat.story ? 18 : 16),
-      decoration: BoxDecoration(
-        color: AppColors.navy,
-        borderRadius: BorderRadius.circular(24),
-        boxShadow: const [
-          BoxShadow(
-            color: Color(0x22000000),
-            blurRadius: 18,
-            offset: Offset(0, 8),
-          ),
-        ],
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          const Text(
-            'MY JOURNEY',
-            style: TextStyle(
-              color: AppColors.gold,
-              fontSize: 11,
-              fontWeight: FontWeight.w900,
-              letterSpacing: 1.5,
-            ),
-          ),
-          const SizedBox(height: 4),
-          const Text(
-            'Life in highlights',
-            style: TextStyle(
-              color: Colors.white,
-              fontSize: 22,
-              fontWeight: FontWeight.w900,
-            ),
-          ),
-          const SizedBox(height: 12),
-          Expanded(
-            child: items.isEmpty
-                ? _EmptyPreview(onAutoFill: onAutoFill)
-                : LayoutBuilder(
-                    builder: (context, constraints) {
-                      final columns = ShareHighlightLayout.columns(
-                        items.length,
-                        format,
-                      );
-                      final rows = (items.length / columns).ceil();
-                      final cellWidth =
-                          (constraints.maxWidth - (columns - 1) * 7) / columns;
-                      final cellHeight =
-                          (constraints.maxHeight - (rows - 1) * 7) / rows;
-                      return GridView.builder(
-                        physics: const NeverScrollableScrollPhysics(),
-                        itemCount: items.length,
-                        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-                          crossAxisCount: columns,
-                          crossAxisSpacing: 7,
-                          mainAxisSpacing: 7,
-                          childAspectRatio: cellWidth / cellHeight,
-                        ),
-                        itemBuilder: (context, index) =>
-                            _PreviewItem(item: items[index]),
-                      );
-                    },
-                  ),
-          ),
-          const SizedBox(height: 8),
-          Text(
-            '${items.length} completed experiences',
-            style: const TextStyle(
-              color: Colors.white70,
-              fontSize: 11,
-              fontWeight: FontWeight.w700,
-            ),
-          ),
-          const SizedBox(height: 8),
-          const Text(
-            '${AppBranding.appName} · ${AppBranding.tagline}',
-            style: TextStyle(color: Colors.white70, fontSize: 10),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-class _PreviewItem extends StatelessWidget {
-  final ShareHighlightItem item;
-  const _PreviewItem({required this.item});
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.all(7),
-      decoration: BoxDecoration(
-        color: Colors.white.withValues(alpha: .09),
-        borderRadius: BorderRadius.circular(10),
-        border: Border.all(color: Colors.white.withValues(alpha: .12)),
-      ),
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          if (item.dish != null)
-            DishArtwork(
-              dish: item.dish!,
-              variant: DishArtworkVariant.thumbnail,
-              width: 36,
-              height: 30,
-            )
-          else
-            Icon(
-              _categoryIcon(item.category),
-              color: _categoryColor(item.category),
-              size: 19,
-            ),
-          const SizedBox(height: 4),
-          Text(
-            item.title,
-            textAlign: TextAlign.center,
-            maxLines: 2,
-            overflow: TextOverflow.ellipsis,
-            style: const TextStyle(
-              color: Colors.white,
-              fontSize: 10,
-              fontWeight: FontWeight.w800,
-            ),
-          ),
+      child: VisualShareCard(
+        format: format,
+        theme: theme,
+        title: 'Life in highlights',
+        subtitle: 'My journey so far',
+        ringTitle: n == 0
+            ? 'Pick your highlights'
+            : '$n ${n == 1 ? 'highlight' : 'highlights'}',
+        ringDetail: n == 0
+            ? null
+            : 'from $parts ${parts == 1 ? 'part' : 'parts'} of life',
+        hero: (story) => n == 0
+            ? _EmptyPreview(onAutoFill: onAutoFill)
+            : StampBoard(
+                theme: theme,
+                max: story ? 12 : 6,
+                stamps: [
+                  for (final i in items)
+                    ShareStamp(i.title, icon: _categoryIcon(i.category)),
+                ],
+              ),
+        stats: [
+          ShareStat('$n', n == 1 ? 'Highlight' : 'Highlights'),
+          ShareStat('$parts', parts == 1 ? 'Part of life' : 'Parts of life'),
         ],
       ),
     );
@@ -589,16 +503,16 @@ class _EmptyPreview extends StatelessWidget {
     child: Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        const Icon(
+        Icon(
           Icons.auto_awesome_outlined,
-          color: Colors.white70,
+          color: _HighlightsPreview.theme.accent,
           size: 34,
         ),
         const SizedBox(height: 8),
         const Text(
           'Choose completed experiences\nto build your card.',
           textAlign: TextAlign.center,
-          style: TextStyle(color: Colors.white70, height: 1.35),
+          style: TextStyle(color: AppColors.muted, height: 1.35),
         ),
         if (onAutoFill != null) ...[
           const SizedBox(height: 10),

@@ -2,8 +2,10 @@ import 'package:flutter/material.dart';
 
 import '../navigation/search_navigation.dart';
 import '../screens/my_life/month_recap_page.dart';
+import '../screens/my_life/year_review_page.dart';
 import '../services/life_memories.dart';
 import '../services/life_timeline_service.dart';
+import '../services/year_review.dart';
 import '../theme/app_colors.dart';
 
 /// A gentle look back: "On this day" from earlier years, or, early in the
@@ -27,6 +29,7 @@ class _MemoriesCardState extends State<MemoriesCard> {
   late final service = widget.service ?? LifeTimelineService();
   List<LifeMoment> onThisDay = const [];
   (int, int)? recap;
+  int? year;
 
   DateTime get today => widget.today ?? DateTime.now();
 
@@ -43,6 +46,7 @@ class _MemoriesCardState extends State<MemoriesCard> {
       setState(() {
         onThisDay = LifeMemories.onThisDay(moments, today);
         recap = LifeMemories.recapToOffer(moments, today);
+        year = YearReview.yearToOffer(moments, today);
       });
     } catch (e, s) {
       debugPrint('MemoriesCard failed: $e $s');
@@ -52,6 +56,7 @@ class _MemoriesCardState extends State<MemoriesCard> {
   @override
   Widget build(BuildContext context) {
     if (onThisDay.isNotEmpty) return _onThisDay(context);
+    if (year case final y?) return _year(context, y);
     if (recap case final r?) return _recap(context, r);
     return const SizedBox.shrink();
   }
@@ -116,6 +121,44 @@ class _MemoriesCardState extends State<MemoriesCard> {
             ),
           ),
         ),
+    ],
+  );
+
+  Widget _year(BuildContext context, int y) => _shell(
+    key: const ValueKey('memories-year'),
+    children: [
+      Row(
+        children: [
+          const Icon(
+            Icons.celebration_outlined,
+            color: Color(0xFFB24A6E),
+            size: 20,
+          ),
+          const SizedBox(width: 8),
+          Expanded(
+            child: Text(
+              'Your $y in review is ready',
+              style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16),
+            ),
+          ),
+        ],
+      ),
+      const SizedBox(height: 4),
+      const Text(
+        'Your firsts, your busiest month and everything you added this year.',
+        style: TextStyle(color: AppColors.muted),
+      ),
+      const SizedBox(height: 8),
+      FilledButton.tonal(
+        key: const ValueKey('memories-open-year'),
+        onPressed: () => Navigator.push(
+          context,
+          MaterialPageRoute(
+            builder: (_) => YearReviewPage(year: y, service: service),
+          ),
+        ),
+        child: const Text('See my year'),
+      ),
     ],
   );
 

@@ -24,6 +24,7 @@ import '../saved/saved_page.dart';
 import '../share/share_studio_page.dart';
 import 'life_timeline_view.dart';
 import 'month_recap_page.dart';
+import 'year_review_page.dart';
 import 'world_passport_page.dart';
 import '../../widgets/achievement_card.dart';
 import '../../widgets/progress_card.dart';
@@ -327,6 +328,20 @@ class _MyLifePageState extends State<MyLifePage> {
           onTap: () => Navigator.push(
             context,
             MaterialPageRoute(builder: (_) => const WorldPassportPage()),
+          ),
+        ),
+      ),
+      const SizedBox(height: 8),
+      Card(
+        child: ListTile(
+          key: const ValueKey('my-life-year-entry'),
+          leading: const Icon(Icons.celebration_outlined),
+          title: const Text('My year'),
+          subtitle: const Text('Your year in review, with a card to share'),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () => Navigator.push(
+            context,
+            MaterialPageRoute(builder: (_) => const YearReviewPage()),
           ),
         ),
       ),

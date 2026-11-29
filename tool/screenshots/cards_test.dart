@@ -30,6 +30,8 @@ import 'package:fruit_atlas/screens/brews/brew_share_card.dart';
 import 'package:fruit_atlas/screens/heritage/heritage_share_card.dart';
 import 'package:fruit_atlas/screens/mixed_drinks/mix_share_page.dart';
 import 'package:fruit_atlas/screens/my_life/month_recap_page.dart';
+import 'package:fruit_atlas/screens/my_life/year_review_page.dart';
+import 'package:fruit_atlas/services/year_review.dart';
 import 'package:fruit_atlas/screens/my_life/world_passport_page.dart';
 import 'package:fruit_atlas/screens/night_sky/sky_share_card.dart';
 import 'package:fruit_atlas/screens/nuts/nut_share_page.dart';
@@ -245,6 +247,24 @@ void main() {
           for (final c in brews.countries.values.take(13))
             PassportCountry(country: c, brews: const ['x']),
         ]),
+      ),
+      'year': (f) => YearCard(
+        format: f,
+        review: YearReview(
+          year: 2026,
+          newCountries: 5,
+          moments: [
+            for (final (i, b) in birds.birds.take(14).indexed)
+              LifeMoment(
+                date: DateTime(2026, 1 + (i * 7) % 12, 3),
+                reference: 'bird:${b.id}',
+                title: b.name,
+                section: i.isEven ? 'Birds' : 'Night Sky',
+                icon: 'bird',
+                first: i % 3 == 0,
+              ),
+          ],
+        ),
       ),
       'recap': (f) => MonthRecapCard(
         format: f,
