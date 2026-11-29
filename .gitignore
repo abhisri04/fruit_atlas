@@ -72,3 +72,6 @@ app.*.map.json
 # Local Pexels query cache and rate-limit checkpoint; provenance stays in manifest.
 /.dish_pexels_work/
 /.dish_pixabay_work/
+
+# Local screenshot renders
+/tool/screenshots/shots/

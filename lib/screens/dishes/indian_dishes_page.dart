@@ -154,7 +154,9 @@ class _IndianDishesPageState extends State<IndianDishesPage> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      '$tried / ${data.dishes.length} Tried',
+                      tried == 0
+                          ? '${data.dishes.length} dishes to discover'
+                          : '$tried of ${data.dishes.length} tried',
                       style: const TextStyle(fontWeight: FontWeight.bold),
                     ),
                     const SizedBox(height: 10),
@@ -166,11 +168,16 @@ class _IndianDishesPageState extends State<IndianDishesPage> {
                       borderRadius: BorderRadius.circular(12),
                     ),
                     const SizedBox(height: 10),
-                    Text('$cooked / ${data.dishes.length} Cooked'),
-                    const SizedBox(height: 4),
-                    Text(
-                      '$locationsTried / ${IndiaLocationRegistry.allLocationIds.length} States & UTs explored',
-                    ),
+                    if (cooked > 0) Text('$cooked cooked at home'),
+                    if (locationsTried > 0) ...[
+                      const SizedBox(height: 4),
+                      Text(
+                        'Dishes from $locationsTried '
+                        '${locationsTried == 1 ? 'state or UT' : 'states and UTs'}',
+                      ),
+                    ],
+                    if (tried == 0 && cooked == 0)
+                      const Text('Tick a dish you have tasted to start.'),
                   ],
                 ),
               ),

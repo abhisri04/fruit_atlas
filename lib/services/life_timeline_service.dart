@@ -49,6 +49,7 @@ class LifeTimelineService {
 
   /// Things you can untick: if you did, they leave the timeline too.
   static const _untickable = {
+    'fruit': 'completed_fruit_ids',
     'nut': 'completed_nut_ids',
     'nutkind': 'completed_nut_kind_ids',
     'mix': 'completed_mixed_drink_ids',

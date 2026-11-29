@@ -22,10 +22,14 @@ Future<Uint8List?> pickLogPhoto() async {
 class LogPhotoTile extends StatefulWidget {
   final String reference;
   final Future<Uint8List?> Function() pick;
+
+  /// A single row with a small thumbnail, for tight spaces.
+  final bool compact;
   const LogPhotoTile({
     super.key,
     required this.reference,
     this.pick = pickLogPhoto,
+    this.compact = false,
   });
 
   @override
@@ -84,6 +88,36 @@ class _LogPhotoTileState extends State<LogPhotoTile> {
           leading: const Icon(Icons.add_a_photo_outlined),
           title: const Text('Add a photo (optional)'),
           onTap: _choose,
+        ),
+      );
+    }
+    if (widget.compact) {
+      return Material(
+        type: MaterialType.transparency,
+        child: ListTile(
+          key: const ValueKey('log-photo-compact'),
+          dense: true,
+          leading: ClipRRect(
+            borderRadius: BorderRadius.circular(8),
+            child: Image.memory(
+              p,
+              key: const ValueKey('log-photo'),
+              width: 40,
+              height: 40,
+              fit: BoxFit.cover,
+              gaplessPlayback: true,
+              errorBuilder: (_, _, _) => const Icon(Icons.image_outlined),
+            ),
+          ),
+          title: const Text('Your photo'),
+          subtitle: const Text('Tap to change'),
+          onTap: _choose,
+          trailing: IconButton(
+            key: const ValueKey('log-photo-remove'),
+            tooltip: 'Remove photo',
+            onPressed: _remove,
+            icon: const Icon(Icons.delete_outline),
+          ),
         ),
       );
     }

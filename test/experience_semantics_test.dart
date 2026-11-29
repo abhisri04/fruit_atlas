@@ -257,7 +257,7 @@ void main() {
     );
     await tester.pump();
 
-    expect(find.text('0 of 115 tried'), findsOneWidget);
+    expect(find.text('115 fruits'), findsOneWidget);
     expect(find.text('26 of 115 tried'), findsOneWidget);
     expect(find.text('Start tasting'), findsOneWidget);
     expect(find.text('Continue tasting'), findsOneWidget);

@@ -29,6 +29,7 @@ Map<String, Object> _life() => {
     '2026-11-06|trip:t1',
     '2026-11-07|unknown:zzz',
   ],
+  'completed_fruit_ids': ['FR001'],
   'completed_nut_ids': ['nut_cashew', 'nut_almond'],
   'completed_mixed_drink_ids': ['mix_virgin_mojito'],
   'nut_tastings_v1': jsonEncode({

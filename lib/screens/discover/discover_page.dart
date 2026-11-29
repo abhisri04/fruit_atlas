@@ -316,116 +316,153 @@ class _DiscoverPageState extends State<DiscoverPage> {
                 ],
               ),
             ),
-            SliverPadding(
-              padding: const EdgeInsets.fromLTRB(18, 0, 18, 28),
-              sliver: SliverGrid(
-                gridDelegate: const SliverGridDelegateWithMaxCrossAxisExtent(
-                  maxCrossAxisExtent: 190,
-                  mainAxisExtent: 132,
-                  crossAxisSpacing: 12,
-                  mainAxisSpacing: 12,
-                ),
-                delegate: SliverChildBuilderDelegate((context, index) {
-                  final challenge = active[index];
-                  final accent = AppColors.categoryAccent(challenge.categoryId);
-                  final progress = groupedProgress(
-                    challenge,
-                    summaryLookup(challengeProgress),
-                    challenges,
-                  );
-                  final done = progress.completed;
-                  final total = progress.total;
-                  return Reveal(
-                    index: index,
-                    child: TactileScale(
-                      child: Material(
-                        key: ValueKey('explore-category-${challenge.id}'),
-                        borderRadius: BorderRadius.circular(20),
-                        clipBehavior: Clip.antiAlias,
-                        child: Ink(
-                          decoration: BoxDecoration(
-                            gradient: AppGradients.category(accent),
-                          ),
-                          child: InkWell(
-                            onTap: () => openChallenge(context, challenge),
-                            child: Stack(
-                              children: [
-                                Positioned(
-                                  right: -14,
-                                  bottom: -18,
-                                  child: Icon(
-                                    challengeIcon(challenge.iconIdentifier),
-                                    size: 92,
-                                    color: Colors.white.withValues(alpha: .14),
-                                  ),
-                                ),
-                                Padding(
-                                  padding: const EdgeInsets.all(15),
-                                  child: Column(
-                                    crossAxisAlignment:
-                                        CrossAxisAlignment.start,
-                                    mainAxisAlignment:
-                                        MainAxisAlignment.spaceBetween,
-                                    children: [
-                                      Icon(
-                                        challengeIcon(challenge.iconIdentifier),
-                                        color: Colors.white,
-                                      ),
-                                      Column(
-                                        crossAxisAlignment:
-                                            CrossAxisAlignment.start,
-                                        children: [
-                                          Text(
-                                            challenge.compactTitle,
-                                            maxLines: 2,
-                                            overflow: TextOverflow.ellipsis,
-                                            style: const TextStyle(
-                                              color: Colors.white,
-                                              fontWeight: FontWeight.w800,
-                                            ),
-                                          ),
-                                          const SizedBox(height: 6),
-                                          ClipRRect(
-                                            borderRadius: BorderRadius.circular(
-                                              4,
-                                            ),
-                                            child: AnimatedProgressValue(
-                                              value: total <= 0
-                                                  ? 0
-                                                  : done / total,
-                                              minHeight: 4,
-                                              color: Colors.white,
-                                              backgroundColor: Colors.white
-                                                  .withValues(alpha: .25),
-                                            ),
-                                          ),
-                                          const SizedBox(height: 4),
-                                          Text(
-                                            '$done of $total',
-                                            style: TextStyle(
-                                              color: Colors.white.withValues(
-                                                alpha: .85,
-                                              ),
-                                              fontSize: 11,
-                                              fontWeight: FontWeight.w600,
-                                            ),
-                                          ),
-                                        ],
-                                      ),
-                                    ],
-                                  ),
-                                ),
-                              ],
-                            ),
-                          ),
+            for (final (group, tiles) in _groups(active))
+              if (tiles.isNotEmpty) ...[
+                if (group != null)
+                  SliverPadding(
+                    padding: const EdgeInsets.fromLTRB(18, 4, 18, 10),
+                    sliver: SliverToBoxAdapter(
+                      child: Text(
+                        group,
+                        key: ValueKey('explore-group-$group'),
+                        style: const TextStyle(
+                          color: AppColors.muted,
+                          fontSize: 13,
+                          fontWeight: FontWeight.w800,
+                          letterSpacing: .4,
                         ),
                       ),
                     ),
-                  );
-                }, childCount: active.length),
+                  ),
+                SliverPadding(
+                  padding: const EdgeInsets.fromLTRB(18, 0, 18, 18),
+                  sliver: SliverGrid(
+                    gridDelegate:
+                        const SliverGridDelegateWithMaxCrossAxisExtent(
+                          maxCrossAxisExtent: 190,
+                          mainAxisExtent: 140,
+                          crossAxisSpacing: 12,
+                          mainAxisSpacing: 12,
+                        ),
+                    delegate: SliverChildBuilderDelegate(
+                      (context, index) => _tile(tiles[index], index),
+                      childCount: tiles.length,
+                    ),
+                  ),
+                ),
+              ],
+            const SliverToBoxAdapter(child: SizedBox(height: 10)),
+          ],
+        ),
+      ),
+    );
+  }
+
+  /// Explore's tiles under their category, or just one category when a
+  /// shortcut is picked.
+  List<(String?, List<Challenge>)> _groups(List<Challenge> active) {
+    if (selectedCategoryId != 'all') {
+      return [
+        (
+          null,
+          [
+            for (final c in active)
+              if (c.categoryId == selectedCategoryId) c,
+          ],
+        ),
+      ];
+    }
+    final named = {for (final c in categories) c.id: c.name};
+    final order = [for (final c in categories) c.id];
+    final byCategory = <String, List<Challenge>>{};
+    for (final c in active) {
+      (byCategory[c.categoryId] ??= []).add(c);
+    }
+    final ids = byCategory.keys.toList()
+      ..sort((a, b) {
+        final ia = order.indexOf(a);
+        final ib = order.indexOf(b);
+        return (ia < 0 ? 999 : ia).compareTo(ib < 0 ? 999 : ib);
+      });
+    return [
+      for (final id in ids) (named[id] ?? 'More to explore', byCategory[id]!),
+    ];
+  }
+
+  Widget _tile(Challenge challenge, int index) {
+    final accent = AppColors.categoryAccent(challenge.categoryId);
+    final progress = groupedProgress(
+      challenge,
+      summaryLookup(challengeProgress),
+      challenges,
+    );
+    final done = progress.completed;
+    final total = progress.total;
+    return Reveal(
+      index: index,
+      child: TactileScale(
+        child: Material(
+          key: ValueKey('explore-category-${challenge.id}'),
+          borderRadius: BorderRadius.circular(20),
+          clipBehavior: Clip.antiAlias,
+          child: Ink(
+            decoration: BoxDecoration(gradient: AppGradients.category(accent)),
+            child: InkWell(
+              onTap: () => openChallenge(context, challenge),
+              child: Stack(
+                children: [
+                  Positioned(
+                    right: -14,
+                    bottom: -18,
+                    child: Icon(
+                      challengeIcon(challenge.iconIdentifier),
+                      size: 92,
+                      color: Colors.white.withValues(alpha: .14),
+                    ),
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.all(15),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      children: [
+                        Icon(
+                          challengeIcon(challenge.iconIdentifier),
+                          color: Colors.white,
+                        ),
+                        Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              challenge.compactTitle,
+                              maxLines: 2,
+                              overflow: TextOverflow.ellipsis,
+                              style: const TextStyle(
+                                color: Colors.white,
+                                fontWeight: FontWeight.w800,
+                              ),
+                            ),
+                            const SizedBox(height: 6),
+                            Text(
+                              done == 0
+                                  ? '$total ${challenge.pluralNoun ?? 'to explore'}'
+                                  : '$done ${challenge.progressVerb}',
+                              key: ValueKey('explore-count-${challenge.id}'),
+                              style: TextStyle(
+                                color: Colors.white.withValues(alpha: .9),
+                                fontSize: 12,
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
               ),
             ),
-          ],
+          ),
         ),
       ),
     );

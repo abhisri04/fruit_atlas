@@ -49,7 +49,7 @@ class CategoryProgressRing extends StatelessWidget {
                 ),
                 const SizedBox(height: 3),
                 Text(
-                  '$completed / $total',
+                  completed == 0 ? '$total to explore' : '$completed of $total',
                   style: const TextStyle(color: AppColors.muted, fontSize: 12),
                 ),
               ],

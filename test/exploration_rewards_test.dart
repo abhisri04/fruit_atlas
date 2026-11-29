@@ -96,6 +96,6 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byIcon(Icons.restaurant), findsOneWidget);
     expect(find.text('0%'), findsNothing);
-    expect(find.text('0 / 823'), findsOneWidget);
+    expect(find.text('823 to explore'), findsOneWidget);
   });
 }

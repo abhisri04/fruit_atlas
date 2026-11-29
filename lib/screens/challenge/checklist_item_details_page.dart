@@ -1079,6 +1079,15 @@ class _ChecklistItemDetailsPageState extends State<ChecklistItemDetailsPage> {
                       },
                     ),
             ),
+            if (isCompleted)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(8, 6, 8, 0),
+                child: LogPhotoTile(
+                  key: ValueKey('yoga-photo-${_currentYogaPose.id}'),
+                  reference: 'yoga:${_currentYogaPose.id}',
+                  compact: true,
+                ),
+              ),
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 10, 20, 16),
               child: SizedBox(

@@ -184,8 +184,9 @@ class _ChallengeCardState extends State<ChallengeCard> {
                 CompactProgress(
                   completed: completedCount!,
                   total: total,
-                  summary:
-                      '$completedCount of $total ${challenge.progressVerb}',
+                  summary: completedCount == 0
+                      ? '$total ${challenge.pluralNoun ?? 'to explore'}'
+                      : '$completedCount of $total ${challenge.progressVerb}',
                 ),
                 const SizedBox(height: 10),
               ],
