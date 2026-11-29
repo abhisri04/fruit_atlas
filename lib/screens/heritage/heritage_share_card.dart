@@ -4,8 +4,8 @@ import '../../models/heritage_site.dart';
 import '../../models/share_branding_config.dart';
 import '../../models/share_highlight.dart';
 import '../../services/heritage_service.dart';
-import '../../widgets/card_share_page.dart';
-import 'heritage_detail_page.dart';
+import '../../services/india_map_repository.dart';
+import '../../widgets/share_kit.dart';
 
 /// The sites you've seen, ready for a card.
 class HeritageTrail {
@@ -37,13 +37,16 @@ class HeritageTrail {
       'Heritage Sites. Made with $appName.';
 }
 
+/// The card: India's map with every state where you've seen a site.
 class HeritageTrailCard extends StatelessWidget {
   final HeritageTrail trail;
+  final List<IndiaMapRegion> regions;
   final ShareCardFormat format;
   final ShareBrandingConfig branding;
   const HeritageTrailCard({
     super.key,
     required this.trail,
+    this.regions = const [],
     this.format = ShareCardFormat.story,
     this.branding = const ShareBrandingConfig(),
   });
@@ -52,62 +55,37 @@ class HeritageTrailCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final n = trail.seen.length;
     final total = trail.atlas.sites.length;
-    return LifeCardFrame(
+    final states = trail.states.length;
+    final nature = trail.atlas.sites
+        .where((s) => trail.seen.contains(s.id) && s.kind != 'Cultural')
+        .length;
+    return VisualShareCard(
       format: format,
       branding: branding,
-      icon: Icons.account_balance_outlined,
-      label: 'My Heritage Trail',
-      colors: const [Color(0xFFFBEEDC), Color(0xFFF3D7C2)],
-      ink: const Color(0xFF3B2414),
-      accent: const Color(0xFFB5652B),
-      children: (story, style) => [
-        FittedBox(
-          fit: BoxFit.scaleDown,
-          alignment: Alignment.centerLeft,
-          child: Text(
-            '$n of $total',
-            style: style(story ? 44 : 32, weight: FontWeight.w900),
-          ),
-        ),
-        Text(
-          "of India's World Heritage Sites, across ${trail.states.length} "
-          '${trail.states.length == 1 ? 'state' : 'states'}',
-          style: style(14),
-        ),
-        SizedBox(height: story ? 14 : 8),
-        ClipRRect(
-          borderRadius: BorderRadius.circular(6),
-          child: LinearProgressIndicator(
-            value: total == 0 ? 0 : n / total,
-            minHeight: 8,
-            backgroundColor: const Color(0x33B5652B),
-            color: const Color(0xFFB5652B),
-          ),
-        ),
-        SizedBox(height: story ? 22 : 10),
-        for (final (site, v) in trail.latest.take(story ? 7 : 3))
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: Row(
-              children: [
-                const Icon(
-                  Icons.check_circle,
-                  size: 16,
-                  color: Color(0xFFB5652B),
-                ),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    site.name,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: style(14, weight: FontWeight.w700),
-                  ),
-                ),
-                if (v != null) Text(heritageDate(v.at), style: style(11)),
+      theme: ShareTheme.heritage,
+      title: 'My Heritage Trail',
+      subtitle: "India's UNESCO World Heritage Sites I have seen",
+      ratio: total == 0 ? 0 : n / total,
+      ringTitle: '$n of $total',
+      ringDetail: 'across $states ${states == 1 ? 'state' : 'states'}',
+      hero: (story) => regions.isEmpty
+          ? StampBoard(
+              theme: ShareTheme.heritage,
+              max: story ? 12 : 6,
+              stamps: [
+                for (final (s, _) in trail.latest)
+                  ShareStamp(s.name, icon: Icons.account_balance_outlined),
               ],
+            )
+          : IndiaStatesHero(
+              regions: regions,
+              states: trail.states,
+              theme: ShareTheme.heritage,
             ),
-          ),
+      stats: [
+        ShareStat('$n', n == 1 ? 'Site seen' : 'Sites seen'),
+        ShareStat('$states', states == 1 ? 'State' : 'States'),
+        ShareStat('$nature', nature == 1 ? 'Wild place' : 'Wild places'),
       ],
     );
   }

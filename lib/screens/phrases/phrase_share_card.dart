@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import '../../models/phrase.dart';
 import '../../models/share_branding_config.dart';
 import '../../models/share_highlight.dart';
-import '../../widgets/card_share_page.dart';
+import '../../widgets/share_kit.dart';
 
 /// The phrases you know, ready for a card.
 class PhraseLog {
@@ -21,6 +21,7 @@ class PhraseLog {
   }
 }
 
+/// The card: "hello" in every language you've started, in its own script.
 class PhraseLogCard extends StatelessWidget {
   final PhraseLog log;
   final ShareCardFormat format;
@@ -35,51 +36,33 @@ class PhraseLogCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final langs = log.languages;
-    return LifeCardFrame(
+    final scripts = {for (final l in langs) l.script}.length;
+    return VisualShareCard(
       format: format,
       branding: branding,
-      icon: Icons.translate,
-      label: 'My Languages',
-      colors: const [Color(0xFFEDE7FF), Color(0xFFFFE6EF)],
-      ink: const Color(0xFF2A1B4A),
-      accent: const Color(0xFF6A4BC4),
-      children: (story, style) => [
-        FittedBox(
-          fit: BoxFit.scaleDown,
-          alignment: Alignment.centerLeft,
-          child: Text(
-            langs.isEmpty
-                ? 'Ready to say hello'
-                : '${langs.length} ${langs.length == 1 ? 'language' : 'languages'}',
-            style: style(story ? 38 : 30, weight: FontWeight.w900),
-          ),
-        ),
-        Text(
+      theme: ShareTheme.phrases,
+      title: 'My Languages',
+      subtitle: 'Saying hello across India',
+      ratio: log.book.phrases.isEmpty
+          ? 0
+          : log.learned.length / log.book.phrases.length,
+      ringTitle: langs.isEmpty
+          ? 'Ready to say hello'
+          : '${langs.length} ${langs.length == 1 ? 'language' : 'languages'}',
+      ringDetail:
           '${log.learned.length} ${log.learned.length == 1 ? 'phrase' : 'phrases'} learned',
-          style: style(14),
+      hero: (story) => BubbleCloud(
+        theme: ShareTheme.phrases,
+        max: story ? 14 : 6,
+        words: [for (final l in langs) (l.phrases.first.text, l.name)],
+      ),
+      stats: [
+        ShareStat('${log.learned.length}', 'Phrases'),
+        ShareStat(
+          '${langs.length}',
+          langs.length == 1 ? 'Language' : 'Languages',
         ),
-        SizedBox(height: story ? 22 : 10),
-        Wrap(
-          spacing: 10,
-          runSpacing: 8,
-          children: [
-            for (final l in langs.take(story ? 14 : 6))
-              Container(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 10,
-                  vertical: 6,
-                ),
-                decoration: BoxDecoration(
-                  color: Colors.white.withValues(alpha: .7),
-                  borderRadius: BorderRadius.circular(12),
-                ),
-                child: Text(
-                  l.ownName,
-                  style: style(story ? 18 : 15, weight: FontWeight.w800),
-                ),
-              ),
-          ],
-        ),
+        ShareStat('$scripts', scripts == 1 ? 'Script' : 'Scripts'),
       ],
     );
   }

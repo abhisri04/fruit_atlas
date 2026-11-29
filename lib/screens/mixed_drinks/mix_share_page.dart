@@ -6,7 +6,7 @@ import '../../models/share_highlight.dart';
 import '../../services/drink_mix_service.dart';
 import '../../services/share_studio_service.dart';
 import '../../theme/app_colors.dart';
-import 'mix_widgets.dart';
+import '../../widgets/share_kit.dart';
 
 /// What you've mixed, ready for a card.
 class MixBook {
@@ -166,7 +166,7 @@ class _MixSharePageState extends State<MixSharePage> {
   );
 }
 
-/// The card: how many drinks, from how many countries, and your latest.
+/// The card: a stamp for every drink you've made, with where it's from.
 class MixBookCard extends StatelessWidget {
   final MixBook book;
   final ShareCardFormat format;
@@ -178,146 +178,40 @@ class MixBookCard extends StatelessWidget {
     this.branding = const ShareBrandingConfig(),
   });
 
-  static const _accent = Color(0xFF2E8B6E);
-  static const _ink = Color(0xFF12322A);
-
   @override
   Widget build(BuildContext context) {
-    final story = format == ShareCardFormat.story;
     final p = book;
     final n = p.made.length;
-    final origins = p.origins.toList();
-    final latest = p.latest.take(story ? 5 : 2).toList();
-    final split = [
-      if (p.mocktails > 0)
-        '${p.mocktails} ${p.mocktails == 1 ? 'mocktail' : 'mocktails'}',
-      if (p.cocktails > 0)
-        '${p.cocktails} ${p.cocktails == 1 ? 'cocktail' : 'cocktails'}',
-    ].join(' · ');
-
-    TextStyle style(double size, {FontWeight weight = FontWeight.w500}) =>
-        TextStyle(
-          inherit: false,
-          fontFamily: 'Roboto',
-          fontSize: size,
-          fontWeight: weight,
-          height: 1.25,
-          color: _ink,
-        );
-
-    return AspectRatio(
-      aspectRatio: story ? 9 / 16 : 1,
-      child: FittedBox(
-        child: SizedBox(
-          width: 360,
-          height: story ? 640 : 360,
-          child: ClipRRect(
-            borderRadius: BorderRadius.circular(18),
-            child: DecoratedBox(
-              decoration: const BoxDecoration(
-                gradient: LinearGradient(
-                  begin: Alignment.topLeft,
-                  end: Alignment.bottomRight,
-                  colors: [Color(0xFFEFFAF4), Color(0xFFFFE3C7)],
-                ),
-              ),
-              child: Padding(
-                padding: const EdgeInsets.all(20),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Row(
-                      children: [
-                        const Icon(
-                          Icons.local_bar_outlined,
-                          size: 18,
-                          color: _accent,
-                        ),
-                        const SizedBox(width: 6),
-                        Text(
-                          'My Mix Book',
-                          style: style(13, weight: FontWeight.w800),
-                        ),
-                      ],
-                    ),
-                    SizedBox(height: story ? 26 : 12),
-                    FittedBox(
-                      fit: BoxFit.scaleDown,
-                      alignment: Alignment.centerLeft,
-                      child: Text(
-                        n == 0
-                            ? 'Ready to mix'
-                            : '$n ${n == 1 ? 'drink' : 'drinks'} made',
-                        style: style(story ? 34 : 26, weight: FontWeight.w900),
-                      ),
-                    ),
-                    const SizedBox(height: 6),
-                    if (n > 0)
-                      Text(
-                        '$split · recipes from ${origins.length} '
-                        '${origins.length == 1 ? 'country' : 'countries'}',
-                        style: style(14),
-                      ),
-                    SizedBox(height: story ? 20 : 10),
-                    if (origins.isNotEmpty)
-                      Wrap(
-                        spacing: 6,
-                        runSpacing: 4,
-                        children: [
-                          for (final c in origins.take(story ? 24 : 12))
-                            Text(
-                              p.book.country(c).flag,
-                              style: TextStyle(
-                                inherit: false,
-                                fontSize: story ? 26 : 20,
-                              ),
-                            ),
-                        ],
-                      ),
-                    SizedBox(height: story ? 22 : 10),
-                    for (final (drink, r) in latest)
-                      Padding(
-                        padding: const EdgeInsets.only(bottom: 8),
-                        child: Row(
-                          children: [
-                            const Icon(
-                              Icons.check_circle,
-                              size: 16,
-                              color: _accent,
-                            ),
-                            const SizedBox(width: 8),
-                            Expanded(
-                              child: Text(
-                                r?.note?.isNotEmpty == true
-                                    ? '${drink.name} · ${r!.note}'
-                                    : drink.name,
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
-                                style: style(14, weight: FontWeight.w700),
-                              ),
-                            ),
-                            if (r != null)
-                              Text(mixDate(r.at), style: style(11)),
-                          ],
-                        ),
-                      ),
-                    const Spacer(),
-                    Align(
-                      child: Text(
-                        'Made with ${branding.appName} · ${branding.tagline}',
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: style(10)
-                            .copyWith(color: _ink.withValues(alpha: .6)),
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ),
-          ),
-        ),
+    final origins = p.origins.length;
+    return VisualShareCard(
+      format: format,
+      branding: branding,
+      theme: ShareTheme.drinks,
+      title: 'My Mix Book',
+      subtitle: 'Drinks I have made at home',
+      ratio: p.book.drinks.isEmpty ? 0 : n / p.book.drinks.length,
+      ringTitle: n == 0
+          ? 'Ready to mix'
+          : '$n ${n == 1 ? 'drink' : 'drinks'} made',
+      ringDetail: n == 0
+          ? null
+          : 'recipes from $origins ${origins == 1 ? 'country' : 'countries'}',
+      hero: (story) => StampBoard(
+        theme: ShareTheme.drinks,
+        max: story ? 12 : 6,
+        stamps: [
+          for (final (d, _) in p.latest)
+            ShareStamp(d.name, emoji: p.book.country(d.country).flag),
+        ],
       ),
+      stats: [
+        ShareStat('$n', n == 1 ? 'Drink made' : 'Drinks made'),
+        ShareStat(
+          '${p.mocktails}',
+          p.mocktails == 1 ? 'Mocktail' : 'Mocktails',
+        ),
+        ShareStat('$origins', origins == 1 ? 'Country' : 'Countries'),
+      ],
     );
   }
 }

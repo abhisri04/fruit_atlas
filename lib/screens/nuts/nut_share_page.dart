@@ -6,7 +6,7 @@ import '../../models/share_highlight.dart';
 import '../../services/nut_service.dart';
 import '../../services/share_studio_service.dart';
 import '../../theme/app_colors.dart';
-import 'nut_detail_page.dart';
+import '../../widgets/share_kit.dart';
 
 /// What you've tasted, ready for a card.
 class NutPassport {
@@ -167,7 +167,7 @@ class _NutSharePageState extends State<NutSharePage> {
   );
 }
 
-/// The card: how many nuts, how many countries, their flags, your latest.
+/// The card: nut stamps from every country you've tasted from.
 class NutPassportCard extends StatelessWidget {
   final NutPassport passport;
   final ShareCardFormat format;
@@ -179,138 +179,40 @@ class NutPassportCard extends StatelessWidget {
     this.branding = const ShareBrandingConfig(),
   });
 
-  static const _brown = Color(0xFF7A4B22);
-  static const _ink = Color(0xFF2E1D0E);
-
   @override
   Widget build(BuildContext context) {
-    final story = format == ShareCardFormat.story;
     final p = passport;
     final n = p.tried.length;
-    final origins = p.origins.toList();
-    final latest = p.latest.take(story ? 4 : 2).toList();
-
-    TextStyle style(double size, {FontWeight weight = FontWeight.w500}) =>
-        TextStyle(
-          inherit: false,
-          fontFamily: 'Roboto',
-          fontSize: size,
-          fontWeight: weight,
-          height: 1.25,
-          color: _ink,
-        );
-
-    return AspectRatio(
-      aspectRatio: story ? 9 / 16 : 1,
-      child: FittedBox(
-        child: SizedBox(
-          width: 360,
-          height: story ? 640 : 360,
-          child: ClipRRect(
-            borderRadius: BorderRadius.circular(18),
-            child: DecoratedBox(
-              decoration: const BoxDecoration(
-                gradient: LinearGradient(
-                  begin: Alignment.topLeft,
-                  end: Alignment.bottomRight,
-                  colors: [Color(0xFFFBF3E6), Color(0xFFEBD5B5)],
-                ),
-              ),
-              child: Padding(
-                padding: const EdgeInsets.all(20),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Row(
-                      children: [
-                        const Icon(Icons.spa_outlined, size: 18, color: _brown),
-                        const SizedBox(width: 6),
-                        Text(
-                          'My Nut Passport',
-                          style: style(13, weight: FontWeight.w800),
-                        ),
-                      ],
-                    ),
-                    SizedBox(height: story ? 26 : 12),
-                    FittedBox(
-                      fit: BoxFit.scaleDown,
-                      alignment: Alignment.centerLeft,
-                      child: Text(
-                        n == 0
-                            ? 'Ready to taste the world'
-                            : '$n ${n == 1 ? 'nut' : 'nuts'} tasted',
-                        style: style(story ? 34 : 26, weight: FontWeight.w900),
-                      ),
-                    ),
-                    const SizedBox(height: 6),
-                    if (n > 0)
-                      Text(
-                        'from ${origins.length} '
-                        '${origins.length == 1 ? 'country' : 'countries'} on '
-                        '${p.continents.length} '
-                        '${p.continents.length == 1 ? 'continent' : 'continents'}',
-                        style: style(14),
-                      ),
-                    SizedBox(height: story ? 20 : 10),
-                    if (origins.isNotEmpty)
-                      Wrap(
-                        spacing: 6,
-                        runSpacing: 4,
-                        children: [
-                          for (final c in origins.take(story ? 24 : 12))
-                            Text(
-                              p.atlas.country(c).flag,
-                              style: TextStyle(
-                                inherit: false,
-                                fontSize: story ? 26 : 20,
-                              ),
-                            ),
-                        ],
-                      ),
-                    SizedBox(height: story ? 22 : 10),
-                    for (final (nut, t) in latest)
-                      Padding(
-                        padding: const EdgeInsets.only(bottom: 8),
-                        child: Row(
-                          children: [
-                            const Icon(
-                              Icons.check_circle,
-                              size: 16,
-                              color: _brown,
-                            ),
-                            const SizedBox(width: 8),
-                            Expanded(
-                              child: Text(
-                                t?.note?.isNotEmpty == true
-                                    ? '${nut.name} · ${t!.note}'
-                                    : nut.name,
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
-                                style: style(14, weight: FontWeight.w700),
-                              ),
-                            ),
-                            if (t != null)
-                              Text(nutDate(t.at), style: style(11)),
-                          ],
-                        ),
-                      ),
-                    const Spacer(),
-                    Align(
-                      child: Text(
-                        'Made with ${branding.appName} · ${branding.tagline}',
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: style(10)
-                            .copyWith(color: _ink.withValues(alpha: .6)),
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ),
-          ),
-        ),
+    final origins = p.origins.length;
+    return VisualShareCard(
+      format: format,
+      branding: branding,
+      theme: ShareTheme.nuts,
+      title: 'My Nut Passport',
+      subtitle: 'Nuts I have tasted from around the world',
+      ratio: p.atlas.nuts.isEmpty ? 0 : n / p.atlas.nuts.length,
+      ringTitle: n == 0
+          ? 'Ready to taste the world'
+          : '$n ${n == 1 ? 'nut' : 'nuts'} tasted',
+      ringDetail: n == 0
+          ? null
+          : 'from $origins ${origins == 1 ? 'country' : 'countries'}',
+      hero: (story) => StampBoard(
+        theme: ShareTheme.nuts,
+        max: story ? 12 : 6,
+        stamps: [
+          for (final (nut, _) in p.latest)
+            ShareStamp(nut.name, emoji: p.atlas.country(nut.native.first).flag),
+        ],
       ),
+      stats: [
+        ShareStat('$n', n == 1 ? 'Nut tasted' : 'Nuts tasted'),
+        ShareStat('$origins', origins == 1 ? 'Country' : 'Countries'),
+        ShareStat(
+          '${p.continents.length}',
+          p.continents.length == 1 ? 'Continent' : 'Continents',
+        ),
+      ],
     );
   }
 }

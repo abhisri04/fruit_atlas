@@ -4,6 +4,7 @@ import '../../models/achievement.dart';
 import '../../models/challenge.dart';
 import '../../models/heritage_site.dart';
 import '../../services/heritage_service.dart';
+import '../../services/india_map_repository.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_spacing.dart';
 import '../../widgets/achievement_card.dart';
@@ -105,6 +106,7 @@ class _HeritagePageState extends State<HeritagePage> {
 
   Future<void> _share(HeritageAtlas a) async {
     final visits = await HeritageService.visits();
+    final regions = await IndiaMapRepository.load();
     if (!mounted) return;
     final trail = HeritageTrail(a, seen, visits);
     await Navigator.push(
@@ -117,6 +119,7 @@ class _HeritagePageState extends State<HeritagePage> {
           emptyLabel: seen.isEmpty ? 'Visit a site to share' : null,
           card: (format, branding) => HeritageTrailCard(
             trail: trail,
+            regions: regions,
             format: format,
             branding: branding,
           ),

@@ -7,6 +7,7 @@ import '../../services/world_passport_service.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/card_share_page.dart';
 import '../../widgets/empty_state.dart';
+import '../../widgets/share_kit.dart';
 
 /// Every country you've reached by tasting, making and travelling, by
 /// continent, with a card to share.
@@ -143,7 +144,7 @@ class _WorldPassportPageState extends State<WorldPassportPage> {
   }
 }
 
-/// The world passport as a card: count, continents and every flag.
+/// The world passport as a card: a stamp for every country you've reached.
 class WorldPassportCard extends StatelessWidget {
   final WorldPassport passport;
   final ShareCardFormat format;
@@ -156,54 +157,41 @@ class WorldPassportCard extends StatelessWidget {
   });
 
   @override
-  Widget build(BuildContext context) => LifeCardFrame(
-    format: format,
-    branding: branding,
-    icon: Icons.public,
-    label: 'My World Passport',
-    colors: const [Color(0xFFE9F2FF), Color(0xFFDDEFE6)],
-    ink: const Color(0xFF13294B),
-    accent: const Color(0xFF2B5DA8),
-    children: (story, style) => [
-      FittedBox(
-        fit: BoxFit.scaleDown,
-        alignment: Alignment.centerLeft,
-        child: Text(
-          '${passport.count} ${passport.count == 1 ? 'country' : 'countries'}',
-          style: style(story ? 40 : 30, weight: FontWeight.w900),
-        ),
-      ),
-      const SizedBox(height: 6),
-      Text(
-        'on ${passport.continents.length} '
-        '${passport.continents.length == 1 ? 'continent' : 'continents'}, '
-        'tasted, made and visited',
-        style: style(14),
-      ),
-      SizedBox(height: story ? 24 : 12),
-      Wrap(
-        spacing: 8,
-        runSpacing: 6,
-        children: [
-          for (final c in passport.countries.take(story ? 40 : 16))
-            Text(
-              c.country.flag,
-              style: TextStyle(inherit: false, fontSize: story ? 30 : 22),
-            ),
+  Widget build(BuildContext context) {
+    final n = passport.count;
+    final continents = passport.continents.length;
+    final things = passport.countries.fold<int>(
+      0,
+      (sum, c) =>
+          sum +
+          c.nuts.length +
+          c.drinks.length +
+          c.brews.length +
+          c.spices.length,
+    );
+    return VisualShareCard(
+      format: format,
+      branding: branding,
+      theme: ShareTheme.world,
+      title: 'My World Passport',
+      subtitle: 'Countries I have reached by tasting, making and travelling',
+      ratio: continents / 6,
+      ringTitle: '$n ${n == 1 ? 'country' : 'countries'}',
+      ringDetail:
+          'on $continents ${continents == 1 ? 'continent' : 'continents'}',
+      hero: (story) => StampBoard(
+        theme: ShareTheme.world,
+        max: story ? 15 : 6,
+        stamps: [
+          for (final c in passport.countries)
+            ShareStamp(c.country.name, emoji: c.country.flag),
         ],
       ),
-      if (story) ...[
-        const SizedBox(height: 20),
-        for (final continent in WorldCountry.continents)
-          if (passport.countries.any((c) => c.country.continent == continent))
-            Padding(
-              padding: const EdgeInsets.only(bottom: 6),
-              child: Text(
-                '$continent · ${passport.countries.where((c) => c.country.continent == continent).length}',
-                style: style(14, weight: FontWeight.w700),
-              ),
-            ),
+      stats: [
+        ShareStat('$n', n == 1 ? 'Country' : 'Countries'),
+        ShareStat('$continents', continents == 1 ? 'Continent' : 'Continents'),
+        ShareStat('$things', 'Tastes & makes'),
       ],
-    ],
-  );
+    );
+  }
 }

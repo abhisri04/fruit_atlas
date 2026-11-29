@@ -4,8 +4,7 @@ import '../../models/share_branding_config.dart';
 import '../../models/share_highlight.dart';
 import '../../models/spice.dart';
 import '../../services/spice_service.dart';
-import '../../widgets/card_share_page.dart';
-import 'spice_detail_page.dart';
+import '../../widgets/share_kit.dart';
 
 /// The spices you've cooked with, ready for a card.
 class SpiceRack {
@@ -37,6 +36,7 @@ class SpiceRack {
   }
 }
 
+/// The card: a stamp for every spice, with the flag of where it first grew.
 class SpiceRackCard extends StatelessWidget {
   final SpiceRack rack;
   final ShareCardFormat format;
@@ -51,68 +51,38 @@ class SpiceRackCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final n = rack.used.length;
-    return LifeCardFrame(
+    final origins = rack.origins.length;
+    final blends = rack.atlas.blends
+        .where((b) => rack.used.contains(b.id))
+        .length;
+    return VisualShareCard(
       format: format,
       branding: branding,
-      icon: Icons.local_fire_department_outlined,
-      label: 'My Spice Journey',
-      colors: const [Color(0xFFFFF0DC), Color(0xFFF6C9A4)],
-      ink: const Color(0xFF3B1D0C),
-      accent: const Color(0xFFB4532A),
-      children: (story, style) => [
-        FittedBox(
-          fit: BoxFit.scaleDown,
-          alignment: Alignment.centerLeft,
-          child: Text(
-            n == 0
-                ? 'Ready to cook'
-                : '$n ${n == 1 ? 'spice' : 'spices'} cooked with',
-            style: style(story ? 34 : 26, weight: FontWeight.w900),
-          ),
-        ),
-        if (n > 0)
-          Text(
-            'from ${rack.origins.length} '
-            '${rack.origins.length == 1 ? 'country' : 'countries'}',
-            style: style(14),
-          ),
-        SizedBox(height: story ? 18 : 8),
-        Wrap(
-          spacing: 6,
-          children: [
-            for (final c in rack.origins.take(story ? 20 : 10))
-              Text(
-                rack.atlas.country(c).flag,
-                style: TextStyle(inherit: false, fontSize: story ? 26 : 20),
-              ),
-          ],
-        ),
-        SizedBox(height: story ? 18 : 8),
-        for (final (spice, u) in rack.latest.take(story ? 6 : 2))
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: Row(
-              children: [
-                const Icon(
-                  Icons.spa_outlined,
-                  size: 16,
-                  color: Color(0xFFB4532A),
-                ),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    u?.note?.isNotEmpty == true
-                        ? '${spice.name} · ${u!.note}'
-                        : spice.name,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: style(14, weight: FontWeight.w700),
-                  ),
-                ),
-                if (u != null) Text(spiceDate(u.at), style: style(11)),
-              ],
+      theme: ShareTheme.spices,
+      title: 'My Spice Journey',
+      subtitle: 'Spices from around the world in my kitchen',
+      ratio: rack.atlas.all.isEmpty ? 0 : n / rack.atlas.all.length,
+      ringTitle: n == 0
+          ? 'Ready to cook'
+          : '$n ${n == 1 ? 'spice' : 'spices'} cooked with',
+      ringDetail: n == 0
+          ? null
+          : 'first grown in $origins ${origins == 1 ? 'country' : 'countries'}',
+      hero: (story) => StampBoard(
+        theme: ShareTheme.spices,
+        max: story ? 12 : 6,
+        stamps: [
+          for (final (s, _) in rack.latest)
+            ShareStamp(
+              s.local.isEmpty ? s.name : s.local,
+              emoji: rack.atlas.country(s.native.first).flag,
             ),
-          ),
+        ],
+      ),
+      stats: [
+        ShareStat('${n - blends}', n - blends == 1 ? 'Spice' : 'Spices'),
+        ShareStat('$blends', blends == 1 ? 'Blend' : 'Blends'),
+        ShareStat('$origins', origins == 1 ? 'Country' : 'Countries'),
       ],
     );
   }

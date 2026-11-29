@@ -4,9 +4,7 @@ import '../../models/night_sky.dart';
 import '../../models/share_branding_config.dart';
 import '../../models/share_highlight.dart';
 import '../../services/sky_service.dart';
-import '../../widgets/card_share_page.dart';
-import 'night_sky_page.dart';
-import 'sky_detail_page.dart';
+import '../../widgets/share_kit.dart';
 
 /// What you've seen in the sky, ready for a card.
 class SkyLog {
@@ -35,6 +33,7 @@ class SkyLog {
   }
 }
 
+/// The card: a starry sky with a bright star for every sight you've seen.
 class SkyLogCard extends StatelessWidget {
   final SkyLog log;
   final ShareCardFormat format;
@@ -49,48 +48,30 @@ class SkyLogCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final n = log.seen.length;
-    return LifeCardFrame(
+    int count(String kind) => log.atlas.sights
+        .where((s) => log.seen.contains(s.id) && s.kind == kind)
+        .length;
+    final shapes = count('Constellations');
+    final planets = count('Planets');
+    return VisualShareCard(
       format: format,
       branding: branding,
-      icon: Icons.nightlight_outlined,
-      label: 'My Night Sky',
-      colors: const [Color(0xFF1B2440), Color(0xFF3B3F78)],
-      ink: Colors.white,
-      accent: const Color(0xFFF4EBC8),
-      children: (story, style) => [
-        FittedBox(
-          fit: BoxFit.scaleDown,
-          alignment: Alignment.centerLeft,
-          child: Text(
-            n == 0 ? 'Looking up' : '$n ${n == 1 ? 'sight' : 'sights'} seen',
-            style: style(story ? 36 : 28, weight: FontWeight.w900),
-          ),
-        ),
-        Text('in the night sky over India', style: style(14)),
-        SizedBox(height: story ? 22 : 10),
-        for (final (sight, s) in log.latest.take(story ? 8 : 3))
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: Row(
-              children: [
-                Icon(
-                  SkyTile.iconFor(sight.kind),
-                  size: 16,
-                  color: const Color(0xFFF4EBC8),
-                ),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    sight.name,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: style(14, weight: FontWeight.w700),
-                  ),
-                ),
-                if (s != null) Text(skyDate(s.at), style: style(11)),
-              ],
-            ),
-          ),
+      theme: ShareTheme.sky,
+      title: 'My Night Sky',
+      subtitle: 'What I have seen above India',
+      ratio: log.atlas.sights.isEmpty ? 0 : n / log.atlas.sights.length,
+      ringTitle: n == 0
+          ? 'Looking up'
+          : '$n ${n == 1 ? 'sight' : 'sights'} seen',
+      hero: (story) => StarfieldHero(
+        seen: n,
+        theme: ShareTheme.sky,
+        names: [for (final (s, _) in log.latest.take(story ? 6 : 3)) s.name],
+      ),
+      stats: [
+        ShareStat('$n', n == 1 ? 'Sight' : 'Sights'),
+        ShareStat('$planets', planets == 1 ? 'Planet' : 'Planets'),
+        ShareStat('$shapes', shapes == 1 ? 'Constellation' : 'Constellations'),
       ],
     );
   }

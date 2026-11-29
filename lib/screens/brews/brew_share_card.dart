@@ -4,8 +4,7 @@ import '../../models/brew.dart';
 import '../../models/share_branding_config.dart';
 import '../../models/share_highlight.dart';
 import '../../services/brew_service.dart';
-import '../../widgets/card_share_page.dart';
-import 'brew_detail_page.dart';
+import '../../widgets/share_kit.dart';
 
 /// What you've tried, ready for a card.
 class BrewMap {
@@ -40,6 +39,7 @@ class BrewMap {
   }
 }
 
+/// The card: a stamp for every cup, with the flag of where it's from.
 class BrewMapCard extends StatelessWidget {
   final BrewMap map;
   final ShareCardFormat format;
@@ -54,74 +54,32 @@ class BrewMapCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final n = map.tried.length;
-    return LifeCardFrame(
+    final origins = map.origins.length;
+    return VisualShareCard(
       format: format,
       branding: branding,
-      icon: Icons.emoji_food_beverage_outlined,
-      label: 'My Tea & Coffee Map',
-      colors: const [Color(0xFFF6EFE3), Color(0xFFE3EFD9)],
-      ink: const Color(0xFF2F2217),
-      accent: const Color(0xFF6F4E37),
-      children: (story, style) => [
-        FittedBox(
-          fit: BoxFit.scaleDown,
-          alignment: Alignment.centerLeft,
-          child: Text(
-            n == 0
-                ? 'Ready for a first cup'
-                : '$n ${n == 1 ? 'cup' : 'cups'} tried',
-            style: style(story ? 36 : 28, weight: FontWeight.w900),
-          ),
-        ),
-        const SizedBox(height: 6),
-        if (n > 0)
-          Text(
-            '${map.teas} ${map.teas == 1 ? 'tea' : 'teas'} · ${map.coffees} '
-            '${map.coffees == 1 ? 'coffee' : 'coffees'} · from '
-            '${map.origins.length} '
-            '${map.origins.length == 1 ? 'country' : 'countries'}',
-            style: style(14),
-          ),
-        SizedBox(height: story ? 20 : 10),
-        Wrap(
-          spacing: 6,
-          runSpacing: 4,
-          children: [
-            for (final c in map.origins.take(story ? 24 : 12))
-              Text(
-                map.atlas.country(c).flag,
-                style: TextStyle(inherit: false, fontSize: story ? 26 : 20),
-              ),
-          ],
-        ),
-        SizedBox(height: story ? 22 : 10),
-        for (final (brew, t) in map.latest.take(story ? 5 : 2))
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: Row(
-              children: [
-                Icon(
-                  brew.isTea
-                      ? Icons.emoji_food_beverage_outlined
-                      : Icons.coffee_outlined,
-                  size: 16,
-                  color: const Color(0xFF6F4E37),
-                ),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    t?.note?.isNotEmpty == true
-                        ? '${brew.name} · ${t!.note}'
-                        : brew.name,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: style(14, weight: FontWeight.w700),
-                  ),
-                ),
-                if (t != null) Text(brewDate(t.at), style: style(11)),
-              ],
-            ),
-          ),
+      theme: ShareTheme.brews,
+      title: 'My Tea & Coffee Map',
+      subtitle: 'Cups I have tried from around the world',
+      ratio: map.atlas.brews.isEmpty ? 0 : n / map.atlas.brews.length,
+      ringTitle: n == 0
+          ? 'Ready for a first cup'
+          : '$n ${n == 1 ? 'cup' : 'cups'} tried',
+      ringDetail: n == 0
+          ? null
+          : 'from $origins ${origins == 1 ? 'country' : 'countries'}',
+      hero: (story) => StampBoard(
+        theme: ShareTheme.brews,
+        max: story ? 12 : 6,
+        stamps: [
+          for (final (b, _) in map.latest)
+            ShareStamp(b.name, emoji: map.atlas.country(b.country).flag),
+        ],
+      ),
+      stats: [
+        ShareStat('${map.teas}', map.teas == 1 ? 'Tea' : 'Teas'),
+        ShareStat('${map.coffees}', map.coffees == 1 ? 'Coffee' : 'Coffees'),
+        ShareStat('$origins', origins == 1 ? 'Country' : 'Countries'),
       ],
     );
   }
