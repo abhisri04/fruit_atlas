@@ -87,6 +87,7 @@ class GamificationService {
           item.startsWith('gardenskill:') ||
           item.startsWith('gardenvisit:') ||
           item.startsWith('heritage:') ||
+          item.startsWith('bird:') ||
           item.startsWith('jyotirlinga:'),
     );
     final questComplete = foodComplete && worldComplete;

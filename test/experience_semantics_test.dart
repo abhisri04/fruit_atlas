@@ -127,6 +127,12 @@ void main() {
         start: 'Start smelling',
         continueLabel: 'Smell another',
       ),
+      'india_birds': (
+        shortTitle: 'Birds',
+        verb: 'spotted',
+        start: 'Start spotting',
+        continueLabel: 'Spot another',
+      ),
       'india_heritage_sites': (
         shortTitle: 'Heritage Sites',
         verb: 'visited',

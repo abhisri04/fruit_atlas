@@ -15,6 +15,7 @@ import '../services/global_search_service.dart';
 import '../screens/discover/category_details_page.dart';
 import '../screens/district/district_details_page.dart';
 import '../screens/fruit/fruit_details_page.dart';
+import '../screens/birds/bird_detail_page.dart';
 import '../screens/brews/brew_detail_page.dart';
 import '../screens/heritage/heritage_detail_page.dart';
 import '../screens/mixed_drinks/mixed_drink_detail_page.dart';
@@ -76,6 +77,9 @@ Future<void> openSearchResult(
     Book book => BookDetailPage(book: book),
     Item item when challenge?.presentationType == 'nut_atlas' => NutDetailPage(
       nutId: item.id,
+    ),
+    Item item when challenge?.presentationType == 'bird_list' => BirdDetailPage(
+      birdId: item.id,
     ),
     Item item when challenge?.presentationType == 'heritage_trail' =>
       HeritageDetailPage(siteId: item.id),

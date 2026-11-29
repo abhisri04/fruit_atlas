@@ -1,4 +1,5 @@
 import '../models/search_result.dart';
+import 'bird_service.dart';
 import 'brew_service.dart';
 import 'drink_mix_service.dart';
 import 'heritage_service.dart';
@@ -52,6 +53,7 @@ class LifeTimelineService {
     'mix': 'completed_mixed_drink_ids',
     'brew': 'completed_brew_ids',
     'heritage': 'completed_heritage_ids',
+    'bird': 'completed_bird_ids',
     'yoga': 'completed_yoga_pose_ids',
     'game': 'completed_game_ids',
     'perfume': 'completed_perfume_ids',
@@ -83,6 +85,7 @@ class LifeTimelineService {
     final mixNotes = await DrinkMixService.made();
     final brewNotes = await BrewService.tastings();
     final heritageNotes = await HeritageService.visits();
+    final birdNotes = await BirdService.sightings();
     final stillDone = <String, Set<String>>{};
     for (final MapEntry(:key, :value) in _untickable.entries) {
       stillDone[key] = await ProgressService.getChallengeItemIds(value);
@@ -122,6 +125,7 @@ class LifeTimelineService {
         'mix' => mixNotes[id]?.note,
         'brew' => brewNotes[id]?.note,
         'heritage' => heritageNotes[id]?.note,
+        'bird' => birdNotes[id]?.note,
         _ => null,
       };
       moments.add(

@@ -515,6 +515,41 @@ class Achievement {
     ),
   ];
 
+  static const birdAchievements = [
+    Achievement(
+      id: 'bird_first',
+      title: 'First Feather',
+      description: 'Spot your first bird.',
+      threshold: 1,
+      challengeId: 'india_birds',
+      iconIdentifier: 'bird',
+    ),
+    Achievement(
+      id: 'bird_ten',
+      title: 'Window Watcher',
+      description: 'Spot 10 birds.',
+      threshold: 10,
+      challengeId: 'india_birds',
+      iconIdentifier: 'bird',
+    ),
+    Achievement(
+      id: 'bird_twenty_five',
+      title: 'Birder',
+      description: 'Spot 25 birds.',
+      threshold: 25,
+      challengeId: 'india_birds',
+      iconIdentifier: 'explore',
+    ),
+    Achievement(
+      id: 'bird_fifty',
+      title: 'Flock of Fifty',
+      description: 'Spot 50 birds.',
+      threshold: 50,
+      challengeId: 'india_birds',
+      iconIdentifier: 'trophy',
+    ),
+  ];
+
   static const collectingAchievements = [
     Achievement(
       id: 'collecting_first',
@@ -746,6 +781,7 @@ class Achievement {
       'mix_drinks' => mixAchievements,
       'world_teas_coffees' => brewAchievements,
       'india_heritage_sites' => heritageAchievements,
+      'india_birds' => birdAchievements,
       'explore_garden_skills' => gardenSkillAchievements,
       'explore_garden_visits' => gardenVisitAchievements,
       'explore_indian_states' => indiaStatesChallengeAchievements,

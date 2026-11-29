@@ -70,6 +70,7 @@ const _suggestionOrder = [
   'mix_drinks',
   'world_teas_coffees',
   'india_heritage_sites',
+  'india_birds',
   'visit_12_jyotirlingas',
   'explore_indian_drinks',
 ];
