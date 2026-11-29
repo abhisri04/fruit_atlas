@@ -71,6 +71,7 @@ const _suggestionOrder = [
   'world_teas_coffees',
   'india_heritage_sites',
   'india_birds',
+  'night_sky',
   'visit_12_jyotirlingas',
   'explore_indian_drinks',
 ];

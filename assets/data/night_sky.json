@@ -1,0 +1,1885 @@
+{
+  "challenge_id": "night_sky",
+  "version": 1,
+  "kinds": [
+    "Moon",
+    "Planets",
+    "Bright stars",
+    "Constellations",
+    "Clusters & galaxies",
+    "Meteor showers",
+    "Made by people"
+  ],
+  "ease": [
+    "From a city",
+    "Needs a dark sky",
+    "Binoculars help",
+    "Needs a telescope"
+  ],
+  "events": [
+    {
+      "name": "December solstice",
+      "month": 12,
+      "day": 21,
+      "about": "The longest night of the year in India."
+    },
+    {
+      "name": "March equinox",
+      "month": 3,
+      "day": 20,
+      "about": "Day and night are about the same length."
+    },
+    {
+      "name": "June solstice",
+      "month": 6,
+      "day": 21,
+      "about": "The shortest night of the year in India."
+    },
+    {
+      "name": "September equinox",
+      "month": 9,
+      "day": 22,
+      "about": "Day and night are about the same length again."
+    }
+  ],
+  "places": [
+    {
+      "name": "Hanle",
+      "state": "ladakh",
+      "state_name": "Ladakh",
+      "about": "India's first Dark Sky Reserve, high on the Changthang plateau, with an observatory.",
+      "season": "October to May, when the skies are driest."
+    },
+    {
+      "name": "Spiti Valley",
+      "state": "himachal_pradesh",
+      "state_name": "Himachal Pradesh",
+      "about": "High, dry valleys with very dark skies and village homestays.",
+      "season": "May to October."
+    },
+    {
+      "name": "Rann of Kutch",
+      "state": "gujarat",
+      "state_name": "Gujarat",
+      "about": "Flat white salt desert with a wide horizon in every direction.",
+      "season": "November to February."
+    },
+    {
+      "name": "Jaisalmer desert",
+      "state": "rajasthan",
+      "state_name": "Rajasthan",
+      "about": "Desert camps away from city lights.",
+      "season": "October to March."
+    },
+    {
+      "name": "Nainital and Devasthal",
+      "state": "uttarakhand",
+      "state_name": "Uttarakhand",
+      "about": "Hill town near some of India's big research telescopes.",
+      "season": "October to May."
+    },
+    {
+      "name": "Pench",
+      "state": "maharashtra",
+      "state_name": "Maharashtra",
+      "about": "A tiger reserve recognised for its dark skies.",
+      "season": "October to May."
+    }
+  ],
+  "items": [
+    {
+      "id": "sky_the_moon",
+      "challenge_id": "night_sky",
+      "name": "The Moon",
+      "category": "Moon",
+      "filter_group": "From a city",
+      "about": "Our nearest neighbour, and the easiest thing in the sky to see.",
+      "aliases": [
+        "Chandra"
+      ],
+      "howToSteps": [
+        "Anywhere it's up: it rises about 50 minutes later each night.",
+        "Look along the line between light and dark: the craters stand out best there."
+      ],
+      "keywords": [
+        "the moon",
+        "moon",
+        "night sky",
+        "stargazing",
+        "chandra"
+      ],
+      "metadata": {
+        "Indian name": "Chandra",
+        "Type": "Moon",
+        "How easy": "From a city",
+        "Where to look": "Anywhere it's up: it rises about 50 minutes later each night."
+      },
+      "sky": {
+        "local": "Chandra",
+        "kind": "Moon",
+        "ease": "From a city",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "where": "Anywhere it's up: it rises about 50 minutes later each night.",
+        "tip": "Look along the line between light and dark: the craters stand out best there.",
+        "fact": "The same side of the Moon always faces Earth.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_crescent_moon_with_earthshine",
+      "challenge_id": "night_sky",
+      "name": "Crescent Moon with earthshine",
+      "category": "Moon",
+      "filter_group": "From a city",
+      "about": "A thin crescent with the rest of the Moon glowing faintly grey.",
+      "aliases": [
+        "Chandra"
+      ],
+      "howToSteps": [
+        "Low in the west just after sunset, a few days after new moon.",
+        "Go out 30 to 45 minutes after sunset, 2 to 4 days after Amavasya."
+      ],
+      "keywords": [
+        "crescent moon with earthshine",
+        "moon",
+        "night sky",
+        "stargazing",
+        "chandra"
+      ],
+      "metadata": {
+        "Indian name": "Chandra",
+        "Type": "Moon",
+        "How easy": "From a city",
+        "Where to look": "Low in the west just after sunset, a few days after new moon."
+      },
+      "sky": {
+        "local": "Chandra",
+        "kind": "Moon",
+        "ease": "From a city",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "where": "Low in the west just after sunset, a few days after new moon.",
+        "tip": "Go out 30 to 45 minutes after sunset, 2 to 4 days after Amavasya.",
+        "fact": "The faint glow is sunlight bounced off Earth onto the Moon.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_craters_of_the_moon",
+      "challenge_id": "night_sky",
+      "name": "Craters of the Moon",
+      "category": "Moon",
+      "filter_group": "Binoculars help",
+      "about": "Mountains, craters and dark 'seas' of old lava.",
+      "aliases": [
+        "Chandra ke gaddhe"
+      ],
+      "howToSteps": [
+        "On the Moon, best near first quarter.",
+        "Rest your elbows on a wall to hold binoculars steady."
+      ],
+      "keywords": [
+        "craters of the moon",
+        "moon",
+        "night sky",
+        "stargazing",
+        "chandra ke gaddhe"
+      ],
+      "metadata": {
+        "Indian name": "Chandra ke gaddhe",
+        "Type": "Moon",
+        "How easy": "Binoculars help",
+        "Where to look": "On the Moon, best near first quarter."
+      },
+      "sky": {
+        "local": "Chandra ke gaddhe",
+        "kind": "Moon",
+        "ease": "Binoculars help",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "where": "On the Moon, best near first quarter.",
+        "tip": "Rest your elbows on a wall to hold binoculars steady.",
+        "fact": "The dark patches people see as a rabbit are old lava plains.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_venus",
+      "challenge_id": "night_sky",
+      "name": "Venus",
+      "category": "Planets",
+      "filter_group": "From a city",
+      "about": "The brightest thing in the sky after the Sun and Moon: the 'evening star'.",
+      "aliases": [
+        "Shukra"
+      ],
+      "howToSteps": [
+        "Low in the west after sunset, or in the east before sunrise, depending on the month.",
+        "It doesn't twinkle like stars do. It's never up in the middle of the night."
+      ],
+      "keywords": [
+        "venus",
+        "planets",
+        "night sky",
+        "stargazing",
+        "shukra"
+      ],
+      "metadata": {
+        "Indian name": "Shukra",
+        "Type": "Planets",
+        "How easy": "From a city",
+        "Where to look": "Low in the west after sunset, or in the east before sunrise, depending on the month."
+      },
+      "sky": {
+        "local": "Shukra",
+        "kind": "Planets",
+        "ease": "From a city",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "where": "Low in the west after sunset, or in the east before sunrise, depending on the month.",
+        "tip": "It doesn't twinkle like stars do. It's never up in the middle of the night.",
+        "fact": "Venus spins backwards, so the Sun there rises in the west.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_jupiter",
+      "challenge_id": "night_sky",
+      "name": "Jupiter",
+      "category": "Planets",
+      "filter_group": "From a city",
+      "about": "A very bright, steady, creamy-white point.",
+      "aliases": [
+        "Brihaspati"
+      ],
+      "howToSteps": [
+        "Along the band of the zodiac; visible for most of the year.",
+        "Check where it is this month: it moves slowly through the zodiac."
+      ],
+      "keywords": [
+        "jupiter",
+        "planets",
+        "night sky",
+        "stargazing",
+        "brihaspati"
+      ],
+      "metadata": {
+        "Indian name": "Brihaspati",
+        "Type": "Planets",
+        "How easy": "From a city",
+        "Where to look": "Along the band of the zodiac; visible for most of the year."
+      },
+      "sky": {
+        "local": "Brihaspati",
+        "kind": "Planets",
+        "ease": "From a city",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "where": "Along the band of the zodiac; visible for most of the year.",
+        "tip": "Check where it is this month: it moves slowly through the zodiac.",
+        "fact": "Jupiter is so big that all the other planets could fit inside it.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_jupiter_s_moons",
+      "challenge_id": "night_sky",
+      "name": "Jupiter's moons",
+      "category": "Planets",
+      "filter_group": "Binoculars help",
+      "about": "Up to four tiny points of light lined up next to Jupiter.",
+      "aliases": [
+        "Guru ke chandrama"
+      ],
+      "howToSteps": [
+        "Beside Jupiter, in a line.",
+        "Look again an hour later: they'll have moved."
+      ],
+      "keywords": [
+        "jupiter's moons",
+        "planets",
+        "night sky",
+        "stargazing",
+        "guru ke chandrama"
+      ],
+      "metadata": {
+        "Indian name": "Guru ke chandrama",
+        "Type": "Planets",
+        "How easy": "Binoculars help",
+        "Where to look": "Beside Jupiter, in a line."
+      },
+      "sky": {
+        "local": "Guru ke chandrama",
+        "kind": "Planets",
+        "ease": "Binoculars help",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "where": "Beside Jupiter, in a line.",
+        "tip": "Look again an hour later: they'll have moved.",
+        "fact": "Galileo saw these moons in 1610 and proved not everything circles Earth.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_saturn_s_rings",
+      "challenge_id": "night_sky",
+      "name": "Saturn's rings",
+      "category": "Planets",
+      "filter_group": "Needs a telescope",
+      "about": "A golden planet with rings around it: unforgettable in any small telescope.",
+      "aliases": [
+        "Shani"
+      ],
+      "howToSteps": [
+        "Along the zodiac, when Saturn is up.",
+        "Ask a local astronomy club: they often hold free viewing nights."
+      ],
+      "keywords": [
+        "saturn's rings",
+        "planets",
+        "night sky",
+        "stargazing",
+        "shani"
+      ],
+      "metadata": {
+        "Indian name": "Shani",
+        "Type": "Planets",
+        "How easy": "Needs a telescope",
+        "Where to look": "Along the zodiac, when Saturn is up."
+      },
+      "sky": {
+        "local": "Shani",
+        "kind": "Planets",
+        "ease": "Needs a telescope",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "where": "Along the zodiac, when Saturn is up.",
+        "tip": "Ask a local astronomy club: they often hold free viewing nights.",
+        "fact": "The rings are wide but very thin, mostly ice.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_mars",
+      "challenge_id": "night_sky",
+      "name": "Mars",
+      "category": "Planets",
+      "filter_group": "From a city",
+      "about": "A reddish-orange point of light.",
+      "aliases": [
+        "Mangal"
+      ],
+      "howToSteps": [
+        "Along the zodiac; brightest every two years or so.",
+        "Its brightness changes a lot from year to year."
+      ],
+      "keywords": [
+        "mars",
+        "planets",
+        "night sky",
+        "stargazing",
+        "mangal"
+      ],
+      "metadata": {
+        "Indian name": "Mangal",
+        "Type": "Planets",
+        "How easy": "From a city",
+        "Where to look": "Along the zodiac; brightest every two years or so."
+      },
+      "sky": {
+        "local": "Mangal",
+        "kind": "Planets",
+        "ease": "From a city",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "where": "Along the zodiac; brightest every two years or so.",
+        "tip": "Its brightness changes a lot from year to year.",
+        "fact": "Mars is red because its soil is full of rust.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_mercury",
+      "challenge_id": "night_sky",
+      "name": "Mercury",
+      "category": "Planets",
+      "filter_group": "Needs a dark sky",
+      "about": "The hardest of the bright planets to catch.",
+      "aliases": [
+        "Budh"
+      ],
+      "howToSteps": [
+        "Very low in the west after sunset or in the east before sunrise, only a few weeks a year.",
+        "You need a clear, flat horizon and good timing."
+      ],
+      "keywords": [
+        "mercury",
+        "planets",
+        "night sky",
+        "stargazing",
+        "budh"
+      ],
+      "metadata": {
+        "Indian name": "Budh",
+        "Type": "Planets",
+        "How easy": "Needs a dark sky",
+        "Where to look": "Very low in the west after sunset or in the east before sunrise, only a few weeks a year."
+      },
+      "sky": {
+        "local": "Budh",
+        "kind": "Planets",
+        "ease": "Needs a dark sky",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "where": "Very low in the west after sunset or in the east before sunrise, only a few weeks a year.",
+        "tip": "You need a clear, flat horizon and good timing.",
+        "fact": "A year on Mercury lasts just 88 days.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_sirius",
+      "challenge_id": "night_sky",
+      "name": "Sirius",
+      "category": "Bright stars",
+      "filter_group": "From a city",
+      "about": "The brightest star in the night sky, flickering with colours near the horizon.",
+      "aliases": [
+        "Lubdhaka"
+      ],
+      "howToSteps": [
+        "In the south-east, below and left of Orion.",
+        "Follow the three stars of Orion's belt down and left."
+      ],
+      "keywords": [
+        "sirius",
+        "bright stars",
+        "night sky",
+        "stargazing",
+        "lubdhaka"
+      ],
+      "metadata": {
+        "Indian name": "Lubdhaka",
+        "Type": "Bright stars",
+        "How easy": "From a city",
+        "Where to look": "In the south-east, below and left of Orion."
+      },
+      "sky": {
+        "local": "Lubdhaka",
+        "kind": "Bright stars",
+        "ease": "From a city",
+        "months": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "where": "In the south-east, below and left of Orion.",
+        "tip": "Follow the three stars of Orion's belt down and left.",
+        "fact": "It's one of the closest stars to us, under 9 light years away.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_polaris",
+      "challenge_id": "night_sky",
+      "name": "Polaris",
+      "category": "Bright stars",
+      "filter_group": "From a city",
+      "about": "The Pole Star, which stays still while the sky turns around it.",
+      "aliases": [
+        "Dhruva Tara"
+      ],
+      "howToSteps": [
+        "Due north, as high above the horizon as your latitude.",
+        "Follow the two end stars of the Saptarishi's bowl."
+      ],
+      "keywords": [
+        "polaris",
+        "bright stars",
+        "night sky",
+        "stargazing",
+        "dhruva tara"
+      ],
+      "metadata": {
+        "Indian name": "Dhruva Tara",
+        "Type": "Bright stars",
+        "How easy": "From a city",
+        "Where to look": "Due north, as high above the horizon as your latitude."
+      },
+      "sky": {
+        "local": "Dhruva Tara",
+        "kind": "Bright stars",
+        "ease": "From a city",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "where": "Due north, as high above the horizon as your latitude.",
+        "tip": "Follow the two end stars of the Saptarishi's bowl.",
+        "fact": "From Kanyakumari it sits very low; from Ladakh it's much higher.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_betelgeuse",
+      "challenge_id": "night_sky",
+      "name": "Betelgeuse",
+      "category": "Bright stars",
+      "filter_group": "From a city",
+      "about": "A huge orange-red star, near the end of its life.",
+      "aliases": [
+        "Ardra"
+      ],
+      "howToSteps": [
+        "Orion's top-left shoulder.",
+        "Compare its colour with blue-white Rigel at Orion's foot."
+      ],
+      "keywords": [
+        "betelgeuse",
+        "bright stars",
+        "night sky",
+        "stargazing",
+        "ardra"
+      ],
+      "metadata": {
+        "Indian name": "Ardra",
+        "Type": "Bright stars",
+        "How easy": "From a city",
+        "Where to look": "Orion's top-left shoulder."
+      },
+      "sky": {
+        "local": "Ardra",
+        "kind": "Bright stars",
+        "ease": "From a city",
+        "months": [
+          12,
+          1,
+          2,
+          3
+        ],
+        "where": "Orion's top-left shoulder.",
+        "tip": "Compare its colour with blue-white Rigel at Orion's foot.",
+        "fact": "One day Betelgeuse will explode as a supernova, though perhaps not for 100,000 years.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_rigel",
+      "challenge_id": "night_sky",
+      "name": "Rigel",
+      "category": "Bright stars",
+      "filter_group": "From a city",
+      "about": "A brilliant blue-white star.",
+      "aliases": [],
+      "howToSteps": [
+        "Orion's bottom-right foot.",
+        "It's on the opposite corner of Orion from Betelgeuse."
+      ],
+      "keywords": [
+        "rigel",
+        "bright stars",
+        "night sky",
+        "stargazing"
+      ],
+      "metadata": {
+        "Type": "Bright stars",
+        "How easy": "From a city",
+        "Where to look": "Orion's bottom-right foot."
+      },
+      "sky": {
+        "local": "",
+        "kind": "Bright stars",
+        "ease": "From a city",
+        "months": [
+          12,
+          1,
+          2,
+          3
+        ],
+        "where": "Orion's bottom-right foot.",
+        "tip": "It's on the opposite corner of Orion from Betelgeuse.",
+        "fact": "Rigel gives off tens of thousands of times more light than the Sun.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_arcturus",
+      "challenge_id": "night_sky",
+      "name": "Arcturus",
+      "category": "Bright stars",
+      "filter_group": "From a city",
+      "about": "A bright orange star.",
+      "aliases": [
+        "Swati"
+      ],
+      "howToSteps": [
+        "High in the east in the evening.",
+        "Follow the curve of the Saptarishi's handle: 'arc to Arcturus'."
+      ],
+      "keywords": [
+        "arcturus",
+        "bright stars",
+        "night sky",
+        "stargazing",
+        "swati"
+      ],
+      "metadata": {
+        "Indian name": "Swati",
+        "Type": "Bright stars",
+        "How easy": "From a city",
+        "Where to look": "High in the east in the evening."
+      },
+      "sky": {
+        "local": "Swati",
+        "kind": "Bright stars",
+        "ease": "From a city",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "where": "High in the east in the evening.",
+        "tip": "Follow the curve of the Saptarishi's handle: 'arc to Arcturus'.",
+        "fact": "It is one of the brightest stars visible from India.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_vega",
+      "challenge_id": "night_sky",
+      "name": "Vega",
+      "category": "Bright stars",
+      "filter_group": "From a city",
+      "about": "A brilliant blue-white star.",
+      "aliases": [
+        "Abhijit"
+      ],
+      "howToSteps": [
+        "High in the north-east to overhead.",
+        "It's one corner of the large 'summer triangle' of three bright stars."
+      ],
+      "keywords": [
+        "vega",
+        "bright stars",
+        "night sky",
+        "stargazing",
+        "abhijit"
+      ],
+      "metadata": {
+        "Indian name": "Abhijit",
+        "Type": "Bright stars",
+        "How easy": "From a city",
+        "Where to look": "High in the north-east to overhead."
+      },
+      "sky": {
+        "local": "Abhijit",
+        "kind": "Bright stars",
+        "ease": "From a city",
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "where": "High in the north-east to overhead.",
+        "tip": "It's one corner of the large 'summer triangle' of three bright stars.",
+        "fact": "In about 12,000 years Vega will be the pole star.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_canopus",
+      "challenge_id": "night_sky",
+      "name": "Canopus",
+      "category": "Bright stars",
+      "filter_group": "From a city",
+      "about": "The second-brightest star in the sky, best seen from south and central India.",
+      "aliases": [
+        "Agastya"
+      ],
+      "howToSteps": [
+        "Low in the south.",
+        "Look below Sirius, close to the southern horizon."
+      ],
+      "keywords": [
+        "canopus",
+        "bright stars",
+        "night sky",
+        "stargazing",
+        "agastya"
+      ],
+      "metadata": {
+        "Indian name": "Agastya",
+        "Type": "Bright stars",
+        "How easy": "From a city",
+        "Where to look": "Low in the south."
+      },
+      "sky": {
+        "local": "Agastya",
+        "kind": "Bright stars",
+        "ease": "From a city",
+        "months": [
+          1,
+          2,
+          3
+        ],
+        "where": "Low in the south.",
+        "tip": "Look below Sirius, close to the southern horizon.",
+        "fact": "It's named after the sage Agastya, who is said to have travelled south.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_antares",
+      "challenge_id": "night_sky",
+      "name": "Antares",
+      "category": "Bright stars",
+      "filter_group": "From a city",
+      "about": "A red giant star glowing at the scorpion's heart.",
+      "aliases": [
+        "Jyeshtha"
+      ],
+      "howToSteps": [
+        "In the south, the red heart of Scorpius.",
+        "Its red colour is easy to see even from cities."
+      ],
+      "keywords": [
+        "antares",
+        "bright stars",
+        "night sky",
+        "stargazing",
+        "jyeshtha"
+      ],
+      "metadata": {
+        "Indian name": "Jyeshtha",
+        "Type": "Bright stars",
+        "How easy": "From a city",
+        "Where to look": "In the south, the red heart of Scorpius."
+      },
+      "sky": {
+        "local": "Jyeshtha",
+        "kind": "Bright stars",
+        "ease": "From a city",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "where": "In the south, the red heart of Scorpius.",
+        "tip": "Its red colour is easy to see even from cities.",
+        "fact": "Its name means 'rival of Mars' for its red colour.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_aldebaran",
+      "challenge_id": "night_sky",
+      "name": "Aldebaran",
+      "category": "Bright stars",
+      "filter_group": "From a city",
+      "about": "An orange star forming the eye of Taurus.",
+      "aliases": [
+        "Rohini"
+      ],
+      "howToSteps": [
+        "In the east, near the Pleiades.",
+        "Look between Orion's belt and the Pleiades."
+      ],
+      "keywords": [
+        "aldebaran",
+        "bright stars",
+        "night sky",
+        "stargazing",
+        "rohini"
+      ],
+      "metadata": {
+        "Indian name": "Rohini",
+        "Type": "Bright stars",
+        "How easy": "From a city",
+        "Where to look": "In the east, near the Pleiades."
+      },
+      "sky": {
+        "local": "Rohini",
+        "kind": "Bright stars",
+        "ease": "From a city",
+        "months": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "where": "In the east, near the Pleiades.",
+        "tip": "Look between Orion's belt and the Pleiades.",
+        "fact": "Rohini is one of the 27 nakshatras of Indian astronomy.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_spica",
+      "challenge_id": "night_sky",
+      "name": "Spica",
+      "category": "Bright stars",
+      "filter_group": "From a city",
+      "about": "A blue-white star in Virgo.",
+      "aliases": [
+        "Chitra"
+      ],
+      "howToSteps": [
+        "In the south-east.",
+        "Continue from Arcturus: 'speed on to Spica'."
+      ],
+      "keywords": [
+        "spica",
+        "bright stars",
+        "night sky",
+        "stargazing",
+        "chitra"
+      ],
+      "metadata": {
+        "Indian name": "Chitra",
+        "Type": "Bright stars",
+        "How easy": "From a city",
+        "Where to look": "In the south-east."
+      },
+      "sky": {
+        "local": "Chitra",
+        "kind": "Bright stars",
+        "ease": "From a city",
+        "months": [
+          4,
+          5,
+          6
+        ],
+        "where": "In the south-east.",
+        "tip": "Continue from Arcturus: 'speed on to Spica'.",
+        "fact": "Chitra marks the middle of the zodiac in Indian astronomy.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_orion",
+      "challenge_id": "night_sky",
+      "name": "Orion",
+      "category": "Constellations",
+      "filter_group": "From a city",
+      "about": "The hunter: four bright corners and a belt of three stars in a row.",
+      "aliases": [
+        "Mriga"
+      ],
+      "howToSteps": [
+        "High in the east to south in the evening.",
+        "The belt is the easiest pattern in the winter sky."
+      ],
+      "keywords": [
+        "orion",
+        "constellations",
+        "night sky",
+        "stargazing",
+        "mriga"
+      ],
+      "metadata": {
+        "Indian name": "Mriga",
+        "Type": "Constellations",
+        "How easy": "From a city",
+        "Where to look": "High in the east to south in the evening."
+      },
+      "sky": {
+        "local": "Mriga",
+        "kind": "Constellations",
+        "ease": "From a city",
+        "months": [
+          12,
+          1,
+          2,
+          3
+        ],
+        "where": "High in the east to south in the evening.",
+        "tip": "The belt is the easiest pattern in the winter sky.",
+        "fact": "In Indian tradition the belt is an arrow fired at the deer, Mriga.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_saptarishi",
+      "challenge_id": "night_sky",
+      "name": "Saptarishi",
+      "category": "Constellations",
+      "filter_group": "From a city",
+      "about": "Seven bright stars shaped like a ladle: the Big Dipper.",
+      "aliases": [],
+      "howToSteps": [
+        "Low in the north in the evening.",
+        "Look north after dark; it looks like a big question mark."
+      ],
+      "keywords": [
+        "saptarishi",
+        "constellations",
+        "night sky",
+        "stargazing",
+        "saptarishi"
+      ],
+      "metadata": {
+        "Indian name": "Saptarishi",
+        "Type": "Constellations",
+        "How easy": "From a city",
+        "Where to look": "Low in the north in the evening."
+      },
+      "sky": {
+        "local": "Saptarishi",
+        "kind": "Constellations",
+        "ease": "From a city",
+        "months": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "where": "Low in the north in the evening.",
+        "tip": "Look north after dark; it looks like a big question mark.",
+        "fact": "The seven stars are named after seven great sages.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_scorpius",
+      "challenge_id": "night_sky",
+      "name": "Scorpius",
+      "category": "Constellations",
+      "filter_group": "From a city",
+      "about": "A scorpion of stars with a curved tail and a red heart.",
+      "aliases": [
+        "Vrishchika"
+      ],
+      "howToSteps": [
+        "In the south.",
+        "From India it climbs high: one of the best constellations to see here."
+      ],
+      "keywords": [
+        "scorpius",
+        "constellations",
+        "night sky",
+        "stargazing",
+        "vrishchika"
+      ],
+      "metadata": {
+        "Indian name": "Vrishchika",
+        "Type": "Constellations",
+        "How easy": "From a city",
+        "Where to look": "In the south."
+      },
+      "sky": {
+        "local": "Vrishchika",
+        "kind": "Constellations",
+        "ease": "From a city",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "where": "In the south.",
+        "tip": "From India it climbs high: one of the best constellations to see here.",
+        "fact": "It really does look like a scorpion, unlike many constellations.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_cassiopeia",
+      "challenge_id": "night_sky",
+      "name": "Cassiopeia",
+      "category": "Constellations",
+      "filter_group": "From a city",
+      "about": "Five stars in a 'W' or 'M' shape.",
+      "aliases": [
+        "Sharmishtha"
+      ],
+      "howToSteps": [
+        "Low in the north.",
+        "It's on the other side of the Pole Star from the Saptarishi."
+      ],
+      "keywords": [
+        "cassiopeia",
+        "constellations",
+        "night sky",
+        "stargazing",
+        "sharmishtha"
+      ],
+      "metadata": {
+        "Indian name": "Sharmishtha",
+        "Type": "Constellations",
+        "How easy": "From a city",
+        "Where to look": "Low in the north."
+      },
+      "sky": {
+        "local": "Sharmishtha",
+        "kind": "Constellations",
+        "ease": "From a city",
+        "months": [
+          10,
+          11,
+          12,
+          1
+        ],
+        "where": "Low in the north.",
+        "tip": "It's on the other side of the Pole Star from the Saptarishi.",
+        "fact": "It's named after a vain queen in Greek myths.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_leo",
+      "challenge_id": "night_sky",
+      "name": "Leo",
+      "category": "Constellations",
+      "filter_group": "From a city",
+      "about": "A lion, with a backwards question mark for its head.",
+      "aliases": [
+        "Simha"
+      ],
+      "howToSteps": [
+        "In the east to south.",
+        "The bright star Regulus sits at the bottom of the question mark."
+      ],
+      "keywords": [
+        "leo",
+        "constellations",
+        "night sky",
+        "stargazing",
+        "simha"
+      ],
+      "metadata": {
+        "Indian name": "Simha",
+        "Type": "Constellations",
+        "How easy": "From a city",
+        "Where to look": "In the east to south."
+      },
+      "sky": {
+        "local": "Simha",
+        "kind": "Constellations",
+        "ease": "From a city",
+        "months": [
+          3,
+          4,
+          5
+        ],
+        "where": "In the east to south.",
+        "tip": "The bright star Regulus sits at the bottom of the question mark.",
+        "fact": "The Leonid meteors seem to come from Leo's head.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_southern_cross",
+      "challenge_id": "night_sky",
+      "name": "Southern Cross",
+      "category": "Constellations",
+      "filter_group": "Needs a dark sky",
+      "about": "A small kite of four stars.",
+      "aliases": [
+        "Trishanku"
+      ],
+      "howToSteps": [
+        "Very low on the southern horizon, from south and central India.",
+        "You need a clear southern horizon, best from Kerala or Tamil Nadu."
+      ],
+      "keywords": [
+        "southern cross",
+        "constellations",
+        "night sky",
+        "stargazing",
+        "trishanku"
+      ],
+      "metadata": {
+        "Indian name": "Trishanku",
+        "Type": "Constellations",
+        "How easy": "Needs a dark sky",
+        "Where to look": "Very low on the southern horizon, from south and central India."
+      },
+      "sky": {
+        "local": "Trishanku",
+        "kind": "Constellations",
+        "ease": "Needs a dark sky",
+        "months": [
+          4,
+          5
+        ],
+        "where": "Very low on the southern horizon, from south and central India.",
+        "tip": "You need a clear southern horizon, best from Kerala or Tamil Nadu.",
+        "fact": "It's named after King Trishanku, who was left hanging between heaven and earth.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_gemini",
+      "challenge_id": "night_sky",
+      "name": "Gemini",
+      "category": "Constellations",
+      "filter_group": "From a city",
+      "about": "Two bright twin stars, Castor and Pollux, at the top of two lines.",
+      "aliases": [
+        "Mithuna"
+      ],
+      "howToSteps": [
+        "High in the east, left of Orion.",
+        "Find the two bright stars side by side above Orion."
+      ],
+      "keywords": [
+        "gemini",
+        "constellations",
+        "night sky",
+        "stargazing",
+        "mithuna"
+      ],
+      "metadata": {
+        "Indian name": "Mithuna",
+        "Type": "Constellations",
+        "How easy": "From a city",
+        "Where to look": "High in the east, left of Orion."
+      },
+      "sky": {
+        "local": "Mithuna",
+        "kind": "Constellations",
+        "ease": "From a city",
+        "months": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "where": "High in the east, left of Orion.",
+        "tip": "Find the two bright stars side by side above Orion.",
+        "fact": "The Geminid meteors seem to come from here each December.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_sagittarius",
+      "challenge_id": "night_sky",
+      "name": "Sagittarius",
+      "category": "Constellations",
+      "filter_group": "Needs a dark sky",
+      "about": "A teapot of stars, with the Milky Way rising like steam.",
+      "aliases": [
+        "Dhanu"
+      ],
+      "howToSteps": [
+        "In the south.",
+        "From a dark place the Milky Way looks thickest here."
+      ],
+      "keywords": [
+        "sagittarius",
+        "constellations",
+        "night sky",
+        "stargazing",
+        "dhanu"
+      ],
+      "metadata": {
+        "Indian name": "Dhanu",
+        "Type": "Constellations",
+        "How easy": "Needs a dark sky",
+        "Where to look": "In the south."
+      },
+      "sky": {
+        "local": "Dhanu",
+        "kind": "Constellations",
+        "ease": "Needs a dark sky",
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "where": "In the south.",
+        "tip": "From a dark place the Milky Way looks thickest here.",
+        "fact": "The centre of our galaxy lies in this direction.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_the_milky_way",
+      "challenge_id": "night_sky",
+      "name": "The Milky Way",
+      "category": "Clusters & galaxies",
+      "filter_group": "Needs a dark sky",
+      "about": "Our own galaxy: a river of faint light made of billions of stars.",
+      "aliases": [
+        "Akash Ganga"
+      ],
+      "howToSteps": [
+        "Arching across the sky from south to north.",
+        "Go somewhere with no streetlights on a moonless night; let your eyes adjust for 20 minutes."
+      ],
+      "keywords": [
+        "the milky way",
+        "clusters & galaxies",
+        "night sky",
+        "stargazing",
+        "akash ganga"
+      ],
+      "metadata": {
+        "Indian name": "Akash Ganga",
+        "Type": "Clusters & galaxies",
+        "How easy": "Needs a dark sky",
+        "Where to look": "Arching across the sky from south to north."
+      },
+      "sky": {
+        "local": "Akash Ganga",
+        "kind": "Clusters & galaxies",
+        "ease": "Needs a dark sky",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "where": "Arching across the sky from south to north.",
+        "tip": "Go somewhere with no streetlights on a moonless night; let your eyes adjust for 20 minutes.",
+        "fact": "Its bright centre is best from March to October, between monsoon clouds.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_the_pleiades",
+      "challenge_id": "night_sky",
+      "name": "The Pleiades",
+      "category": "Clusters & galaxies",
+      "filter_group": "From a city",
+      "about": "A tiny, misty cluster of six or seven stars.",
+      "aliases": [
+        "Krittika"
+      ],
+      "howToSteps": [
+        "In the east in the evening.",
+        "Look slightly to one side of it: you'll see more stars."
+      ],
+      "keywords": [
+        "the pleiades",
+        "clusters & galaxies",
+        "night sky",
+        "stargazing",
+        "krittika"
+      ],
+      "metadata": {
+        "Indian name": "Krittika",
+        "Type": "Clusters & galaxies",
+        "How easy": "From a city",
+        "Where to look": "In the east in the evening."
+      },
+      "sky": {
+        "local": "Krittika",
+        "kind": "Clusters & galaxies",
+        "ease": "From a city",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "where": "In the east in the evening.",
+        "tip": "Look slightly to one side of it: you'll see more stars.",
+        "fact": "The month of Kartik is named after this cluster.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_orion_nebula",
+      "challenge_id": "night_sky",
+      "name": "Orion Nebula",
+      "category": "Clusters & galaxies",
+      "filter_group": "Binoculars help",
+      "about": "A glowing cloud of gas where new stars are being born.",
+      "aliases": [],
+      "howToSteps": [
+        "Below Orion's belt, in his sword.",
+        "The middle 'star' of the sword looks fuzzy: that's the nebula."
+      ],
+      "keywords": [
+        "orion nebula",
+        "clusters & galaxies",
+        "night sky",
+        "stargazing"
+      ],
+      "metadata": {
+        "Type": "Clusters & galaxies",
+        "How easy": "Binoculars help",
+        "Where to look": "Below Orion's belt, in his sword."
+      },
+      "sky": {
+        "local": "",
+        "kind": "Clusters & galaxies",
+        "ease": "Binoculars help",
+        "months": [
+          12,
+          1,
+          2,
+          3
+        ],
+        "where": "Below Orion's belt, in his sword.",
+        "tip": "The middle 'star' of the sword looks fuzzy: that's the nebula.",
+        "fact": "It's about 1,300 light years away.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_andromeda_galaxy",
+      "challenge_id": "night_sky",
+      "name": "Andromeda Galaxy",
+      "category": "Clusters & galaxies",
+      "filter_group": "Needs a dark sky",
+      "about": "A faint smudge of light: another galaxy like our own.",
+      "aliases": [],
+      "howToSteps": [
+        "In the north-east, near Cassiopeia.",
+        "From a dark site you can see it with your eyes alone."
+      ],
+      "keywords": [
+        "andromeda galaxy",
+        "clusters & galaxies",
+        "night sky",
+        "stargazing"
+      ],
+      "metadata": {
+        "Type": "Clusters & galaxies",
+        "How easy": "Needs a dark sky",
+        "Where to look": "In the north-east, near Cassiopeia."
+      },
+      "sky": {
+        "local": "",
+        "kind": "Clusters & galaxies",
+        "ease": "Needs a dark sky",
+        "months": [
+          10,
+          11,
+          12
+        ],
+        "where": "In the north-east, near Cassiopeia.",
+        "tip": "From a dark site you can see it with your eyes alone.",
+        "fact": "Its light left it about 2.5 million years ago: the farthest thing you can see without help.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_quadrantids",
+      "challenge_id": "night_sky",
+      "name": "Quadrantids",
+      "category": "Meteor showers",
+      "filter_group": "Needs a dark sky",
+      "about": "A short, strong shower with a sharp peak.",
+      "aliases": [],
+      "howToSteps": [
+        "Anywhere in the sky; best before dawn.",
+        "The peak lasts only a few hours, so go out on the peak night before dawn."
+      ],
+      "keywords": [
+        "quadrantids",
+        "meteor showers",
+        "night sky",
+        "stargazing"
+      ],
+      "metadata": {
+        "Type": "Meteor showers",
+        "How easy": "Needs a dark sky",
+        "Where to look": "Anywhere in the sky; best before dawn."
+      },
+      "sky": {
+        "local": "",
+        "kind": "Meteor showers",
+        "ease": "Needs a dark sky",
+        "months": [
+          1
+        ],
+        "where": "Anywhere in the sky; best before dawn.",
+        "tip": "The peak lasts only a few hours, so go out on the peak night before dawn.",
+        "fact": "They come from dust left by an asteroid.",
+        "shower": {
+          "month": 1,
+          "day": 3,
+          "rate": 110,
+          "parent": "asteroid 2003 EH1",
+          "radiant": "Boötes, in the north-east"
+        }
+      }
+    },
+    {
+      "id": "sky_lyrids",
+      "challenge_id": "night_sky",
+      "name": "Lyrids",
+      "category": "Meteor showers",
+      "filter_group": "Needs a dark sky",
+      "about": "One of the oldest recorded showers, with the odd bright fireball.",
+      "aliases": [],
+      "howToSteps": [
+        "Anywhere; best after midnight.",
+        "Lie back and look up, not just at one spot."
+      ],
+      "keywords": [
+        "lyrids",
+        "meteor showers",
+        "night sky",
+        "stargazing"
+      ],
+      "metadata": {
+        "Type": "Meteor showers",
+        "How easy": "Needs a dark sky",
+        "Where to look": "Anywhere; best after midnight."
+      },
+      "sky": {
+        "local": "",
+        "kind": "Meteor showers",
+        "ease": "Needs a dark sky",
+        "months": [
+          4
+        ],
+        "where": "Anywhere; best after midnight.",
+        "tip": "Lie back and look up, not just at one spot.",
+        "fact": "People have recorded the Lyrids for about 2,700 years.",
+        "shower": {
+          "month": 4,
+          "day": 22,
+          "rate": 18,
+          "parent": "Comet Thatcher",
+          "radiant": "Lyra, near Vega"
+        }
+      }
+    },
+    {
+      "id": "sky_eta_aquariids",
+      "challenge_id": "night_sky",
+      "name": "Eta Aquariids",
+      "category": "Meteor showers",
+      "filter_group": "Needs a dark sky",
+      "about": "Fast meteors that are better from India than from Europe.",
+      "aliases": [],
+      "howToSteps": [
+        "In the east in the hour before dawn.",
+        "Go out an hour or two before sunrise."
+      ],
+      "keywords": [
+        "eta aquariids",
+        "meteor showers",
+        "night sky",
+        "stargazing"
+      ],
+      "metadata": {
+        "Type": "Meteor showers",
+        "How easy": "Needs a dark sky",
+        "Where to look": "In the east in the hour before dawn."
+      },
+      "sky": {
+        "local": "",
+        "kind": "Meteor showers",
+        "ease": "Needs a dark sky",
+        "months": [
+          5
+        ],
+        "where": "In the east in the hour before dawn.",
+        "tip": "Go out an hour or two before sunrise.",
+        "fact": "They are dust from Halley's Comet.",
+        "shower": {
+          "month": 5,
+          "day": 6,
+          "rate": 50,
+          "parent": "Halley's Comet",
+          "radiant": "Aquarius, low in the east"
+        }
+      }
+    },
+    {
+      "id": "sky_perseids",
+      "challenge_id": "night_sky",
+      "name": "Perseids",
+      "category": "Meteor showers",
+      "filter_group": "Needs a dark sky",
+      "about": "The most famous shower, with many bright meteors.",
+      "aliases": [],
+      "howToSteps": [
+        "Anywhere; best after midnight.",
+        "In India it's often cloudy in August, so look out for a break in the monsoon."
+      ],
+      "keywords": [
+        "perseids",
+        "meteor showers",
+        "night sky",
+        "stargazing"
+      ],
+      "metadata": {
+        "Type": "Meteor showers",
+        "How easy": "Needs a dark sky",
+        "Where to look": "Anywhere; best after midnight."
+      },
+      "sky": {
+        "local": "",
+        "kind": "Meteor showers",
+        "ease": "Needs a dark sky",
+        "months": [
+          8
+        ],
+        "where": "Anywhere; best after midnight.",
+        "tip": "In India it's often cloudy in August, so look out for a break in the monsoon.",
+        "fact": "They're dust from Comet Swift-Tuttle.",
+        "shower": {
+          "month": 8,
+          "day": 12,
+          "rate": 100,
+          "parent": "Comet Swift-Tuttle",
+          "radiant": "Perseus, in the north-east"
+        }
+      }
+    },
+    {
+      "id": "sky_orionids",
+      "challenge_id": "night_sky",
+      "name": "Orionids",
+      "category": "Meteor showers",
+      "filter_group": "Needs a dark sky",
+      "about": "Fast meteors that seem to come from Orion.",
+      "aliases": [],
+      "howToSteps": [
+        "Anywhere; best after midnight.",
+        "After midnight Orion rises in the east."
+      ],
+      "keywords": [
+        "orionids",
+        "meteor showers",
+        "night sky",
+        "stargazing"
+      ],
+      "metadata": {
+        "Type": "Meteor showers",
+        "How easy": "Needs a dark sky",
+        "Where to look": "Anywhere; best after midnight."
+      },
+      "sky": {
+        "local": "",
+        "kind": "Meteor showers",
+        "ease": "Needs a dark sky",
+        "months": [
+          10
+        ],
+        "where": "Anywhere; best after midnight.",
+        "tip": "After midnight Orion rises in the east.",
+        "fact": "Like the Eta Aquariids, they're dust from Halley's Comet.",
+        "shower": {
+          "month": 10,
+          "day": 21,
+          "rate": 20,
+          "parent": "Halley's Comet",
+          "radiant": "Orion"
+        }
+      }
+    },
+    {
+      "id": "sky_leonids",
+      "challenge_id": "night_sky",
+      "name": "Leonids",
+      "category": "Meteor showers",
+      "filter_group": "Needs a dark sky",
+      "about": "Fast meteors, famous for great storms every 33 years or so.",
+      "aliases": [],
+      "howToSteps": [
+        "Anywhere; best before dawn.",
+        "Look up after about 2 am."
+      ],
+      "keywords": [
+        "leonids",
+        "meteor showers",
+        "night sky",
+        "stargazing"
+      ],
+      "metadata": {
+        "Type": "Meteor showers",
+        "How easy": "Needs a dark sky",
+        "Where to look": "Anywhere; best before dawn."
+      },
+      "sky": {
+        "local": "",
+        "kind": "Meteor showers",
+        "ease": "Needs a dark sky",
+        "months": [
+          11
+        ],
+        "where": "Anywhere; best before dawn.",
+        "tip": "Look up after about 2 am.",
+        "fact": "In 1833 and 1966 people saw thousands of Leonids an hour.",
+        "shower": {
+          "month": 11,
+          "day": 17,
+          "rate": 15,
+          "parent": "Comet Tempel-Tuttle",
+          "radiant": "Leo, in the east"
+        }
+      }
+    },
+    {
+      "id": "sky_geminids",
+      "challenge_id": "night_sky",
+      "name": "Geminids",
+      "category": "Meteor showers",
+      "filter_group": "From a city",
+      "about": "The best shower of the year: bright, slow, and often coloured meteors.",
+      "aliases": [],
+      "howToSteps": [
+        "Anywhere; good from about 10 pm.",
+        "Even from a town you'll see some; from a dark place, many."
+      ],
+      "keywords": [
+        "geminids",
+        "meteor showers",
+        "night sky",
+        "stargazing"
+      ],
+      "metadata": {
+        "Type": "Meteor showers",
+        "How easy": "From a city",
+        "Where to look": "Anywhere; good from about 10 pm."
+      },
+      "sky": {
+        "local": "",
+        "kind": "Meteor showers",
+        "ease": "From a city",
+        "months": [
+          12
+        ],
+        "where": "Anywhere; good from about 10 pm.",
+        "tip": "Even from a town you'll see some; from a dark place, many.",
+        "fact": "They come from an asteroid, 3200 Phaethon, not a comet.",
+        "shower": {
+          "month": 12,
+          "day": 14,
+          "rate": 150,
+          "parent": "asteroid 3200 Phaethon",
+          "radiant": "Gemini, high in the east"
+        }
+      }
+    },
+    {
+      "id": "sky_international_space_station",
+      "challenge_id": "night_sky",
+      "name": "International Space Station",
+      "category": "Made by people",
+      "filter_group": "From a city",
+      "about": "A bright, steady light gliding across the sky, with people living on board.",
+      "aliases": [
+        "Antariksh station"
+      ],
+      "howToSteps": [
+        "Crossing the sky in about 5 minutes, shortly after dusk or before dawn.",
+        "Space agencies and astronomy apps list exact pass times for your town."
+      ],
+      "keywords": [
+        "international space station",
+        "made by people",
+        "night sky",
+        "stargazing",
+        "antariksh station"
+      ],
+      "metadata": {
+        "Indian name": "Antariksh station",
+        "Type": "Made by people",
+        "How easy": "From a city",
+        "Where to look": "Crossing the sky in about 5 minutes, shortly after dusk or before dawn."
+      },
+      "sky": {
+        "local": "Antariksh station",
+        "kind": "Made by people",
+        "ease": "From a city",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "where": "Crossing the sky in about 5 minutes, shortly after dusk or before dawn.",
+        "tip": "Space agencies and astronomy apps list exact pass times for your town.",
+        "fact": "It goes around Earth about 16 times a day.",
+        "shower": null
+      }
+    },
+    {
+      "id": "sky_a_passing_satellite",
+      "challenge_id": "night_sky",
+      "name": "A passing satellite",
+      "category": "Made by people",
+      "filter_group": "Needs a dark sky",
+      "about": "A faint star that slowly moves across the sky.",
+      "aliases": [
+        "Upagrah"
+      ],
+      "howToSteps": [
+        "Anywhere, in the first hours after sunset.",
+        "Watch any patch of sky for 10 minutes on a dark night."
+      ],
+      "keywords": [
+        "a passing satellite",
+        "made by people",
+        "night sky",
+        "stargazing",
+        "upagrah"
+      ],
+      "metadata": {
+        "Indian name": "Upagrah",
+        "Type": "Made by people",
+        "How easy": "Needs a dark sky",
+        "Where to look": "Anywhere, in the first hours after sunset."
+      },
+      "sky": {
+        "local": "Upagrah",
+        "kind": "Made by people",
+        "ease": "Needs a dark sky",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "where": "Anywhere, in the first hours after sunset.",
+        "tip": "Watch any patch of sky for 10 minutes on a dark night.",
+        "fact": "Thousands of satellites now circle Earth.",
+        "shower": null
+      }
+    }
+  ]
+}

@@ -550,6 +550,41 @@ class Achievement {
     ),
   ];
 
+  static const skyAchievements = [
+    Achievement(
+      id: 'sky_first',
+      title: 'Looked Up',
+      description: 'See your first thing in the night sky.',
+      threshold: 1,
+      challengeId: 'night_sky',
+      iconIdentifier: 'sky',
+    ),
+    Achievement(
+      id: 'sky_ten',
+      title: 'Stargazer',
+      description: 'See 10 sights in the night sky.',
+      threshold: 10,
+      challengeId: 'night_sky',
+      iconIdentifier: 'sky',
+    ),
+    Achievement(
+      id: 'sky_twenty',
+      title: 'Sky Explorer',
+      description: 'See 20 sights in the night sky.',
+      threshold: 20,
+      challengeId: 'night_sky',
+      iconIdentifier: 'explore',
+    ),
+    Achievement(
+      id: 'sky_thirty',
+      title: 'Night Owl',
+      description: 'See 30 sights in the night sky.',
+      threshold: 30,
+      challengeId: 'night_sky',
+      iconIdentifier: 'trophy',
+    ),
+  ];
+
   static const collectingAchievements = [
     Achievement(
       id: 'collecting_first',
@@ -782,6 +817,7 @@ class Achievement {
       'world_teas_coffees' => brewAchievements,
       'india_heritage_sites' => heritageAchievements,
       'india_birds' => birdAchievements,
+      'night_sky' => skyAchievements,
       'explore_garden_skills' => gardenSkillAchievements,
       'explore_garden_visits' => gardenVisitAchievements,
       'explore_indian_states' => indiaStatesChallengeAchievements,

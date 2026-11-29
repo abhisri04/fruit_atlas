@@ -11,6 +11,7 @@ IconData challengeIcon(String identifier) => switch (identifier) {
   'brew' => Icons.emoji_food_beverage_outlined,
   'heritage' => Icons.account_balance_outlined,
   'bird' => Icons.flutter_dash,
+  'sky' => Icons.nightlight_outlined,
   'state' => Icons.map_outlined,
   'book' => Icons.menu_book_outlined,
   'perfume' => Icons.local_florist_outlined,

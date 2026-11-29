@@ -127,6 +127,12 @@ void main() {
         start: 'Start smelling',
         continueLabel: 'Smell another',
       ),
+      'night_sky': (
+        shortTitle: 'Night Sky',
+        verb: 'seen',
+        start: 'Look up tonight',
+        continueLabel: 'Find another',
+      ),
       'india_birds': (
         shortTitle: 'Birds',
         verb: 'spotted',

@@ -743,6 +743,7 @@ class ProgressService {
         'completed_brew_ids' => 'brew',
         'completed_heritage_ids' => 'heritage',
         'completed_bird_ids' => 'bird',
+        'completed_sky_ids' => 'sky',
         'completed_garden_skill_ids' => 'gardenskill',
         'completed_garden_visit_ids' => 'gardenvisit',
         _ => null,

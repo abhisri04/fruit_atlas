@@ -16,6 +16,7 @@ abstract final class Interests {
       'explore_indian_states',
       'india_heritage_sites',
       'india_birds',
+      'night_sky',
     ]),
     Interest('food', 'Food & drinks', [
       'explore_indian_dishes',
