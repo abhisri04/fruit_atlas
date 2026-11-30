@@ -901,12 +901,16 @@ def validate(args):
         for field in required:
             if not row[field].strip():
                 issue(f"Missing {field}")
-        if row["license"] not in {"CC0", "CC BY 4.0", "Public domain", "Pexels License", "Unsplash License", "Pixabay Content License"}:
+        # CC BY and CC BY-SA (any version, credited in this manifest) are
+        # allowed; NC/ND and all-rights-reserved never are.
+        cc_by = re.fullmatch(r"CC BY(-SA)? [234]\.[05]( [A-Z]{2})?", row["license"])
+        if not cc_by and row["license"] not in {"CC0", "Public domain", "Pexels License", "Unsplash License", "Pixabay Content License"}:
             issue("Unapproved licence")
+        if cc_by and (not row["license_url"].startswith("https://creativecommons.org/licenses/by")
+                      or row["attribution_required"] != "true"):
+            issue("CC BY licence needs its URL and attribution")
         if row["license"] == "CC0" and row["license_url"].rstrip("/") != CC0_URL.rstrip("/"):
             issue("CC0 licence URL mismatch")
-        if row["license"] == "CC BY 4.0" and row["license_url"].rstrip("/") != BY4_URL.rstrip("/"):
-            issue("CC BY 4.0 licence URL mismatch")
         if row["license"] == "Public domain" and not row["license_url"].startswith("https://commons.wikimedia.org/wiki/Template:PD-"):
             issue("Public domain evidence URL missing")
         if row["license"] == "Pexels License" and row["license_url"].rstrip("/") != PEXELS_LICENSE_URL.rstrip("/"):

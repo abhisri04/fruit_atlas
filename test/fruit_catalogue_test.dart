@@ -149,7 +149,8 @@ void main() {
         .where((file) => file.path.toLowerCase().endsWith('.webp'))
         .map((file) => file.uri.pathSegments.last)
         .toSet();
-    expect(actualImages, hasLength(112));
+    // Every fruit has a photo (the three identity holds were resolved).
+    expect(actualImages, hasLength(fruits.length));
     expect(
       actualImages.difference(
         fruits.map((fruit) => '${fruit.id}.webp').toSet(),
@@ -199,7 +200,8 @@ void main() {
         expect(cells['modification_allowed'], 'true');
         expect(
           cells['attribution_required'],
-          cells['license'] == 'CC BY 4.0' ? 'true' : 'false',
+          // CC BY and CC BY-SA photos must be credited.
+          cells['license']!.startsWith('CC BY') ? 'true' : 'false',
         );
         expect(cells['source_file_sha256'], matches(RegExp(r'^[a-f0-9]{64}$')));
         expect(cells['asset_file_sha256'], matches(RegExp(r'^[a-f0-9]{64}$')));
@@ -285,7 +287,14 @@ void main() {
   testWidgets('missing canonical image uses the shared fruit placeholder', (
     tester,
   ) async {
-    final durian = fruits.singleWhere((fruit) => fruit.id == 'FR048');
+    // A fruit whose photo file doesn't exist.
+    const durian = Fruit(
+      id: 'FR999',
+      name: 'Test fruit',
+      scientificName: 'Testus fructus',
+      states: [],
+      varieties: [],
+    );
     await tester.pumpWidget(
       MaterialApp(
         home: Scaffold(
