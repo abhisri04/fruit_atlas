@@ -85,7 +85,7 @@ void main() {
     test('skipping uses gentle defaults', () async {
       await UserProfileService.finishWelcome(const []);
       expect(await UserProfileService.interests(), Interests.defaults);
-      expect(Interests.challengeIdsFor(['garden', 'collecting']), [
+      expect(Interests.challengeIdsFor(['garden', 'collecting', 'scent']), [
         'garden_hub',
         'start_a_collection',
         'scent_hub',

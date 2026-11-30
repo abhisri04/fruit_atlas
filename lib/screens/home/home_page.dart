@@ -41,6 +41,7 @@ import '../drinks/indian_drinks_page.dart';
 import '../books/book_detail_page.dart';
 import '../jyotirlinga/jyotirlinga_details_page.dart';
 import '../../widgets/memories_card.dart';
+import '../../widgets/interest_picker.dart';
 
 // HOME PAGE
 // ================================================================
@@ -80,6 +81,9 @@ const _suggestionOrder = [
 
 class _HomePageState extends State<HomePage> {
   List<String> interests = Interests.defaults;
+
+  /// Only what the person picked; empty if they skipped the question.
+  List<String> pickedInterests = const [];
   static const assetDataService = AssetDataService();
   static const challengeRepository = ChallengeRepository();
   DailyDiscoveryService get dailyDiscoveryService =>
@@ -102,7 +106,12 @@ class _HomePageState extends State<HomePage> {
   @override
   void initState() {
     super.initState();
+    UserProfileService.changes.addListener(_interestsChanged);
     _loadHome();
+  }
+
+  void _interestsChanged() {
+    if (mounted) loadFruitAtlasData();
   }
 
   Future<void> _loadHome() async {
@@ -120,6 +129,7 @@ class _HomePageState extends State<HomePage> {
 
   @override
   void dispose() {
+    UserProfileService.changes.removeListener(_interestsChanged);
     super.dispose();
   }
 
@@ -129,7 +139,13 @@ class _HomePageState extends State<HomePage> {
 
   Future<void> loadFruitAtlasData() async {
     final saved = await UserProfileService.interests();
-    if (mounted) setState(() => interests = saved);
+    final picked = await UserProfileService.picked();
+    if (mounted) {
+      setState(() {
+        interests = saved;
+        pickedInterests = picked;
+      });
+    }
     try {
       final fruitData = await assetDataService.loadFruitData();
       final loadedChallenges = await challengeRepository.loadChallenges();
@@ -364,7 +380,8 @@ class _HomePageState extends State<HomePage> {
     final byId = {for (final c in activeChallenges) c.id: c};
     final suggestions = <Challenge>[
       for (final id in {
-        ...Interests.challengeIdsFor(interests),
+        // Taking turns, so every interest shows up, not just the first.
+        ...Interests.interleaved(interests),
         ..._suggestionOrder,
       })
         if (byId[id] case final c? when doneFor(c) == 0) c,
@@ -393,6 +410,11 @@ class _HomePageState extends State<HomePage> {
                   ),
                 ),
               const SizedBox(height: 18),
+              // New here: what you're into comes first, before quests.
+              if (started.isEmpty) ...[
+                Reveal(index: 1, child: _forYou(suggestions, isNew: true)),
+                const SizedBox(height: 24),
+              ],
               if (game != null)
                 Reveal(index: 1, child: QuestCard(quest: game.quest)),
               const MemoriesCard(padding: EdgeInsets.only(top: 18)),
@@ -470,82 +492,110 @@ class _HomePageState extends State<HomePage> {
                   ),
                 ),
               ],
-              const SizedBox(height: 24),
-              Text(
-                started.isEmpty ? 'Start here' : 'Try something new',
+              if (started.isNotEmpty) ...[
+                const SizedBox(height: 24),
+                _forYou(suggestions, isNew: false),
+              ],
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  /// "Start here" for someone new, or "Try something new" later: picked
+  /// from what they're into, with a way to change it.
+  Widget _forYou(List<Challenge> suggestions, {required bool isNew}) {
+    final labels = [
+      for (final id in pickedInterests) ?Interests.byId(id)?.label,
+    ];
+    return Column(
+      key: const ValueKey('home-for-you'),
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          children: [
+            Expanded(
+              child: Text(
+                isNew ? 'Start here' : 'Try something new',
                 style: const TextStyle(
                   fontSize: 20,
                   fontWeight: FontWeight.w800,
                 ),
               ),
-              const SizedBox(height: 4),
-              Text(
-                started.isEmpty
-                    ? 'Picked from what you are into. Tap one to begin.'
-                    : 'Something you haven\'t started yet.',
-                style: const TextStyle(color: AppColors.muted),
-              ),
-              const SizedBox(height: 10),
-              LayoutBuilder(
-                builder: (context, constraints) {
-                  final columns = constraints.maxWidth < 340 ? 2 : 3;
-                  final width =
-                      (constraints.maxWidth - (columns - 1) * 10) / columns;
-                  return Wrap(
-                    spacing: 10,
-                    runSpacing: 10,
-                    children: suggestions.map((challenge) {
-                      final accent = AppColors.categoryAccent(
-                        challenge.categoryId,
-                      );
-                      return SizedBox(
-                        key: ValueKey('quick-explore-${challenge.id}'),
-                        width: width,
-                        child: TactileScale(
-                          child: Material(
-                            color: accent.withValues(alpha: .11),
-                            borderRadius: BorderRadius.circular(16),
-                            child: InkWell(
-                              borderRadius: BorderRadius.circular(16),
-                              onTap: () async {
-                                await openChallenge(context, challenge);
-                                if (mounted) await loadFruitAtlasData();
-                              },
-                              child: Padding(
-                                padding: const EdgeInsets.all(12),
-                                child: Column(
-                                  crossAxisAlignment: CrossAxisAlignment.start,
-                                  children: [
-                                    Icon(
-                                      challengeIcon(challenge.iconIdentifier),
-                                      color: accent,
-                                      size: 30,
-                                    ),
-                                    const SizedBox(height: 9),
-                                    Text(
-                                      challenge.compactTitle,
-                                      maxLines: 2,
-                                      overflow: TextOverflow.ellipsis,
-                                      style: const TextStyle(
-                                        fontSize: 12,
-                                        fontWeight: FontWeight.w700,
-                                      ),
-                                    ),
-                                  ],
+            ),
+            TextButton.icon(
+              key: const ValueKey('edit-interests'),
+              onPressed: () => showInterestSheet(context),
+              icon: const Icon(Icons.tune, size: 18),
+              label: Text(labels.isEmpty ? 'Pick yours' : 'Edit'),
+            ),
+          ],
+        ),
+        Text(
+          labels.isEmpty
+              ? "A few places to begin. Tell us what you're into for "
+                    'better picks.'
+              : isNew
+              ? 'For you: ${labels.join(' · ')}. Tap one to begin.'
+              : "Something you haven't started yet, from what you're into.",
+          style: const TextStyle(color: AppColors.muted),
+        ),
+        const SizedBox(height: 10),
+        LayoutBuilder(
+          builder: (context, constraints) {
+            final columns = constraints.maxWidth < 340 ? 2 : 3;
+            final width = (constraints.maxWidth - (columns - 1) * 10) / columns;
+            return Wrap(
+              spacing: 10,
+              runSpacing: 10,
+              children: suggestions.map((challenge) {
+                final accent = AppColors.categoryAccent(challenge.categoryId);
+                return SizedBox(
+                  key: ValueKey('quick-explore-${challenge.id}'),
+                  width: width,
+                  child: TactileScale(
+                    child: Material(
+                      color: accent.withValues(alpha: .11),
+                      borderRadius: BorderRadius.circular(16),
+                      child: InkWell(
+                        borderRadius: BorderRadius.circular(16),
+                        onTap: () async {
+                          await openChallenge(context, challenge);
+                          if (mounted) await loadFruitAtlasData();
+                        },
+                        child: Padding(
+                          padding: const EdgeInsets.all(12),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Icon(
+                                challengeIcon(challenge.iconIdentifier),
+                                color: accent,
+                                size: 30,
+                              ),
+                              const SizedBox(height: 9),
+                              Text(
+                                challenge.compactTitle,
+                                maxLines: 2,
+                                overflow: TextOverflow.ellipsis,
+                                style: const TextStyle(
+                                  fontSize: 12,
+                                  fontWeight: FontWeight.w700,
                                 ),
                               ),
-                            ),
+                            ],
                           ),
                         ),
-                      );
-                    }).toList(),
-                  );
-                },
-              ),
-            ],
-          ),
+                      ),
+                    ),
+                  ),
+                );
+              }).toList(),
+            );
+          },
         ),
-      ),
+      ],
     );
   }
 }

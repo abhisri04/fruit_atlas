@@ -14,6 +14,7 @@ import '../../services/challenge_repository.dart';
 import '../../services/daily_discovery_service.dart';
 import '../../services/discovery_saved_service.dart';
 import '../../services/progress_summary_service.dart';
+import '../../services/user_profile_service.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_gradients.dart';
 import '../../widgets/hobby_finder_entry.dart';
@@ -44,13 +45,36 @@ class _DiscoverPageState extends State<DiscoverPage> {
   Set<String> savedReferences = {};
   Map<String, ChallengeProgressSummary> challengeProgress = {};
   String selectedCategoryId = 'all';
+
+  /// What the person picked on the welcome (empty if they skipped).
+  List<String> interests = const [];
   bool isLoading = true;
   String? errorMessage;
 
   @override
   void initState() {
     super.initState();
+    UserProfileService.changes.addListener(_load);
     _load();
+  }
+
+  @override
+  void dispose() {
+    UserProfileService.changes.removeListener(_load);
+    super.dispose();
+  }
+
+  /// Categories behind what someone is into, to lean recommendations there.
+  static Set<String> _interestCategories(
+    List<String> interests,
+    List<Challenge> challenges,
+  ) {
+    final byId = {for (final c in challenges) c.id: c.categoryId};
+    final hubs = {for (final h in categoryHubs.values) h.id: h.categoryId};
+    return {
+      for (final id in Interests.challengeIdsFor(interests))
+        ?(byId[id] ?? hubs[id]),
+    };
   }
 
   Future<void> _load() async {
@@ -59,9 +83,16 @@ class _DiscoverPageState extends State<DiscoverPage> {
       final loadedChallenges = await _repository.loadChallenges();
       // Home already shows today's pick; Explore offers different ones.
       final homePick = await _daily.todaysReference();
-      final pool = [
+      final picked = await UserProfileService.picked();
+      final leaning = _interestCategories(picked, loadedChallenges);
+      final eligible = [
         for (final item in await _daily.buildEligiblePool())
           if (item.reference != homePick) item,
+      ];
+      // What you're into first, then everything else, each in its own order.
+      final pool = [
+        ...eligible.where((i) => leaning.contains(i.categoryId)),
+        ...eligible.where((i) => !leaning.contains(i.categoryId)),
       ];
       final progress = await const ProgressSummaryService().load(
         challenges: loadedChallenges,
@@ -83,6 +114,7 @@ class _DiscoverPageState extends State<DiscoverPage> {
       setState(() {
         categories = loadedCategories;
         challenges = loadedChallenges;
+        interests = picked;
         recommendations = diverse;
         _pool = pool;
         savedReferences = saved;
@@ -372,6 +404,10 @@ class _DiscoverPageState extends State<DiscoverPage> {
         ),
       ];
     }
+    final byId = {for (final c in active) c.id: c};
+    final forYou = [
+      for (final id in Interests.interleaved(interests)) ?byId[id],
+    ];
     final named = {for (final c in categories) c.id: c.name};
     final order = [for (final c in categories) c.id];
     final byCategory = <String, List<Challenge>>{};
@@ -385,6 +421,7 @@ class _DiscoverPageState extends State<DiscoverPage> {
         return (ia < 0 ? 999 : ia).compareTo(ib < 0 ? 999 : ib);
       });
     return [
+      if (forYou.isNotEmpty) ('Picked for you', forYou),
       for (final id in ids) (named[id] ?? 'More to explore', byCategory[id]!),
     ];
   }

@@ -4,6 +4,7 @@ import '../../models/app_branding.dart';
 import '../../services/user_profile_service.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_gradients.dart';
+import '../../widgets/interest_picker.dart';
 import '../../widgets/reveal.dart';
 import '../../widgets/reward_animations.dart';
 
@@ -299,32 +300,18 @@ class _WelcomePageState extends State<WelcomePage> {
         ),
         const SizedBox(height: 6),
         Text(
-          'Pick a few and we\'ll start you there. You can explore '
-          'everything else anytime.',
+          'Pick 3 or 4 and we\'ll start you there. You can change them '
+          'anytime, and everything else is in Explore.',
           style: TextStyle(
             color: Colors.white.withValues(alpha: .85),
             height: 1.4,
           ),
         ),
         const SizedBox(height: 18),
-        Wrap(
-          spacing: 10,
-          runSpacing: 10,
-          children: [
-            for (final interest in Interests.all)
-              FilterChip(
-                key: ValueKey('interest-${interest.id}'),
-                label: Text(interest.label),
-                selected: picked.contains(interest.id),
-                showCheckmark: true,
-                selectedColor: AppColors.gold,
-                backgroundColor: Colors.white,
-                onSelected: (on) => setState(
-                  () =>
-                      on ? picked.add(interest.id) : picked.remove(interest.id),
-                ),
-              ),
-          ],
+        InterestPicker(
+          selected: picked,
+          onDark: true,
+          onToggle: (id) => setState(() => picked.remove(id) || picked.add(id)),
         ),
       ],
     ),
