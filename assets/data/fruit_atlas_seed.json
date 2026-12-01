@@ -2127,7 +2127,9 @@
       ],
       "imageAsset": "assets/images/fruits/FR048.webp",
       "sourceRefs": [
-        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A771957-1"
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A771957-1",
+        "https://www.nhb.gov.in/pdf/fruits/citrus/cit013.pdf",
+        "https://epubs.icar.org.in/index.php/IndHort/article/view/114613"
       ],
       "researchStatus": "legacy_review_needed"
     },

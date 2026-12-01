@@ -90,3 +90,7 @@ All 54 existing varieties and their nested parent fruits are unchanged. Sonaka r
 ## Real-photo handoff
 
 Every active fruit reserves `assets/images/fruits/<fruit_id>.webp`. The 115-row [photo manifest](image_sources/fruit_photo_manifest.csv) has identity fields populated; source and approval fields are blank pending individual-file licence review. No WebP file has been created or downloaded.
+
+## Sweet Lime naming decision (2026-12-01)
+
+FR048 keeps *Citrus × limettioides*. Indian sources differ: the [National Horticulture Board](https://www.nhb.gov.in/pdf/fruits/citrus/cit013.pdf) lists sweet lime as *C. limettioides* (Punjab, Tamil Nadu) and treats Mosambi as a sweet orange (*C. sinensis*) variety, while an [ICAR Indian Horticulture article](https://epubs.icar.org.in/index.php/IndHort/article/view/114613) calls sweet lime / Mosambi *C. limetta*. The record follows NHB, keeps Mosambi as a search name because most people call it sweet lime, and cites both sources.

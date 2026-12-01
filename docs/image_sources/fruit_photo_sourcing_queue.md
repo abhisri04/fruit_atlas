@@ -194,7 +194,7 @@ Within each batch, IDs are in ascending canonical order. Process batches in the 
 
 ## Holds resolved (2026-11-30)
 
-- FR048 Sweet Lime: the photo is Mosambi (*Citrus limetta*) at an Indian market, the consumer fruit the record describes. The record's scientific name (*C. × limettioides*) still needs an editorial review.
+- FR048 Sweet Lime: the photo is Mosambi (*Citrus limetta*) at an Indian market, the consumer fruit the record describes. The record keeps *C. × limettioides*; see the Sweet Lime naming decision below.
 - FR063 Indian Persimmon: the photo is labelled *Diospyros peregrina*, the record's own taxon.
 - FR083 Kaffir Lime: the photo is labelled *Citrus hystrix* (makrut lime), the record's own taxon.
 
@@ -220,3 +220,7 @@ Within each batch, IDs are in ascending canonical order. Process batches in the 
 | FR133 | Timla | *Ficus auriculata* | `assets/images/fruits/FR133.webp` |
 | FR134 | Egg Fruit | *Pouteria campechiana* | `assets/images/fruits/FR134.webp` |
 | FR135 | Galgal | *Citrus pseudolimon* | `assets/images/fruits/FR135.webp` |
+
+## Sweet Lime naming decision (2026-12-01)
+
+FR048 keeps *Citrus × limettioides*. Indian sources differ: the [National Horticulture Board](https://www.nhb.gov.in/pdf/fruits/citrus/cit013.pdf) lists sweet lime as *C. limettioides* (Punjab, Tamil Nadu) and treats Mosambi as a sweet orange (*C. sinensis*) variety, while an [ICAR Indian Horticulture article](https://epubs.icar.org.in/index.php/IndHort/article/view/114613) calls sweet lime / Mosambi *C. limetta*. The record follows NHB, keeps Mosambi as a search name because most people call it sweet lime, and cites both sources.
