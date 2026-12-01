@@ -29,6 +29,7 @@ import 'world_passport_page.dart';
 import '../../widgets/achievement_card.dart';
 import '../../widgets/progress_card.dart';
 import '../../widgets/empty_state.dart';
+import 'photo_credits_page.dart';
 
 class MyLifePage extends StatefulWidget {
   const MyLifePage({super.key});
@@ -429,6 +430,20 @@ class _MyLifePageState extends State<MyLifePage> {
           subtitle: Text(
             'Soon you can cheer each other on, plan trips together and share '
             'challenges. Your record stays private until you choose.',
+          ),
+        ),
+      ),
+      const SizedBox(height: 8),
+      Card(
+        child: ListTile(
+          key: const ValueKey('my-life-photo-credits'),
+          leading: const Icon(Icons.photo_camera_outlined),
+          title: const Text('Photo credits'),
+          subtitle: const Text('The photographers behind the pictures'),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () => Navigator.push(
+            context,
+            MaterialPageRoute(builder: (_) => const PhotoCreditsPage()),
           ),
         ),
       ),

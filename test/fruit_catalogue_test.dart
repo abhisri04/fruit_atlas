@@ -149,8 +149,15 @@ void main() {
         .where((file) => file.path.toLowerCase().endsWith('.webp'))
         .map((file) => file.uri.pathSegments.last)
         .toSet();
-    // Every fruit has a photo (the three identity holds were resolved).
-    expect(actualImages, hasLength(fruits.length));
+    // Only fruits with an approved, sourced photo ship one; the rest show
+    // the shared placeholder.
+    final approved = File('docs/image_sources/fruit_photo_manifest.csv')
+        .readAsLinesSync()
+        .skip(1)
+        .where((line) => line.endsWith(',approved'))
+        .map((line) => '${line.split(',').first}.webp')
+        .toSet();
+    expect(actualImages, approved);
     expect(
       actualImages.difference(
         fruits.map((fruit) => '${fruit.id}.webp').toSet(),

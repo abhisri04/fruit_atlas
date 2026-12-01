@@ -16,6 +16,7 @@ import '../../widgets/progress_card.dart';
 import '../../widgets/metadata_chip.dart';
 import '../../widgets/fruit_image.dart';
 import 'variety_details_page.dart';
+import '../../widgets/photo_credit_line.dart';
 
 // FRUIT DETAILS PAGE
 // =================================================================
@@ -125,6 +126,7 @@ class _FruitDetailsPageState extends State<FruitDetailsPage> {
                   iconSize: 56,
                 ),
               ),
+              PhotoCreditLine(itemId: widget.fruit.id),
               const SizedBox(height: 16),
               ExplorationHero(
                 title: widget.fruit.name,
