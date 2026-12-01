@@ -69,6 +69,7 @@ void main() {
     );
     await settle(tester, find.text('Fruits'));
     expect(find.text('Fruits'), findsOneWidget);
+    expect(find.textContaining('Yoga pose images'), findsOneWidget);
     await tester.enterText(find.byKey(const ValueKey('credits-search')), 'taj');
     await tester.pump();
     expect(find.text('Taj Mahal'), findsOneWidget);
