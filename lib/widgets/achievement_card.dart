@@ -29,6 +29,8 @@ class AchievementCard extends StatelessWidget {
     'game' => Icons.casino_outlined,
     'perfume' => Icons.local_florist_outlined,
     'garden' => Icons.yard_outlined,
+    'watch' => Icons.theater_comedy_outlined,
+    'film' => Icons.movie_outlined,
     'collecting' => Icons.collections_bookmark_outlined,
     'making' => Icons.brush_outlined,
     _ => Icons.emoji_events_outlined,

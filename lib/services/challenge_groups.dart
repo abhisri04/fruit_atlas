@@ -27,6 +27,8 @@ const scentHubId = 'scent_hub';
 const scentCategoryId = 'scent';
 const gardenHubId = 'garden_hub';
 const gardenCategoryId = 'garden';
+const watchHubId = 'watch_hub';
+const watchCategoryId = 'watch';
 
 const categoryHubs = <String, CategoryHub>{
   scentCategoryId: CategoryHub(
@@ -50,6 +52,17 @@ const categoryHubs = <String, CategoryHub>{
     intro: 'New to gardening? Start with three quick questions.',
     iconIdentifier: 'garden',
     progressVerb: 'done',
+  ),
+  watchCategoryId: CategoryHub(
+    id: watchHubId,
+    categoryId: watchCategoryId,
+    name: 'Watch',
+    description:
+        'Catch classical dance, festivals, sport and nature\'s great shows '
+        'live, and plan movie nights with Indian cinema classics.',
+    intro: 'Catch a show near you, or pick a film for tonight.',
+    iconIdentifier: 'watch',
+    progressVerb: 'watched',
   ),
 };
 

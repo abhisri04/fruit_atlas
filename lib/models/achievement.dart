@@ -550,6 +550,76 @@ class Achievement {
     ),
   ];
 
+  static const watchLiveAchievements = [
+    Achievement(
+      id: 'live_first',
+      title: 'Front Row',
+      description: 'Watch your first live show or spectacle.',
+      threshold: 1,
+      challengeId: 'watch_live',
+      iconIdentifier: 'watch',
+    ),
+    Achievement(
+      id: 'live_five',
+      title: 'Showgoer',
+      description: 'Watch 5 live shows, festivals or spectacles.',
+      threshold: 5,
+      challengeId: 'watch_live',
+      iconIdentifier: 'watch',
+    ),
+    Achievement(
+      id: 'live_fifteen',
+      title: 'Audience of One',
+      description: 'Watch 15 live shows, festivals or spectacles.',
+      threshold: 15,
+      challengeId: 'watch_live',
+      iconIdentifier: 'explore',
+    ),
+    Achievement(
+      id: 'live_thirty',
+      title: 'Seen It Live',
+      description: 'Watch 30 live shows, festivals or spectacles.',
+      threshold: 30,
+      challengeId: 'watch_live',
+      iconIdentifier: 'trophy',
+    ),
+  ];
+
+  static const filmAchievements = [
+    Achievement(
+      id: 'film_first',
+      title: 'Movie Night',
+      description: 'Watch your first Indian cinema classic.',
+      threshold: 1,
+      challengeId: 'watch_films',
+      iconIdentifier: 'film',
+    ),
+    Achievement(
+      id: 'film_five',
+      title: 'Film Buff',
+      description: 'Watch 5 Indian cinema classics.',
+      threshold: 5,
+      challengeId: 'watch_films',
+      iconIdentifier: 'film',
+    ),
+    Achievement(
+      id: 'film_fifteen',
+      title: 'Reel Explorer',
+      description: 'Watch 15 Indian cinema classics.',
+      threshold: 15,
+      challengeId: 'watch_films',
+      iconIdentifier: 'explore',
+    ),
+    Achievement(
+      id: 'film_thirty',
+      title: 'Cinephile',
+      description: 'Watch 30 Indian cinema classics.',
+      threshold: 30,
+      challengeId: 'watch_films',
+      iconIdentifier: 'trophy',
+    ),
+  ];
+
   static const skyAchievements = [
     Achievement(
       id: 'sky_first',
@@ -888,6 +958,8 @@ class Achievement {
       'india_heritage_sites' => heritageAchievements,
       'india_birds' => birdAchievements,
       'night_sky' => skyAchievements,
+      'watch_live' => watchLiveAchievements,
+      'watch_films' => filmAchievements,
       'world_spices' => spiceAchievements,
       'learn_phrases' => phraseAchievements,
       'explore_garden_skills' => gardenSkillAchievements,

@@ -1272,3 +1272,177 @@ class _GardenPainter extends CustomPainter {
   @override
   bool shouldRepaint(_GardenPainter old) => old.plants != plants;
 }
+
+/// One ticket on a [TicketBoard]: a film or a show, with a line under it.
+class ShareTicket {
+  final String title;
+  final String detail;
+  const ShareTicket(this.title, this.detail);
+}
+
+/// A loose stack of ticket stubs, for films and live shows you've watched.
+class TicketBoard extends StatelessWidget {
+  final List<ShareTicket> tickets;
+  final ShareTheme theme;
+  final int max;
+  const TicketBoard({
+    super.key,
+    required this.tickets,
+    required this.theme,
+    this.max = 6,
+  });
+
+  static const _tilts = [-.035, .03, -.02, .04, -.03, .02, -.04, .025];
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, box) {
+      final extra = tickets.length > max ? tickets.length - (max - 1) : 0;
+      final shown = extra > 0 ? tickets.take(max - 1).toList() : tickets;
+      final rows = [
+        ...shown,
+        if (extra > 0) ShareTicket('+$extra more', 'and counting'),
+      ];
+      if (rows.isEmpty) {
+        return Center(child: Icon(theme.icon, size: 64, color: theme.soft));
+      }
+      final height = min(box.maxHeight / rows.length, 96.0);
+      final width = min(box.maxWidth * .92, height * 4.6);
+      return Center(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            for (final (i, t) in rows.indexed)
+              Transform.rotate(
+                angle: _tilts[i % _tilts.length],
+                child: SizedBox(
+                  width: width,
+                  height: height,
+                  child: Padding(
+                    padding: EdgeInsets.symmetric(vertical: height * .07),
+                    child: _ticket(t, i),
+                  ),
+                ),
+              ),
+          ],
+        ),
+      );
+    },
+  );
+
+  Widget _ticket(ShareTicket t, int i) {
+    final colors = [theme.accent, theme.ink, theme.scenery[2]];
+    final color = colors[i % colors.length];
+    return CustomPaint(
+      painter: _TicketPainter(color),
+      child: LayoutBuilder(
+        builder: (context, box) {
+          final h = box.maxHeight;
+          return Row(
+            children: [
+              SizedBox(
+                width: h * 1.05,
+                child: Center(
+                  child: Icon(theme.icon, color: Colors.white, size: h * .42),
+                ),
+              ),
+              SizedBox(width: h * .18),
+              Expanded(
+                child: Padding(
+                  padding: EdgeInsets.only(right: h * .22),
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      FittedBox(
+                        fit: BoxFit.scaleDown,
+                        alignment: Alignment.centerLeft,
+                        child: Text(
+                          t.title,
+                          maxLines: 1,
+                          style: TextStyle(
+                            inherit: false,
+                            fontFamily: 'Roboto',
+                            fontSize: h * .3,
+                            fontWeight: FontWeight.w800,
+                            color: theme.ink,
+                          ),
+                        ),
+                      ),
+                      if (t.detail.isNotEmpty)
+                        FittedBox(
+                          fit: BoxFit.scaleDown,
+                          alignment: Alignment.centerLeft,
+                          child: Text(
+                            t.detail.toUpperCase(),
+                            maxLines: 1,
+                            style: TextStyle(
+                              inherit: false,
+                              fontFamily: 'Roboto',
+                              fontSize: h * .16,
+                              fontWeight: FontWeight.w700,
+                              letterSpacing: 1.2,
+                              color: color,
+                            ),
+                          ),
+                        ),
+                    ],
+                  ),
+                ),
+              ),
+            ],
+          );
+        },
+      ),
+    );
+  }
+}
+
+/// A ticket: a coloured stub on the left, perforation, and a light body,
+/// with half-circle notches cut where the two meet.
+class _TicketPainter extends CustomPainter {
+  final Color color;
+  const _TicketPainter(this.color);
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final r = size.height * .12;
+    final stub = size.height * 1.05;
+    final notch = size.height * .13;
+    final shape = Path.combine(
+      PathOperation.difference,
+      Path()..addRRect(
+        RRect.fromRectAndRadius(Offset.zero & size, Radius.circular(r)),
+      ),
+      Path()
+        ..addOval(Rect.fromCircle(center: Offset(stub, 0), radius: notch))
+        ..addOval(
+          Rect.fromCircle(center: Offset(stub, size.height), radius: notch),
+        ),
+    );
+    canvas.save();
+    canvas.clipPath(shape);
+    canvas.drawRect(Offset.zero & size, Paint()..color = Colors.white);
+    canvas.drawRect(
+      Rect.fromLTWH(0, 0, stub, size.height),
+      Paint()..color = color,
+    );
+    canvas.restore();
+    canvas.drawPath(
+      shape,
+      Paint()
+        ..color = color.withValues(alpha: .55)
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 1.5,
+    );
+    final dash = Paint()
+      ..color = color.withValues(alpha: .5)
+      ..strokeWidth = 1.5;
+    for (var y = notch + 3; y < size.height - notch - 3; y += 7) {
+      canvas.drawLine(Offset(stub + 4, y), Offset(stub + 4, y + 3.5), dash);
+    }
+  }
+
+  @override
+  bool shouldRepaint(_TicketPainter old) => old.color != color;
+}

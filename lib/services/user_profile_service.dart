@@ -88,6 +88,13 @@ abstract final class Interests {
       ['make_something'],
     ),
     Interest(
+      'watching',
+      'Shows, festivals & films',
+      'Dance, music, festivals, cinema',
+      Icons.theater_comedy_outlined,
+      ['watch_hub'],
+    ),
+    Interest(
       'games',
       'Games',
       'Classics to play with anyone',

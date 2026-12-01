@@ -169,3 +169,56 @@ class BooksShareCard extends StatelessWidget {
     );
   }
 }
+
+/// Films and live shows you've watched, as a stack of ticket stubs.
+class TicketShareCard extends StatelessWidget {
+  final String title;
+  final String subtitle;
+  final ShareTheme theme;
+  final List<ShareTicket> done;
+  final int total;
+  final String noun;
+  final String nouns;
+  final int kinds;
+  final String kindsLabel;
+  final ShareCardFormat format;
+  final ShareBrandingConfig branding;
+  const TicketShareCard({
+    super.key,
+    required this.title,
+    required this.subtitle,
+    required this.theme,
+    required this.done,
+    required this.total,
+    this.noun = 'show',
+    this.nouns = 'shows',
+    this.kinds = 0,
+    this.kindsLabel = 'Kinds',
+    this.format = ShareCardFormat.story,
+    this.branding = const ShareBrandingConfig(),
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final n = done.length;
+    return VisualShareCard(
+      format: format,
+      branding: branding,
+      theme: theme,
+      title: title,
+      subtitle: subtitle,
+      ratio: total == 0 ? 0 : n / total,
+      ringTitle: n == 0
+          ? 'Just getting started'
+          : '$n ${_plural(n, noun, nouns)} watched',
+      ringDetail: total == 0 ? null : '$total to explore in all',
+      hero: (story) =>
+          TicketBoard(theme: theme, max: story ? 6 : 4, tickets: done),
+      stats: [
+        ShareStat('$n', 'Watched'),
+        if (kinds > 0) ShareStat('$kinds', kindsLabel),
+        ShareStat('${total - n}', 'Still to watch'),
+      ],
+    );
+  }
+}

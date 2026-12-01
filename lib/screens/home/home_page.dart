@@ -74,6 +74,7 @@ const _suggestionOrder = [
   'india_heritage_sites',
   'india_birds',
   'night_sky',
+  'watch_hub',
   'learn_phrases',
   'visit_12_jyotirlingas',
   'explore_indian_drinks',

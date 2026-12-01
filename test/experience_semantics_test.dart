@@ -205,6 +205,18 @@ void main() {
         start: 'Plan a visit',
         continueLabel: 'Visit another',
       ),
+      'watch_live': (
+        shortTitle: 'Watch Live',
+        verb: 'watched',
+        start: 'Find a show',
+        continueLabel: 'Watch another',
+      ),
+      'watch_films': (
+        shortTitle: 'Cinema Classics',
+        verb: 'watched',
+        start: 'Pick a film',
+        continueLabel: 'Watch another',
+      ),
     };
 
     expect(active, hasLength(expected.length));

@@ -54,6 +54,11 @@
       "id": "making",
       "name": "DIY & Art",
       "description": "Crochet, embroidery, journaling, painting and Indian folk art projects to make with your hands."
+    },
+    {
+      "id": "watch",
+      "name": "Watch",
+      "description": "Live performances, festivals and nature's shows, and great films for a movie night."
     }
   ]
 }

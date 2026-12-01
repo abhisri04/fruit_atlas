@@ -530,6 +530,7 @@ class _DiscoverPageState extends State<DiscoverPage> {
     'games_play' => 'Games',
     'scent' => 'Scent',
     'garden' => 'Garden',
+    'watch' => 'Watch',
     'making' => 'DIY & Art',
     _ => category.name.split(' & ').first,
   };

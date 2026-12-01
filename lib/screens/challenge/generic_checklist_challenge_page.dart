@@ -177,22 +177,53 @@ class _GenericChecklistChallengePageState
           'in ${c.name}. Made with UPLYFA.',
       empty: done.isEmpty,
       emptyLabel: 'Tick something off to share',
-      card: (format, branding) => CollectionShareCard(
-        format: format,
-        branding: branding,
-        title: 'My ${c.compactTitle}',
-        subtitle: c.name,
-        theme: themeFor(
-          AppColors.categoryAccent(c.categoryId),
-          challengeIcon(c.iconIdentifier),
-        ),
-        done: [for (final item in done.reversed) item.name],
-        total: items.length,
-        verb: c.progressVerb,
-        noun: c.singularNoun ?? 'thing',
-        nouns: c.pluralNoun ?? 'things',
-        kinds: kinds,
-      ),
+      card: (format, branding) => c.categoryId == 'watch'
+          ? TicketShareCard(
+              format: format,
+              branding: branding,
+              title: 'My ${c.compactTitle}',
+              subtitle: c.name,
+              theme: themeFor(
+                AppColors.categoryAccent(c.categoryId),
+                challengeIcon(c.iconIdentifier),
+              ),
+              done: [
+                for (final item in done.reversed)
+                  ShareTicket(
+                    item.name,
+                    c.itemType == 'film'
+                        ? [
+                            item.metadata['Year'],
+                            item.metadata['Language'],
+                          ].whereType<String>().join(' · ')
+                        : item.metadata['Where'] ?? '',
+                  ),
+              ],
+              total: items.length,
+              noun: c.singularNoun ?? 'show',
+              nouns: c.pluralNoun ?? 'shows',
+              kinds: {
+                for (final item in done)
+                  if (item.filterGroup != null) item.filterGroup!,
+              }.length,
+              kindsLabel: c.itemType == 'film' ? 'Languages' : 'Kinds',
+            )
+          : CollectionShareCard(
+              format: format,
+              branding: branding,
+              title: 'My ${c.compactTitle}',
+              subtitle: c.name,
+              theme: themeFor(
+                AppColors.categoryAccent(c.categoryId),
+                challengeIcon(c.iconIdentifier),
+              ),
+              done: [for (final item in done.reversed) item.name],
+              total: items.length,
+              verb: c.progressVerb,
+              noun: c.singularNoun ?? 'thing',
+              nouns: c.pluralNoun ?? 'things',
+              kinds: kinds,
+            ),
     );
   }
 

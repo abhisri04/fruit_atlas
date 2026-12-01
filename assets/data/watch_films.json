@@ -1,0 +1,1992 @@
+{
+  "challenge_id": "watch_films",
+  "version": 1,
+  "source_note": "Years and directors checked against Wikidata. Facts only: no scores, posters or streaming services.",
+  "items": [
+    {
+      "id": "film_do_bigha_zamin_1953",
+      "challenge_id": "watch_films",
+      "name": "Do Bigha Zamin",
+      "category": "1953 · Hindi · Bimal Roy",
+      "filter_group": "Hindi",
+      "about": "A farmer goes to Calcutta to earn enough to save his small piece of land.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1953",
+        "bimal roy",
+        "cinema",
+        "classic drama",
+        "do bigha zamin",
+        "film",
+        "hindi",
+        "movie"
+      ],
+      "metadata": {
+        "Year": "1953",
+        "Language": "Hindi",
+        "Director": "Bimal Roy",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1953,
+        "language": "Hindi",
+        "director": "Bimal Roy",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_pather_panchali_1955",
+      "challenge_id": "watch_films",
+      "name": "Pather Panchali",
+      "category": "1955 · Bengali · Satyajit Ray",
+      "filter_group": "Bengali",
+      "about": "A boy's childhood in a poor Bengal village; the first film of Ray's Apu Trilogy.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film",
+        "family"
+      ],
+      "keywords": [
+        "1955",
+        "bengali",
+        "cinema",
+        "classic drama",
+        "film",
+        "movie",
+        "pather panchali",
+        "satyajit ray"
+      ],
+      "metadata": {
+        "Year": "1955",
+        "Language": "Bengali",
+        "Director": "Satyajit Ray",
+        "Mood": "Classic drama",
+        "Good for": "Family movie night"
+      },
+      "film": {
+        "year": 1955,
+        "language": "Bengali",
+        "director": "Satyajit Ray",
+        "mood": "Classic drama",
+        "family": true
+      }
+    },
+    {
+      "id": "film_mayabazar_1957",
+      "challenge_id": "watch_films",
+      "name": "Mayabazar",
+      "category": "1957 · Telugu · K. V. Reddy",
+      "filter_group": "Telugu",
+      "about": "A Mahabharata tale of love and magic, a landmark of Telugu cinema.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film",
+        "family"
+      ],
+      "keywords": [
+        "1957",
+        "cinema",
+        "film",
+        "k. v. reddy",
+        "mayabazar",
+        "movie",
+        "music",
+        "telugu"
+      ],
+      "metadata": {
+        "Year": "1957",
+        "Language": "Telugu",
+        "Director": "K. V. Reddy",
+        "Mood": "Music",
+        "Good for": "Family movie night"
+      },
+      "film": {
+        "year": 1957,
+        "language": "Telugu",
+        "director": "K. V. Reddy",
+        "mood": "Music",
+        "family": true
+      }
+    },
+    {
+      "id": "film_mother_india_1957",
+      "challenge_id": "watch_films",
+      "name": "Mother India",
+      "category": "1957 · Hindi · Mehboob Khan",
+      "filter_group": "Hindi",
+      "about": "A village mother's lifelong fight to raise her sons and keep her land.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1957",
+        "cinema",
+        "classic drama",
+        "film",
+        "hindi",
+        "mehboob khan",
+        "mother india",
+        "movie"
+      ],
+      "metadata": {
+        "Year": "1957",
+        "Language": "Hindi",
+        "Director": "Mehboob Khan",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1957,
+        "language": "Hindi",
+        "director": "Mehboob Khan",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_pyaasa_1957",
+      "challenge_id": "watch_films",
+      "name": "Pyaasa",
+      "category": "1957 · Hindi · Guru Dutt",
+      "filter_group": "Hindi",
+      "about": "A struggling poet searches for recognition in a world that ignores him.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1957",
+        "cinema",
+        "classic drama",
+        "film",
+        "guru dutt",
+        "hindi",
+        "movie",
+        "pyaasa"
+      ],
+      "metadata": {
+        "Year": "1957",
+        "Language": "Hindi",
+        "Director": "Guru Dutt",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1957,
+        "language": "Hindi",
+        "director": "Guru Dutt",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_jalsaghar_1958",
+      "challenge_id": "watch_films",
+      "name": "Jalsaghar",
+      "category": "1958 · Bengali · Satyajit Ray",
+      "filter_group": "Bengali",
+      "about": "An ageing zamindar holds on to his music room and his pride.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1958",
+        "bengali",
+        "cinema",
+        "film",
+        "jalsaghar",
+        "movie",
+        "music",
+        "satyajit ray"
+      ],
+      "metadata": {
+        "Year": "1958",
+        "Language": "Bengali",
+        "Director": "Satyajit Ray",
+        "Mood": "Music"
+      },
+      "film": {
+        "year": 1958,
+        "language": "Bengali",
+        "director": "Satyajit Ray",
+        "mood": "Music",
+        "family": false
+      }
+    },
+    {
+      "id": "film_meghe_dhaka_tara_1960",
+      "challenge_id": "watch_films",
+      "name": "Meghe Dhaka Tara",
+      "category": "1960 · Bengali · Ritwik Ghatak",
+      "filter_group": "Bengali",
+      "about": "A young woman supports her refugee family in Calcutta after Partition.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1960",
+        "bengali",
+        "cinema",
+        "classic drama",
+        "film",
+        "meghe dhaka tara",
+        "movie",
+        "ritwik ghatak"
+      ],
+      "metadata": {
+        "Year": "1960",
+        "Language": "Bengali",
+        "Director": "Ritwik Ghatak",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1960,
+        "language": "Bengali",
+        "director": "Ritwik Ghatak",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_mughal_e_azam_1960",
+      "challenge_id": "watch_films",
+      "name": "Mughal-e-Azam",
+      "category": "1960 · Hindi · K. Asif",
+      "filter_group": "Hindi",
+      "about": "Prince Salim's love for the court dancer Anarkali, on a grand Mughal scale.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1960",
+        "cinema",
+        "film",
+        "hindi",
+        "k. asif",
+        "movie",
+        "mughal-e-azam",
+        "romance"
+      ],
+      "metadata": {
+        "Year": "1960",
+        "Language": "Hindi",
+        "Director": "K. Asif",
+        "Mood": "Romance"
+      },
+      "film": {
+        "year": 1960,
+        "language": "Hindi",
+        "director": "K. Asif",
+        "mood": "Romance",
+        "family": false
+      }
+    },
+    {
+      "id": "film_charulata_1964",
+      "challenge_id": "watch_films",
+      "name": "Charulata",
+      "category": "1964 · Bengali · Satyajit Ray",
+      "filter_group": "Bengali",
+      "about": "A lonely, gifted young wife in old Calcutta, from a story by Rabindranath Tagore.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1964",
+        "bengali",
+        "charulata",
+        "cinema",
+        "classic drama",
+        "film",
+        "movie",
+        "satyajit ray"
+      ],
+      "metadata": {
+        "Year": "1964",
+        "Language": "Bengali",
+        "Director": "Satyajit Ray",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1964,
+        "language": "Bengali",
+        "director": "Satyajit Ray",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_chemmeen_1965",
+      "challenge_id": "watch_films",
+      "name": "Chemmeen",
+      "category": "1965 · Malayalam · Ramu Kariat",
+      "filter_group": "Malayalam",
+      "about": "A fisherman's daughter and a forbidden love on the Kerala coast.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1965",
+        "chemmeen",
+        "cinema",
+        "film",
+        "malayalam",
+        "movie",
+        "ramu kariat",
+        "romance"
+      ],
+      "metadata": {
+        "Year": "1965",
+        "Language": "Malayalam",
+        "Director": "Ramu Kariat",
+        "Mood": "Romance"
+      },
+      "film": {
+        "year": 1965,
+        "language": "Malayalam",
+        "director": "Ramu Kariat",
+        "mood": "Romance",
+        "family": false
+      }
+    },
+    {
+      "id": "film_guide_1965",
+      "challenge_id": "watch_films",
+      "name": "Guide",
+      "category": "1965 · Hindi · Vijay Anand",
+      "filter_group": "Hindi",
+      "about": "A tour guide's unlikely journey, from R. K. Narayan's novel The Guide.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1965",
+        "cinema",
+        "classic drama",
+        "film",
+        "guide",
+        "hindi",
+        "movie",
+        "vijay anand"
+      ],
+      "metadata": {
+        "Year": "1965",
+        "Language": "Hindi",
+        "Director": "Vijay Anand",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1965,
+        "language": "Hindi",
+        "director": "Vijay Anand",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_bhuvan_shome_1969",
+      "challenge_id": "watch_films",
+      "name": "Bhuvan Shome",
+      "category": "1969 · Hindi · Mrinal Sen",
+      "filter_group": "Hindi",
+      "about": "A strict railway officer softens on a bird-hunting trip in Gujarat.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1969",
+        "bhuvan shome",
+        "cinema",
+        "comedy",
+        "film",
+        "hindi",
+        "movie",
+        "mrinal sen"
+      ],
+      "metadata": {
+        "Year": "1969",
+        "Language": "Hindi",
+        "Director": "Mrinal Sen",
+        "Mood": "Comedy"
+      },
+      "film": {
+        "year": 1969,
+        "language": "Hindi",
+        "director": "Mrinal Sen",
+        "mood": "Comedy",
+        "family": false
+      }
+    },
+    {
+      "id": "film_samskara_1970",
+      "challenge_id": "watch_films",
+      "name": "Samskara",
+      "category": "1970 · Kannada · Pattabhirama Reddy",
+      "filter_group": "Kannada",
+      "about": "A village's priests argue over who should cremate a man who broke their rules.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1970",
+        "cinema",
+        "classic drama",
+        "film",
+        "kannada",
+        "movie",
+        "pattabhirama reddy",
+        "samskara"
+      ],
+      "metadata": {
+        "Year": "1970",
+        "Language": "Kannada",
+        "Director": "Pattabhirama Reddy",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1970,
+        "language": "Kannada",
+        "director": "Pattabhirama Reddy",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_anand_1971",
+      "challenge_id": "watch_films",
+      "name": "Anand",
+      "category": "1971 · Hindi · Hrishikesh Mukherjee",
+      "filter_group": "Hindi",
+      "about": "A doctor befriends a patient who is determined to live every day fully.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1971",
+        "anand",
+        "cinema",
+        "classic drama",
+        "film",
+        "hindi",
+        "hrishikesh mukherjee",
+        "movie"
+      ],
+      "metadata": {
+        "Year": "1971",
+        "Language": "Hindi",
+        "Director": "Hrishikesh Mukherjee",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1971,
+        "language": "Hindi",
+        "director": "Hrishikesh Mukherjee",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_pakeezah_1972",
+      "challenge_id": "watch_films",
+      "name": "Pakeezah",
+      "category": "1972 · Hindi · Kamal Amrohi",
+      "filter_group": "Hindi",
+      "about": "A courtesan's longing for love and respect, remembered for its songs.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1972",
+        "cinema",
+        "film",
+        "hindi",
+        "kamal amrohi",
+        "movie",
+        "music",
+        "pakeezah"
+      ],
+      "metadata": {
+        "Year": "1972",
+        "Language": "Hindi",
+        "Director": "Kamal Amrohi",
+        "Mood": "Music"
+      },
+      "film": {
+        "year": 1972,
+        "language": "Hindi",
+        "director": "Kamal Amrohi",
+        "mood": "Music",
+        "family": false
+      }
+    },
+    {
+      "id": "film_garm_hava_1973",
+      "challenge_id": "watch_films",
+      "name": "Garm Hava",
+      "category": "1973 · Hindi · M. S. Sathyu",
+      "filter_group": "Hindi",
+      "about": "A family in Agra decides whether to stay in India after Partition.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1973",
+        "cinema",
+        "classic drama",
+        "film",
+        "garm hava",
+        "hindi",
+        "m. s. sathyu",
+        "movie"
+      ],
+      "metadata": {
+        "Year": "1973",
+        "Language": "Hindi",
+        "Director": "M. S. Sathyu",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1973,
+        "language": "Hindi",
+        "director": "M. S. Sathyu",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_ankur_1974",
+      "challenge_id": "watch_films",
+      "name": "Ankur",
+      "category": "1974 · Hindi · Shyam Benegal",
+      "filter_group": "Hindi",
+      "about": "A landlord's son and a village woman, in Shyam Benegal's first feature film.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1974",
+        "ankur",
+        "cinema",
+        "classic drama",
+        "film",
+        "hindi",
+        "movie",
+        "shyam benegal"
+      ],
+      "metadata": {
+        "Year": "1974",
+        "Language": "Hindi",
+        "Director": "Shyam Benegal",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1974,
+        "language": "Hindi",
+        "director": "Shyam Benegal",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_chupke_chupke_1975",
+      "challenge_id": "watch_films",
+      "name": "Chupke Chupke",
+      "category": "1975 · Hindi · Hrishikesh Mukherjee",
+      "filter_group": "Hindi",
+      "about": "A newly married professor plays a long prank on his wife's family.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film",
+        "family"
+      ],
+      "keywords": [
+        "1975",
+        "chupke chupke",
+        "cinema",
+        "comedy",
+        "film",
+        "hindi",
+        "hrishikesh mukherjee",
+        "movie"
+      ],
+      "metadata": {
+        "Year": "1975",
+        "Language": "Hindi",
+        "Director": "Hrishikesh Mukherjee",
+        "Mood": "Comedy",
+        "Good for": "Family movie night"
+      },
+      "film": {
+        "year": 1975,
+        "language": "Hindi",
+        "director": "Hrishikesh Mukherjee",
+        "mood": "Comedy",
+        "family": true
+      }
+    },
+    {
+      "id": "film_sholay_1975",
+      "challenge_id": "watch_films",
+      "name": "Sholay",
+      "category": "1975 · Hindi · Ramesh Sippy",
+      "filter_group": "Hindi",
+      "about": "A retired policeman hires two small-time crooks to catch a feared bandit.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1975",
+        "action",
+        "cinema",
+        "film",
+        "hindi",
+        "movie",
+        "ramesh sippy",
+        "sholay"
+      ],
+      "metadata": {
+        "Year": "1975",
+        "Language": "Hindi",
+        "Director": "Ramesh Sippy",
+        "Mood": "Action"
+      },
+      "film": {
+        "year": 1975,
+        "language": "Hindi",
+        "director": "Ramesh Sippy",
+        "mood": "Action",
+        "family": false
+      }
+    },
+    {
+      "id": "film_manthan_1976",
+      "challenge_id": "watch_films",
+      "name": "Manthan",
+      "category": "1976 · Hindi · Shyam Benegal",
+      "filter_group": "Hindi",
+      "about": "Villagers start a milk cooperative; the film was funded by Gujarat's dairy farmers.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1976",
+        "cinema",
+        "classic drama",
+        "film",
+        "hindi",
+        "manthan",
+        "movie",
+        "shyam benegal"
+      ],
+      "metadata": {
+        "Year": "1976",
+        "Language": "Hindi",
+        "Director": "Shyam Benegal",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1976,
+        "language": "Hindi",
+        "director": "Shyam Benegal",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_ghatashraddha_1977",
+      "challenge_id": "watch_films",
+      "name": "Ghatashraddha",
+      "category": "1977 · Kannada · Girish Kasaravalli",
+      "filter_group": "Kannada",
+      "about": "A young boy at a Vedic school witnesses a widow cast out by the village.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1977",
+        "cinema",
+        "classic drama",
+        "film",
+        "ghatashraddha",
+        "girish kasaravalli",
+        "kannada",
+        "movie"
+      ],
+      "metadata": {
+        "Year": "1977",
+        "Language": "Kannada",
+        "Director": "Girish Kasaravalli",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1977,
+        "language": "Kannada",
+        "director": "Girish Kasaravalli",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_gol_maal_1979",
+      "challenge_id": "watch_films",
+      "name": "Gol Maal",
+      "category": "1979 · Hindi · Hrishikesh Mukherjee",
+      "filter_group": "Hindi",
+      "about": "A young man invents a twin brother to keep his job.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film",
+        "family"
+      ],
+      "keywords": [
+        "1979",
+        "cinema",
+        "comedy",
+        "film",
+        "gol maal",
+        "hindi",
+        "hrishikesh mukherjee",
+        "movie"
+      ],
+      "metadata": {
+        "Year": "1979",
+        "Language": "Hindi",
+        "Director": "Hrishikesh Mukherjee",
+        "Mood": "Comedy",
+        "Good for": "Family movie night"
+      },
+      "film": {
+        "year": 1979,
+        "language": "Hindi",
+        "director": "Hrishikesh Mukherjee",
+        "mood": "Comedy",
+        "family": true
+      }
+    },
+    {
+      "id": "film_sankarabharanam_1980",
+      "challenge_id": "watch_films",
+      "name": "Sankarabharanam",
+      "category": "1980 · Telugu · K. Viswanath",
+      "filter_group": "Telugu",
+      "about": "A classical singer's lifelong devotion to Carnatic music.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1980",
+        "cinema",
+        "film",
+        "k. viswanath",
+        "movie",
+        "music",
+        "sankarabharanam",
+        "telugu"
+      ],
+      "metadata": {
+        "Year": "1980",
+        "Language": "Telugu",
+        "Director": "K. Viswanath",
+        "Mood": "Music"
+      },
+      "film": {
+        "year": 1980,
+        "language": "Telugu",
+        "director": "K. Viswanath",
+        "mood": "Music",
+        "family": false
+      }
+    },
+    {
+      "id": "film_elippathayam_1981",
+      "challenge_id": "watch_films",
+      "name": "Elippathayam",
+      "category": "1981 · Malayalam · Adoor Gopalakrishnan",
+      "filter_group": "Malayalam",
+      "about": "A landowner clings to an old way of life as the world changes around him.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1981",
+        "adoor gopalakrishnan",
+        "cinema",
+        "classic drama",
+        "elippathayam",
+        "film",
+        "malayalam",
+        "movie"
+      ],
+      "metadata": {
+        "Year": "1981",
+        "Language": "Malayalam",
+        "Director": "Adoor Gopalakrishnan",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1981,
+        "language": "Malayalam",
+        "director": "Adoor Gopalakrishnan",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_ardh_satya_1983",
+      "challenge_id": "watch_films",
+      "name": "Ardh Satya",
+      "category": "1983 · Hindi · Govind Nihalani",
+      "filter_group": "Hindi",
+      "about": "An honest police officer struggles with violence and corruption.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1983",
+        "ardh satya",
+        "cinema",
+        "classic drama",
+        "film",
+        "govind nihalani",
+        "hindi",
+        "movie"
+      ],
+      "metadata": {
+        "Year": "1983",
+        "Language": "Hindi",
+        "Director": "Govind Nihalani",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1983,
+        "language": "Hindi",
+        "director": "Govind Nihalani",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_jaane_bhi_do_yaaro_1983",
+      "challenge_id": "watch_films",
+      "name": "Jaane Bhi Do Yaaro",
+      "category": "1983 · Hindi · Kundan Shah",
+      "filter_group": "Hindi",
+      "about": "Two photographers stumble into a city's corruption, in a cult satire.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1983",
+        "cinema",
+        "comedy",
+        "film",
+        "hindi",
+        "jaane bhi do yaaro",
+        "kundan shah",
+        "movie"
+      ],
+      "metadata": {
+        "Year": "1983",
+        "Language": "Hindi",
+        "Director": "Kundan Shah",
+        "Mood": "Comedy"
+      },
+      "film": {
+        "year": 1983,
+        "language": "Hindi",
+        "director": "Kundan Shah",
+        "mood": "Comedy",
+        "family": false
+      }
+    },
+    {
+      "id": "film_mr_india_1987",
+      "challenge_id": "watch_films",
+      "name": "Mr. India",
+      "category": "1987 · Hindi · Shekhar Kapur",
+      "filter_group": "Hindi",
+      "about": "A kind man who looks after orphans finds a gadget that makes him invisible.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film",
+        "family"
+      ],
+      "keywords": [
+        "1987",
+        "cinema",
+        "comedy",
+        "film",
+        "hindi",
+        "movie",
+        "mr. india",
+        "shekhar kapur"
+      ],
+      "metadata": {
+        "Year": "1987",
+        "Language": "Hindi",
+        "Director": "Shekhar Kapur",
+        "Mood": "Comedy",
+        "Good for": "Family movie night"
+      },
+      "film": {
+        "year": 1987,
+        "language": "Hindi",
+        "director": "Shekhar Kapur",
+        "mood": "Comedy",
+        "family": true
+      }
+    },
+    {
+      "id": "film_nayakan_1987",
+      "challenge_id": "watch_films",
+      "name": "Nayakan",
+      "category": "1987 · Tamil · Mani Ratnam",
+      "filter_group": "Tamil",
+      "about": "A boy from Tamil Nadu rises to power in Bombay's underworld.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1987",
+        "cinema",
+        "classic drama",
+        "film",
+        "mani ratnam",
+        "movie",
+        "nayakan",
+        "tamil"
+      ],
+      "metadata": {
+        "Year": "1987",
+        "Language": "Tamil",
+        "Director": "Mani Ratnam",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1987,
+        "language": "Tamil",
+        "director": "Mani Ratnam",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_salaam_bombay_1988",
+      "challenge_id": "watch_films",
+      "name": "Salaam Bombay!",
+      "category": "1988 · Hindi · Mira Nair",
+      "filter_group": "Hindi",
+      "about": "A young boy's life on the streets of Bombay.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1988",
+        "cinema",
+        "classic drama",
+        "film",
+        "hindi",
+        "mira nair",
+        "movie",
+        "salaam bombay!"
+      ],
+      "metadata": {
+        "Year": "1988",
+        "Language": "Hindi",
+        "Director": "Mira Nair",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1988,
+        "language": "Hindi",
+        "director": "Mira Nair",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_kireedam_1989",
+      "challenge_id": "watch_films",
+      "name": "Kireedam",
+      "category": "1989 · Malayalam · Sibi Malayil",
+      "filter_group": "Malayalam",
+      "about": "A young man's dream of joining the police is derailed by one fight.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1989",
+        "cinema",
+        "classic drama",
+        "film",
+        "kireedam",
+        "malayalam",
+        "movie",
+        "sibi malayil"
+      ],
+      "metadata": {
+        "Year": "1989",
+        "Language": "Malayalam",
+        "Director": "Sibi Malayil",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 1989,
+        "language": "Malayalam",
+        "director": "Sibi Malayil",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_roja_1992",
+      "challenge_id": "watch_films",
+      "name": "Roja",
+      "category": "1992 · Tamil · Mani Ratnam",
+      "filter_group": "Tamil",
+      "about": "A village woman fights to free her husband after he is kidnapped in Kashmir.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1992",
+        "cinema",
+        "film",
+        "mani ratnam",
+        "movie",
+        "roja",
+        "romance",
+        "tamil"
+      ],
+      "metadata": {
+        "Year": "1992",
+        "Language": "Tamil",
+        "Director": "Mani Ratnam",
+        "Mood": "Romance"
+      },
+      "film": {
+        "year": 1992,
+        "language": "Tamil",
+        "director": "Mani Ratnam",
+        "mood": "Romance",
+        "family": false
+      }
+    },
+    {
+      "id": "film_manichitrathazhu_1993",
+      "challenge_id": "watch_films",
+      "name": "Manichitrathazhu",
+      "category": "1993 · Malayalam · Fazil",
+      "filter_group": "Malayalam",
+      "about": "A psychiatrist untangles a ghost story in an old ancestral home.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1993",
+        "cinema",
+        "fazil",
+        "film",
+        "malayalam",
+        "manichitrathazhu",
+        "movie",
+        "thriller"
+      ],
+      "metadata": {
+        "Year": "1993",
+        "Language": "Malayalam",
+        "Director": "Fazil",
+        "Mood": "Thriller"
+      },
+      "film": {
+        "year": 1993,
+        "language": "Malayalam",
+        "director": "Fazil",
+        "mood": "Thriller",
+        "family": false
+      }
+    },
+    {
+      "id": "film_andaz_apna_apna_1994",
+      "challenge_id": "watch_films",
+      "name": "Andaz Apna Apna",
+      "category": "1994 · Hindi · Rajkumar Santoshi",
+      "filter_group": "Hindi",
+      "about": "Two slackers compete to win an heiress, in a much-quoted comedy.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film",
+        "family"
+      ],
+      "keywords": [
+        "1994",
+        "andaz apna apna",
+        "cinema",
+        "comedy",
+        "film",
+        "hindi",
+        "movie",
+        "rajkumar santoshi"
+      ],
+      "metadata": {
+        "Year": "1994",
+        "Language": "Hindi",
+        "Director": "Rajkumar Santoshi",
+        "Mood": "Comedy",
+        "Good for": "Family movie night"
+      },
+      "film": {
+        "year": 1994,
+        "language": "Hindi",
+        "director": "Rajkumar Santoshi",
+        "mood": "Comedy",
+        "family": true
+      }
+    },
+    {
+      "id": "film_bombay_1995",
+      "challenge_id": "watch_films",
+      "name": "Bombay",
+      "category": "1995 · Tamil · Mani Ratnam",
+      "filter_group": "Tamil",
+      "about": "A Hindu–Muslim couple and their family during the Bombay riots.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1995",
+        "bombay",
+        "cinema",
+        "film",
+        "mani ratnam",
+        "movie",
+        "romance",
+        "tamil"
+      ],
+      "metadata": {
+        "Year": "1995",
+        "Language": "Tamil",
+        "Director": "Mani Ratnam",
+        "Mood": "Romance"
+      },
+      "film": {
+        "year": 1995,
+        "language": "Tamil",
+        "director": "Mani Ratnam",
+        "mood": "Romance",
+        "family": false
+      }
+    },
+    {
+      "id": "film_dilwale_dulhania_le_jayenge_1995",
+      "challenge_id": "watch_films",
+      "name": "Dilwale Dulhania Le Jayenge",
+      "category": "1995 · Hindi · Aditya Chopra",
+      "filter_group": "Hindi",
+      "about": "Two young Indians meet on a trip across Europe and fall in love.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "1995",
+        "aditya chopra",
+        "cinema",
+        "dilwale dulhania le jayenge",
+        "film",
+        "hindi",
+        "movie",
+        "romance"
+      ],
+      "metadata": {
+        "Year": "1995",
+        "Language": "Hindi",
+        "Director": "Aditya Chopra",
+        "Mood": "Romance"
+      },
+      "film": {
+        "year": 1995,
+        "language": "Hindi",
+        "director": "Aditya Chopra",
+        "mood": "Romance",
+        "family": false
+      }
+    },
+    {
+      "id": "film_dil_chahta_hai_2001",
+      "challenge_id": "watch_films",
+      "name": "Dil Chahta Hai",
+      "category": "2001 · Hindi · Farhan Akhtar",
+      "filter_group": "Hindi",
+      "about": "Three close friends grow up and drift apart after college.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "2001",
+        "cinema",
+        "comedy",
+        "dil chahta hai",
+        "farhan akhtar",
+        "film",
+        "hindi",
+        "movie"
+      ],
+      "metadata": {
+        "Year": "2001",
+        "Language": "Hindi",
+        "Director": "Farhan Akhtar",
+        "Mood": "Comedy"
+      },
+      "film": {
+        "year": 2001,
+        "language": "Hindi",
+        "director": "Farhan Akhtar",
+        "mood": "Comedy",
+        "family": false
+      }
+    },
+    {
+      "id": "film_lagaan_2001",
+      "challenge_id": "watch_films",
+      "name": "Lagaan",
+      "category": "2001 · Hindi · Ashutosh Gowariker",
+      "filter_group": "Hindi",
+      "about": "Villagers in 1890s India take on British officers in a cricket match.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film",
+        "family"
+      ],
+      "keywords": [
+        "2001",
+        "ashutosh gowariker",
+        "cinema",
+        "film",
+        "hindi",
+        "lagaan",
+        "movie",
+        "sport"
+      ],
+      "metadata": {
+        "Year": "2001",
+        "Language": "Hindi",
+        "Director": "Ashutosh Gowariker",
+        "Mood": "Sport",
+        "Good for": "Family movie night"
+      },
+      "film": {
+        "year": 2001,
+        "language": "Hindi",
+        "director": "Ashutosh Gowariker",
+        "mood": "Sport",
+        "family": true
+      }
+    },
+    {
+      "id": "film_anbe_sivam_2003",
+      "challenge_id": "watch_films",
+      "name": "Anbe Sivam",
+      "category": "2003 · Tamil · Sundar C.",
+      "filter_group": "Tamil",
+      "about": "Two very different men share a long, life-changing journey.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "2003",
+        "anbe sivam",
+        "cinema",
+        "classic drama",
+        "film",
+        "movie",
+        "sundar c.",
+        "tamil"
+      ],
+      "metadata": {
+        "Year": "2003",
+        "Language": "Tamil",
+        "Director": "Sundar C.",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 2003,
+        "language": "Tamil",
+        "director": "Sundar C.",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_swades_2004",
+      "challenge_id": "watch_films",
+      "name": "Swades",
+      "category": "2004 · Hindi · Ashutosh Gowariker",
+      "filter_group": "Hindi",
+      "about": "A scientist working abroad returns to an Indian village.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "2004",
+        "ashutosh gowariker",
+        "cinema",
+        "classic drama",
+        "film",
+        "hindi",
+        "movie",
+        "swades"
+      ],
+      "metadata": {
+        "Year": "2004",
+        "Language": "Hindi",
+        "Director": "Ashutosh Gowariker",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 2004,
+        "language": "Hindi",
+        "director": "Ashutosh Gowariker",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_iqbal_2005",
+      "challenge_id": "watch_films",
+      "name": "Iqbal",
+      "category": "2005 · Hindi · Nagesh Kukunoor",
+      "filter_group": "Hindi",
+      "about": "A deaf and mute village boy dreams of playing cricket for India.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film",
+        "family"
+      ],
+      "keywords": [
+        "2005",
+        "cinema",
+        "film",
+        "hindi",
+        "iqbal",
+        "movie",
+        "nagesh kukunoor",
+        "sport"
+      ],
+      "metadata": {
+        "Year": "2005",
+        "Language": "Hindi",
+        "Director": "Nagesh Kukunoor",
+        "Mood": "Sport",
+        "Good for": "Family movie night"
+      },
+      "film": {
+        "year": 2005,
+        "language": "Hindi",
+        "director": "Nagesh Kukunoor",
+        "mood": "Sport",
+        "family": true
+      }
+    },
+    {
+      "id": "film_rang_de_basanti_2006",
+      "challenge_id": "watch_films",
+      "name": "Rang De Basanti",
+      "category": "2006 · Hindi · Rakeysh Omprakash Mehra",
+      "filter_group": "Hindi",
+      "about": "College friends acting in a film about freedom fighters find a cause of their own.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "2006",
+        "cinema",
+        "classic drama",
+        "film",
+        "hindi",
+        "movie",
+        "rakeysh omprakash mehra",
+        "rang de basanti"
+      ],
+      "metadata": {
+        "Year": "2006",
+        "Language": "Hindi",
+        "Director": "Rakeysh Omprakash Mehra",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 2006,
+        "language": "Hindi",
+        "director": "Rakeysh Omprakash Mehra",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_taare_zameen_par_2007",
+      "challenge_id": "watch_films",
+      "name": "Taare Zameen Par",
+      "category": "2007 · Hindi · Aamir Khan",
+      "filter_group": "Hindi",
+      "about": "An art teacher helps a boy with dyslexia find his way.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film",
+        "family"
+      ],
+      "keywords": [
+        "2007",
+        "aamir khan",
+        "cinema",
+        "classic drama",
+        "film",
+        "hindi",
+        "movie",
+        "taare zameen par"
+      ],
+      "metadata": {
+        "Year": "2007",
+        "Language": "Hindi",
+        "Director": "Aamir Khan",
+        "Mood": "Classic drama",
+        "Good for": "Family movie night"
+      },
+      "film": {
+        "year": 2007,
+        "language": "Hindi",
+        "director": "Aamir Khan",
+        "mood": "Classic drama",
+        "family": true
+      }
+    },
+    {
+      "id": "film_3_idiots_2009",
+      "challenge_id": "watch_films",
+      "name": "3 Idiots",
+      "category": "2009 · Hindi · Rajkumar Hirani",
+      "filter_group": "Hindi",
+      "about": "Three engineering students, and a friend who questions how they're taught.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film",
+        "family"
+      ],
+      "keywords": [
+        "2009",
+        "3 idiots",
+        "cinema",
+        "comedy",
+        "film",
+        "hindi",
+        "movie",
+        "rajkumar hirani"
+      ],
+      "metadata": {
+        "Year": "2009",
+        "Language": "Hindi",
+        "Director": "Rajkumar Hirani",
+        "Mood": "Comedy",
+        "Good for": "Family movie night"
+      },
+      "film": {
+        "year": 2009,
+        "language": "Hindi",
+        "director": "Rajkumar Hirani",
+        "mood": "Comedy",
+        "family": true
+      }
+    },
+    {
+      "id": "film_drishyam_2013",
+      "challenge_id": "watch_films",
+      "name": "Drishyam",
+      "category": "2013 · Malayalam · Jeethu Joseph",
+      "filter_group": "Malayalam",
+      "about": "A cable TV operator goes to any lengths to protect his family.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "2013",
+        "cinema",
+        "drishyam",
+        "film",
+        "jeethu joseph",
+        "malayalam",
+        "movie",
+        "thriller"
+      ],
+      "metadata": {
+        "Year": "2013",
+        "Language": "Malayalam",
+        "Director": "Jeethu Joseph",
+        "Mood": "Thriller"
+      },
+      "film": {
+        "year": 2013,
+        "language": "Malayalam",
+        "director": "Jeethu Joseph",
+        "mood": "Thriller",
+        "family": false
+      }
+    },
+    {
+      "id": "film_the_lunchbox_2013",
+      "challenge_id": "watch_films",
+      "name": "The Lunchbox",
+      "category": "2013 · Hindi · Ritesh Batra",
+      "filter_group": "Hindi",
+      "about": "A mistaken lunchbox delivery starts letters between two strangers in Mumbai.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "2013",
+        "cinema",
+        "film",
+        "hindi",
+        "movie",
+        "ritesh batra",
+        "romance",
+        "the lunchbox"
+      ],
+      "metadata": {
+        "Year": "2013",
+        "Language": "Hindi",
+        "Director": "Ritesh Batra",
+        "Mood": "Romance"
+      },
+      "film": {
+        "year": 2013,
+        "language": "Hindi",
+        "director": "Ritesh Batra",
+        "mood": "Romance",
+        "family": false
+      }
+    },
+    {
+      "id": "film_court_2014",
+      "challenge_id": "watch_films",
+      "name": "Court",
+      "category": "2014 · Marathi · Chaitanya Tamhane",
+      "filter_group": "Marathi",
+      "about": "A folk singer's trial, watched with calm, patient detail.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "2014",
+        "chaitanya tamhane",
+        "cinema",
+        "classic drama",
+        "court",
+        "film",
+        "marathi",
+        "movie"
+      ],
+      "metadata": {
+        "Year": "2014",
+        "Language": "Marathi",
+        "Director": "Chaitanya Tamhane",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 2014,
+        "language": "Marathi",
+        "director": "Chaitanya Tamhane",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_kaaka_muttai_2014",
+      "challenge_id": "watch_films",
+      "name": "Kaaka Muttai",
+      "category": "2014 · Tamil · M. Manikandan",
+      "filter_group": "Tamil",
+      "about": "Two boys from a Chennai slum set out to taste a pizza.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film",
+        "family"
+      ],
+      "keywords": [
+        "2014",
+        "cinema",
+        "comedy",
+        "film",
+        "kaaka muttai",
+        "m. manikandan",
+        "movie",
+        "tamil"
+      ],
+      "metadata": {
+        "Year": "2014",
+        "Language": "Tamil",
+        "Director": "M. Manikandan",
+        "Mood": "Comedy",
+        "Good for": "Family movie night"
+      },
+      "film": {
+        "year": 2014,
+        "language": "Tamil",
+        "director": "M. Manikandan",
+        "mood": "Comedy",
+        "family": true
+      }
+    },
+    {
+      "id": "film_baahubali_the_beginning_2015",
+      "challenge_id": "watch_films",
+      "name": "Baahubali: The Beginning",
+      "category": "2015 · Telugu · S. S. Rajamouli",
+      "filter_group": "Telugu",
+      "about": "A young man discovers his royal past in an epic kingdom.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "2015",
+        "action",
+        "baahubali: the beginning",
+        "cinema",
+        "film",
+        "movie",
+        "s. s. rajamouli",
+        "telugu"
+      ],
+      "metadata": {
+        "Year": "2015",
+        "Language": "Telugu",
+        "Director": "S. S. Rajamouli",
+        "Mood": "Action"
+      },
+      "film": {
+        "year": 2015,
+        "language": "Telugu",
+        "director": "S. S. Rajamouli",
+        "mood": "Action",
+        "family": false
+      }
+    },
+    {
+      "id": "film_masaan_2015",
+      "challenge_id": "watch_films",
+      "name": "Masaan",
+      "category": "2015 · Hindi · Neeraj Ghaywan",
+      "filter_group": "Hindi",
+      "about": "Two young people's stories by the ghats of Varanasi.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "2015",
+        "cinema",
+        "classic drama",
+        "film",
+        "hindi",
+        "masaan",
+        "movie",
+        "neeraj ghaywan"
+      ],
+      "metadata": {
+        "Year": "2015",
+        "Language": "Hindi",
+        "Director": "Neeraj Ghaywan",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 2015,
+        "language": "Hindi",
+        "director": "Neeraj Ghaywan",
+        "mood": "Classic drama",
+        "family": false
+      }
+    },
+    {
+      "id": "film_sairat_2016",
+      "challenge_id": "watch_films",
+      "name": "Sairat",
+      "category": "2016 · Marathi · Nagraj Manjule",
+      "filter_group": "Marathi",
+      "about": "Young love across caste lines in a Maharashtra village.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "2016",
+        "cinema",
+        "film",
+        "marathi",
+        "movie",
+        "nagraj manjule",
+        "romance",
+        "sairat"
+      ],
+      "metadata": {
+        "Year": "2016",
+        "Language": "Marathi",
+        "Director": "Nagraj Manjule",
+        "Mood": "Romance"
+      },
+      "film": {
+        "year": 2016,
+        "language": "Marathi",
+        "director": "Nagraj Manjule",
+        "mood": "Romance",
+        "family": false
+      }
+    },
+    {
+      "id": "film_village_rockstars_2017",
+      "challenge_id": "watch_films",
+      "name": "Village Rockstars",
+      "category": "2017 · Assamese · Rima Das",
+      "filter_group": "Assamese",
+      "about": "A girl in an Assam village dreams of starting her own band.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film",
+        "family"
+      ],
+      "keywords": [
+        "2017",
+        "assamese",
+        "cinema",
+        "classic drama",
+        "film",
+        "movie",
+        "rima das",
+        "village rockstars"
+      ],
+      "metadata": {
+        "Year": "2017",
+        "Language": "Assamese",
+        "Director": "Rima Das",
+        "Mood": "Classic drama",
+        "Good for": "Family movie night"
+      },
+      "film": {
+        "year": 2017,
+        "language": "Assamese",
+        "director": "Rima Das",
+        "mood": "Classic drama",
+        "family": true
+      }
+    },
+    {
+      "id": "film_gully_boy_2019",
+      "challenge_id": "watch_films",
+      "name": "Gully Boy",
+      "category": "2019 · Hindi · Zoya Akhtar",
+      "filter_group": "Hindi",
+      "about": "A young man from Mumbai's Dharavi finds his voice in rap.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "2019",
+        "cinema",
+        "film",
+        "gully boy",
+        "hindi",
+        "movie",
+        "music",
+        "zoya akhtar"
+      ],
+      "metadata": {
+        "Year": "2019",
+        "Language": "Hindi",
+        "Director": "Zoya Akhtar",
+        "Mood": "Music"
+      },
+      "film": {
+        "year": 2019,
+        "language": "Hindi",
+        "director": "Zoya Akhtar",
+        "mood": "Music",
+        "family": false
+      }
+    },
+    {
+      "id": "film_kumbalangi_nights_2019",
+      "challenge_id": "watch_films",
+      "name": "Kumbalangi Nights",
+      "category": "2019 · Malayalam · Madhu C. Narayanan",
+      "filter_group": "Malayalam",
+      "about": "Four brothers in a fishing village learn to be a family.",
+      "aliases": [],
+      "howToSteps": [],
+      "tags": [
+        "watch",
+        "film"
+      ],
+      "keywords": [
+        "2019",
+        "cinema",
+        "classic drama",
+        "film",
+        "kumbalangi nights",
+        "madhu c. narayanan",
+        "malayalam",
+        "movie"
+      ],
+      "metadata": {
+        "Year": "2019",
+        "Language": "Malayalam",
+        "Director": "Madhu C. Narayanan",
+        "Mood": "Classic drama"
+      },
+      "film": {
+        "year": 2019,
+        "language": "Malayalam",
+        "director": "Madhu C. Narayanan",
+        "mood": "Classic drama",
+        "family": false
+      }
+    }
+  ]
+}

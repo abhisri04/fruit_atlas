@@ -58,6 +58,8 @@ class LifeTimelineService {
     'heritage': 'completed_heritage_ids',
     'bird': 'completed_bird_ids',
     'sky': 'completed_sky_ids',
+    'live': 'completed_watch_live_ids',
+    'film': 'completed_film_ids',
     'spice': 'completed_spice_ids',
     'phrase': 'completed_phrase_ids',
     'yoga': 'completed_yoga_pose_ids',

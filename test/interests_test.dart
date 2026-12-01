@@ -57,6 +57,7 @@ void main() {
         if (c.status == 'active') c.id,
       gardenHubId,
       scentHubId,
+      watchHubId,
     };
     final covered = <String>{};
     for (final interest in Interests.all) {

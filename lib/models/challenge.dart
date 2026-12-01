@@ -88,6 +88,7 @@ class Challenge {
       'games_play' => 'Games & Play',
       'scent' => 'Scent & Perfume',
       'garden' => 'Garden & Plants',
+      'watch' => 'Watch',
       _ => 'Explore',
     };
   }

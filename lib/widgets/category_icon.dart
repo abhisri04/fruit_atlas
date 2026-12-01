@@ -12,5 +12,6 @@ IconData categoryIcon(String categoryId) => switch (categoryId) {
   'games_play' => Icons.casino_outlined,
   'scent' => Icons.local_florist_outlined,
   'garden' => Icons.yard_outlined,
+  'watch' => Icons.theater_comedy_outlined,
   _ => Icons.grid_view_rounded,
 };

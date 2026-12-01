@@ -90,6 +90,8 @@ class GamificationService {
           item.startsWith('heritage:') ||
           item.startsWith('bird:') ||
           item.startsWith('sky:') ||
+          item.startsWith('live:') ||
+          item.startsWith('film:') ||
           item.startsWith('phrase:') ||
           item.startsWith('jyotirlinga:'),
     );
