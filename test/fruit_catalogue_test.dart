@@ -50,11 +50,11 @@ void main() {
   test(
     'catalogue preserves canonical IDs and resolves every legacy duplicate',
     () {
-      expect(fruits, hasLength(115));
-      expect(raw['fruit_count'], 115);
+      expect(fruits, hasLength(125));
+      expect(raw['fruit_count'], 125);
       expect(raw['variety_count'], 54);
       expect(raw['state_count'], 36);
-      expect(fruits.map((fruit) => fruit.id).toSet(), hasLength(115));
+      expect(fruits.map((fruit) => fruit.id).toSet(), hasLength(125));
       expect(raw['legacy_id_redirects'], FruitIdentity.legacyIdRedirects);
       for (var i = 1; i <= 100; i++) {
         final legacyId = 'FR${i.toString().padLeft(3, '0')}';
@@ -75,7 +75,7 @@ void main() {
           expect(fruits.any((fruit) => fruit.id == legacyId), isTrue);
         }
       }
-      expect(fruits.skip(110).map((fruit) => fruit.id).toList(), [
+      expect(fruits.skip(110).take(5).map((fruit) => fruit.id).toList(), [
         'FR121',
         'FR122',
         'FR123',
@@ -135,7 +135,7 @@ void main() {
     expect(nameOwners, hasLength(labelCount));
     expect(
       fruits.map((fruit) => normalized(fruit.scientificName)).toSet(),
-      hasLength(115),
+      hasLength(125),
     );
     expect(
       (raw['verified_fruit_state_link_count'] as int),

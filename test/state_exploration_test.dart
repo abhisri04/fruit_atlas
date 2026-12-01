@@ -100,7 +100,14 @@ void main() {
         )
         .map((fruit) => fruit['name'])
         .toSet();
-    expect(associated, {'Mango', 'Grapes', 'Pomegranate', 'Olive'});
+    expect(associated, {
+      'Mango',
+      'Grapes',
+      'Pomegranate',
+      'Olive',
+      'Pilu',
+      'Ker',
+    });
   });
 
   testWidgets('visited state and completed experiences remain independent', (

@@ -2,9 +2,9 @@
   "dataset_version": "v1.0",
   "description": "Canonical Fruits of India catalogue. Sources and research status are per fruit. Fruit-state relationships are limited to documented links; image paths are reserved for original locally supplied WebP assets.",
   "state_count": 36,
-  "fruit_count": 115,
+  "fruit_count": 125,
   "variety_count": 54,
-  "verified_fruit_state_link_count": 160,
+  "verified_fruit_state_link_count": 172,
   "states": [
     {
       "id": "AP",
@@ -228,7 +228,9 @@
       "id": "FR001",
       "name": "Mango",
       "scientificName": "Mangifera indica",
-      "aliases": [],
+      "aliases": [
+        "Aam"
+      ],
       "shortDescription": "The edible fruit of Mangifera indica, recorded in the fruit catalogue as a tropical/subtropical crop.",
       "cropGroup": "Tropical/Subtropical",
       "states": [
@@ -436,7 +438,9 @@
       "id": "FR002",
       "name": "Banana",
       "scientificName": "Musa spp.",
-      "aliases": [],
+      "aliases": [
+        "Kela"
+      ],
       "shortDescription": "The edible fruit of Musa spp., recorded in the fruit catalogue as a tropical crop.",
       "cropGroup": "Tropical",
       "states": [
@@ -547,7 +551,9 @@
       "id": "FR003",
       "name": "Guava",
       "scientificName": "Psidium guajava",
-      "aliases": [],
+      "aliases": [
+        "Amrood"
+      ],
       "shortDescription": "The edible fruit of Psidium guajava, recorded in the fruit catalogue as a tropical/subtropical crop.",
       "cropGroup": "Tropical/Subtropical",
       "states": [
@@ -632,7 +638,9 @@
       "id": "FR004",
       "name": "Papaya",
       "scientificName": "Carica papaya",
-      "aliases": [],
+      "aliases": [
+        "Papita"
+      ],
       "shortDescription": "The edible fruit of Carica papaya, recorded in the fruit catalogue as a tropical crop.",
       "cropGroup": "Tropical",
       "states": [
@@ -700,7 +708,9 @@
       "id": "FR005",
       "name": "Grapes",
       "scientificName": "Vitis vinifera",
-      "aliases": [],
+      "aliases": [
+        "Angoor"
+      ],
       "shortDescription": "The edible fruit of Vitis vinifera, recorded in the fruit catalogue as a temperate/subtropical crop.",
       "cropGroup": "Temperate/Subtropical",
       "states": [
@@ -924,7 +934,9 @@
       "id": "FR007",
       "name": "Lime",
       "scientificName": "Citrus aurantiifolia",
-      "aliases": [],
+      "aliases": [
+        "Kagzi Nimbu"
+      ],
       "shortDescription": "The edible fruit of Citrus aurantiifolia, recorded in the fruit catalogue as a citrus crop.",
       "cropGroup": "Citrus",
       "states": [
@@ -1009,7 +1021,9 @@
       "id": "FR008",
       "name": "Lemon",
       "scientificName": "Citrus limon",
-      "aliases": [],
+      "aliases": [
+        "Nimbu"
+      ],
       "shortDescription": "The edible fruit of Citrus limon, recorded in the fruit catalogue as a citrus crop.",
       "cropGroup": "Citrus",
       "states": [],
@@ -1060,7 +1074,9 @@
       "id": "FR010",
       "name": "Apple",
       "scientificName": "Malus domestica",
-      "aliases": [],
+      "aliases": [
+        "Seb"
+      ],
       "shortDescription": "The edible fruit of Malus domestica, recorded in the fruit catalogue as a temperate crop.",
       "cropGroup": "Temperate",
       "states": [
@@ -1120,7 +1136,9 @@
       "id": "FR011",
       "name": "Pomegranate",
       "scientificName": "Punica granatum",
-      "aliases": [],
+      "aliases": [
+        "Anar"
+      ],
       "shortDescription": "The edible fruit of Punica granatum, recorded in the fruit catalogue as a arid/subtropical crop.",
       "cropGroup": "Arid/Subtropical",
       "states": [
@@ -1212,7 +1230,9 @@
       "id": "FR012",
       "name": "Pineapple",
       "scientificName": "Ananas comosus",
-      "aliases": [],
+      "aliases": [
+        "Ananas"
+      ],
       "shortDescription": "The edible fruit of Ananas comosus, recorded in the fruit catalogue as a tropical crop.",
       "cropGroup": "Tropical",
       "states": [
@@ -1285,7 +1305,9 @@
       "id": "FR013",
       "name": "Litchi",
       "scientificName": "Litchi chinensis",
-      "aliases": [],
+      "aliases": [
+        "Lychee"
+      ],
       "shortDescription": "The edible fruit of Litchi chinensis, recorded in the fruit catalogue as a subtropical crop.",
       "cropGroup": "Subtropical",
       "states": [
@@ -1370,7 +1392,10 @@
       "id": "FR014",
       "name": "Custard Apple",
       "scientificName": "Annona squamosa",
-      "aliases": [],
+      "aliases": [
+        "Sitaphal",
+        "Sharifa"
+      ],
       "shortDescription": "The edible fruit of Annona squamosa, recorded in the fruit catalogue as a tropical/subtropical crop.",
       "cropGroup": "Tropical/Subtropical",
       "states": [],
@@ -1389,7 +1414,9 @@
       "id": "FR015",
       "name": "Watermelon",
       "scientificName": "Citrullus lanatus",
-      "aliases": [],
+      "aliases": [
+        "Tarbooz"
+      ],
       "shortDescription": "The edible fruit of Citrullus lanatus, recorded in the fruit catalogue as a warm-season crop.",
       "cropGroup": "Warm-season",
       "states": [],
@@ -1408,7 +1435,8 @@
       "name": "Muskmelon",
       "scientificName": "Cucumis melo",
       "aliases": [
-        "Cantaloupe"
+        "Cantaloupe",
+        "Kharbuja"
       ],
       "shortDescription": "The edible fruit of Cucumis melo, recorded in the fruit catalogue as a warm-season crop.",
       "cropGroup": "Warm-season",
@@ -1427,7 +1455,9 @@
       "id": "FR017",
       "name": "Jackfruit",
       "scientificName": "Artocarpus heterophyllus",
-      "aliases": [],
+      "aliases": [
+        "Kathal"
+      ],
       "shortDescription": "The edible fruit of Artocarpus heterophyllus, recorded in the fruit catalogue as a tropical crop.",
       "cropGroup": "Tropical",
       "states": [
@@ -1453,7 +1483,9 @@
       "id": "FR018",
       "name": "Bael",
       "scientificName": "Aegle marmelos",
-      "aliases": [],
+      "aliases": [
+        "Bel"
+      ],
       "shortDescription": "The edible fruit of Aegle marmelos, recorded in the fruit catalogue as a subtropical/arid crop.",
       "cropGroup": "Subtropical/Arid",
       "states": [],
@@ -1505,7 +1537,9 @@
       "id": "FR020",
       "name": "Jamun",
       "scientificName": "Syzygium cumini",
-      "aliases": [],
+      "aliases": [
+        "Java Plum"
+      ],
       "shortDescription": "The edible fruit of Syzygium cumini, recorded in the fruit catalogue as a tropical/subtropical crop.",
       "cropGroup": "Tropical/Subtropical",
       "states": [],
@@ -1567,7 +1601,9 @@
       "id": "FR023",
       "name": "Tamarind",
       "scientificName": "Tamarindus indica",
-      "aliases": [],
+      "aliases": [
+        "Imli"
+      ],
       "shortDescription": "The edible fruit of Tamarindus indica, recorded in the fruit catalogue as a tropical crop.",
       "cropGroup": "Tropical",
       "states": [],
@@ -1633,7 +1669,9 @@
       "id": "FR026",
       "name": "Dragon Fruit",
       "scientificName": "Selenicereus spp.",
-      "aliases": [],
+      "aliases": [
+        "Kamalam"
+      ],
       "shortDescription": "The edible fruit of Selenicereus spp., recorded in the fruit catalogue as a tropical crop.",
       "cropGroup": "Tropical",
       "states": [],
@@ -1670,7 +1708,9 @@
       "id": "FR028",
       "name": "Peach",
       "scientificName": "Prunus persica",
-      "aliases": [],
+      "aliases": [
+        "Aadu"
+      ],
       "shortDescription": "The edible fruit of Prunus persica, recorded in the fruit catalogue as a temperate crop.",
       "cropGroup": "Temperate",
       "states": [],
@@ -1688,7 +1728,9 @@
       "id": "FR029",
       "name": "Plum",
       "scientificName": "Prunus domestica / Prunus salicina",
-      "aliases": [],
+      "aliases": [
+        "Aloo Bukhara"
+      ],
       "shortDescription": "The edible fruit of Prunus domestica / Prunus salicina, recorded in the fruit catalogue as a temperate crop.",
       "cropGroup": "Temperate",
       "states": [],
@@ -1706,7 +1748,9 @@
       "id": "FR030",
       "name": "Pear",
       "scientificName": "Pyrus spp.",
-      "aliases": [],
+      "aliases": [
+        "Nashpati"
+      ],
       "shortDescription": "The edible fruit of Pyrus spp., recorded in the fruit catalogue as a temperate/subtropical crop.",
       "cropGroup": "Temperate/Subtropical",
       "states": [],
@@ -1725,7 +1769,9 @@
       "id": "FR031",
       "name": "Apricot",
       "scientificName": "Prunus armeniaca",
-      "aliases": [],
+      "aliases": [
+        "Khubani"
+      ],
       "shortDescription": "The edible fruit of Prunus armeniaca, recorded in the fruit catalogue as a temperate crop.",
       "cropGroup": "Temperate",
       "states": [],
@@ -1820,7 +1866,9 @@
       "id": "FR036",
       "name": "Mulberry",
       "scientificName": "Morus spp.",
-      "aliases": [],
+      "aliases": [
+        "Shahtoot"
+      ],
       "shortDescription": "The edible fruit of Morus spp., recorded in the fruit catalogue as a temperate/subtropical crop.",
       "cropGroup": "Temperate/Subtropical",
       "states": [
@@ -1951,7 +1999,8 @@
       "name": "Star Fruit",
       "scientificName": "Averrhoa carambola",
       "aliases": [
-        "Carambola"
+        "Carambola",
+        "Kamrakh"
       ],
       "shortDescription": "The edible fruit of Averrhoa carambola, recorded in the fruit catalogue as a tropical crop.",
       "cropGroup": "Tropical",
@@ -1970,7 +2019,10 @@
       "id": "FR043",
       "name": "Wood Apple",
       "scientificName": "Limonia acidissima",
-      "aliases": [],
+      "aliases": [
+        "Kaith",
+        "Kavath"
+      ],
       "shortDescription": "The edible fruit of Limonia acidissima, recorded in the fruit catalogue as a tropical/subtropical crop.",
       "cropGroup": "Tropical/Subtropical",
       "states": [],
@@ -1989,7 +2041,9 @@
       "id": "FR044",
       "name": "Coconut",
       "scientificName": "Cocos nucifera",
-      "aliases": [],
+      "aliases": [
+        "Nariyal"
+      ],
       "shortDescription": "The edible fruit of Cocos nucifera, recorded in the fruit catalogue as a tropical crop.",
       "cropGroup": "Tropical",
       "states": [
@@ -2041,7 +2095,8 @@
       "name": "Orange",
       "scientificName": "Citrus sinensis",
       "aliases": [
-        "Blood Orange"
+        "Blood Orange",
+        "Malta"
       ],
       "shortDescription": "The edible fruit of Citrus sinensis, recorded in the fruit catalogue as a citrus crop.",
       "cropGroup": "Citrus",
@@ -2204,7 +2259,9 @@
       "id": "FR053",
       "name": "Cape Gooseberry",
       "scientificName": "Physalis peruviana",
-      "aliases": [],
+      "aliases": [
+        "Rasbhari"
+      ],
       "shortDescription": "The edible fruit of Physalis peruviana, recorded in the fruit catalogue as a subtropical crop.",
       "cropGroup": "Subtropical",
       "states": [],
@@ -2297,7 +2354,9 @@
       "id": "FR058",
       "name": "Soursop",
       "scientificName": "Annona muricata",
-      "aliases": [],
+      "aliases": [
+        "Lakshman Phal"
+      ],
       "shortDescription": "The edible fruit of Annona muricata, recorded in the fruit catalogue as a tropical crop.",
       "cropGroup": "Tropical",
       "states": [],
@@ -2602,7 +2661,10 @@
       "name": "Palmyra Fruit",
       "scientificName": "Borassus flabellifer",
       "aliases": [
-        "Toddy Palm Fruit"
+        "Toddy Palm Fruit",
+        "Tadgola",
+        "Nungu",
+        "Ice Apple"
       ],
       "shortDescription": "The edible fruit of Borassus flabellifer, recorded in the fruit catalogue as a tropical crop.",
       "cropGroup": "Tropical",
@@ -2621,7 +2683,9 @@
       "id": "FR076",
       "name": "Date",
       "scientificName": "Phoenix dactylifera",
-      "aliases": [],
+      "aliases": [
+        "Khajur"
+      ],
       "shortDescription": "The edible fruit of Phoenix dactylifera, recorded in the fruit catalogue as a arid crop.",
       "cropGroup": "Arid",
       "states": [],
@@ -2904,7 +2968,10 @@
       "id": "FR096",
       "name": "Fig Mulberry",
       "scientificName": "Ficus racemosa",
-      "aliases": [],
+      "aliases": [
+        "Gular",
+        "Cluster Fig"
+      ],
       "shortDescription": "The edible fruit of Ficus racemosa, recorded in the fruit catalogue as a tropical crop.",
       "cropGroup": "Tropical",
       "states": [],
@@ -3072,7 +3139,8 @@
       "name": "Elephant Apple",
       "scientificName": "Dillenia indica",
       "aliases": [
-        "Ou Tenga"
+        "Ou Tenga",
+        "Chalta"
       ],
       "shortDescription": "A large sour fruit used in northeastern Indian cooking.",
       "cropGroup": "Tropical",
@@ -3270,7 +3338,8 @@
       "name": "Sohphie",
       "scientificName": "Myrica esculenta",
       "aliases": [
-        "Himalayan Bayberry"
+        "Himalayan Bayberry",
+        "Kafal"
       ],
       "shortDescription": "A hill berry grown in Meghalaya.",
       "cropGroup": "Temperate",
@@ -3698,6 +3767,318 @@
       "sourceRefs": [
         "https://asbb.assam.gov.in/sites/default/files/swf_utility_folder/departments/asbb_lipl_in_oid_7/portlet/level_2/Edible%20Bioresources%20%26%20Livelihoods.pdf",
         "https://bsi.gov.in/uploads/documents/Public_Information/publication/books/miscellaneous/Flora%20of%20the%20Presidency%20of%20Madras%20vol%203.pdf"
+      ],
+      "researchStatus": "source_verified"
+    },
+    {
+      "id": "FR126",
+      "name": "Singhara",
+      "scientificName": "Trapa natans var. bispinosa",
+      "aliases": [
+        "Water Chestnut",
+        "Singhada"
+      ],
+      "shortDescription": "A horned, glossy fruit of an aquatic plant, eaten raw, boiled or ground into flour for fasting days.",
+      "cropGroup": "Tropical/Subtropical",
+      "states": [
+        {
+          "state_id": "BR",
+          "status": "Cultivated",
+          "evidence": "https://epubs.icar.org.in/index.php/IndFarm/article/download/80198/33535/203666",
+          "data_year": "not stated"
+        },
+        {
+          "state_id": "MP",
+          "status": "Cultivated",
+          "evidence": "https://epubs.icar.org.in/index.php/IndFarm/article/download/80198/33535/203666",
+          "data_year": "not stated"
+        },
+        {
+          "state_id": "UP",
+          "status": "Cultivated",
+          "evidence": "https://epubs.icar.org.in/index.php/IndFarm/article/download/80198/33535/203666",
+          "data_year": "not stated"
+        },
+        {
+          "state_id": "OD",
+          "status": "Cultivated",
+          "evidence": "https://epubs.icar.org.in/index.php/IndFarm/article/download/80198/33535/203666",
+          "data_year": "not stated"
+        }
+      ],
+      "varieties": [],
+      "tags": [
+        "regional",
+        "aquatic",
+        "subtropical"
+      ],
+      "imageAsset": "assets/images/fruits/FR126.webp",
+      "sourceRefs": [
+        "https://epubs.icar.org.in/index.php/IndFarm/article/download/80198/33535/203666",
+        "https://iiwm.icar.gov.in/iiwmad/images/document/publication/Bulletin_79.pdf"
+      ],
+      "researchStatus": "source_verified"
+    },
+    {
+      "id": "FR127",
+      "name": "Quince",
+      "scientificName": "Cydonia oblonga",
+      "aliases": [],
+      "shortDescription": "A fragrant, golden, pear-like fruit grown in Kashmir, usually cooked or made into jam because it is hard and tart raw.",
+      "cropGroup": "Temperate",
+      "states": [
+        {
+          "state_id": "JK",
+          "status": "Cultivated",
+          "evidence": "https://epubs.icar.org.in/index.php/IJAgS/article/view/209",
+          "data_year": "not stated"
+        }
+      ],
+      "varieties": [],
+      "tags": [
+        "temperate",
+        "regional"
+      ],
+      "imageAsset": "assets/images/fruits/FR127.webp",
+      "sourceRefs": [
+        "https://epubs.icar.org.in/index.php/IJAgS/article/view/209",
+        "https://isgpb.org/journal/index.php/IJGPB/article/download/1250/2539"
+      ],
+      "researchStatus": "source_verified"
+    },
+    {
+      "id": "FR128",
+      "name": "Hisalu",
+      "scientificName": "Rubus ellipticus",
+      "aliases": [
+        "Yellow Himalayan Raspberry",
+        "Hinsar"
+      ],
+      "shortDescription": "A juicy golden wild raspberry of the Himalayan hills, picked from thorny shrubs in early summer.",
+      "cropGroup": "Temperate/Subtropical",
+      "states": [
+        {
+          "state_id": "UK",
+          "status": "Recorded",
+          "evidence": "https://www.downtoearth.org.in/coverage/a-delicious-affair-38181",
+          "data_year": "not stated"
+        }
+      ],
+      "varieties": [],
+      "tags": [
+        "regional",
+        "wild-edible",
+        "temperate"
+      ],
+      "imageAsset": "assets/images/fruits/FR128.webp",
+      "sourceRefs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11408359",
+        "https://academic.oup.com/jpp/article/75/2/143/6752326"
+      ],
+      "researchStatus": "source_verified"
+    },
+    {
+      "id": "FR129",
+      "name": "Pilu",
+      "scientificName": "Salvadora oleoides",
+      "aliases": [
+        "Peelu"
+      ],
+      "shortDescription": "Tiny sweet berries of the Thar desert's Jaal tree, eaten fresh or dried in summer.",
+      "cropGroup": "Arid",
+      "states": [
+        {
+          "state_id": "RJ",
+          "status": "Recorded",
+          "evidence": "https://epubs.icar.org.in/index.php/IndHort/article/view/151640",
+          "data_year": "not stated"
+        }
+      ],
+      "varieties": [],
+      "tags": [
+        "arid",
+        "regional",
+        "wild-edible"
+      ],
+      "imageAsset": "assets/images/fruits/FR129.webp",
+      "sourceRefs": [
+        "https://epubs.icar.org.in/index.php/IndHort/article/view/151640",
+        "https://epubs.icar.org.in/index.php/IndHort/article/view/171890"
+      ],
+      "researchStatus": "source_verified"
+    },
+    {
+      "id": "FR130",
+      "name": "Ker",
+      "scientificName": "Capparis decidua",
+      "aliases": [
+        "Kair"
+      ],
+      "shortDescription": "Small green berries of a leafless desert shrub, pickled or cooked with sangri in Rajasthani kitchens.",
+      "cropGroup": "Arid",
+      "states": [
+        {
+          "state_id": "RJ",
+          "status": "Recorded",
+          "evidence": "https://epubs.icar.org.in/index.php/IndHort/article/view/162030",
+          "data_year": "not stated"
+        }
+      ],
+      "varieties": [],
+      "tags": [
+        "arid",
+        "regional",
+        "culinary"
+      ],
+      "imageAsset": "assets/images/fruits/FR130.webp",
+      "sourceRefs": [
+        "https://epubs.icar.org.in/index.php/IndHort/article/view/162030",
+        "https://epubs.icar.org.in/index.php/AAZ/article/view/134482"
+      ],
+      "researchStatus": "source_verified"
+    },
+    {
+      "id": "FR131",
+      "name": "Kusum Fruit",
+      "scientificName": "Schleichera oleosa",
+      "aliases": [
+        "Ceylon Oak"
+      ],
+      "shortDescription": "Small sweet-sour forest fruits of the Kusum tree, eaten in season and made into chutney.",
+      "cropGroup": "Regional/Underutilized",
+      "states": [],
+      "varieties": [],
+      "tags": [
+        "regional",
+        "wild-edible",
+        "tropical"
+      ],
+      "imageAsset": "assets/images/fruits/FR131.webp",
+      "sourceRefs": [
+        "https://krishi.icar.gov.in/jspui/handle/123456789/53443",
+        "https://www.downtoearth.org.in/food/the-kusum-or-ceylon-oak-is-a-hidden-treasure-from-odishas-wilds"
+      ],
+      "researchStatus": "source_verified"
+    },
+    {
+      "id": "FR132",
+      "name": "Mehal",
+      "scientificName": "Pyrus pashia",
+      "aliases": [
+        "Wild Himalayan Pear",
+        "Kainth"
+      ],
+      "shortDescription": "A small, gritty wild pear of the Himalayan foothills, sweetest once it softens and darkens.",
+      "cropGroup": "Temperate",
+      "states": [
+        {
+          "state_id": "UK",
+          "status": "Recorded",
+          "evidence": "https://ucost.uk.gov.in/plants/404",
+          "data_year": "not stated"
+        }
+      ],
+      "varieties": [],
+      "tags": [
+        "temperate",
+        "regional",
+        "wild-edible"
+      ],
+      "imageAsset": "assets/images/fruits/FR132.webp",
+      "sourceRefs": [
+        "https://ucost.uk.gov.in/plants/404",
+        "https://fppn.biomedcentral.com/articles/10.1186/s43014-023-00220-6"
+      ],
+      "researchStatus": "source_verified"
+    },
+    {
+      "id": "FR133",
+      "name": "Timla",
+      "scientificName": "Ficus auriculata",
+      "aliases": [
+        "Timil",
+        "Elephant Ear Fig"
+      ],
+      "shortDescription": "A large wild fig of the Himalayan hills, cooked as a vegetable when green and eaten as fruit when ripe.",
+      "cropGroup": "Subtropical",
+      "states": [
+        {
+          "state_id": "UK",
+          "status": "Recorded",
+          "evidence": "https://www.downtoearth.org.in/coverage/a-delicious-affair-38181",
+          "data_year": "not stated"
+        }
+      ],
+      "varieties": [],
+      "tags": [
+        "subtropical",
+        "regional",
+        "wild-edible"
+      ],
+      "imageAsset": "assets/images/fruits/FR133.webp",
+      "sourceRefs": [
+        "https://link.springer.com/article/10.1007/s43621-024-00480-3",
+        "https://www.downtoearth.org.in/coverage/a-delicious-affair-38181"
+      ],
+      "researchStatus": "source_verified"
+    },
+    {
+      "id": "FR134",
+      "name": "Egg Fruit",
+      "scientificName": "Pouteria campechiana",
+      "aliases": [
+        "Canistel",
+        "Muttappazham"
+      ],
+      "shortDescription": "A yellow fruit with dry, sweet flesh like a cooked egg yolk, grown in Kerala homesteads.",
+      "cropGroup": "Tropical",
+      "states": [
+        {
+          "state_id": "KL",
+          "status": "Cultivated",
+          "evidence": "https://keralauniversity.ac.in/digital_garden/291.html",
+          "data_year": "not stated"
+        }
+      ],
+      "varieties": [],
+      "tags": [
+        "tropical",
+        "regional"
+      ],
+      "imageAsset": "assets/images/fruits/FR134.webp",
+      "sourceRefs": [
+        "https://keralauniversity.ac.in/digital_garden/291.html",
+        "https://epubs.icar.org.in/index.php/TJRA/article/view/178807"
+      ],
+      "researchStatus": "source_verified"
+    },
+    {
+      "id": "FR135",
+      "name": "Galgal",
+      "scientificName": "Citrus pseudolimon",
+      "aliases": [
+        "Hill Lemon",
+        "Pahadi Nimbu"
+      ],
+      "shortDescription": "A large, very sour Himalayan lemon, used for pickles and the tangy winter chaat of the hills.",
+      "cropGroup": "Citrus",
+      "states": [
+        {
+          "state_id": "HP",
+          "status": "Cultivated",
+          "evidence": "https://indianjournals.com/api/article-view/jkv-8-2-051",
+          "data_year": "not stated"
+        }
+      ],
+      "varieties": [],
+      "tags": [
+        "citrus",
+        "regional"
+      ],
+      "imageAsset": "assets/images/fruits/FR135.webp",
+      "sourceRefs": [
+        "https://jhs.iihr.res.in/index.php/jhs/article/view/4696",
+        "https://indianjournals.com/api/article-view/jkv-8-2-051"
       ],
       "researchStatus": "source_verified"
     }

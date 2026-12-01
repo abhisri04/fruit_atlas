@@ -205,3 +205,18 @@ Within each batch, IDs are in ascending canonical order. Process batches in the 
 | FR048 | Sweet Lime | *Citrus × limettioides* | `assets/images/fruits/FR048.webp` |
 | FR063 | Indian Persimmon | *Diospyros peregrina* | `assets/images/fruits/FR063.webp` |
 | FR083 | Kaffir Lime | *Citrus hystrix* | `assets/images/fruits/FR083.webp` |
+
+### Added fruits (10 fruits)
+
+| fruit_id | fruit_name | scientific_name | expected image path |
+|---|---|---|---|
+| FR126 | Singhara | *Trapa natans var. bispinosa* | `assets/images/fruits/FR126.webp` |
+| FR127 | Quince | *Cydonia oblonga* | `assets/images/fruits/FR127.webp` |
+| FR128 | Hisalu | *Rubus ellipticus* | `assets/images/fruits/FR128.webp` |
+| FR129 | Pilu | *Salvadora oleoides* | `assets/images/fruits/FR129.webp` |
+| FR130 | Ker | *Capparis decidua* | `assets/images/fruits/FR130.webp` |
+| FR131 | Kusum Fruit | *Schleichera oleosa* | `assets/images/fruits/FR131.webp` |
+| FR132 | Mehal | *Pyrus pashia* | `assets/images/fruits/FR132.webp` |
+| FR133 | Timla | *Ficus auriculata* | `assets/images/fruits/FR133.webp` |
+| FR134 | Egg Fruit | *Pouteria campechiana* | `assets/images/fruits/FR134.webp` |
+| FR135 | Galgal | *Citrus pseudolimon* | `assets/images/fruits/FR135.webp` |
