@@ -62,7 +62,7 @@ void main() {
   testWidgets('the hub lists every collection and My Collection', (
     tester,
   ) async {
-    tester.view.physicalSize = const Size(390, 1400);
+    tester.view.physicalSize = const Size(390, 1600);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);

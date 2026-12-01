@@ -641,7 +641,7 @@ COCKTAILS = [
                 "Add lime and the sauces, then ice, then pour in the cold beer."],
          garnish="A lime wedge", zero="Use alcohol-free beer, or soda with a splash of tomato juice.",
          about="Beer turned into something spicy, salty and sour.",
-         fact="Mexicans often call it a hangover cure.",
+         fact="In Mexico it is a favourite on hot days.",
          safety="Worcestershire sauce usually contains fish (anchovies)."),
     dict(name="Negroni", country="IT", method="Stir", glass="Rocks glass", mins=2,
          flavours=["Bitter", "Sweet"],
