@@ -3,6 +3,8 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'analytics.dart';
+
 /// One optional photo for anything you log ("nut:nut_cashew",
 /// "mix:mix_mojito"), kept on this device only.
 abstract final class LogPhotoService {
@@ -50,6 +52,7 @@ abstract final class LogPhotoService {
       await prefs.setStringList(_indexKey, refs.toList()..sort());
     }
     changes.value++;
+    Analytics.photoAdded(reference).ignore();
   }
 
   static Future<void> remove(String reference) async {

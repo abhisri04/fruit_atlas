@@ -42,6 +42,7 @@ import '../books/book_detail_page.dart';
 import '../jyotirlinga/jyotirlinga_details_page.dart';
 import '../../widgets/memories_card.dart';
 import '../../widgets/interest_picker.dart';
+import '../../widgets/save_jar.dart';
 
 // HOME PAGE
 // ================================================================
@@ -411,6 +412,10 @@ class _HomePageState extends State<HomePage> {
                   ),
                 ),
               const SizedBox(height: 18),
+              HomeJarPrompts(
+                countLogged: () async =>
+                    (await ProgressService.getActivityEvents()).length,
+              ),
               // New here: what you're into comes first, before quests.
               if (started.isEmpty) ...[
                 Reveal(index: 1, child: _forYou(suggestions, isNew: true)),

@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'analytics.dart';
+
 /// Something a person said they're into. Each maps to the collections Home
 /// and Explore show them first.
 class Interest {
@@ -174,6 +176,8 @@ abstract final class UserProfileService {
     await prefs.setStringList(_interestsKey, interests);
     await prefs.setBool(welcomeKey, true);
     changes.value++;
+    await Analytics.welcomeFinished(skipped: interests.isEmpty);
+    if (interests.isNotEmpty) await Analytics.interestsChosen(interests);
   }
 
   /// Changes what you're into, any time after the welcome.
@@ -183,6 +187,7 @@ abstract final class UserProfileService {
       interests,
     );
     changes.value++;
+    await Analytics.interestsChosen(interests);
   }
 
   /// What you picked, or gentle defaults if you skipped.

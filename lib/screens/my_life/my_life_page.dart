@@ -30,6 +30,8 @@ import '../../widgets/achievement_card.dart';
 import '../../widgets/progress_card.dart';
 import '../../widgets/empty_state.dart';
 import 'photo_credits_page.dart';
+import 'privacy_page.dart';
+import '../../widgets/save_jar.dart';
 
 class MyLifePage extends StatefulWidget {
   const MyLifePage({super.key});
@@ -268,6 +270,7 @@ class _MyLifePageState extends State<MyLifePage> {
                       title: 'Your journey so far',
                     ),
                   const SizedBox(height: 18),
+                  const JarAccountCard(),
                   _LifeTabs(
                     selected: selectedTab,
                     onChanged: (value) => setState(() => selectedTab = value),
@@ -444,6 +447,20 @@ class _MyLifePageState extends State<MyLifePage> {
           onTap: () => Navigator.push(
             context,
             MaterialPageRoute(builder: (_) => const PhotoCreditsPage()),
+          ),
+        ),
+      ),
+      const SizedBox(height: 8),
+      Card(
+        child: ListTile(
+          key: const ValueKey('my-life-privacy'),
+          leading: const Icon(Icons.lock_outline),
+          title: const Text('Privacy'),
+          subtitle: const Text('Your record stays on this device'),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () => Navigator.push(
+            context,
+            MaterialPageRoute(builder: (_) => const PrivacyPage()),
           ),
         ),
       ),

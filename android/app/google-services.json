@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "724078329247",
+    "project_id": "trijar-33b2e",
+    "storage_bucket": "trijar-33b2e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:724078329247:android:fb9c64243a2a41bf6151aa",
+        "android_client_info": {
+          "package_name": "com.trijar.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-saypCsMQU3JNSpKZvuxIBWzrOeu4Lb4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

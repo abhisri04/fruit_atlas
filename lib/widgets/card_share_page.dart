@@ -4,6 +4,7 @@ import '../models/share_branding_config.dart';
 import '../models/share_highlight.dart';
 import '../services/share_studio_service.dart';
 import '../theme/app_colors.dart';
+import '../services/analytics.dart';
 
 /// Preview a card in story or square format and share it as an image.
 class CardSharePage extends StatefulWidget {
@@ -49,6 +50,7 @@ class _CardSharePageState extends State<CardSharePage> {
         origin: box.localToGlobal(Offset.zero) & box.size,
         fileName: widget.fileName,
       );
+      Analytics.shared(widget.fileName.replaceAll('.png', '')).ignore();
     } catch (_) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(

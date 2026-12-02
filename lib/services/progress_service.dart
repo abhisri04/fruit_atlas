@@ -14,6 +14,7 @@ import 'indian_drinks_repository.dart';
 import 'state_travel_service.dart';
 import '../models/state_travel_status.dart';
 import '../models/india_location_registry.dart';
+import 'analytics.dart';
 
 class ProgressService {
   static const String _categoryProgressPrefix = 'category_item_progress_v1_';
@@ -623,6 +624,7 @@ class ProgressService {
     final events = await _getCompletedIds(_activityEventsKey);
     if (events.add('$date|$ref')) {
       await _setCompletedIds(_activityEventsKey, events);
+      Analytics.itemLogged(ref).ignore();
     }
   }
 
@@ -651,6 +653,7 @@ class ProgressService {
     final events = await _getCompletedIds(_activityEventsKey);
     if (events.add('$date|$typedReference')) {
       await _setCompletedIds(_activityEventsKey, events);
+      Analytics.itemLogged(typedReference).ignore();
     }
   }
 

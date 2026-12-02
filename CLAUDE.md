@@ -26,6 +26,7 @@ Build in this order. Every feature must work at the earlier stages before it dep
 - **Make the record feel valuable.** Capture photos, places, dates and "firsts" so users want to look back at it and show it off.
 - **Sharing is a product, not a button.** Share outputs (cards, passport pages, recaps) should be beautiful and say something about the person, not just dump data. Include subtle "Made with TriJar" branding.
 - **Private by default.** Nothing is shared or visible to others unless the user chooses.
+- **Your data is yours.** Signing in is optional ("Save your jar"): everything works without an account, and signing in backs the jar up so it survives a new phone. We measure how the app is used, with consent, to make it better, but we never sell data, collect only what we use, and anyone can delete their account and data from inside the app. Accounts are for adults (18+).
 - **Retention without guilt.** Keep people coming back with monthly recaps, "this day last year" moments and gentle nudges, not pressure.
 
 ## When reworking older features

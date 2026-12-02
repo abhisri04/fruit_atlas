@@ -11,6 +11,7 @@ import '../screens/hobbies/my_hobbies_page.dart';
 import '../widgets/reward_feedback_host.dart';
 import '../models/app_branding.dart';
 import '../screens/welcome/welcome_page.dart';
+import '../services/jar_sync.dart';
 
 // APP
 // ================================================================
@@ -26,7 +27,14 @@ class FruitAtlasApp extends StatelessWidget {
       theme: AppTheme.light,
       builder: (context, child) =>
           RewardFeedbackHost(child: child ?? const SizedBox.shrink()),
-      home: const WelcomeGate(child: MainNavigationPage()),
+      // Redraws everything after a signed-in jar is merged from the cloud.
+      home: ValueListenableBuilder<int>(
+        valueListenable: JarSync.revision,
+        builder: (context, revision, _) => KeyedSubtree(
+          key: ValueKey('jar-$revision'),
+          child: const WelcomeGate(child: MainNavigationPage()),
+        ),
+      ),
     );
   }
 }
