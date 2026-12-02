@@ -69,7 +69,7 @@ class YearReview {
       'You explored ${sections.length} different parts of life.',
   ];
 
-  String shareText({String appName = 'UPLYFA'}) {
+  String shareText({String appName = 'TriJar'}) {
     final n = moments.length;
     return 'My $year: $n ${n == 1 ? 'moment' : 'moments'}'
         '${firsts.isNotEmpty ? ', ${firsts.length} ${firsts.length == 1 ? 'first' : 'firsts'}' : ''}'

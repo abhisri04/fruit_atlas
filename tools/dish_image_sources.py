@@ -12,7 +12,7 @@ from download_dish_images_pexels import atomic_json, read_json, normal, StopRun
 PIXABAY_LICENSE = 'https://pixabay.com/service/license-summary/'
 HOSTS = {'pixabay.com', 'www.pixabay.com', 'cdn.pixabay.com'}
 PIXABAY_ENDPOINT = 'https://pixabay.com/api/'
-PIXABAY_HEADERS = {'User-Agent': 'UPLYFA/1.0 dish-image-validation'}
+PIXABAY_HEADERS = {'User-Agent': 'TriJar/1.0 dish-image-validation'}
 
 
 def sanitize(value, key):

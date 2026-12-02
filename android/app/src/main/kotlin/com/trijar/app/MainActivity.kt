@@ -1,4 +1,4 @@
-package com.example.fruit_atlas
+package com.trijar.app
 
 import io.flutter.embedding.android.FlutterActivity
 

@@ -159,9 +159,9 @@ class PixabayTests(unittest.TestCase):
         args, kwargs = request.call_args
         self.assertEqual(args, ('https://pixabay.com/api/',))
         self.assertEqual(kwargs['params'], dict(key='test_secret', q='butter chicken', image_type='photo', per_page=3, safesearch='true'))
-        self.assertEqual(kwargs['headers']['User-Agent'], 'UPLYFA/1.0 dish-image-validation')
+        self.assertEqual(kwargs['headers']['User-Agent'], 'TriJar/1.0 dish-image-validation')
         self.assertEqual(kwargs['timeout'], 20)
-        self.assertEqual(kwargs['headers'], {'User-Agent': 'UPLYFA/1.0 dish-image-validation'})
+        self.assertEqual(kwargs['headers'], {'User-Agent': 'TriJar/1.0 dish-image-validation'})
         self.assertNotIn('allow_redirects', kwargs)
         self.assertIn('HTTP status: 200', output.getvalue())
         self.assertIn('Number of hits: 1', output.getvalue())

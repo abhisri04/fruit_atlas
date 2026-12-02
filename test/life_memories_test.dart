@@ -87,7 +87,7 @@ void main() {
     expect(
       nov.shareText(),
       'My November 2026: 2 moments, 1 first and 1 new country. '
-      'Made with UPLYFA.',
+      'Made with TriJar.',
     );
 
     final today = DateTime(2026, 11, 28);

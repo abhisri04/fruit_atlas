@@ -3,7 +3,7 @@
 **What:** the 132 pose illustrations in `assets/images/yoga/` (one per pose in
 `assets/data/yoga_poses.json`).
 
-**Source:** made for UPLYFA by the app's creator with ChatGPT image generation
+**Source:** made for TriJar by the app's creator with ChatGPT image generation
 (OpenAI), and added on 2026-09-16 (commit `28d2d01`). They are AI-generated
 illustrations, not photos of real people, and come from no stock site or
 third-party website.

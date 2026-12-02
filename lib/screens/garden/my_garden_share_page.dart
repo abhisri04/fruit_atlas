@@ -10,7 +10,7 @@ import 'garden_sheets.dart';
 import '../../widgets/share_kit.dart';
 
 /// The words that go with the card when it is shared.
-String gardenShareText(MyGarden garden, {String appName = 'UPLYFA'}) {
+String gardenShareText(MyGarden garden, {String appName = 'TriJar'}) {
   final growing = garden.growing.length;
   final parts = [
     growing == 1 ? '1 plant growing' : '$growing plants growing',

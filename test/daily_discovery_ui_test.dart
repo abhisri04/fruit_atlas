@@ -101,7 +101,7 @@ void main() {
       expect(find.text('Make room for discovery'), findsNothing);
       expect(find.text('Small experiences. A richer you.'), findsNothing);
       expect(find.textContaining('Good '), findsOneWidget);
-      expect(find.text('UPLYFA'), findsOneWidget);
+      expect(find.text('TriJar'), findsOneWidget);
       expect(find.text('A fresh experience picked for you'), findsOneWidget);
       expect(find.text("TODAY'S DISCOVERY"), findsOneWidget);
       expect(find.text('Try Dashehari'), findsOneWidget);

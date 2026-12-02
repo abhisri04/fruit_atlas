@@ -91,7 +91,7 @@ class _IndianDishesPageState extends State<IndianDishesPage> {
       title: 'Share my food map',
       fileName: 'my-indian-food-map.png',
       shareText:
-          "I've tasted $n Indian dishes from ${states.length} states and UTs. Made with UPLYFA.",
+          "I've tasted $n Indian dishes from ${states.length} states and UTs. Made with TriJar.",
       empty: n == 0,
       emptyLabel: 'Taste a dish to share',
       card: (format, branding) => IndiaMapShareCard(

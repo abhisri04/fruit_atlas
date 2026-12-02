@@ -203,7 +203,7 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      expect(find.text('Made with UPLYFA'), findsOneWidget);
+      expect(find.text('Made with TriJar'), findsOneWidget);
 
       final mango = find.byKey(const ValueKey('share-item-fruit:FR001'));
       await tester.ensureVisible(mango);

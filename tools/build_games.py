@@ -1,4 +1,4 @@
-"""Generate assets/data/games.json, the UPLYFA games catalogue.
+"""Generate assets/data/games.json, the TriJar games catalogue.
 
 Run from the repository root:  python tools/build_games.py
 

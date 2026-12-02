@@ -28,7 +28,7 @@ class SpiceRack {
     return list;
   }
 
-  String shareText({String appName = 'UPLYFA'}) {
+  String shareText({String appName = 'TriJar'}) {
     final n = used.length;
     final c = origins.length;
     return "I've cooked with $n ${n == 1 ? 'spice' : 'spices'} from $c "

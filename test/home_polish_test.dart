@@ -58,8 +58,8 @@ void main() {
         find.byType(GamificationHeader),
       );
       expect(header.summary.experienceCount, 3);
-      expect(header.title, 'UPLYFA');
-      expect(find.text('UPLYFA'), findsOneWidget);
+      expect(header.title, 'TriJar');
+      expect(find.text('TriJar'), findsOneWidget);
       expect(find.textContaining('Fruit Atlas'), findsNothing);
       final cards = tester
           .widgetList<JourneyCard>(find.byType(JourneyCard))

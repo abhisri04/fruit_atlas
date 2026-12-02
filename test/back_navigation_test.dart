@@ -86,12 +86,12 @@ void main() {
         // navigation frame without waiting for unrelated loading animations.
         await tester.pump(const Duration(milliseconds: 300));
         expect(tester.widget<NavigationBar>(navigation).selectedIndex, 0);
-        expect(find.text('Press back again to exit UPLYFA'), findsNothing);
+        expect(find.text('Press back again to exit TriJar'), findsNothing);
       }
 
       await tester.binding.handlePopRoute();
       await tester.pump();
-      expect(find.text('Press back again to exit UPLYFA'), findsOneWidget);
+      expect(find.text('Press back again to exit TriJar'), findsOneWidget);
 
       await tester.binding.handlePopRoute();
       await tester.pump();

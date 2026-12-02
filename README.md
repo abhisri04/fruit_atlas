@@ -1,10 +1,10 @@
-# UPLYFA
+# TriJar
 
 **Experience more.** A Flutter app for collecting real-life experiences across India: fruits, dishes and drinks to try, yoga poses to learn, places and pilgrimages to visit, and books to read. Progress earns XP, levels, streaks, achievements and a daily quest.
 
 The app is fully offline. All content ships as JSON assets and progress is stored on the device with `shared_preferences`.
 
-> The internal Dart package is still named `fruit_atlas`, and the Android/iOS bundle IDs, class names and persistence keys keep their original names so existing installs retain progress. See [docs/uplyfa_branding_migration.md](docs/uplyfa_branding_migration.md).
+> The app was renamed from TriJar to TriJar on 2026-12-02. The internal Dart package is still named `fruit_atlas`, and persistence keys keep their original names so existing progress is kept. The Android and iOS app IDs are now `com.trijar.app`.
 
 ## Features
 

@@ -44,7 +44,7 @@ class MonthRecap {
     ];
   }
 
-  String shareText({String appName = 'UPLYFA'}) {
+  String shareText({String appName = 'TriJar'}) {
     final n = moments.length;
     return 'My $title: $n ${n == 1 ? 'moment' : 'moments'}'
         '${firsts > 0 ? ', $firsts ${firsts == 1 ? 'first' : 'firsts'}' : ''}'

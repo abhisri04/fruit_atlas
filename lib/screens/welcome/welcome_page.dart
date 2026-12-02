@@ -36,7 +36,7 @@ class _WelcomeGateState extends State<WelcomeGate> {
   };
 }
 
-/// Three short screens: what UPLYFA is, how it works, and what you're into.
+/// Three short screens: what TriJar is, how it works, and what you're into.
 class WelcomePage extends StatefulWidget {
   final VoidCallback onDone;
   const WelcomePage({super.key, required this.onDone});

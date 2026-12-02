@@ -354,7 +354,7 @@ void main() {
       subtitle: "I've read 2 Classics books.",
       progressCurrent: 2,
       collectionType: 'genre',
-      shareText: "I've read 2 Classics books. — UPLYFA — Experience more.",
+      shareText: "I've read 2 Classics books. — TriJar — Experience more.",
     );
     await service.share(payload);
     expect(gateway.text, payload.shareText);
@@ -374,7 +374,7 @@ void main() {
               progressCurrent: 2,
               collectionType: 'author',
               shareText:
-                  "I've read 2 books by Premchand. — UPLYFA — Experience more.",
+                  "I've read 2 books by Premchand. — TriJar — Experience more.",
             ),
             shareService: BookShareService(gateway: gateway),
           ),
@@ -397,7 +397,7 @@ void main() {
               subtitle: 'Two Classics read',
               progressCurrent: 2,
               collectionType: 'genre',
-              shareText: 'Two Classics read — UPLYFA — Experience more.',
+              shareText: 'Two Classics read — TriJar — Experience more.',
             ),
             shareService: BookShareService(
               gateway: _ThrowingBookShareGateway(),

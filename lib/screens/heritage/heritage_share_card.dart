@@ -32,7 +32,7 @@ class HeritageTrail {
     return list;
   }
 
-  String shareText({String appName = 'UPLYFA'}) =>
+  String shareText({String appName = 'TriJar'}) =>
       "I've seen ${seen.length} of India's ${atlas.sites.length} World "
       'Heritage Sites. Made with $appName.';
 }

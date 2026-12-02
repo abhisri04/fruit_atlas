@@ -174,7 +174,7 @@ class _GenericChecklistChallengePageState
       fileName: 'my-${c.id}.png',
       shareText:
           "I've ${c.progressVerb} $n ${n == 1 ? c.singularNoun ?? 'thing' : c.pluralNoun ?? 'things'} "
-          'in ${c.name}. Made with UPLYFA.',
+          'in ${c.name}. Made with TriJar.',
       empty: done.isEmpty,
       emptyLabel: 'Tick something off to share',
       card: (format, branding) => c.categoryId == 'watch'

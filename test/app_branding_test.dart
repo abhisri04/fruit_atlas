@@ -10,7 +10,7 @@ import 'package:fruit_atlas/models/share_branding_config.dart';
 
 void main() {
   test('canonical branding is shared by visual and book share defaults', () {
-    expect(AppBranding.appName, 'UPLYFA');
+    expect(AppBranding.appName, 'TriJar');
     expect(AppBranding.tagline, 'Experience more.');
     const branding = ShareBrandingConfig();
     expect(branding.appName, AppBranding.appName);
@@ -37,10 +37,10 @@ void main() {
         },
       ),
     );
-    expect(app.title, 'UPLYFA');
+    expect(app.title, 'TriJar');
   });
 
-  test('installed labels and web metadata mirror the canonical branding; package ID stays stable', () {
+  test('installed labels and web metadata mirror the canonical branding; app ID is com.trijar.app', () {
     final manifest = File('android/app/src/main/AndroidManifest.xml')
         .readAsStringSync();
     expect(manifest, contains('android:label="@string/app_name"'));
@@ -50,7 +50,10 @@ void main() {
     );
     expect(
       File('android/app/build.gradle.kts').readAsStringSync(),
-      contains('applicationId = "com.example.fruit_atlas"'),
+      allOf(
+        contains('applicationId = "com.trijar.app"'),
+        contains('namespace = "com.trijar.app"'),
+      ),
     );
     final web = jsonDecode(
       File('web/manifest.json').readAsStringSync(),
@@ -63,8 +66,9 @@ void main() {
       contains('<title>${AppBranding.appName}</title>'),
     );
     for (final path in ['ios/Runner/Info.plist', 'macos/Runner/Info.plist']) {
+      // Line endings vary by checkout (CRLF on Windows), so compare LF.
       expect(
-        File(path).readAsStringSync(),
+        File(path).readAsStringSync().replaceAll('\r\n', '\n'),
         contains(
           '<key>CFBundleDisplayName</key>\n\t<string>${AppBranding.appName}</string>',
         ),

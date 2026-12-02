@@ -31,7 +31,7 @@ class BrewMap {
     return list;
   }
 
-  String shareText({String appName = 'UPLYFA'}) {
+  String shareText({String appName = 'TriJar'}) {
     final c = origins.length;
     return "I've tried $teas ${teas == 1 ? 'tea' : 'teas'} and $coffees "
         '${coffees == 1 ? 'coffee' : 'coffees'} from $c '

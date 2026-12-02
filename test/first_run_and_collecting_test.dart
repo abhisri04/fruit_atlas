@@ -60,7 +60,7 @@ void main() {
       );
       await tester.pumpAndSettle();
       expect(find.text('the app'), findsNothing);
-      expect(find.text('UPLYFA'), findsOneWidget);
+      expect(find.text('TriJar'), findsOneWidget);
       await tester.tap(find.byKey(const ValueKey('welcome-next')));
       await tester.pumpAndSettle();
       expect(find.text('How it works'), findsOneWidget);

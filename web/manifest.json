@@ -1,7 +1,7 @@
 {
     "id": "./",
-    "name": "UPLYFA",
-    "short_name": "UPLYFA",
+    "name": "TriJar",
+    "short_name": "TriJar",
     "start_url": "./",
     "scope": "./",
     "display": "standalone",

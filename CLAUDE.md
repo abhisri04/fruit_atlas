@@ -1,4 +1,4 @@
-# UPLYFA — Product Vision
+# TriJar — Product Vision
 
 Read this before building any new feature or changing an existing one.
 
@@ -6,7 +6,7 @@ Read this before building any new feature or changing an existing one.
 
 Help people **experience more in life**: try hobbies (small or big), explore new places and things, keep a record of all of it, and share it with the people they care about.
 
-Uplyfa is a **record of a life well lived**, not a set of separate features.
+TriJar is a **record of a life well lived**, not a set of separate features.
 
 ## Core principle: personal first, social on top
 
@@ -24,7 +24,7 @@ Build in this order. Every feature must work at the earlier stages before it dep
 - **Logging takes seconds.** One tap, an optional photo, done. If it feels like homework, simplify it.
 - **Celebrate what's added, not what's missed.** A broken streak should never feel like failure. Prefer gentle recovery ("pick up where you left off") over loss.
 - **Make the record feel valuable.** Capture photos, places, dates and "firsts" so users want to look back at it and show it off.
-- **Sharing is a product, not a button.** Share outputs (cards, passport pages, recaps) should be beautiful and say something about the person, not just dump data. Include subtle "Made with Uplyfa" branding.
+- **Sharing is a product, not a button.** Share outputs (cards, passport pages, recaps) should be beautiful and say something about the person, not just dump data. Include subtle "Made with TriJar" branding.
 - **Private by default.** Nothing is shared or visible to others unless the user chooses.
 - **Retention without guilt.** Keep people coming back with monthly recaps, "this day last year" moments and gentle nudges, not pressure.
 

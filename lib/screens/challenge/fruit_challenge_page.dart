@@ -155,7 +155,7 @@ class _FruitChallengePageState extends State<FruitChallengePage> {
       title: 'Share my fruits',
       fileName: 'my-fruits-of-india.png',
       shareText:
-          "I've tasted $n of India's ${fruits.length} fruits. Made with UPLYFA.",
+          "I've tasted $n of India's ${fruits.length} fruits. Made with TriJar.",
       empty: n == 0,
       emptyLabel: 'Taste a fruit to share',
       card: (format, branding) => IndiaMapShareCard(

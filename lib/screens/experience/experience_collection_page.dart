@@ -104,7 +104,7 @@ class _ExperienceCollectionPageState extends State<ExperienceCollectionPage> {
       title: 'Share ${c.title}',
       fileName: 'my-${c.id}.png',
       shareText:
-          "I've ${c.completionVerb} ${done.length} of ${c.contextName}'s ${c.title.toLowerCase()}. Made with UPLYFA.",
+          "I've ${c.completionVerb} ${done.length} of ${c.contextName}'s ${c.title.toLowerCase()}. Made with TriJar.",
       empty: done.isEmpty,
       emptyLabel: 'Tick one off to share',
       card: (format, branding) => CollectionShareCard(

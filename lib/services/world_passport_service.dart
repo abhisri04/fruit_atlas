@@ -53,7 +53,7 @@ class WorldPassport {
       if (c.firstAt case final at? when at.year == year && at.month == month) c,
   ];
 
-  String shareText({String appName = 'UPLYFA'}) =>
+  String shareText({String appName = 'TriJar'}) =>
       "I've explored $count ${count == 1 ? 'country' : 'countries'} on "
       '${continents.length} ${continents.length == 1 ? 'continent' : 'continents'} '
       'through what I taste, make and visit. Made with $appName.';

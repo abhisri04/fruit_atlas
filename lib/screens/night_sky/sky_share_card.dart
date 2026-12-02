@@ -26,7 +26,7 @@ class SkyLog {
     return list;
   }
 
-  String shareText({String appName = 'UPLYFA'}) {
+  String shareText({String appName = 'TriJar'}) {
     final n = seen.length;
     return "I've spotted $n ${n == 1 ? 'thing' : 'things'} in the night sky. "
         'Made with $appName.';

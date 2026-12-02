@@ -116,7 +116,7 @@ class _JyotirlingaChallengePageState extends State<JyotirlingaChallengePage> {
       context,
       title: 'Share my yatra',
       fileName: 'my-jyotirlinga-yatra.png',
-      shareText: "I've visited $n of the 12 Jyotirlingas. Made with UPLYFA.",
+      shareText: "I've visited $n of the 12 Jyotirlingas. Made with TriJar.",
       empty: n == 0,
       emptyLabel: 'Visit a Jyotirlinga to share',
       card: (format, branding) => IndiaMapShareCard(

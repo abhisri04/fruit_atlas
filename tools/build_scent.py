@@ -1,4 +1,4 @@
-"""Generate the UPLYFA scent catalogues.
+"""Generate the TriJar scent catalogues.
 
 Run from the repository root:  python tools/build_scent.py
 

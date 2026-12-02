@@ -166,7 +166,7 @@ void main() {
         );
         await tester.pumpAndSettle();
         expect(tester.takeException(), isNull);
-        expect(find.text('UPLYFA'), findsNWidgets(2));
+        expect(find.text('TriJar'), findsNWidgets(2));
         expect(find.text('Experience more.'), findsOneWidget);
         await tester.runAsync(() async {
           final png = await const ShareStudioService().renderCard(key);

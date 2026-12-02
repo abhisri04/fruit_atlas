@@ -1,4 +1,4 @@
-"""Generate the UPLYFA Garden & Plants catalogues.
+"""Generate the TriJar Garden & Plants catalogues.
 
 Run from the repository root:  python tools/build_garden.py
 

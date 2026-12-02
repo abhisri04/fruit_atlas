@@ -13,7 +13,7 @@ class PhraseLog {
 
   List<PhraseLanguage> get languages => book.started(learned);
 
-  String shareText({String appName = 'UPLYFA'}) {
+  String shareText({String appName = 'TriJar'}) {
     final n = languages.length;
     return "I've learned ${learned.length} "
         '${learned.length == 1 ? 'phrase' : 'phrases'} in $n Indian '

@@ -83,7 +83,7 @@ class _PhotoCreditsPageState extends State<PhotoCreditsPage> {
       Text(
         'Thank you to everyone whose photos help you see what to look for. '
         'These $count photos are used under the licences shown; some were '
-        'cropped and resized. The Yoga pose images were made for UPLYFA with '
+        'cropped and resized. The Yoga pose images were made for TriJar with '
         'AI image generation (ChatGPT).',
         style: const TextStyle(color: AppColors.muted, height: 1.4),
       ),

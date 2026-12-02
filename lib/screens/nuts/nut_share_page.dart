@@ -33,7 +33,7 @@ class NutPassport {
     return list;
   }
 
-  String shareText({String appName = 'UPLYFA'}) {
+  String shareText({String appName = 'TriJar'}) {
     final n = tried.length;
     final c = origins.length;
     return "I've tasted $n ${n == 1 ? 'nut' : 'nuts'} from "

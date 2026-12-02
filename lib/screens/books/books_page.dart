@@ -59,7 +59,7 @@ class _BooksPageState extends State<BooksPage> {
       title: 'Share my bookshelf',
       fileName: 'my-bookshelf.png',
       shareText:
-          "I've read $n great ${n == 1 ? 'book' : 'books'}. Made with UPLYFA.",
+          "I've read $n great ${n == 1 ? 'book' : 'books'}. Made with TriJar.",
       empty: n == 0,
       emptyLabel: 'Read a book to share',
       card: (format, branding) => BooksShareCard(

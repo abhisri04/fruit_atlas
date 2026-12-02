@@ -31,7 +31,7 @@ class BirdList {
     return list;
   }
 
-  String shareText({String appName = 'UPLYFA'}) {
+  String shareText({String appName = 'TriJar'}) {
     final n = seen.length;
     return "I've spotted $n ${n == 1 ? 'bird' : 'birds'} of India. "
         'Made with $appName.';

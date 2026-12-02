@@ -34,7 +34,7 @@ class MixBook {
     return list;
   }
 
-  String shareText({String appName = 'UPLYFA'}) {
+  String shareText({String appName = 'TriJar'}) {
     final n = made.length;
     final c = origins.length;
     return "I've mixed $n ${n == 1 ? 'drink' : 'drinks'} from "

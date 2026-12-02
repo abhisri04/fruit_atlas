@@ -241,7 +241,7 @@ void main() {
     expect(
       gardenShareText(garden),
       'My garden: 1 plant growing, first harvest from my Chilli. '
-      'Made with UPLYFA.',
+      'Made with TriJar.',
     );
   });
 

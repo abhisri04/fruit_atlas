@@ -1,4 +1,4 @@
-"""Generate assets/data/easy_hobbies.json, the UPLYFA hobby catalogue.
+"""Generate assets/data/easy_hobbies.json, the TriJar hobby catalogue.
 
 Run from the repository root:  python tools/build_easy_hobbies.py
 

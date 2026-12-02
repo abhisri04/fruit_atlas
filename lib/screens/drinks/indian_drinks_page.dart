@@ -91,7 +91,7 @@ class _IndianDrinksPageState extends State<IndianDrinksPage> {
       context,
       title: 'Share my drinks map',
       fileName: 'my-indian-drinks.png',
-      shareText: "I've tried $n drinks from across India. Made with UPLYFA.",
+      shareText: "I've tried $n drinks from across India. Made with TriJar.",
       empty: n == 0,
       emptyLabel: 'Try a drink to share',
       card: (format, branding) => IndiaMapShareCard(
