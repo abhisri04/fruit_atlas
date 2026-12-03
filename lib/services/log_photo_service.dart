@@ -1,9 +1,8 @@
-import 'dart:convert';
-
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'analytics.dart';
+import 'photo_store.dart';
 
 /// One optional photo for anything you log ("nut:nut_cashew",
 /// "mix:mix_mojito"), kept on this device only.
@@ -28,23 +27,14 @@ abstract final class LogPhotoService {
   static Future<Uint8List?> photo(String reference) async {
     final cached = _cache[reference];
     if (cached != null) return cached;
-    final raw = (await SharedPreferences.getInstance()).getString(
-      '$_prefix$reference',
-    );
-    if (raw == null) return null;
-    try {
-      return _cache[reference] = base64Decode(raw);
-    } catch (_) {
-      return null;
-    }
+    final bytes = await PhotoStore.read('$_prefix$reference');
+    if (bytes == null) return null;
+    return _cache[reference] = bytes;
   }
 
   static Future<void> setPhoto(String reference, Uint8List bytes) async {
     final prefs = await SharedPreferences.getInstance();
-    final saved = await prefs.setString(
-      '$_prefix$reference',
-      base64Encode(bytes),
-    );
+    final saved = await PhotoStore.write('$_prefix$reference', bytes);
     if (!saved) throw StateError('Could not save the photo');
     _cache[reference] = bytes;
     final refs = await references();
@@ -58,7 +48,7 @@ abstract final class LogPhotoService {
   static Future<void> remove(String reference) async {
     final prefs = await SharedPreferences.getInstance();
     _cache.remove(reference);
-    await prefs.remove('$_prefix$reference');
+    await PhotoStore.delete('$_prefix$reference');
     final refs = await references();
     if (refs.remove(reference)) {
       await prefs.setStringList(_indexKey, refs.toList()..sort());

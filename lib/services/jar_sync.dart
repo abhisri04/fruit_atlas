@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'accounts.dart';
 import 'analytics.dart';
+import 'photo_store.dart';
 
 /// Where a signed-in person's jar is kept in the cloud (Firestore).
 abstract class JarCloud {
@@ -32,8 +33,9 @@ abstract final class JarSync {
     'log_photo_refs_v1',
   };
 
+  /// Photos (every kind) stay on the device; they're far too big to copy.
   static bool isSynced(String key) =>
-      !_deviceOnly.contains(key) && !key.startsWith('log_photo_v1_');
+      !_deviceOnly.contains(key) && !PhotoStore.isPhotoKey(key);
 
   static Future<Map<String, Object?>> localSnapshot() async {
     final prefs = await SharedPreferences.getInstance();

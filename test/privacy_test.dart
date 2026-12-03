@@ -46,6 +46,11 @@ void main() {
       'firebase_auth',
       'cloud_firestore',
       'firebase_crashlytics',
+      // Finds the app's private folder for photo files; sends nothing.
+      'path_provider',
+      // Android's own Google account picker for "Continue with Google";
+      // hands the sign-in to Firebase Authentication, as the policy says.
+      'google_sign_in',
     });
     // Collapse line breaks so wrapped phrases still match.
     final policy = File('web/privacy.html')

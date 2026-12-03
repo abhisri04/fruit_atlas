@@ -7,6 +7,7 @@ import '../models/state_travel_status.dart';
 import '../models/trip.dart';
 import 'progress_service.dart';
 import 'state_travel_service.dart';
+import 'photo_store.dart';
 
 /// Stores trips on the device (private unless shared) and stamps India
 /// Passport for every place a trip went.
@@ -55,11 +56,7 @@ abstract final class TripService {
     final previous = current.trips.where((t) => t.id == trip.id).firstOrNull;
     if (photo != null) {
       final photoId = 'photo_${DateTime.now().microsecondsSinceEpoch}';
-      final prefs = await SharedPreferences.getInstance();
-      if (!await prefs.setString(
-        '$_photoPrefix$photoId',
-        base64Encode(photo),
-      )) {
+      if (!await PhotoStore.write('$_photoPrefix$photoId', photo)) {
         throw StateError('Could not save the photo');
       }
       _photoCache[photoId] = photo;
@@ -97,22 +94,14 @@ abstract final class TripService {
   static Future<Uint8List?> photo(String photoId) async {
     final cached = _photoCache[photoId];
     if (cached != null) return cached;
-    final raw = (await SharedPreferences.getInstance()).getString(
-      '$_photoPrefix$photoId',
-    );
-    if (raw == null) return null;
-    try {
-      return _photoCache[photoId] = base64Decode(raw);
-    } on FormatException {
-      return null;
-    }
+    final bytes = await PhotoStore.read('$_photoPrefix$photoId');
+    if (bytes == null) return null;
+    return _photoCache[photoId] = bytes;
   }
 
   static Future<void> _deletePhoto(String photoId) async {
     _photoCache.remove(photoId);
-    await (await SharedPreferences.getInstance()).remove(
-      '$_photoPrefix$photoId',
-    );
+    await PhotoStore.delete('$_photoPrefix$photoId');
   }
 
   static Future<void> _stamp(List<String> stateIds, DateTime at) async {

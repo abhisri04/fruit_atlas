@@ -1,0 +1,6 @@
+# Use forward slashes in the path. Copy this file to android/key.properties (which Git ignores) and fill in
+# the passwords you chose when creating the upload key. Never commit it.
+storeFile=C:/Users/abhis/trijar-keys/trijar-upload.jks
+storePassword=PASTE_YOUR_STORE_PASSWORD
+keyAlias=upload
+keyPassword=PASTE_YOUR_KEY_PASSWORD

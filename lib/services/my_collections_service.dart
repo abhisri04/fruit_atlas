@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'progress_service.dart';
+import 'photo_store.dart';
 
 /// One thing in someone's collection: a pair of sneakers, a coin, a stamp.
 class CollectedThing {
@@ -204,11 +205,7 @@ abstract final class MyCollectionsService {
     String? photoId;
     if (photo != null) {
       photoId = 'p_${at.microsecondsSinceEpoch}_${_counter++}';
-      final prefs = await SharedPreferences.getInstance();
-      if (!await prefs.setString(
-        '$_photoPrefix$photoId',
-        base64Encode(photo),
-      )) {
+      if (!await PhotoStore.write('$_photoPrefix$photoId', photo)) {
         throw StateError('Could not save the photo');
       }
       _photoCache[photoId] = photo;
@@ -253,9 +250,7 @@ abstract final class MyCollectionsService {
     });
     if (thing?.photoId case final photo?) {
       _photoCache.remove(photo);
-      await (await SharedPreferences.getInstance()).remove(
-        '$_photoPrefix$photo',
-      );
+      await PhotoStore.delete('$_photoPrefix$photo');
     }
   }
 
@@ -324,14 +319,8 @@ abstract final class MyCollectionsService {
   static Future<Uint8List?> photo(String photoId) async {
     final cached = _photoCache[photoId];
     if (cached != null) return cached;
-    final raw = (await SharedPreferences.getInstance()).getString(
-      '$_photoPrefix$photoId',
-    );
-    if (raw == null) return null;
-    try {
-      return _photoCache[photoId] = base64Decode(raw);
-    } on FormatException {
-      return null;
-    }
+    final bytes = await PhotoStore.read('$_photoPrefix$photoId');
+    if (bytes == null) return null;
+    return _photoCache[photoId] = bytes;
   }
 }

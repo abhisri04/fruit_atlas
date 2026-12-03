@@ -4,6 +4,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:flutter/foundation.dart';
+import 'package:google_sign_in/google_sign_in.dart';
 
 import '../firebase_options.dart';
 import 'accounts.dart';
@@ -86,17 +87,55 @@ class FirebaseAccounts extends AccountBackend {
   void listen(void Function(JarAccount?) onChange) =>
       _auth.authStateChanges().listen((user) => onChange(_from(user)));
 
+  /// The "web client" Firebase made for Google sign-in; Android's account
+  /// picker needs it to hand back a token Firebase accepts.
+  static const _webClientId =
+      '724078329247-1eq6r8grcbi8sf13c35oa2m6dfg7hrfi.apps.googleusercontent.com';
+
+  static bool get _nativeGoogle =>
+      !kIsWeb && defaultTargetPlatform == TargetPlatform.android;
+
+  static Future<void>? _googleReady;
+
   @override
   Future<JarAccount?> signInWithGoogle() async {
-    final provider = GoogleAuthProvider()..addScope('email');
     try {
+      if (_nativeGoogle) return _from((await _googleOnAndroid()).user);
+      final provider = GoogleAuthProvider()..addScope('email');
       final result = kIsWeb
           ? await _auth.signInWithPopup(provider)
           : await _auth.signInWithProvider(provider);
       return _from(result.user);
     } on FirebaseAuthException catch (e) {
       throw AccountException(_message(e));
+    } on GoogleSignInException catch (e) {
+      throw AccountException(
+        e.code == GoogleSignInExceptionCode.canceled
+            ? 'Sign-in was cancelled.'
+            : 'Couldn\'t sign in with Google. Please try again. '
+                  '(${e.code.name})',
+      );
     }
+  }
+
+  /// Android's own account sheet: pick an account and you're straight back
+  /// in TriJar, with no browser page in between.
+  Future<UserCredential> _googleOnAndroid() async {
+    final google = GoogleSignIn.instance;
+    try {
+      await (_googleReady ??= google.initialize(serverClientId: _webClientId));
+    } catch (_) {
+      _googleReady = null;
+      rethrow;
+    }
+    final account = await google.authenticate();
+    final idToken = account.authentication.idToken;
+    if (idToken == null) {
+      throw FirebaseAuthException(code: 'missing-id-token');
+    }
+    return _auth.signInWithCredential(
+      GoogleAuthProvider.credential(idToken: idToken),
+    );
   }
 
   @override
@@ -131,7 +170,13 @@ class FirebaseAccounts extends AccountBackend {
   }
 
   @override
-  Future<void> signOut() => _auth.signOut();
+  Future<void> signOut() async {
+    await _auth.signOut();
+    // So the account picker asks again next time instead of reusing it.
+    if (_nativeGoogle && _googleReady != null) {
+      await GoogleSignIn.instance.signOut().catchError((_) {});
+    }
+  }
 
   @override
   Future<void> deleteAccount() async {
@@ -156,7 +201,8 @@ class FirebaseAccounts extends AccountBackend {
       'For your safety, sign out and sign in again, then delete.',
     'popup-closed-by-user' ||
     'web-context-canceled' => 'Sign-in was cancelled.',
-    _ => 'Couldn\'t sign in. Please try again.',
+    // The code helps work out what went wrong if someone reports it.
+    _ => 'Couldn\'t sign in. Please try again. (${e.code})',
   };
 }
 

@@ -7,6 +7,7 @@ import '../models/garden_starter.dart';
 import '../models/item.dart';
 import '../models/my_garden.dart';
 import 'progress_service.dart';
+import 'photo_store.dart';
 
 /// Stores My Garden on the device (private by default) and rewards growing
 /// without ever counting what was missed.
@@ -158,8 +159,7 @@ abstract final class MyGardenService {
     final index = current.logs.indexWhere((l) => l.id == logId);
     if (index < 0) throw StateError('No such log: $logId');
     final photoId = _newId('photo', DateTime.now());
-    final prefs = await SharedPreferences.getInstance();
-    if (!await prefs.setString('$_photoPrefix$photoId', base64Encode(bytes))) {
+    if (!await PhotoStore.write('$_photoPrefix$photoId', bytes)) {
       throw StateError('Could not save the photo');
     }
     _photoCache[photoId] = bytes;
@@ -173,20 +173,14 @@ abstract final class MyGardenService {
   static Future<Uint8List?> photo(String photoId) async {
     final cached = _photoCache[photoId];
     if (cached != null) return cached;
-    final prefs = await SharedPreferences.getInstance();
-    final raw = prefs.getString('$_photoPrefix$photoId');
-    if (raw == null) return null;
-    try {
-      return _photoCache[photoId] = base64Decode(raw);
-    } on FormatException {
-      return null;
-    }
+    final bytes = await PhotoStore.read('$_photoPrefix$photoId');
+    if (bytes == null) return null;
+    return _photoCache[photoId] = bytes;
   }
 
   static Future<void> _deletePhoto(String photoId) async {
     _photoCache.remove(photoId);
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.remove('$_photoPrefix$photoId');
+    await PhotoStore.delete('$_photoPrefix$photoId');
   }
 
   /// "Let it go": moves a plant to Lessons learned, with what they learned.
