@@ -43,7 +43,7 @@ Start your jar today, and experience more.
 Lifestyle (alternative: Travel & Local)
 
 ## Contact
-Email: hello@trijar.com
+Email: trijar.app@gmail.com
 Privacy policy: https://abhisri04.github.io/fruit_atlas/privacy.html
 
 ## Graphics

@@ -139,7 +139,7 @@ class PrivacyPage extends StatelessWidget {
         ),
         const SizedBox(height: 4),
         const Text(
-          'Questions? hello@trijar.com',
+          'Questions? trijar.app@gmail.com',
           style: TextStyle(color: AppColors.muted),
         ),
       ],

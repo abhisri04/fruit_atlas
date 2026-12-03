@@ -10,7 +10,7 @@ void main() {
     final html = File('web/privacy.html').readAsStringSync();
     expect(html, contains('<title>Privacy policy · TriJar</title>'));
     expect(html, contains('We don\'t'));
-    expect(html, contains('hello@trijar.com'));
+    expect(html, contains('trijar.app@gmail.com'));
     expect(
       PrivacyPage.policyUrl,
       'https://abhisri04.github.io/fruit_atlas/privacy.html',
