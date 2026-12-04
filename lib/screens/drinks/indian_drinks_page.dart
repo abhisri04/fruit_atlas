@@ -11,6 +11,7 @@ import '../../widgets/log_photo_tile.dart';
 import '../../widgets/share_kit.dart';
 import '../../widgets/category_share_cards.dart';
 import '../../services/india_map_repository.dart';
+import '../../models/count_label.dart';
 
 String drinkLabel(String value) => value
     .split('_')
@@ -91,7 +92,8 @@ class _IndianDrinksPageState extends State<IndianDrinksPage> {
       context,
       title: 'Share my drinks map',
       fileName: 'my-indian-drinks.png',
-      shareText: "I've tried $n drinks from across India. Made with TriJar.",
+      shareText:
+          "I've tried ${countLabel(n, 'drink')} from across India. Made with TriJar.",
       empty: n == 0,
       emptyLabel: 'Try a drink to share',
       card: (format, branding) => IndiaMapShareCard(
@@ -234,7 +236,7 @@ class _IndianDrinksPageState extends State<IndianDrinksPage> {
               _DrinkEntryCard(
                 icon: drinkTypeIcon(type.id),
                 title: type.label,
-                subtitle: '${typeCounts[type.id]} drinks',
+                subtitle: countLabel(typeCounts[type.id] ?? 0, 'drink'),
                 completed: data.drinks
                     .where(
                       (drink) =>

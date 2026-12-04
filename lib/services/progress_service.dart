@@ -42,6 +42,41 @@ class ProgressService {
     );
   }
 
+  /// Moves reading progress off books that were merged into another copy
+  /// (catalogue clean-up), so nobody loses a book they logged. Progress on
+  /// books removed outright is left alone: it still counts as read.
+  static Future<void> migrateRetiredBooks(Map<String, String?> retired) async {
+    final redirects = {for (final e in retired.entries) e.key: ?e.value};
+    if (redirects.isEmpty) return;
+    final all = await getBookProgress();
+    final saved = await getSavedEntityReferences();
+    var changed = false;
+    for (final MapEntry(key: from, value: to) in redirects.entries) {
+      if (all.remove(from) case final old?) {
+        changed = true;
+        all[to] ??= BookProgress(
+          bookId: to,
+          status: old.status,
+          readLanguages: old.readLanguages,
+          currentLanguage: old.currentLanguage,
+          firstReadAt: old.firstReadAt,
+          lastUpdatedAt: old.lastUpdatedAt,
+        );
+      }
+      if (saved.remove('book:$from')) {
+        changed = true;
+        saved.add('book:$to');
+      }
+    }
+    if (!changed) return;
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString(
+      _bookProgressKey,
+      jsonEncode(all.map((id, value) => MapEntry(id, value.toJson()))),
+    );
+    await _setCompletedIds(_savedEntityReferencesKey, saved);
+  }
+
   static Future<BookProgress> setBookStatus({
     required Book book,
     required BookStatus status,
@@ -643,7 +678,7 @@ class ProgressService {
           kind: CelebrationKind.canonicalCompletion,
           intensity: CelebrationIntensity.small,
           title: 'Experience complete',
-          message: 'Another experience added to your Life.',
+          message: 'Added to your jar',
           xp: 10,
         ),
       );

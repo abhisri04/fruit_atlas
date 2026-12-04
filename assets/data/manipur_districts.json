@@ -5,144 +5,336 @@
       "name": "Imphal West",
       "state_id": "manipur",
       "state_name": "Manipur",
-      "description": "Imphal West is a district of Manipur.",
+      "description": "Home to Manipur's capital, Imphal.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kangla Fort",
+        "Ima Keithel",
+        "Polo"
+      ],
+      "explore": [
+        "Kangla Fort",
+        "Ima Keithel women's market",
+        "Manipur State Museum"
+      ],
+      "trivia": "Ima Keithel is one of the world's largest markets run only by women.",
+      "content_status": "editorial"
     },
     {
       "id": "district_manipur_imphal_east",
       "name": "Imphal East",
       "state_id": "manipur",
       "state_name": "Manipur",
-      "description": "Imphal East is a district of Manipur.",
+      "description": "A district with temples and historic sites.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Shree Govindajee temple",
+        "Polo",
+        "Manipuri dance"
+      ],
+      "explore": [
+        "Shree Govindajee temple",
+        "Khonghampat orchidarium",
+        "Local markets"
+      ],
+      "trivia": "Modern polo is believed to have roots in Manipur.",
+      "content_status": "editorial"
     },
     {
       "id": "district_manipur_ukhrul",
       "name": "Ukhrul",
       "state_id": "manipur",
       "state_name": "Manipur",
-      "description": "Ukhrul is a district of Manipur.",
+      "description": "A Tangkhul Naga district known for the Shirui lily.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Shirui lily",
+        "Hills",
+        "Tangkhul Naga culture"
+      ],
+      "explore": [
+        "Shirui Kashong peak",
+        "Khangkhui cave",
+        "Local villages"
+      ],
+      "trivia": "The Shirui lily grows only on the Shirui hills.",
+      "content_status": "editorial"
     },
     {
       "id": "district_manipur_senapati",
       "name": "Senapati",
       "state_id": "manipur",
       "state_name": "Manipur",
-      "description": "Senapati is a district of Manipur.",
+      "description": "A hilly Naga district.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Naga culture",
+        "Rice terraces"
+      ],
+      "explore": [
+        "Maram village",
+        "Local villages",
+        "Hill views"
+      ],
+      "trivia": "Senapati is on the Imphal-Kohima route.",
+      "content_status": "editorial"
     },
     {
       "id": "district_manipur_thoubal",
       "name": "Thoubal",
       "state_id": "manipur",
       "state_name": "Manipur",
-      "description": "Thoubal is a district of Manipur.",
+      "description": "A valley district known for farming and handloom.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Handloom",
+        "Farming",
+        "Lakes"
+      ],
+      "explore": [
+        "Local markets",
+        "Waithou lake",
+        "Villages"
+      ],
+      "trivia": "Thoubal has many handloom weavers.",
+      "content_status": "editorial"
     },
     {
       "id": "district_manipur_bishnupur",
       "name": "Bishnupur",
       "state_id": "manipur",
       "state_name": "Manipur",
-      "description": "Bishnupur is a district of Manipur.",
+      "description": "A district with Loktak lake.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Loktak lake",
+        "Keibul Lamjao",
+        "Sangai deer"
+      ],
+      "explore": [
+        "Loktak lake",
+        "Keibul Lamjao National Park",
+        "Moirang INA memorial"
+      ],
+      "trivia": "Keibul Lamjao is the world's only floating national park.",
+      "content_status": "editorial"
     },
     {
       "id": "district_manipur_tamenglong",
       "name": "Tamenglong",
       "state_id": "manipur",
       "state_name": "Manipur",
-      "description": "Tamenglong is a district of Manipur.",
+      "description": "A green, forested district with waterfalls.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Waterfalls",
+        "Oranges"
+      ],
+      "explore": [
+        "Barak waterfall",
+        "Zeilad lake",
+        "Local villages"
+      ],
+      "trivia": "Tamenglong hosts Amur falcons in autumn.",
+      "content_status": "editorial"
     },
     {
       "id": "district_manipur_churachandpur",
       "name": "Churachandpur",
       "state_id": "manipur",
       "state_name": "Manipur",
-      "description": "Churachandpur is a district of Manipur.",
+      "description": "A district of Kuki-Zo culture.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Culture",
+        "Handlooms"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Markets"
+      ],
+      "trivia": "It is Manipur's second-largest town.",
+      "content_status": "editorial"
     },
     {
       "id": "district_manipur_chandel",
       "name": "Chandel",
       "state_id": "manipur",
       "state_name": "Manipur",
-      "description": "Chandel is a district of Manipur.",
+      "description": "A district on the Myanmar border.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Border trade",
+        "Hills",
+        "Forests"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "Chandel borders Myanmar.",
+      "content_status": "editorial"
     },
     {
       "id": "district_manipur_kangpokpi",
       "name": "Kangpokpi",
       "state_id": "manipur",
       "state_name": "Manipur",
-      "description": "Kangpokpi is a district of Manipur.",
+      "description": "A hilly district formed in 2016.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Forests",
+        "Villages"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "It was carved out of Senapati.",
+      "content_status": "editorial"
     },
     {
       "id": "district_manipur_noney",
       "name": "Noney",
       "state_id": "manipur",
       "state_name": "Manipur",
-      "description": "Noney is a district of Manipur.",
+      "description": "A hilly district formed in 2016.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Rivers",
+        "Rail project"
+      ],
+      "explore": [
+        "Local villages",
+        "River views",
+        "Hills"
+      ],
+      "trivia": "One of the world's tallest railway pier bridges is being built near Noney.",
+      "content_status": "editorial"
     },
     {
       "id": "district_manipur_kakching",
       "name": "Kakching",
       "state_id": "manipur",
       "state_name": "Manipur",
-      "description": "Kakching is a district of Manipur.",
+      "description": "A valley district formed in 2016.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Lakes",
+        "Villages"
+      ],
+      "explore": [
+        "Local markets",
+        "Lakes",
+        "Villages"
+      ],
+      "trivia": "It was carved out of Thoubal.",
+      "content_status": "editorial"
     },
     {
       "id": "district_manipur_jiribam",
       "name": "Jiribam",
       "state_id": "manipur",
       "state_name": "Manipur",
-      "description": "Jiribam is a district of Manipur.",
+      "description": "Manipur's westernmost district, near Assam.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rail link",
+        "Rivers",
+        "Farming"
+      ],
+      "explore": [
+        "Local markets",
+        "River banks",
+        "Villages"
+      ],
+      "trivia": "Jiribam is Manipur's railhead.",
+      "content_status": "editorial"
     },
     {
       "id": "district_manipur_kamjong",
       "name": "Kamjong",
       "state_id": "manipur",
       "state_name": "Manipur",
-      "description": "Kamjong is a district of Manipur.",
+      "description": "A remote district on the Myanmar border.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Forests",
+        "Naga culture"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "It was formed in 2016.",
+      "content_status": "editorial"
     },
     {
       "id": "district_manipur_pherzawl",
       "name": "Pherzawl",
       "state_id": "manipur",
       "state_name": "Manipur",
-      "description": "Pherzawl is a district of Manipur.",
+      "description": "A hilly district formed in 2016.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Forests",
+        "Villages"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "It was carved out of Churachandpur.",
+      "content_status": "editorial"
     },
     {
       "id": "district_manipur_tengnoupal",
       "name": "Tengnoupal",
       "state_id": "manipur",
       "state_name": "Manipur",
-      "description": "Tengnoupal is a district of Manipur.",
+      "description": "A district with the Moreh border town.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Moreh",
+        "Border trade",
+        "Hills"
+      ],
+      "explore": [
+        "Moreh market",
+        "Hill views",
+        "Local villages"
+      ],
+      "trivia": "Moreh is a trading town on the Myanmar border.",
+      "content_status": "editorial"
     }
   ]
 }

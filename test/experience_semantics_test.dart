@@ -80,7 +80,7 @@ void main() {
         continueLabel: 'Continue learning',
       ),
       'explore_indian_states': (
-        shortTitle: 'India Passport',
+        shortTitle: 'My India Map',
         verb: 'visited',
         start: 'Start exploring',
         continueLabel: 'Continue exploring',
@@ -242,7 +242,7 @@ void main() {
       'Indian Drinks',
       '12 Jyotirlingas',
       'Yoga Poses',
-      'India Passport',
+      'My India Map',
       'Books',
       'Easy Hobbies',
       'Games',

@@ -14,7 +14,6 @@ void showCompletionFeedback(
   required int after,
   int total = 0,
   String? challengeId,
-  String message = 'Another experience added to your Life.',
 }) {
   if (after <= before) return;
   final unlocked = Achievement.forChallenge(challengeId ?? '')
@@ -47,26 +46,33 @@ void showCompletionFeedback(
       ),
     );
   }
+  if (!complete && unlocked.isEmpty) {
+    // The everyday moment: a marble flies into your jar (RewardFeedbackHost).
+    // If the record already announced this tick, the host shows it once.
+    CelebrationService.instance.emit(
+      CelebrationEvent(
+        id: 'tick:${challengeId ?? 'item'}:${DateTime.now().microsecondsSinceEpoch}',
+        kind: CelebrationKind.canonicalCompletion,
+        intensity: CelebrationIntensity.small,
+        title: 'Added to your jar',
+        message: 'Added to your jar',
+      ),
+    );
+    return;
+  }
   final text = complete
       ? 'Collection complete. Every experience counts.'
-      : unlocked.isNotEmpty
-      ? 'Achievement unlocked: ${unlocked.last.title}'
-      : message;
+      : 'Achievement unlocked: ${unlocked.last.title}';
   final messenger = ScaffoldMessenger.of(context);
   messenger.hideCurrentSnackBar();
   messenger.showSnackBar(
     SnackBar(
       behavior: SnackBarBehavior.floating,
       backgroundColor: AppColors.primary,
-      duration: Duration(seconds: complete || unlocked.isNotEmpty ? 3 : 2),
+      duration: const Duration(seconds: 3),
       content: Row(
         children: [
-          Icon(
-            complete || unlocked.isNotEmpty
-                ? Icons.emoji_events_outlined
-                : Icons.check_circle_outline,
-            color: Colors.white,
-          ),
+          const Icon(Icons.emoji_events_outlined, color: Colors.white),
           const SizedBox(width: 12),
           Expanded(child: Text(text)),
         ],

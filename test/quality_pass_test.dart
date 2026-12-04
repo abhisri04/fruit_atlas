@@ -158,7 +158,7 @@ void main() {
       find.byKey(const ValueKey('explore-group-Food & Drink')),
       findsOneWidget,
     );
-    expect(find.text('1000 books'), findsOneWidget);
+    expect(find.text('900 books'), findsOneWidget);
     expect(find.text('1 spotted'), findsOneWidget);
     expect(find.textContaining(RegExp(r'^0 of ')), findsNothing);
 

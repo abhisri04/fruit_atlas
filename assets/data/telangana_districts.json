@@ -5,305 +5,701 @@
       "name": "Adilabad",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Adilabad is a district of Telangana.",
+      "description": "A forested district on the Maharashtra border.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kuntala falls",
+        "Gond culture",
+        "Forests"
+      ],
+      "explore": [
+        "Kuntala waterfall",
+        "Pochera falls",
+        "Kawal Tiger Reserve"
+      ],
+      "trivia": "Kuntala is Telangana's highest waterfall.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_bhadradri_kothagudem",
       "name": "Bhadradri Kothagudem",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Bhadradri Kothagudem is a district of Telangana.",
+      "description": "A district with the Bhadrachalam temple and coal.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bhadrachalam",
+        "Coal",
+        "Godavari"
+      ],
+      "explore": [
+        "Bhadrachalam temple",
+        "Kinnerasani",
+        "Papikondalu"
+      ],
+      "trivia": "Bhadrachalam's Sita Rama Kalyanam is celebrated every Sri Rama Navami.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_hanumakonda",
       "name": "Hanumakonda",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Hanumakonda is a district of Telangana.",
+      "description": "Part of the Warangal area, with the Thousand Pillar Temple.",
       "keywords": [
         "Warangal Urban"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Thousand Pillar Temple",
+        "Kakatiya heritage",
+        "Education"
+      ],
+      "explore": [
+        "Thousand Pillar Temple",
+        "Bhadrakali temple",
+        "Padmakshi temple"
+      ],
+      "trivia": "The Thousand Pillar Temple was built by the Kakatiyas.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_hyderabad",
       "name": "Hyderabad",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Hyderabad is a district of Telangana.",
+      "description": "The City of Pearls, famous for biryani and the Charminar.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Charminar",
+        "Biryani",
+        "Pearls"
+      ],
+      "explore": [
+        "Charminar",
+        "Golconda Fort",
+        "Chowmahalla Palace"
+      ],
+      "trivia": "Hyderabad's Golconda was once famous for its diamonds.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_jagtial",
       "name": "Jagtial",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Jagtial is a district of Telangana.",
+      "description": "A district with old forts and temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Dharmapuri temple",
+        "Jagtial fort",
+        "Farming"
+      ],
+      "explore": [
+        "Kondagattu Anjaneya temple",
+        "Jagtial fort",
+        "Local markets"
+      ],
+      "trivia": "Kondagattu temple sits on a hill surrounded by forest.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_jangaon",
       "name": "Jangaon",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Jangaon is a district of Telangana.",
+      "description": "A district with historic villages and temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Temples",
+        "Farming",
+        "History"
+      ],
+      "explore": [
+        "Local temples",
+        "Rural markets",
+        "Villages"
+      ],
+      "trivia": "Jangaon was formed in 2016.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_jayashankar_bhupalpally",
       "name": "Jayashankar Bhupalpally",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Jayashankar Bhupalpally is a district of Telangana.",
+      "description": "A forested district with the Ramappa temple area.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Kaleshwaram",
+        "Godavari"
+      ],
+      "explore": [
+        "Kaleshwaram temple",
+        "Bogatha falls",
+        "Forests"
+      ],
+      "trivia": "Kaleshwaram is where the Godavari meets the Pranahita.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_jogulamba_gadwal",
       "name": "Jogulamba Gadwal",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Jogulamba Gadwal is a district of Telangana.",
+      "description": "A district with the Jogulamba temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Jogulamba temple",
+        "Gadwal saris",
+        "Krishna river"
+      ],
+      "explore": [
+        "Jogulamba temple",
+        "Alampur temples",
+        "Gadwal weaving"
+      ],
+      "trivia": "Gadwal saris have a GI tag.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_kamareddy",
       "name": "Kamareddy",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Kamareddy is a district of Telangana.",
+      "description": "A farming district in northern Telangana.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Temples",
+        "Lakes"
+      ],
+      "explore": [
+        "Local temples",
+        "Lakes",
+        "Rural markets"
+      ],
+      "trivia": "Kamareddy was formed in 2016.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_karimnagar",
       "name": "Karimnagar",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Karimnagar is a district of Telangana.",
+      "description": "A district with silver filigree and a dam.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Silver filigree",
+        "Lower Manair dam",
+        "Temples"
+      ],
+      "explore": [
+        "Elgandal fort",
+        "Lower Manair dam",
+        "Vemulawada temple"
+      ],
+      "trivia": "Karimnagar's silver filigree is very fine work.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_khammam",
       "name": "Khammam",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Khammam is a district of Telangana.",
+      "description": "A district with a hill fort and Buddhist ruins.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Khammam fort",
+        "Farming",
+        "Buddhist sites"
+      ],
+      "explore": [
+        "Khammam fort",
+        "Nelakondapalli Buddhist site",
+        "Palair lake"
+      ],
+      "trivia": "Nelakondapalli has ruins of a large Buddhist stupa.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_kumuram_bheem",
       "name": "Kumuram Bheem",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Kumuram Bheem is a district of Telangana.",
+      "description": "A tribal district named after Gond hero Kumuram Bheem.",
       "keywords": [
         "Kumuram Bheem Asifabad",
         "Komaram Bheem",
         "Asifabad"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gond culture",
+        "Forests",
+        "Tribal hero"
+      ],
+      "explore": [
+        "Kawal forests",
+        "Local villages",
+        "Waterfalls"
+      ],
+      "trivia": "Kumuram Bheem led a Gond uprising against the Nizam.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_mahabubabad",
       "name": "Mahabubabad",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Mahabubabad is a district of Telangana.",
+      "description": "A district with tribal culture and lakes.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tribal culture",
+        "Lakes",
+        "Farming"
+      ],
+      "explore": [
+        "Local temples",
+        "Lakes",
+        "Rural markets"
+      ],
+      "trivia": "Mahabubabad was formed in 2016.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_mahabubnagar",
       "name": "Mahabubnagar",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Mahabubnagar is a district of Telangana.",
+      "description": "A large district with the ancient Pillalamarri banyan.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pillalamarri banyan",
+        "Farming",
+        "Temples"
+      ],
+      "explore": [
+        "Pillalamarri tree",
+        "Koilsagar dam",
+        "Local temples"
+      ],
+      "trivia": "Pillalamarri is a banyan tree said to be about 700 years old.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_mancherial",
       "name": "Mancherial",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Mancherial is a district of Telangana.",
+      "description": "A coal district on the Godavari.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Coal",
+        "Godavari",
+        "Forests"
+      ],
+      "explore": [
+        "Gandhari fort",
+        "Godavari banks",
+        "Local markets"
+      ],
+      "trivia": "Mancherial was formed in 2016.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_medak",
       "name": "Medak",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Medak is a district of Telangana.",
+      "description": "A district with a grand cathedral and fort.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Medak Cathedral",
+        "Medak fort",
+        "Pocharam"
+      ],
+      "explore": [
+        "Medak Cathedral",
+        "Medak fort",
+        "Pocharam sanctuary"
+      ],
+      "trivia": "Medak Cathedral is one of the largest churches in Asia.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_medchal_malkajgiri",
       "name": "Medchal-Malkajgiri",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Medchal-Malkajgiri is a district of Telangana.",
+      "description": "A suburban district around Hyderabad.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Suburbs",
+        "Industry",
+        "Lakes"
+      ],
+      "explore": [
+        "Keesaragutta temple",
+        "Shamirpet lake",
+        "Local markets"
+      ],
+      "trivia": "It covers much of Hyderabad's northern suburbs.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_mulugu",
       "name": "Mulugu",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Mulugu is a district of Telangana.",
+      "description": "A forest district home to the Ramappa temple and Sammakka Saralamma jatara.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ramappa temple",
+        "Medaram jatara",
+        "Forests"
+      ],
+      "explore": [
+        "Ramappa temple",
+        "Laknavaram lake",
+        "Bogatha falls"
+      ],
+      "trivia": "The Ramappa temple is a UNESCO World Heritage Site.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_nagarkurnool",
       "name": "Nagarkurnool",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Nagarkurnool is a district of Telangana.",
+      "description": "A district with the Nallamala forest and Srisailam backwaters.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Amrabad tiger reserve",
+        "Nallamala",
+        "Krishna"
+      ],
+      "explore": [
+        "Amrabad Tiger Reserve",
+        "Mallela Theertham falls",
+        "Farahabad"
+      ],
+      "trivia": "Amrabad is one of India's largest tiger reserves.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_nalgonda",
       "name": "Nalgonda",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Nalgonda is a district of Telangana.",
+      "description": "A district with the Nagarjuna Sagar dam.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Nagarjuna Sagar",
+        "Panagal temples",
+        "Farming"
+      ],
+      "explore": [
+        "Nagarjuna Sagar",
+        "Panagal Pachala Someswara temple",
+        "Nagarjunakonda island museum"
+      ],
+      "trivia": "Nagarjuna Sagar is one of the world's largest masonry dams.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_narayanpet",
       "name": "Narayanpet",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Narayanpet is a district of Telangana.",
+      "description": "A district known for its handloom saris.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Narayanpet saris",
+        "Weaving",
+        "Farming"
+      ],
+      "explore": [
+        "Weaving villages",
+        "Local temples",
+        "Markets"
+      ],
+      "trivia": "Narayanpet saris have a GI tag.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_nirmal",
       "name": "Nirmal",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Nirmal is a district of Telangana.",
+      "description": "A district known for Nirmal toys and paintings.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Nirmal toys",
+        "Paintings",
+        "Forts"
+      ],
+      "explore": [
+        "Nirmal craft workshops",
+        "Kadam dam",
+        "Kuntala nearby"
+      ],
+      "trivia": "Nirmal toys are painted wooden figures with a GI tag.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_nizamabad",
       "name": "Nizamabad",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Nizamabad is a district of Telangana.",
+      "description": "A district with old forts and a big turmeric market.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Turmeric",
+        "Nizamabad fort",
+        "Temples"
+      ],
+      "explore": [
+        "Nizamabad fort",
+        "Pochampad dam",
+        "Dichpally temple"
+      ],
+      "trivia": "Nizamabad has one of India's largest turmeric markets.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_peddapalli",
       "name": "Peddapalli",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Peddapalli is a district of Telangana.",
+      "description": "A district with power plants and temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "NTPC Ramagundam",
+        "Temples",
+        "Coal"
+      ],
+      "explore": [
+        "Ramagiri fort",
+        "Local temples",
+        "Markets"
+      ],
+      "trivia": "Ramagundam has a large NTPC power station.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_rajanna_sircilla",
       "name": "Rajanna Sircilla",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Rajanna Sircilla is a district of Telangana.",
+      "description": "A district known for weaving and the Vemulawada temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Handloom weaving",
+        "Vemulawada",
+        "Textiles"
+      ],
+      "explore": [
+        "Vemulawada Raja Rajeshwara temple",
+        "Weaving villages",
+        "Local markets"
+      ],
+      "trivia": "Sircilla is a big powerloom town.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_rangareddy",
       "name": "Rangareddy",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Rangareddy is a district of Telangana.",
+      "description": "A district around Hyderabad with tech parks and Ramoji Film City.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ramoji Film City",
+        "IT hub",
+        "Airport"
+      ],
+      "explore": [
+        "Ramoji Film City",
+        "Chilkur Balaji",
+        "Ananthagiri hills nearby"
+      ],
+      "trivia": "Ramoji Film City is one of the world's largest film studio complexes.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_sangareddy",
       "name": "Sangareddy",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Sangareddy is a district of Telangana.",
+      "description": "An industrial district west of Hyderabad.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Industry",
+        "Temples",
+        "Lakes"
+      ],
+      "explore": [
+        "Local temples",
+        "Manjeera sanctuary",
+        "Markets"
+      ],
+      "trivia": "Manjeera Wildlife Sanctuary protects mugger crocodiles.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_siddipet",
       "name": "Siddipet",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Siddipet is a district of Telangana.",
+      "description": "A district known for its lakes and development.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Komati Cheruvu",
+        "Farming",
+        "Temples"
+      ],
+      "explore": [
+        "Komati Cheruvu lake",
+        "Local temples",
+        "Rural markets"
+      ],
+      "trivia": "Siddipet has many restored village tanks.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_suryapet",
       "name": "Suryapet",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Suryapet is a district of Telangana.",
+      "description": "A district on the Musi with old temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Temples",
+        "Farming",
+        "Musi river"
+      ],
+      "explore": [
+        "Pillalamarri temples",
+        "Local markets",
+        "Villages"
+      ],
+      "trivia": "Suryapet was formed in 2016.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_vikarabad",
       "name": "Vikarabad",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Vikarabad is a district of Telangana.",
+      "description": "A district with the Ananthagiri hills.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ananthagiri hills",
+        "Forests",
+        "Farming"
+      ],
+      "explore": [
+        "Ananthagiri hills",
+        "Kotpally reservoir",
+        "Local temples"
+      ],
+      "trivia": "The Musi river begins in the Ananthagiri hills.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_wanaparthy",
       "name": "Wanaparthy",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Wanaparthy is a district of Telangana.",
+      "description": "A district with a royal palace and dams.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Wanaparthy palace",
+        "Farming",
+        "Rivers"
+      ],
+      "explore": [
+        "Wanaparthy palace",
+        "Local temples",
+        "Markets"
+      ],
+      "trivia": "Wanaparthy was a samsthanam with its own rulers.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_warangal",
       "name": "Warangal",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Warangal is a district of Telangana.",
+      "description": "The old Kakatiya capital with a famous fort.",
       "keywords": [
         "Warangal Rural"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Warangal fort",
+        "Kakatiya arches",
+        "Durries"
+      ],
+      "explore": [
+        "Warangal fort",
+        "Kakatiya Kala Thoranam",
+        "Bhadrakali lake"
+      ],
+      "trivia": "The Kakatiya arch appears in Telangana's state emblem.",
+      "content_status": "editorial"
     },
     {
       "id": "district_telangana_yadadri_bhuvanagiri",
       "name": "Yadadri Bhuvanagiri",
       "state_id": "telangana",
       "state_name": "Telangana",
-      "description": "Yadadri Bhuvanagiri is a district of Telangana.",
+      "description": "A district with the Yadagirigutta temple and Bhongir fort.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Yadagirigutta",
+        "Bhongir fort",
+        "Pochampally ikat"
+      ],
+      "explore": [
+        "Yadadri temple",
+        "Bhongir fort",
+        "Pochampally weaving village"
+      ],
+      "trivia": "Pochampally is a UN-recognised best tourism village for its ikat weaving.",
+      "content_status": "editorial"
     }
   ]
 }

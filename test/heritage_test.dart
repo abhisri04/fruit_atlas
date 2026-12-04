@@ -69,7 +69,7 @@ void main() {
   group('Heritage atlas', () {
     final atlas = _atlas();
 
-    test('all 44 sites, with states the India Passport knows', () {
+    test('all 44 sites, with states the My India Map knows', () {
       expect(atlas.sites, hasLength(44));
       expect(atlas.sites.where((s) => s.kind == 'Natural'), hasLength(7));
       expect(atlas.sites.where((s) => s.kind == 'Mixed'), hasLength(1));
@@ -211,7 +211,7 @@ void main() {
     await _settle(tester, find.byKey(const ValueKey('heritage-plan')));
     expect(find.textContaining('Agra', findRichText: true), findsOneWidget);
     expect(
-      find.textContaining('Stamps Uttar Pradesh in your India Passport'),
+      find.textContaining('Adds Uttar Pradesh to your India map'),
       findsOneWidget,
     );
 

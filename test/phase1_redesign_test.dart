@@ -211,4 +211,32 @@ void main() {
     expect(find.text('+50 XP earned'), findsOneWidget);
     expect(find.textContaining('when both paths'), findsNothing);
   });
+
+  testWidgets('open quest tasks are tappable, done ones are not', (
+    tester,
+  ) async {
+    final tapped = <String>[];
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: QuestCard(
+            onTaskTap: (task) => tapped.add(task.id),
+            quest: const DailyQuestSummary(
+              title: 'Try two kinds of things',
+              description: 'Two paths today.',
+              tasks: [
+                QuestTask(id: 'food', label: 'Food', completed: false),
+                QuestTask(id: 'world', label: 'World', completed: true),
+              ],
+              rewardXp: 50,
+            ),
+          ),
+        ),
+      ),
+    );
+    expect(find.byIcon(Icons.chevron_right), findsOneWidget);
+    await tester.tap(find.text('Food'));
+    await tester.tap(find.text('World'));
+    expect(tapped, ['food']);
+  });
 }

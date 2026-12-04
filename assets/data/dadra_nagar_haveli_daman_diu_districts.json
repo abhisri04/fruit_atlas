@@ -5,29 +5,65 @@
       "name": "Dadra & Nagar Haveli",
       "state_id": "dadra_nagar_haveli_daman_diu",
       "state_name": "Dadra and Nagar Haveli and Daman and Diu",
-      "description": "Dadra & Nagar Haveli is a district of Dadra and Nagar Haveli and Daman and Diu.",
+      "description": "A green, tribal area between Gujarat and Maharashtra.",
       "keywords": [
         "Dadra and Nagar Haveli"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Tribal culture",
+        "Silvassa"
+      ],
+      "explore": [
+        "Silvassa tribal museum",
+        "Vanganga Lake garden",
+        "Dudhani lake"
+      ],
+      "trivia": "Dadra and Nagar Haveli was a Portuguese territory until 1954.",
+      "content_status": "editorial"
     },
     {
       "id": "district_dadra_nagar_haveli_daman_diu_daman",
       "name": "Daman",
       "state_id": "dadra_nagar_haveli_daman_diu",
       "state_name": "Dadra and Nagar Haveli and Daman and Diu",
-      "description": "Daman is a district of Dadra and Nagar Haveli and Daman and Diu.",
+      "description": "A former Portuguese enclave on the Gujarat coast.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Portuguese forts",
+        "Beaches",
+        "Churches"
+      ],
+      "explore": [
+        "Moti Daman fort",
+        "Devka beach",
+        "Bom Jesus church"
+      ],
+      "trivia": "Daman was under Portuguese rule for over 400 years.",
+      "content_status": "editorial"
     },
     {
       "id": "district_dadra_nagar_haveli_daman_diu_diu",
       "name": "Diu",
       "state_id": "dadra_nagar_haveli_daman_diu",
       "state_name": "Dadra and Nagar Haveli and Daman and Diu",
-      "description": "Diu is a district of Dadra and Nagar Haveli and Daman and Diu.",
+      "description": "A small island with a sea fort, beaches and Portuguese churches.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Diu Fort",
+        "Nagoa beach",
+        "St Paul's Church"
+      ],
+      "explore": [
+        "Diu Fort",
+        "Naida caves",
+        "Nagoa beach"
+      ],
+      "trivia": "Diu Fort was built by the Portuguese in the 1530s.",
+      "content_status": "editorial"
     }
   ]
 }

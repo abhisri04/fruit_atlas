@@ -5,297 +5,693 @@
       "name": "Balod",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Balod is a district of Chhattisgarh.",
+      "description": "A district known for its dams and tribal culture.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tandula dam",
+        "Farming",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Tandula dam",
+        "Gangrel nearby",
+        "Local temples"
+      ],
+      "trivia": "Balod was carved out of Durg district in 2012.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_baloda_bazar_bhatapara",
       "name": "Baloda Bazar-Bhatapara",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Baloda Bazar-Bhatapara is a district of Chhattisgarh.",
+      "description": "A district with the Sikh and Satnami heritage site of Giroudpuri.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Giroudpuri",
+        "Cement",
+        "Barnawapara"
+      ],
+      "explore": [
+        "Giroudpuri Dham",
+        "Barnawapara sanctuary",
+        "Sirpur nearby"
+      ],
+      "trivia": "Giroudpuri is the birthplace of Guru Ghasidas, founder of the Satnami panth.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_balrampur_ramanujganj",
       "name": "Balrampur-Ramanujganj",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Balrampur-Ramanujganj is a district of Chhattisgarh.",
+      "description": "A forested district in northern Chhattisgarh.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tatapani hot springs",
+        "Forests",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Tatapani hot springs",
+        "Semarsot sanctuary",
+        "Forest villages"
+      ],
+      "trivia": "Tatapani's hot springs host a fair on Makar Sankranti.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_bastar",
       "name": "Bastar",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Bastar is a district of Chhattisgarh.",
+      "description": "The heart of tribal Chhattisgarh, with waterfalls and Dussehra.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bastar Dussehra",
+        "Chitrakote falls",
+        "Dhokra craft"
+      ],
+      "explore": [
+        "Chitrakote falls",
+        "Kanger Valley National Park",
+        "Tirathgarh falls"
+      ],
+      "trivia": "Bastar Dussehra lasts about 75 days, one of the world's longest festivals.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_bemetara",
       "name": "Bemetara",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Bemetara is a district of Chhattisgarh.",
+      "description": "A farming district on the plains of central Chhattisgarh.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Temples",
+        "Plains"
+      ],
+      "explore": [
+        "Local temples",
+        "Farmland",
+        "Rural fairs"
+      ],
+      "trivia": "Bemetara was carved out of Durg district in 2012.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_bijapur",
       "name": "Bijapur",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Bijapur is a district of Chhattisgarh.",
+      "description": "A remote, forested district in southern Bastar.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Indravati National Park",
+        "Forests",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Indravati National Park",
+        "Nambi falls",
+        "Tribal haats"
+      ],
+      "trivia": "Indravati National Park is home to wild buffalo.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_bilaspur",
       "name": "Bilaspur",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Bilaspur is a district of Chhattisgarh.",
+      "description": "A large city and the seat of Chhattisgarh's high court.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "High court",
+        "Railway zone",
+        "Achanakmar"
+      ],
+      "explore": [
+        "Achanakmar Tiger Reserve",
+        "Ratanpur temple",
+        "Malhar"
+      ],
+      "trivia": "Bilaspur is the headquarters of the South East Central Railway.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_dantewada",
       "name": "Dantewada",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Dantewada is a district of Chhattisgarh.",
+      "description": "A southern Bastar district with the Danteshwari temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Danteshwari temple",
+        "Iron ore",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Danteshwari temple",
+        "Bailadila hills",
+        "Dholkal Ganesh"
+      ],
+      "trivia": "A Ganesh idol sits on top of Dholkal hill at about 3,000 feet.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_dhamtari",
       "name": "Dhamtari",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Dhamtari is a district of Chhattisgarh.",
+      "description": "A district on the Mahanadi with the Gangrel dam.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gangrel dam",
+        "Rice",
+        "Forests"
+      ],
+      "explore": [
+        "Gangrel dam",
+        "Sitanadi sanctuary",
+        "Bilai Mata temple"
+      ],
+      "trivia": "Gangrel is one of Chhattisgarh's largest dams.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_durg",
       "name": "Durg",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Durg is a district of Chhattisgarh.",
+      "description": "Home to the Bhilai steel plant, a big industrial city.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bhilai Steel Plant",
+        "Maitri Bagh",
+        "Education"
+      ],
+      "explore": [
+        "Maitri Bagh",
+        "Bhilai",
+        "Local markets"
+      ],
+      "trivia": "Bhilai Steel Plant was built with Soviet help in the 1950s.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_gariaband",
       "name": "Gariaband",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Gariaband is a district of Chhattisgarh.",
+      "description": "A forest district with the Rajim temple town nearby.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rajim",
+        "Forests",
+        "Udanti sanctuary"
+      ],
+      "explore": [
+        "Rajim temples",
+        "Udanti-Sitanadi Tiger Reserve",
+        "Jatmai temple"
+      ],
+      "trivia": "Rajim's Kumbh-like fair takes place at a river confluence.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_gaurela_pendra_marwahi",
       "name": "Gaurela-Pendra-Marwahi",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Gaurela-Pendra-Marwahi is a district of Chhattisgarh.",
+      "description": "A forested district formed in 2020, near Amarkantak.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Amarkantak nearby",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Amarkantak route",
+        "Forest villages",
+        "Local temples"
+      ],
+      "trivia": "It was formed in 2020 as Chhattisgarh's 28th district.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_janjgir_champa",
       "name": "Janjgir-Champa",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Janjgir-Champa is a district of Chhattisgarh.",
+      "description": "A district known for kosa silk and temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kosa silk",
+        "Temples",
+        "Hasdeo river"
+      ],
+      "explore": [
+        "Shivrinarayan temple",
+        "Kosa weaving",
+        "Local markets"
+      ],
+      "trivia": "Champa is famous for its kosa silk saris.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_jashpur",
       "name": "Jashpur",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Jashpur is a district of Chhattisgarh.",
+      "description": "A green, hilly district bordering Jharkhand and Odisha.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tea gardens",
+        "Waterfalls",
+        "Forests"
+      ],
+      "explore": [
+        "Kunkuri cathedral",
+        "Rani Dah falls",
+        "Tea gardens"
+      ],
+      "trivia": "Kunkuri has one of the largest churches in Asia.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_kabirdham",
       "name": "Kabirdham",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Kabirdham is a district of Chhattisgarh.",
+      "description": "A district with the Bhoramdeo temple, the Khajuraho of Chhattisgarh.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bhoramdeo temple",
+        "Forests",
+        "Maikal hills"
+      ],
+      "explore": [
+        "Bhoramdeo temple",
+        "Bhoramdeo sanctuary",
+        "Saroda dam"
+      ],
+      "trivia": "Bhoramdeo temple dates back to the 11th century.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_kanker",
       "name": "Kanker",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Kanker is a district of Chhattisgarh.",
+      "description": "A north Bastar district with hills and old palaces.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kanker palace",
+        "Hills",
+        "Forests"
+      ],
+      "explore": [
+        "Kanker palace",
+        "Malanjkudum falls",
+        "Gadiya hill"
+      ],
+      "trivia": "Kanker's royal family still lives in its palace.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_khairagarh_chhuikhadan_gandai",
       "name": "Khairagarh-Chhuikhadan-Gandai",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Khairagarh-Chhuikhadan-Gandai is a district of Chhattisgarh.",
+      "description": "A new district formed in 2022, home to a music and arts university.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Music university",
+        "Folk arts",
+        "Farming"
+      ],
+      "explore": [
+        "Indira Kala Sangeet Vishwavidyalaya",
+        "Local temples",
+        "Rural fairs"
+      ],
+      "trivia": "Khairagarh's music university was one of the first in Asia.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_kondagaon",
       "name": "Kondagaon",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Kondagaon is a district of Chhattisgarh.",
+      "description": "A Bastar district famous for dhokra metal craft.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Dhokra craft",
+        "Shilpgram",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Kondagaon Shilpgram",
+        "Craft villages",
+        "Tribal haats"
+      ],
+      "trivia": "Kondagaon is a centre for dhokra lost-wax metal casting.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_korba",
       "name": "Korba",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Korba is a district of Chhattisgarh.",
+      "description": "The power capital of Chhattisgarh, rich in coal.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Coal",
+        "Power plants",
+        "Forests"
+      ],
+      "explore": [
+        "Hasdeo forests",
+        "Satrenga",
+        "Kendai falls"
+      ],
+      "trivia": "Korba has some of India's biggest coal mines.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_korea",
       "name": "Korea",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Korea is a district of Chhattisgarh.",
+      "description": "A hilly, forested district in northern Chhattisgarh.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Coal",
+        "Guru Ghasidas park"
+      ],
+      "explore": [
+        "Guru Ghasidas National Park",
+        "Amrit Dhara falls",
+        "Local villages"
+      ],
+      "trivia": "The district name comes from the Koriya princely state.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_mahasamund",
       "name": "Mahasamund",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Mahasamund is a district of Chhattisgarh.",
+      "description": "A district with the ancient temple town of Sirpur.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sirpur",
+        "Laxman temple",
+        "Rice"
+      ],
+      "explore": [
+        "Sirpur's Laxman temple",
+        "Buddhist ruins",
+        "Barnawapara edge"
+      ],
+      "trivia": "Sirpur's Laxman temple is one of India's finest brick temples.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_manendragarh_chirmiri_bharatpur",
       "name": "Manendragarh-Chirmiri-Bharatpur",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Manendragarh-Chirmiri-Bharatpur is a district of Chhattisgarh.",
+      "description": "A hilly district formed in 2022.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Coal",
+        "Hills",
+        "Forests"
+      ],
+      "explore": [
+        "Chirmiri hills",
+        "Forest drives",
+        "Local temples"
+      ],
+      "trivia": "Chirmiri is sometimes called the Jannat of Chhattisgarh for its views.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_mohla_manpur_ambagarh_chowki",
       "name": "Mohla-Manpur-Ambagarh Chowki",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Mohla-Manpur-Ambagarh Chowki is a district of Chhattisgarh.",
+      "description": "A forested district formed in 2022.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Tribal culture",
+        "Hills"
+      ],
+      "explore": [
+        "Forest villages",
+        "Local temples",
+        "Tribal haats"
+      ],
+      "trivia": "It was carved out of Rajnandgaon district in 2022.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_mungeli",
       "name": "Mungeli",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Mungeli is a district of Chhattisgarh.",
+      "description": "A farming district in central Chhattisgarh.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Temples",
+        "Plains"
+      ],
+      "explore": [
+        "Local temples",
+        "Farmland",
+        "Rural fairs"
+      ],
+      "trivia": "Mungeli was carved out of Bilaspur district in 2012.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_narayanpur",
       "name": "Narayanpur",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Narayanpur is a district of Chhattisgarh.",
+      "description": "A remote Bastar district around the Abujhmarh hills.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Abujhmarh",
+        "Tribal culture",
+        "Forests"
+      ],
+      "explore": [
+        "Abujhmarh hills",
+        "Tribal haats",
+        "Forest villages"
+      ],
+      "trivia": "Abujhmarh is one of the least-mapped areas in India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_raigarh",
       "name": "Raigarh",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Raigarh is a district of Chhattisgarh.",
+      "description": "A district known for its music festival and industry.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Chakradhar Samaroh",
+        "Steel",
+        "Kathak"
+      ],
+      "explore": [
+        "Chakradhar Samaroh",
+        "Ram Jharna",
+        "Singhanpur cave paintings"
+      ],
+      "trivia": "Raigarh's kings were great patrons of Kathak dance.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_raipur",
       "name": "Raipur",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Raipur is a district of Chhattisgarh.",
+      "description": "Chhattisgarh's capital, with a new planned city.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "State capital",
+        "Nava Raipur",
+        "Purkhauti Muktangan"
+      ],
+      "explore": [
+        "Purkhauti Muktangan",
+        "Nandan Van zoo",
+        "Mahant Ghasidas museum"
+      ],
+      "trivia": "Nava Raipur is one of India's newest planned capitals.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_rajnandgaon",
       "name": "Rajnandgaon",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Rajnandgaon is a district of Chhattisgarh.",
+      "description": "A district with the Dongargarh hill temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Dongargarh",
+        "Sports",
+        "Temples"
+      ],
+      "explore": [
+        "Maa Bamleshwari temple",
+        "Dongargarh hill",
+        "Local markets"
+      ],
+      "trivia": "Dongargarh's temple sits on a hill about 1,600 feet high.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_sakti",
       "name": "Sakti",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Sakti is a district of Chhattisgarh.",
+      "description": "A new district formed in 2022.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Royal town",
+        "Farming",
+        "Temples"
+      ],
+      "explore": [
+        "Local temples",
+        "Royal palace",
+        "Rural markets"
+      ],
+      "trivia": "Sakti was a small princely state.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_sarangarh_bilaigarh",
       "name": "Sarangarh-Bilaigarh",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Sarangarh-Bilaigarh is a district of Chhattisgarh.",
+      "description": "A new district formed in 2022, with an old royal town.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sarangarh palace",
+        "Gomarda sanctuary",
+        "Farming"
+      ],
+      "explore": [
+        "Gomarda sanctuary",
+        "Sarangarh palace",
+        "Local temples"
+      ],
+      "trivia": "Sarangarh was a princely state with its own palace.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_sukma",
       "name": "Sukma",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Sukma is a district of Chhattisgarh.",
+      "description": "Chhattisgarh's southernmost district, forested and tribal.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Tribal culture",
+        "Waterfalls"
+      ],
+      "explore": [
+        "Tribal haats",
+        "Forest villages",
+        "Local waterfalls"
+      ],
+      "trivia": "Sukma borders both Odisha and Telangana.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_surajpur",
       "name": "Surajpur",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Surajpur is a district of Chhattisgarh.",
+      "description": "A district with forests, coal and the Tamor Pingla sanctuary.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tamor Pingla",
+        "Coal",
+        "Forests"
+      ],
+      "explore": [
+        "Tamor Pingla sanctuary",
+        "Kudargarh temple",
+        "Local villages"
+      ],
+      "trivia": "Kudargarh temple is reached by climbing hundreds of steps.",
+      "content_status": "editorial"
     },
     {
       "id": "district_chhattisgarh_surguja",
       "name": "Surguja",
       "state_id": "chhattisgarh",
       "state_name": "Chhattisgarh",
-      "description": "Surguja is a district of Chhattisgarh.",
+      "description": "A hilly district with Mainpat, the Tibet of Chhattisgarh.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mainpat",
+        "Tibetan settlement",
+        "Ramgarh hills"
+      ],
+      "explore": [
+        "Mainpat",
+        "Ramgarh caves",
+        "Tiger point falls"
+      ],
+      "trivia": "Ramgarh hill has caves said to hold one of the oldest theatres in the world.",
+      "content_status": "editorial"
     }
   ]
 }

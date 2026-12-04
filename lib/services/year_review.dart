@@ -1,6 +1,7 @@
 import 'life_memories.dart';
 import 'life_timeline_service.dart';
 import 'world_passport_service.dart';
+import '../models/count_label.dart';
 
 /// A year of your life record: what you did, your firsts, the months you
 /// were out trying things, and the new countries you reached.
@@ -60,7 +61,7 @@ class YearReview {
           '${n == 1 ? 'moment' : 'moments'}.',
     if (sections.isNotEmpty) 'You spent the most time on ${sections.first.$1}.',
     if (firsts.length > 1)
-      'You tried ${firsts.length} kinds of things for the first time.',
+      'You tried ${countLabel(firsts.length, 'kind of thing', 'kinds of things')} for the first time.',
     if (newCountries > 0)
       'You reached $newCountries new '
           '${newCountries == 1 ? 'country' : 'countries'} through what you '

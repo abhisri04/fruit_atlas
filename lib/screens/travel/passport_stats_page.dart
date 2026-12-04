@@ -79,7 +79,7 @@ class _PassportStatsPageState extends State<PassportStatsPage> {
       actions: [
         IconButton(
           key: const ValueKey('stats-share'),
-          tooltip: 'Share India Passport',
+          tooltip: 'Share My India Map',
           icon: const Icon(Icons.ios_share),
           onPressed: () async {
             final regions = await IndiaMapRepository.load();

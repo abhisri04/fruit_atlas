@@ -1,5 +1,6 @@
 import '../models/book.dart';
 import '../models/app_branding.dart';
+import '../models/count_label.dart';
 
 class BookCollectionService {
   const BookCollectionService();
@@ -150,7 +151,7 @@ class BookCollectionService {
         value.completed == 1
             ? "I've read 1 book in ${c.title}."
             : "I've read ${value.completed} ${c.title} books.",
-      _ => "I've read ${value.completed} books in ${c.title}.",
+      _ => "I've read ${countLabel(value.completed, 'book')} in ${c.title}.",
     };
     return BookSharePayload(
       title: c.title,

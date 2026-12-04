@@ -87,6 +87,8 @@ class _LogPhotoTileState extends State<LogPhotoTile> {
           dense: true,
           leading: const Icon(Icons.add_a_photo_outlined),
           title: const Text('Add a photo (optional)'),
+          // Testers asked whether photos are posted somewhere. They aren't.
+          subtitle: const Text('Stays on your phone, just for you'),
           onTap: _choose,
         ),
       );

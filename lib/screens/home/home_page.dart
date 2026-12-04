@@ -22,6 +22,7 @@ import '../../services/progress_service.dart';
 import '../../services/daily_discovery_service.dart';
 import '../../services/progress_summary_service.dart';
 import '../challenge/fruit_challenge_page.dart';
+import '../discover/category_details_page.dart';
 import '../discover/discover_page.dart';
 import '../fruit/fruit_details_page.dart';
 import '../fruit/variety_details_page.dart';
@@ -320,6 +321,27 @@ class _HomePageState extends State<HomePage> {
     await loadDailyDiscovery();
   }
 
+  /// Takes you to where a quest task can be done: Food for the tasting
+  /// task, Explore for everything else.
+  Future<void> openQuestTask(QuestTask task) async {
+    const repository = ChallengeRepository();
+    Widget page = const DiscoverPage();
+    if (task.conditionGroup == 'food_drink') {
+      final categories = await repository.loadCategories();
+      final food = categories.where((c) => c.id == 'food_drink').firstOrNull;
+      if (food != null) {
+        page = CategoryDetailsPage(
+          category: food,
+          challenges: await repository.loadChallenges(),
+        );
+      }
+    }
+    if (!mounted) return;
+    await Navigator.push(context, MaterialPageRoute(builder: (_) => page));
+    if (!mounted) return;
+    await loadFruitAtlasData();
+  }
+
   Future<void> openFruitChallenge(Challenge challenge) async {
     await Navigator.push(
       context,
@@ -422,7 +444,10 @@ class _HomePageState extends State<HomePage> {
                 const SizedBox(height: 24),
               ],
               if (game != null)
-                Reveal(index: 1, child: QuestCard(quest: game.quest)),
+                Reveal(
+                  index: 1,
+                  child: QuestCard(quest: game.quest, onTaskTap: openQuestTask),
+                ),
               const MemoriesCard(padding: EdgeInsets.only(top: 18)),
               const SizedBox(height: 24),
               Reveal(

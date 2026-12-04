@@ -130,7 +130,7 @@ class _GardenHomePageState extends State<GardenHomePage> {
                 key: const ValueKey('garden-visits'),
                 icon: Icons.park_outlined,
                 title: 'Famous gardens to visit',
-                subtitle: 'Each visit stamps your India Passport',
+                subtitle: 'Each visit adds to your India map',
                 onTap: () async {
                   final visits =
                       (await const AssetDataService().loadChallenges())

@@ -16,6 +16,7 @@ import '../../widgets/log_photo_tile.dart';
 import '../../widgets/share_kit.dart';
 import '../../widgets/category_share_cards.dart';
 import '../../services/india_map_repository.dart';
+import '../../models/count_label.dart';
 
 typedef DishProgress = Map<String, ItemActionProgress>;
 
@@ -91,7 +92,7 @@ class _IndianDishesPageState extends State<IndianDishesPage> {
       title: 'Share my food map',
       fileName: 'my-indian-food-map.png',
       shareText:
-          "I've tasted $n Indian dishes from ${states.length} states and UTs. Made with TriJar.",
+          "I've tasted ${countLabel(n, 'Indian dish', 'Indian dishes')} from ${states.length} states and UTs. Made with TriJar.",
       empty: n == 0,
       emptyLabel: 'Taste a dish to share',
       card: (format, branding) => IndiaMapShareCard(
@@ -699,10 +700,7 @@ class DishQuickActionCard extends StatelessWidget {
                 child: FilterChip(
                   key: Key('dish-list-tried-${dish.id}'),
                   avatar: const Icon(Icons.check_circle_outline, size: 18),
-                  label: const Text(
-                    'Tried',
-                    style: TextStyle(color: AppColors.ink),
-                  ),
+                  label: const Text('Tried'),
                   selected: progress.tried,
                   onSelected: (_) => onToggle('tried'),
                 ),
@@ -713,10 +711,7 @@ class DishQuickActionCard extends StatelessWidget {
                   child: FilterChip(
                     key: Key('dish-list-cooked-${dish.id}'),
                     avatar: const Icon(Icons.soup_kitchen_outlined, size: 18),
-                    label: const Text(
-                      'Cooked',
-                      style: TextStyle(color: AppColors.ink),
-                    ),
+                    label: const Text('Cooked'),
                     selected: progress.cooked,
                     onSelected: (_) => onToggle('cooked'),
                   ),
@@ -897,10 +892,8 @@ class _DishDetailPageState extends State<DishDetailPage> {
                           (action) => FilterChip(
                             key: Key('dish-action-${action.key}'),
                             avatar: Icon(_actionIcon(action.key), size: 18),
-                            label: Text(
-                              action.label,
-                              style: const TextStyle(color: AppColors.ink),
-                            ),
+                            // No fixed colour: the theme turns it white when selected.
+                            label: Text(action.label),
                             selected: state.hasAction(action.key),
                             onSelected: (_) => _toggle(dish, action.key),
                           ),

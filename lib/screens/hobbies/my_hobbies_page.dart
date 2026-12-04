@@ -12,6 +12,7 @@ import '../../widgets/reward_animations.dart';
 import 'add_existing_hobby_page.dart';
 import 'hobby_finder_page.dart';
 import 'hobby_journal_page.dart';
+import '../../models/count_label.dart';
 
 /// The Hobbies tab: hobbies someone is practising or trying, with quick
 /// session logging, streaks and the 7-day starter.
@@ -577,8 +578,8 @@ class _InactiveHobbyTile extends StatelessWidget {
       title: Text(record.name),
       subtitle: Text(
         record.status == HobbyStatus.paused
-            ? 'Paused · ${record.sessions.length} sessions'
-            : 'Tried · ${record.sessions.length} sessions',
+            ? 'Paused · ${countLabel(record.sessions.length, 'session')}'
+            : 'Tried · ${countLabel(record.sessions.length, 'session')}',
       ),
       trailing: TextButton(
         onPressed: () => HobbyJournalService.start(

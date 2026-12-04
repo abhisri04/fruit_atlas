@@ -164,9 +164,7 @@ void main() {
     await tester.pump();
 
     expect(
-      find.textContaining(
-        'Track State & UT visits separately in India Passport',
-      ),
+      find.textContaining('Track State & UT visits separately in My India Map'),
       findsOneWidget,
     );
     expect(find.text('EXPLORE RAJASTHAN'), findsOneWidget);

@@ -244,17 +244,25 @@ class _MapPainter extends CustomPainter {
     _labels(canvas);
   }
 
-  /// State names appear once a state is big enough on screen to hold one,
-  /// so zooming in reveals the small ones.
+  /// Zoomed right out, the map stays clean: no names except the state you
+  /// tapped. Some names but not others looked inconsistent (testers asked
+  /// why Maharashtra was named and Delhi wasn't).
+  static const labelZoom = 1.6;
+
+  /// Once zoomed in, a state's name appears when the state is big enough on
+  /// screen to hold it, so zooming further reveals the small ones.
   void _labels(Canvas canvas) {
     for (final e in paths.entries) {
+      final selected = e.key == selectedId;
+      if (zoom < labelZoom && !selected) continue;
       final bounds = e.key == 'lakshadweep'
           ? e.value.getBounds()
           : anchors[e.key]!;
       final onScreen = bounds.width * zoom;
-      final always = e.key == 'lakshadweep';
+      // The tapped state is always named; Lakshadweep is too small to hold
+      // its name, so it sits just below the islands.
+      final always = e.key == 'lakshadweep' || selected;
       if (!always && onScreen < 58) continue;
-      final selected = e.key == selectedId;
       final label = TextPainter(
         text: TextSpan(
           text: IndiaLocationRegistry.nameFor(e.key),
@@ -272,7 +280,7 @@ class _MapPainter extends CustomPainter {
         maxLines: 1,
       )..layout();
       if (!always && label.width > bounds.width * .95) continue;
-      final at = always
+      final at = e.key == 'lakshadweep'
           ? bounds.center + Offset(-label.width / 2, 7 / zoom)
           : bounds.center - Offset(label.width / 2, label.height / 2);
       label.paint(canvas, at);

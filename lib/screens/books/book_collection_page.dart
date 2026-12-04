@@ -9,7 +9,10 @@ import '../../models/celebration_event.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/book_share_button.dart';
 import '../../widgets/reward_animations.dart';
+import '../../services/books_repository.dart';
+import 'add_own_book.dart';
 import 'book_detail_page.dart';
+import '../../models/count_label.dart';
 
 class BookCollectionPage extends StatefulWidget {
   final BookCatalogue catalogue;
@@ -27,6 +30,24 @@ class BookCollectionPage extends StatefulWidget {
 
 class _BookCollectionPageState extends State<BookCollectionPage> {
   Map<String, BookProgress> progress = {};
+  late BookCatalogue catalogue = widget.catalogue;
+  late TrackableBookCollection collection = widget.collection;
+
+  /// After someone adds a missing book, show it on this page straight away.
+  Future<void> _reloadCatalogue() async {
+    final fresh = await const BooksRepository().load();
+    final updated = const BookCollectionService()
+        .build(fresh)
+        .where((c) => c.id == collection.id)
+        .firstOrNull;
+    if (!mounted) return;
+    setState(() {
+      catalogue = fresh;
+      if (updated != null) collection = updated;
+    });
+    await load();
+  }
+
   Future<void> load() async {
     final value = await ProgressService.getBookProgress();
     if (mounted) {
@@ -43,12 +64,15 @@ class _BookCollectionPageState extends State<BookCollectionPage> {
   @override
   Widget build(BuildContext context) {
     final service = const BookCollectionService(),
-        value = service.progress(widget.collection, progress);
-    final books = widget.catalogue.books
-        .where((b) => widget.collection.bookIds.contains(b.id))
+        value = service.progress(collection, progress);
+    final books = catalogue.books
+        .where((b) => collection.bookIds.contains(b.id))
         .toList();
+    // Most author lists are a selection, not every book they wrote.
+    final partialAuthor =
+        collection.type == BookCollectionType.author && !collection.isFinite;
     return Scaffold(
-      appBar: AppBar(title: Text(widget.collection.title)),
+      appBar: AppBar(title: Text(collection.title)),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
@@ -63,7 +87,7 @@ class _BookCollectionPageState extends State<BookCollectionPage> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  widget.collection.type.name.toUpperCase(),
+                  collection.type.name.toUpperCase(),
                   style: const TextStyle(
                     color: AppColors.gold,
                     fontWeight: FontWeight.w800,
@@ -72,7 +96,7 @@ class _BookCollectionPageState extends State<BookCollectionPage> {
                 ),
                 const SizedBox(height: 8),
                 Text(
-                  widget.collection.description,
+                  collection.description,
                   style: const TextStyle(color: Colors.white70),
                 ),
               ],
@@ -80,9 +104,9 @@ class _BookCollectionPageState extends State<BookCollectionPage> {
           ),
           const SizedBox(height: 16),
           Text(
-            widget.collection.isFinite
+            collection.isFinite
                 ? '${value.completed} of ${value.total} read'
-                : '${value.completed} books read',
+                : '${countLabel(value.completed, 'book')} read',
             style: Theme.of(context).textTheme.headlineSmall,
           ),
           if (value.percentage case final p?) ...[
@@ -94,16 +118,23 @@ class _BookCollectionPageState extends State<BookCollectionPage> {
           if (value.canClaimAll) ...[
             const SizedBox(height: 12),
             Chip(
-              label: Text(
-                '${widget.collection.type.name.toUpperCase()} COMPLETED',
-              ),
+              label: Text('${collection.type.name.toUpperCase()} COMPLETED'),
             ),
           ],
-          if (widget.collection.shareEnabled) ...[
+          if (collection.shareEnabled) ...[
             const SizedBox(height: 8),
             BookShareButton(
               payload: service.share(value),
               shareService: widget.shareService,
+            ),
+          ],
+          if (partialAuthor) ...[
+            const SizedBox(height: 8),
+            Text(
+              'Selected books by ${collection.title}. '
+              "Missing one you've read? Add it below.",
+              key: const ValueKey('author-selected-books'),
+              style: const TextStyle(color: AppColors.muted),
             ),
           ],
           const SizedBox(height: 12),
@@ -117,18 +148,18 @@ class _BookCollectionPageState extends State<BookCollectionPage> {
               title: Text(book.originalTitle ?? book.canonicalTitle),
               subtitle: Text(book.primaryAuthorDisplay),
               onTap: () async {
-                final before = service.progress(widget.collection, progress);
+                final before = service.progress(collection, progress);
                 await Navigator.push(
                   context,
                   MaterialPageRoute(builder: (_) => BookDetailPage(book: book)),
                 );
                 await load();
-                final after = service.progress(widget.collection, progress);
+                final after = service.progress(collection, progress);
                 if (!before.canClaimAll && after.canClaimAll) {
-                  final type = widget.collection.type;
+                  final type = collection.type;
                   await CelebrationService.instance.emitOnce(
                     CelebrationEvent(
-                      id: 'bookCollection:${widget.collection.id}',
+                      id: 'bookCollection:${collection.id}',
                       kind: CelebrationKind.collectionComplete,
                       intensity: CelebrationIntensity.large,
                       title: type == BookCollectionType.series
@@ -136,13 +167,21 @@ class _BookCollectionPageState extends State<BookCollectionPage> {
                           : type == BookCollectionType.author
                           ? 'Bibliography completed'
                           : 'Collection completed',
-                      message: widget.collection.title,
+                      message: collection.title,
                     ),
                   );
                 }
               },
             ),
           ),
+          if (partialAuthor) ...[
+            const SizedBox(height: 8),
+            AddOwnBookTile(
+              catalogue: catalogue,
+              author: collection.title,
+              onAdded: (_) => _reloadCatalogue(),
+            ),
+          ],
         ],
       ),
     );

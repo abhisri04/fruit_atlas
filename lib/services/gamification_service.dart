@@ -93,7 +93,9 @@ class GamificationService {
           item.startsWith('live:') ||
           item.startsWith('film:') ||
           item.startsWith('phrase:') ||
-          item.startsWith('jyotirlinga:'),
+          item.startsWith('jyotirlinga:') ||
+          // The quest says "visit, read, play": finishing a book counts.
+          item.startsWith('book:'),
     );
     final questComplete = foodComplete && worldComplete;
     final questRewardId = 'dailyQuest:$date:$dailyQuestId';

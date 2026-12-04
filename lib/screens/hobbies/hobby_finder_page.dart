@@ -228,7 +228,7 @@ class _HobbyFinderPageState extends State<HobbyFinderPage> {
               const SizedBox(height: 14),
               Text(
                 prefs == null
-                    ? '${list.length} hobbies & games'
+                    ? '${list.length} ${list.length == 1 ? 'match' : 'hobbies & games'}'
                     : '${list.length} hobbies & games · best matches first',
                 style: const TextStyle(
                   color: AppColors.muted,

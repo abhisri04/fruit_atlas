@@ -5,101 +5,233 @@
       "name": "Aizawl",
       "state_id": "mizoram",
       "state_name": "Mizoram",
-      "description": "Aizawl is a district of Mizoram.",
+      "description": "Mizoram's capital, built along ridges.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ridge city",
+        "Durtlang",
+        "Christmas"
+      ],
+      "explore": [
+        "Solomon's Temple",
+        "Durtlang hills",
+        "Bara Bazar"
+      ],
+      "trivia": "Aizawl's houses cling to steep hillsides.",
+      "content_status": "editorial"
     },
     {
       "id": "district_mizoram_champhai",
       "name": "Champhai",
       "state_id": "mizoram",
       "state_name": "Mizoram",
-      "description": "Champhai is a district of Mizoram.",
+      "description": "A district with the rice bowl valley.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Champhai valley",
+        "Rih Dil lake",
+        "Border"
+      ],
+      "explore": [
+        "Rih Dil lake view",
+        "Murlen National Park",
+        "Local villages"
+      ],
+      "trivia": "Rih Dil, just over the Myanmar border, is sacred to the Mizo.",
+      "content_status": "editorial"
     },
     {
       "id": "district_mizoram_hnahthial",
       "name": "Hnahthial",
       "state_id": "mizoram",
       "state_name": "Mizoram",
-      "description": "Hnahthial is a district of Mizoram.",
+      "description": "A district formed in 2019.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Forests",
+        "Villages"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "It was carved out of Lunglei.",
+      "content_status": "editorial"
     },
     {
       "id": "district_mizoram_khawzawl",
       "name": "Khawzawl",
       "state_id": "mizoram",
       "state_name": "Mizoram",
-      "description": "Khawzawl is a district of Mizoram.",
+      "description": "A district formed in 2019.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Forests",
+        "Villages"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "It was carved out of Champhai.",
+      "content_status": "editorial"
     },
     {
       "id": "district_mizoram_kolasib",
       "name": "Kolasib",
       "state_id": "mizoram",
       "state_name": "Mizoram",
-      "description": "Kolasib is a district of Mizoram.",
+      "description": "Mizoram's gateway from Assam.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gateway",
+        "Forests",
+        "Farming"
+      ],
+      "explore": [
+        "Tamdil lake",
+        "Local villages",
+        "Forests"
+      ],
+      "trivia": "Kolasib is the first Mizoram district on the road from Assam.",
+      "content_status": "editorial"
     },
     {
       "id": "district_mizoram_lawngtlai",
       "name": "Lawngtlai",
       "state_id": "mizoram",
       "state_name": "Mizoram",
-      "description": "Lawngtlai is a district of Mizoram.",
+      "description": "A southern district with the Ngengpui sanctuary.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Wildlife",
+        "Rivers"
+      ],
+      "explore": [
+        "Ngengpui sanctuary",
+        "Local villages",
+        "River banks"
+      ],
+      "trivia": "Lawngtlai borders Bangladesh and Myanmar.",
+      "content_status": "editorial"
     },
     {
       "id": "district_mizoram_lunglei",
       "name": "Lunglei",
       "state_id": "mizoram",
       "state_name": "Mizoram",
-      "description": "Lunglei is a district of Mizoram.",
+      "description": "Mizoram's second-largest town.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Forests",
+        "Bridges"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "Lunglei means bridge of rock.",
+      "content_status": "editorial"
     },
     {
       "id": "district_mizoram_mamit",
       "name": "Mamit",
       "state_id": "mizoram",
       "state_name": "Mizoram",
-      "description": "Mamit is a district of Mizoram.",
+      "description": "A western district with Dampa Tiger Reserve.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Dampa Tiger Reserve",
+        "Forests",
+        "Border"
+      ],
+      "explore": [
+        "Dampa Tiger Reserve",
+        "Local villages",
+        "Forests"
+      ],
+      "trivia": "Dampa is Mizoram's biggest wildlife sanctuary.",
+      "content_status": "editorial"
     },
     {
       "id": "district_mizoram_saitual",
       "name": "Saitual",
       "state_id": "mizoram",
       "state_name": "Mizoram",
-      "description": "Saitual is a district of Mizoram.",
+      "description": "A district formed in 2019.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Forests",
+        "Villages"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "It was carved out of Aizawl.",
+      "content_status": "editorial"
     },
     {
       "id": "district_mizoram_serchhip",
       "name": "Serchhip",
       "state_id": "mizoram",
       "state_name": "Mizoram",
-      "description": "Serchhip is a district of Mizoram.",
+      "description": "A small district known for high literacy.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Literacy",
+        "Hills",
+        "Farming"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Waterfalls"
+      ],
+      "trivia": "Serchhip has long been among India's most literate districts.",
+      "content_status": "editorial"
     },
     {
       "id": "district_mizoram_siaha",
       "name": "Siaha",
       "state_id": "mizoram",
       "state_name": "Mizoram",
-      "description": "Siaha is a district of Mizoram.",
+      "description": "A southern district with Palak lake.",
       "keywords": [
         "Saiha"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Palak lake",
+        "Mara culture",
+        "Forests"
+      ],
+      "explore": [
+        "Palak Dil lake",
+        "Local villages",
+        "Forests"
+      ],
+      "trivia": "Palak Dil is Mizoram's largest lake.",
+      "content_status": "editorial"
     }
   ]
 }

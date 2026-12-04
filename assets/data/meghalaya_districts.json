@@ -5,108 +5,252 @@
       "name": "East Garo Hills",
       "state_id": "meghalaya",
       "state_name": "Meghalaya",
-      "description": "East Garo Hills is a district of Meghalaya.",
+      "description": "A Garo district with forests and caves.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Garo culture",
+        "Forests",
+        "Caves"
+      ],
+      "explore": [
+        "Local villages",
+        "Forests",
+        "Caves"
+      ],
+      "trivia": "Its headquarters is at Williamnagar.",
+      "content_status": "editorial"
     },
     {
       "id": "district_meghalaya_north_garo_hills",
       "name": "North Garo Hills",
       "state_id": "meghalaya",
       "state_name": "Meghalaya",
-      "description": "North Garo Hills is a district of Meghalaya.",
+      "description": "A district formed in 2012.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Garo culture",
+        "Rivers",
+        "Forests"
+      ],
+      "explore": [
+        "Local villages",
+        "Forests",
+        "Rivers"
+      ],
+      "trivia": "It was carved out of East Garo Hills.",
+      "content_status": "editorial"
     },
     {
       "id": "district_meghalaya_south_garo_hills",
       "name": "South Garo Hills",
       "state_id": "meghalaya",
       "state_name": "Meghalaya",
-      "description": "South Garo Hills is a district of Meghalaya.",
+      "description": "A district with Balpakram and the Siju caves.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Balpakram",
+        "Siju caves",
+        "Forests"
+      ],
+      "explore": [
+        "Balpakram National Park",
+        "Siju caves",
+        "Local villages"
+      ],
+      "trivia": "Balpakram is called the land of perpetual winds.",
+      "content_status": "editorial"
     },
     {
       "id": "district_meghalaya_west_garo_hills",
       "name": "West Garo Hills",
       "state_id": "meghalaya",
       "state_name": "Meghalaya",
-      "description": "West Garo Hills is a district of Meghalaya.",
+      "description": "A district with Tura and Nokrek.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Nokrek",
+        "Tura",
+        "Garo culture"
+      ],
+      "explore": [
+        "Nokrek National Park",
+        "Tura peak",
+        "Wangala festival"
+      ],
+      "trivia": "Nokrek protects wild ancestors of citrus fruits.",
+      "content_status": "editorial"
     },
     {
       "id": "district_meghalaya_south_west_garo_hills",
       "name": "South West Garo Hills",
       "state_id": "meghalaya",
       "state_name": "Meghalaya",
-      "description": "South West Garo Hills is a district of Meghalaya.",
+      "description": "A district formed in 2012.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Garo culture",
+        "Forests",
+        "Rivers"
+      ],
+      "explore": [
+        "Local villages",
+        "Forests",
+        "Rivers"
+      ],
+      "trivia": "It borders Bangladesh.",
+      "content_status": "editorial"
     },
     {
       "id": "district_meghalaya_east_khasi_hills",
       "name": "East Khasi Hills",
       "state_id": "meghalaya",
       "state_name": "Meghalaya",
-      "description": "East Khasi Hills is a district of Meghalaya.",
+      "description": "Home to Shillong and Cherrapunji.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Shillong",
+        "Sohra",
+        "Living root bridges"
+      ],
+      "explore": [
+        "Double-decker root bridge",
+        "Nohkalikai falls",
+        "Shillong Peak"
+      ],
+      "trivia": "Sohra (Cherrapunji) is one of the wettest places on Earth.",
+      "content_status": "editorial"
     },
     {
       "id": "district_meghalaya_west_jaintia_hills",
       "name": "West Jaintia Hills",
       "state_id": "meghalaya",
       "state_name": "Meghalaya",
-      "description": "West Jaintia Hills is a district of Meghalaya.",
+      "description": "A district with clear rivers.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Umngot river",
+        "Jowai",
+        "Caves"
+      ],
+      "explore": [
+        "Dawki and Umngot river",
+        "Nartiang monoliths",
+        "Krang Suri falls"
+      ],
+      "trivia": "The Umngot river is so clear boats seem to float in air.",
+      "content_status": "editorial"
     },
     {
       "id": "district_meghalaya_east_jaintia_hills",
       "name": "East Jaintia Hills",
       "state_id": "meghalaya",
       "state_name": "Meghalaya",
-      "description": "East Jaintia Hills is a district of Meghalaya.",
+      "description": "A district known for coal and caves.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Caves",
+        "Coal",
+        "Hills"
+      ],
+      "explore": [
+        "Krem Liat Prah cave",
+        "Local villages",
+        "Hills"
+      ],
+      "trivia": "Krem Liat Prah is one of India's longest caves.",
+      "content_status": "editorial"
     },
     {
       "id": "district_meghalaya_south_west_khasi_hills",
       "name": "South West Khasi Hills",
       "state_id": "meghalaya",
       "state_name": "Meghalaya",
-      "description": "South West Khasi Hills is a district of Meghalaya.",
+      "description": "A district formed in 2012.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Forests",
+        "Villages"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "It borders Bangladesh.",
+      "content_status": "editorial"
     },
     {
       "id": "district_meghalaya_west_khasi_hills",
       "name": "West Khasi Hills",
       "state_id": "meghalaya",
       "state_name": "Meghalaya",
-      "description": "West Khasi Hills is a district of Meghalaya.",
+      "description": "A large Khasi district with plateaus.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Nongstoin",
+        "Forests"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "Its headquarters is at Nongstoin.",
+      "content_status": "editorial"
     },
     {
       "id": "district_meghalaya_eastern_west_khasi_hills",
       "name": "Eastern West Khasi Hills",
       "state_id": "meghalaya",
       "state_name": "Meghalaya",
-      "description": "Eastern West Khasi Hills is a district of Meghalaya.",
+      "description": "A district formed in 2021.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Mairang",
+        "Villages"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "Its headquarters is at Mairang.",
+      "content_status": "editorial"
     },
     {
       "id": "district_meghalaya_ri_bhoi",
       "name": "Ri Bhoi",
       "state_id": "meghalaya",
       "state_name": "Meghalaya",
-      "description": "Ri Bhoi is a district of Meghalaya.",
+      "description": "A district on the road from Guwahati to Shillong.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Umiam lake",
+        "Pineapples",
+        "Forests"
+      ],
+      "explore": [
+        "Umiam lake",
+        "Lum Nehru park",
+        "Local villages"
+      ],
+      "trivia": "Umiam lake is a big reservoir near Shillong.",
+      "content_status": "editorial"
     }
   ]
 }

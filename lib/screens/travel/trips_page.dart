@@ -216,8 +216,11 @@ class _TripsPageState extends State<TripsPage> {
       ),
       const SizedBox(height: 8),
       const Text(
-        'Log trips you have taken, even old ones. Each trip stamps your '
-        'India Passport and builds your travel story.',
+        'Log trips you have taken, even old ones. Each trip fills in your '
+        'India map, builds your travel story and comes back as a '
+        'memory on its anniversary.\n\n'
+        "It's your private record, not a social feed: no one else sees it "
+        'unless you share a card.',
         textAlign: TextAlign.center,
         style: TextStyle(color: AppColors.muted, height: 1.4),
       ),

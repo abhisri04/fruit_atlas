@@ -1,3 +1,5 @@
+import 'add_own_book.dart';
+
 import 'package:flutter/material.dart';
 
 import '../../models/book.dart';
@@ -8,6 +10,7 @@ import '../../services/progress_service.dart';
 import '../../theme/app_colors.dart';
 import 'book_collection_page.dart';
 import 'book_detail_page.dart';
+import '../../models/count_label.dart';
 
 Future<void> openBookCollection(
   BuildContext context,
@@ -126,9 +129,17 @@ class _BookAuthorsPageState extends State<BookAuthorsPage> {
                     const SizedBox(height: 20),
                   ],
                   Text(
-                    '${authors.length} Authors',
+                    countLabel(authors.length, 'Author'),
                     style: Theme.of(context).textTheme.titleMedium,
                   ),
+                  if (authors.isEmpty && query.trim().isNotEmpty) ...[
+                    const SizedBox(height: 10),
+                    AddOwnBookTile(
+                      catalogue: widget.catalogue,
+                      author: query,
+                      onAdded: (_) {},
+                    ),
+                  ],
                 ],
               ),
             ),
@@ -326,16 +337,23 @@ class AllBooksPage extends StatefulWidget {
 class _AllBooksPageState extends State<AllBooksPage> {
   String query = '', language = 'all', status = 'all';
   late Map<String, BookProgress> localProgress = Map.of(widget.progress);
+  late BookCatalogue catalogue = widget.catalogue;
 
   Future<void> reloadProgress() async {
     final value = await ProgressService.getBookProgress();
     if (mounted) setState(() => localProgress = value);
   }
 
+  Future<void> _reloadAll() async {
+    final value = await const BooksRepository().load();
+    if (mounted) setState(() => catalogue = value);
+    await reloadProgress();
+  }
+
   @override
   Widget build(BuildContext context) {
     final books = BooksRepository.filter(
-      widget.catalogue.books,
+      catalogue.books,
       query: query,
       language: language == 'all' ? null : BookLanguageValue.parse(language),
       status: status == 'all'
@@ -411,7 +429,13 @@ class _AllBooksPageState extends State<AllBooksPage> {
                 const SizedBox(height: 8),
                 Align(
                   alignment: Alignment.centerLeft,
-                  child: Text('${books.length} books'),
+                  child: Text(countLabel(books.length, 'book')),
+                ),
+                const SizedBox(height: 6),
+                AddOwnBookTile(
+                  catalogue: catalogue,
+                  title: books.isEmpty ? query : '',
+                  onAdded: (_) => _reloadAll(),
                 ),
               ],
             ),
@@ -522,7 +546,7 @@ String authorProgressText(BookCollectionProgress value) {
   }
   return value.completed == 0
       ? 'No books read yet'
-      : '${value.completed} books read';
+      : '${countLabel(value.completed, 'book')} read';
 }
 
 class BookGenreCard extends StatelessWidget {
@@ -559,7 +583,7 @@ class BookGenreCard extends StatelessWidget {
               overflow: TextOverflow.ellipsis,
               style: const TextStyle(fontWeight: FontWeight.w800),
             ),
-            Text('${value.completed} books read'),
+            Text('${countLabel(value.completed, 'book')} read'),
           ],
         ),
       ),
@@ -598,7 +622,7 @@ class BookCollectionCard extends StatelessWidget {
             Text(
               collection.isFinite
                   ? '${value.completed} / ${value.total} read'
-                  : '${value.completed} books read',
+                  : '${countLabel(value.completed, 'book')} read',
             ),
             if (value.percentage case final percentage?) ...[
               const SizedBox(height: 10),

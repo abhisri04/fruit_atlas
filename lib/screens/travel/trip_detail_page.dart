@@ -54,8 +54,8 @@ class _TripDetailPageState extends State<TripDetailPage> {
       builder: (context) => AlertDialog(
         title: Text('Delete ${t.title}?'),
         content: const Text(
-          'The trip and its photo are removed. Your India Passport stamps '
-          'stay, because you were still there.',
+          'The trip and its photo are removed. Your India map '
+          'keeps these places, because you were still there.',
         ),
         actions: [
           TextButton(

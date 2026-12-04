@@ -308,9 +308,10 @@ Future<void> showAnalyticsConsentSheet(BuildContext context) =>
             const SizedBox(height: 8),
             const Text(
               'We\'d like to count how the app is used, such as which '
-              'collections are popular and which country you\'re in, so we '
-              'know what to build next. We never see your notes or photos, '
-              'and we never sell data.',
+              'collections are popular, so we know what to build next. '
+              'Your country is a rough guess from your internet connection.\n\n'
+              'We never ask for your location, photos or contacts. We never '
+              'see your notes or photos, and we never sell data.',
               style: TextStyle(color: AppColors.muted, height: 1.4),
             ),
             const SizedBox(height: 16),

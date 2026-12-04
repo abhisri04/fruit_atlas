@@ -43,7 +43,7 @@ abstract final class Interests {
     Interest(
       'travel',
       'Travel & places',
-      'States, heritage sites, your passport',
+      'States, heritage sites, your India map',
       Icons.flight_takeoff_outlined,
       ['explore_indian_states', 'india_heritage_sites'],
     ),

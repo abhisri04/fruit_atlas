@@ -181,7 +181,7 @@ class _DiscoverPageState extends State<DiscoverPage> {
       challenges.where(
         (challenge) =>
             challenge.status == 'active' &&
-            // Reached from India Passport and Garden & Plants.
+            // Reached from My India Map and Garden & Plants.
             challenge.id != 'explore_garden_visits',
       ),
     );

@@ -4,7 +4,7 @@ bool _sameDay(DateTime a, DateTime b) =>
     a.year == b.year && a.month == b.month && a.day == b.day;
 
 /// A trip someone took: where, when and for how long, with an optional
-/// note, companions and photo. Saving one stamps India Passport.
+/// note, companions and photo. Saving one fills in My India Map.
 class Trip {
   final String id;
   final String title;

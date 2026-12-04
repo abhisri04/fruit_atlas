@@ -128,7 +128,7 @@ class IndiaPassportShareCard extends StatelessWidget {
                       ),
                       SizedBox(height: story ? 24 : 9),
                       text(
-                        'India Passport',
+                        'My India Map',
                         story ? 32 : 25,
                         weight: FontWeight.w800,
                       ),

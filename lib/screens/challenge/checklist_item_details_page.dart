@@ -1164,7 +1164,7 @@ class _ChecklistItemDetailsPageState extends State<ChecklistItemDetailsPage> {
                 const SizedBox(height: 20),
                 if (widget.challenge.itemType == 'state_or_union_territory')
                   const Text(
-                    'Explore the linked experiences below. Track State & UT visits separately in India Passport.',
+                    'Explore the linked experiences below. Track State & UT visits separately in My India Map.',
                   )
                 // Plants have one action, "Add to my garden", below.
                 else if (widget.challenge.itemType != 'plant' &&

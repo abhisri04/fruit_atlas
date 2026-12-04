@@ -28,7 +28,7 @@ class HeritageVisit {
 }
 
 /// India's World Heritage Sites: what you've seen and want to see. Visiting
-/// a site stamps its state in your India Passport. All on this device.
+/// a site adds its state to your India map. All on this device.
 abstract final class HeritageService {
   static const progressKey = 'completed_heritage_ids';
   static const asset = 'assets/data/heritage_sites.json';

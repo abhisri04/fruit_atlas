@@ -5,207 +5,483 @@
       "name": "Alipurduar",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Alipurduar is a district of West Bengal.",
+      "description": "A forested district in the Dooars with tiger reserves.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Buxa",
+        "Jaldapara",
+        "Tea gardens"
+      ],
+      "explore": [
+        "Jaldapara National Park",
+        "Buxa Tiger Reserve",
+        "Tea estates"
+      ],
+      "trivia": "Jaldapara is home to the one-horned rhino.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_bankura",
       "name": "Bankura",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Bankura is a district of West Bengal.",
+      "description": "A district known for terracotta horses and temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bankura horse",
+        "Bishnupur temples",
+        "Baluchari"
+      ],
+      "explore": [
+        "Bishnupur terracotta temples",
+        "Mukutmanipur dam",
+        "Susunia hill"
+      ],
+      "trivia": "The Bankura horse is a symbol of Indian crafts.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_birbhum",
       "name": "Birbhum",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Birbhum is a district of West Bengal.",
+      "description": "The home of Tagore's Santiniketan.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Santiniketan",
+        "Baul music",
+        "Poush Mela"
+      ],
+      "explore": [
+        "Santiniketan",
+        "Tarapith",
+        "Kankalitala"
+      ],
+      "trivia": "Santiniketan is a UNESCO World Heritage Site.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_cooch_behar",
       "name": "Cooch Behar",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Cooch Behar is a district of West Bengal.",
+      "description": "A former princely state with a grand palace.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Cooch Behar Palace",
+        "Rajbari",
+        "Rasmela"
+      ],
+      "explore": [
+        "Cooch Behar Palace",
+        "Madan Mohan temple",
+        "Rasa Mela"
+      ],
+      "trivia": "Cooch Behar Palace was modelled on Buckingham Palace.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_dakshin_dinajpur",
       "name": "Dakshin Dinajpur",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Dakshin Dinajpur is a district of West Bengal.",
+      "description": "A district on the Bangladesh border.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Border district",
+        "Ancient sites"
+      ],
+      "explore": [
+        "Bangarh ruins",
+        "Local markets",
+        "Villages"
+      ],
+      "trivia": "Bangarh has ruins of an ancient city.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_darjeeling",
       "name": "Darjeeling",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Darjeeling is a district of West Bengal.",
+      "description": "The Queen of the Hills, famous for tea and the toy train.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Darjeeling tea",
+        "Toy train",
+        "Kanchenjunga views"
+      ],
+      "explore": [
+        "Tiger Hill sunrise",
+        "Darjeeling Himalayan Railway",
+        "Tea estates"
+      ],
+      "trivia": "The Darjeeling Himalayan Railway is a UNESCO World Heritage Site.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_hooghly",
       "name": "Hooghly",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Hooghly is a district of West Bengal.",
+      "description": "A district of old European settlements on the Hooghly river.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Chandannagar",
+        "Bandel church",
+        "Jagaddhatri Puja"
+      ],
+      "explore": [
+        "Chandannagar strand",
+        "Bandel church",
+        "Hooghly Imambara"
+      ],
+      "trivia": "Chandannagar was a French colony until 1950.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_howrah",
       "name": "Howrah",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Howrah is a district of West Bengal.",
+      "description": "Kolkata's twin city across the river.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Howrah Bridge",
+        "Railway station",
+        "Botanical garden"
+      ],
+      "explore": [
+        "Howrah Bridge",
+        "Acharya Jagadish Chandra Bose Botanic Garden",
+        "Belur Math"
+      ],
+      "trivia": "The Great Banyan Tree in Howrah's botanic garden is one of the world's widest trees.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_jalpaiguri",
       "name": "Jalpaiguri",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Jalpaiguri is a district of West Bengal.",
+      "description": "A Dooars district of tea gardens and forests.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tea",
+        "Gorumara",
+        "Forests"
+      ],
+      "explore": [
+        "Gorumara National Park",
+        "Tea gardens",
+        "Teesta banks"
+      ],
+      "trivia": "Gorumara has the Indian one-horned rhino.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_jhargram",
       "name": "Jhargram",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Jhargram is a district of West Bengal.",
+      "description": "A forested district with royal and tribal heritage.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Jhargram palace",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Jhargram Rajbari",
+        "Belpahari",
+        "Kankrajhor"
+      ],
+      "trivia": "Jhargram is known for its sal forests.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_kalimpong",
       "name": "Kalimpong",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Kalimpong is a district of West Bengal.",
+      "description": "A hill district with nurseries and monasteries.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Orchids",
+        "Monasteries",
+        "Hill views"
+      ],
+      "explore": [
+        "Deolo hill",
+        "Zang Dhok Palri monastery",
+        "Lava and Lolegaon"
+      ],
+      "trivia": "Kalimpong is famous for its flower nurseries.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_kolkata",
       "name": "Kolkata",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Kolkata is a district of West Bengal.",
+      "description": "The City of Joy, India's former capital.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Durga Puja",
+        "Victoria Memorial",
+        "Rosogolla"
+      ],
+      "explore": [
+        "Victoria Memorial",
+        "College Street",
+        "Kumartuli"
+      ],
+      "trivia": "Kolkata's Durga Puja is on UNESCO's intangible heritage list.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_malda",
       "name": "Malda",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Malda is a district of West Bengal.",
+      "description": "A district known for mangoes and old capitals.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mangoes",
+        "Gaur",
+        "Pandua"
+      ],
+      "explore": [
+        "Gaur ruins",
+        "Adina mosque",
+        "Mango orchards"
+      ],
+      "trivia": "Malda's Fazli mango is famous.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_murshidabad",
       "name": "Murshidabad",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Murshidabad is a district of West Bengal.",
+      "description": "The last capital of independent Bengal's nawabs.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hazarduari Palace",
+        "Silk",
+        "Nawabs"
+      ],
+      "explore": [
+        "Hazarduari Palace",
+        "Katra mosque",
+        "Khushbagh"
+      ],
+      "trivia": "Hazarduari Palace has a thousand doors, many of them fake.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_nadia",
       "name": "Nadia",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Nadia is a district of West Bengal.",
+      "description": "A district of Mayapur and Krishnanagar's clay dolls.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mayapur",
+        "Clay dolls",
+        "Chaitanya"
+      ],
+      "explore": [
+        "Mayapur ISKCON",
+        "Krishnanagar clay workshops",
+        "Nabadwip"
+      ],
+      "trivia": "Nabadwip is the birthplace of Chaitanya Mahaprabhu.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_north_24_parganas",
       "name": "North 24 Parganas",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "North 24 Parganas is a district of West Bengal.",
+      "description": "A large district north of Kolkata, including parts of the Sundarbans.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sundarbans",
+        "Dakshineswar",
+        "Salt Lake"
+      ],
+      "explore": [
+        "Dakshineswar Kali temple",
+        "Sundarbans edge",
+        "Bibhutibhushan sanctuary"
+      ],
+      "trivia": "Dakshineswar is where Ramakrishna lived.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_paschim_bardhaman",
       "name": "Paschim Bardhaman",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Paschim Bardhaman is a district of West Bengal.",
+      "description": "An industrial district with Durgapur and Asansol.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Coal",
+        "Steel",
+        "Industry"
+      ],
+      "explore": [
+        "Durgapur barrage",
+        "Maithon edge",
+        "Garh Jungle"
+      ],
+      "trivia": "It is a coal and steel heartland of Bengal.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_paschim_medinipur",
       "name": "Paschim Medinipur",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Paschim Medinipur is a district of West Bengal.",
+      "description": "A district with forests, temples and Kharagpur's IIT.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "IIT Kharagpur",
+        "Temples",
+        "Forests"
+      ],
+      "explore": [
+        "Kharagpur",
+        "Pingla Patachitra village",
+        "Gangani"
+      ],
+      "trivia": "Kharagpur has one of the longest railway platforms in the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_purba_bardhaman",
       "name": "Purba Bardhaman",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Purba Bardhaman is a district of West Bengal.",
+      "description": "The rice bowl of Bengal.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rice",
+        "Sitabhog sweets",
+        "Temples"
+      ],
+      "explore": [
+        "108 Shiva temples at Kalna",
+        "Curzon gate",
+        "Local markets"
+      ],
+      "trivia": "Bardhaman's mihidana and sitabhog sweets have GI tags.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_purba_medinipur",
       "name": "Purba Medinipur",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Purba Medinipur is a district of West Bengal.",
+      "description": "A coastal district with Digha beach.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Digha",
+        "Tamluk",
+        "Fish"
+      ],
+      "explore": [
+        "Digha beach",
+        "Mandarmani",
+        "Tamralipta museum"
+      ],
+      "trivia": "Tamluk was the ancient port of Tamralipta.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_purulia",
       "name": "Purulia",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Purulia is a district of West Bengal.",
+      "description": "A plateau district famous for Chhau dance.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Purulia Chhau",
+        "Ayodhya hills",
+        "Palash flowers"
+      ],
+      "explore": [
+        "Ayodhya hills",
+        "Charida mask village",
+        "Joychandi hill"
+      ],
+      "trivia": "Purulia Chhau dancers wear masks made in Charida.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_south_24_parganas",
       "name": "South 24 Parganas",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "South 24 Parganas is a district of West Bengal.",
+      "description": "A coastal district with the Sundarbans and Ganga Sagar.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sundarbans",
+        "Gangasagar",
+        "Mangroves"
+      ],
+      "explore": [
+        "Sundarbans National Park",
+        "Gangasagar Mela",
+        "Bakkhali beach"
+      ],
+      "trivia": "The Sundarbans is home to the Royal Bengal tiger.",
+      "content_status": "editorial"
     },
     {
       "id": "district_west_bengal_uttar_dinajpur",
       "name": "Uttar Dinajpur",
       "state_id": "west_bengal",
       "state_name": "West Bengal",
-      "description": "Uttar Dinajpur is a district of West Bengal.",
+      "description": "A district with the Raiganj bird sanctuary.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Raiganj sanctuary",
+        "Farming",
+        "Border"
+      ],
+      "explore": [
+        "Raiganj Wildlife Sanctuary",
+        "Local markets",
+        "Villages"
+      ],
+      "trivia": "Raiganj has one of Asia's largest open-billed stork colonies.",
+      "content_status": "editorial"
     }
   ]
 }

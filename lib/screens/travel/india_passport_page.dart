@@ -19,8 +19,9 @@ import '../../services/progress_service.dart';
 import 'trip_edit_page.dart';
 import 'trips_page.dart';
 import '../../services/travel_extras.dart';
+import '../../models/count_label.dart';
 
-/// India Passport: a full-screen map of the states and UTs you've been to.
+/// My India Map: a full-screen map of the states and UTs you've been to.
 /// Pinch to zoom, search to fly to any state, tap to mark it.
 class IndiaPassportPage extends StatefulWidget {
   final StateTravelService? travelService;
@@ -254,7 +255,7 @@ class _IndiaPassportPageState extends State<IndiaPassportPage>
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(
-      title: const Text('India Passport'),
+      title: const Text('My India Map'),
       actions: [
         PopupMenuButton<String>(
           key: const ValueKey('passport-more'),
@@ -610,10 +611,10 @@ class _IndiaPassportPageState extends State<IndiaPassportPage>
                           IndiaLocationRegistry.isUnionTerritory(id)
                               ? 'Union Territory'
                               : 'State',
-                          '${exploration?.counts[id] ?? 0} things done',
+                          '${countLabel(exploration?.counts[id] ?? 0, 'thing')} done',
                           if (placesByState[id] case final places?)
                             '${places.where(placesDone.contains).length} of '
-                                '${places.length} places',
+                                '${countLabel(places.length, 'place')}',
                         ].join(' · '),
                         style: const TextStyle(color: AppColors.muted),
                       ),
@@ -847,7 +848,7 @@ class _StateListSheetState extends State<_StateListSheet> {
                 ),
                 title: Text(l.name),
                 subtitle: Text(
-                  '${widget.exploration?.counts[l.id] ?? 0} things done',
+                  '${countLabel(widget.exploration?.counts[l.id] ?? 0, 'thing')} done',
                 ),
                 trailing: IconButton(
                   key: ValueKey('passport-toggle-${l.id}'),

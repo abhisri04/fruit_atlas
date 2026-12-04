@@ -16,7 +16,7 @@ const _months = [
 String heritageDate(DateTime d) => '${d.day} ${_months[d.month - 1]} ${d.year}';
 
 /// One World Heritage Site: plan a visit, what not to miss, and your own
-/// visit, which stamps the state in your India Passport.
+/// visit, which adds the state to your India map.
 class HeritageDetailPage extends StatefulWidget {
   final String siteId;
   const HeritageDetailPage({super.key, required this.siteId});
@@ -252,7 +252,7 @@ class _HeritageDetailPageState extends State<HeritageDetailPage> {
             subtitle: Text(
               seen && visit != null
                   ? 'Visited ${heritageDate(visit!.at)}'
-                  : 'Stamps ${s.stateNames.join(' and ')} in your India Passport.',
+                  : 'Adds ${s.stateNames.join(' and ')} to your India map.',
             ),
           ),
         ),

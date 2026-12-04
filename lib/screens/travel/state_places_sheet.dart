@@ -63,7 +63,7 @@ class _StatePlacesSheetState extends State<_StatePlacesSheet> {
       await widget.travel.setStatus(widget.stateId, TravelStatus.visited);
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text('$name is stamped in your passport too')),
+          SnackBar(content: Text('$name is on your India map too')),
         );
       }
     }

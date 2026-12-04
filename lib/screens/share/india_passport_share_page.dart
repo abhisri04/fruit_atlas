@@ -75,7 +75,7 @@ class _IndiaPassportSharePageState extends State<IndiaPassportSharePage> {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('India Passport')),
+    appBar: AppBar(title: const Text('My India Map')),
     body: SafeArea(
       child: Column(
         children: [

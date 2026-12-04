@@ -5,9 +5,21 @@
       "name": "Chandigarh",
       "state_id": "chandigarh",
       "state_name": "Chandigarh",
-      "description": "Chandigarh is the sole district of the Union Territory of Chandigarh.",
+      "description": "India's first planned city, designed by Le Corbusier, and the shared capital of Punjab and Haryana.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rock Garden",
+        "Le Corbusier's design",
+        "Sukhna Lake"
+      ],
+      "explore": [
+        "Nek Chand's Rock Garden",
+        "Sukhna Lake",
+        "Capitol Complex"
+      ],
+      "trivia": "The Rock Garden was built secretly by Nek Chand from waste materials.",
+      "content_status": "editorial"
     }
   ]
 }

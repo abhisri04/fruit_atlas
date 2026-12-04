@@ -293,7 +293,7 @@ class _ShareStudioPageState extends State<ShareStudioPage> {
             ActionChip(
               key: const ValueKey('share-more-passport'),
               avatar: const Icon(Icons.map_outlined, size: 18),
-              label: const Text('India Passport'),
+              label: const Text('My India Map'),
               onPressed: () async {
                 final travel = StateTravelService();
                 await travel.load();

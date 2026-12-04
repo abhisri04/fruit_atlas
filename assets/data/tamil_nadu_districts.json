@@ -5,356 +5,812 @@
       "name": "Ariyalur",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Ariyalur is a district of Tamil Nadu.",
+      "description": "A district known for fossils and cement.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Fossils",
+        "Cement",
+        "Gangaikonda Cholapuram"
+      ],
+      "explore": [
+        "Gangaikonda Cholapuram temple",
+        "Fossil museum",
+        "Local markets"
+      ],
+      "trivia": "Ariyalur is rich in marine fossils from millions of years ago.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_chengalpattu",
       "name": "Chengalpattu",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Chengalpattu is a district of Tamil Nadu.",
+      "description": "A district with Mahabalipuram's shore temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mahabalipuram",
+        "Vedanthangal",
+        "Beaches"
+      ],
+      "explore": [
+        "Shore Temple",
+        "Pancha Rathas",
+        "Vedanthangal bird sanctuary"
+      ],
+      "trivia": "Mahabalipuram's monuments are a UNESCO World Heritage Site.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_chennai",
       "name": "Chennai",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Chennai is a district of Tamil Nadu.",
+      "description": "Tamil Nadu's capital, a coastal city of music and temples.",
       "keywords": [
         "Madras"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Marina beach",
+        "Carnatic music",
+        "Filter coffee"
+      ],
+      "explore": [
+        "Marina beach",
+        "Kapaleeshwarar temple",
+        "Fort St George"
+      ],
+      "trivia": "Marina is one of the longest urban beaches in the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_coimbatore",
       "name": "Coimbatore",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Coimbatore is a district of Tamil Nadu.",
+      "description": "The Manchester of South India, known for textiles.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Textiles",
+        "Isha Adiyogi",
+        "Pumps"
+      ],
+      "explore": [
+        "Adiyogi statue",
+        "Marudhamalai temple",
+        "Siruvani falls"
+      ],
+      "trivia": "Coimbatore makes many of India's water pumps.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_cuddalore",
       "name": "Cuddalore",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Cuddalore is a district of Tamil Nadu.",
+      "description": "A coastal district with Pichavaram mangroves.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pichavaram",
+        "Coast",
+        "Temples"
+      ],
+      "explore": [
+        "Pichavaram mangroves",
+        "Chidambaram temple",
+        "Silver beach"
+      ],
+      "trivia": "Pichavaram is one of the world's largest mangrove forests.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_dharmapuri",
       "name": "Dharmapuri",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Dharmapuri is a district of Tamil Nadu.",
+      "description": "A district with the Hogenakkal falls.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hogenakkal",
+        "Mangoes",
+        "Farming"
+      ],
+      "explore": [
+        "Hogenakkal falls coracle ride",
+        "Local temples",
+        "Markets"
+      ],
+      "trivia": "Hogenakkal means smoking rocks.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_dindigul",
       "name": "Dindigul",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Dindigul is a district of Tamil Nadu.",
+      "description": "A district with hills, a fort and famous biryani.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Dindigul biryani",
+        "Kodaikanal",
+        "Locks"
+      ],
+      "explore": [
+        "Kodaikanal",
+        "Dindigul fort",
+        "Palani temple"
+      ],
+      "trivia": "Palani's panchamirtham has a GI tag.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_erode",
       "name": "Erode",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Erode is a district of Tamil Nadu.",
+      "description": "A turmeric and textile district.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Turmeric",
+        "Textiles",
+        "Bhavani"
+      ],
+      "explore": [
+        "Bhavani Sagar dam",
+        "Kodiveri dam",
+        "Local markets"
+      ],
+      "trivia": "Erode is called the turmeric city.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_kallakurichi",
       "name": "Kallakurichi",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Kallakurichi is a district of Tamil Nadu.",
+      "description": "A district with hills and waterfalls.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kalvarayan hills",
+        "Farming",
+        "Waterfalls"
+      ],
+      "explore": [
+        "Kalvarayan hills",
+        "Periyar falls",
+        "Local temples"
+      ],
+      "trivia": "Kallakurichi was formed in 2019.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_kancheepuram",
       "name": "Kancheepuram",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Kancheepuram is a district of Tamil Nadu.",
+      "description": "The city of a thousand temples and silk saris.",
       "keywords": [
         "Kanchipuram"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kanchipuram silk",
+        "Temples",
+        "Weaving"
+      ],
+      "explore": [
+        "Ekambareswarar temple",
+        "Kailasanathar temple",
+        "Silk weaving"
+      ],
+      "trivia": "Kanchipuram silk saris have a GI tag.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_kanniyakumari",
       "name": "Kanniyakumari",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Kanniyakumari is a district of Tamil Nadu.",
+      "description": "The southern tip of mainland India.",
       "keywords": [
         "Kanyakumari"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sunrise and sunset",
+        "Vivekananda Rock",
+        "Three seas"
+      ],
+      "explore": [
+        "Vivekananda Rock Memorial",
+        "Thiruvalluvar statue",
+        "Padmanabhapuram palace"
+      ],
+      "trivia": "Three seas meet at Kanyakumari.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_karur",
       "name": "Karur",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Karur is a district of Tamil Nadu.",
+      "description": "A textile and bus-body-building district.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Home textiles",
+        "Bus bodies",
+        "Temples"
+      ],
+      "explore": [
+        "Pasupatheeswarar temple",
+        "Local markets",
+        "Kaveri banks"
+      ],
+      "trivia": "Karur is a big exporter of home textiles.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_krishnagiri",
       "name": "Krishnagiri",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Krishnagiri is a district of Tamil Nadu.",
+      "description": "A district known for mangoes and granite.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mangoes",
+        "Granite",
+        "Hills"
+      ],
+      "explore": [
+        "Krishnagiri dam",
+        "Local temples",
+        "Hills"
+      ],
+      "trivia": "Krishnagiri is called the mango capital of Tamil Nadu.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_madurai",
       "name": "Madurai",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Madurai is a district of Tamil Nadu.",
+      "description": "An ancient temple city, the city that never sleeps.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Meenakshi temple",
+        "Jasmine",
+        "Jigarthanda"
+      ],
+      "explore": [
+        "Meenakshi Amman temple",
+        "Thirumalai Nayak palace",
+        "Gandhi Museum"
+      ],
+      "trivia": "Madurai jasmine has a GI tag.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_mayiladuthurai",
       "name": "Mayiladuthurai",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Mayiladuthurai is a district of Tamil Nadu.",
+      "description": "A delta district with old temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Temples",
+        "Kaveri delta",
+        "Tharangambadi"
+      ],
+      "explore": [
+        "Tharangambadi Danish fort",
+        "Local temples",
+        "Beaches"
+      ],
+      "trivia": "Tharangambadi was a Danish colony.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_nagapattinam",
       "name": "Nagapattinam",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Nagapattinam is a district of Tamil Nadu.",
+      "description": "A coastal district with Velankanni and Nagore.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Velankanni",
+        "Nagore dargah",
+        "Coast"
+      ],
+      "explore": [
+        "Velankanni basilica",
+        "Nagore dargah",
+        "Kodiakarai"
+      ],
+      "trivia": "Velankanni basilica draws pilgrims of all faiths.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_namakkal",
       "name": "Namakkal",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Namakkal is a district of Tamil Nadu.",
+      "description": "A district known for eggs and trucks.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Egg production",
+        "Trucks",
+        "Kolli hills"
+      ],
+      "explore": [
+        "Kolli hills",
+        "Namakkal fort",
+        "Anjaneyar temple"
+      ],
+      "trivia": "Namakkal is one of India's biggest egg producers.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_perambalur",
       "name": "Perambalur",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Perambalur is a district of Tamil Nadu.",
+      "description": "A small district with fossils and temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Fossils",
+        "Temples",
+        "Farming"
+      ],
+      "explore": [
+        "Ranjankudi fort",
+        "Fossil sites",
+        "Local temples"
+      ],
+      "trivia": "Perambalur has fossil wood millions of years old.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_pudukkottai",
       "name": "Pudukkottai",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Pudukkottai is a district of Tamil Nadu.",
+      "description": "A district with cave temples and paintings.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sittannavasal",
+        "Cave temples",
+        "History"
+      ],
+      "explore": [
+        "Sittannavasal paintings",
+        "Thirumayam fort",
+        "Kudumiyanmalai"
+      ],
+      "trivia": "Sittannavasal has Jain cave paintings over 1,000 years old.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_ramanathapuram",
       "name": "Ramanathapuram",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Ramanathapuram is a district of Tamil Nadu.",
+      "description": "A coastal district with Rameswaram and the Pamban bridge.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rameswaram",
+        "Pamban bridge",
+        "Dhanushkodi"
+      ],
+      "explore": [
+        "Ramanathaswamy temple",
+        "Pamban bridge",
+        "Dhanushkodi"
+      ],
+      "trivia": "Rameswaram temple has one of the longest temple corridors in India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_ranipet",
       "name": "Ranipet",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Ranipet is a district of Tamil Nadu.",
+      "description": "An industrial district formed in 2019.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Leather",
+        "Industry",
+        "Temples"
+      ],
+      "explore": [
+        "Local temples",
+        "Markets",
+        "Villages"
+      ],
+      "trivia": "Ranipet was carved out of Vellore in 2019.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_salem",
       "name": "Salem",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Salem is a district of Tamil Nadu.",
+      "description": "A steel and mango district with Yercaud hills.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Yercaud",
+        "Mangoes",
+        "Steel"
+      ],
+      "explore": [
+        "Yercaud",
+        "Mettur dam",
+        "Kiliyur falls"
+      ],
+      "trivia": "Salem's mangoes are famous across south India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_sivaganga",
       "name": "Sivaganga",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Sivaganga is a district of Tamil Nadu.",
+      "description": "A district of Chettinad mansions and food.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Chettinad houses",
+        "Chettinad food",
+        "Temples"
+      ],
+      "explore": [
+        "Karaikudi mansions",
+        "Kanadukathan",
+        "Pillaiyarpatti temple"
+      ],
+      "trivia": "Chettinad homes use Athangudi handmade tiles.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_tenkasi",
       "name": "Tenkasi",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Tenkasi is a district of Tamil Nadu.",
+      "description": "A district of waterfalls and temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Courtallam falls",
+        "Temples",
+        "Hills"
+      ],
+      "explore": [
+        "Courtallam falls",
+        "Kasi Viswanathar temple",
+        "Local markets"
+      ],
+      "trivia": "Courtallam is called the spa of south India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_thanjavur",
       "name": "Thanjavur",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Thanjavur is a district of Tamil Nadu.",
+      "description": "The rice bowl of Tamil Nadu and Chola capital.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Brihadeeswarar temple",
+        "Tanjore paintings",
+        "Veena"
+      ],
+      "explore": [
+        "Brihadeeswarar temple",
+        "Thanjavur palace",
+        "Swamimalai bronze workshops"
+      ],
+      "trivia": "The Brihadeeswarar temple was completed in 1010.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_the_nilgiris",
       "name": "The Nilgiris",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "The Nilgiris is a district of Tamil Nadu.",
+      "description": "A hill district with Ooty and the Nilgiri Mountain Railway.",
       "keywords": [
         "Nilgiris"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ooty",
+        "Tea",
+        "Toy train"
+      ],
+      "explore": [
+        "Nilgiri Mountain Railway",
+        "Ooty lake",
+        "Doddabetta"
+      ],
+      "trivia": "The Nilgiri Mountain Railway is a UNESCO World Heritage Site.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_theni",
       "name": "Theni",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Theni is a district of Tamil Nadu.",
+      "description": "A green district near the Western Ghats.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Cardamom",
+        "Grapes",
+        "Waterfalls"
+      ],
+      "explore": [
+        "Suruli falls",
+        "Meghamalai",
+        "Vaigai dam"
+      ],
+      "trivia": "Meghamalai means high wavy mountains.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_thoothukudi",
       "name": "Thoothukudi",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Thoothukudi is a district of Tamil Nadu.",
+      "description": "The pearl city on the Gulf of Mannar.",
       "keywords": [
         "Tuticorin"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pearls",
+        "Salt",
+        "Port"
+      ],
+      "explore": [
+        "Tiruchendur temple",
+        "Panchalankurichi",
+        "Local beaches"
+      ],
+      "trivia": "Thoothukudi was famous for pearl diving.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_tiruchirappalli",
       "name": "Tiruchirappalli",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Tiruchirappalli is a district of Tamil Nadu.",
+      "description": "A city with a rock fort and the Srirangam temple.",
       "keywords": [
         "Trichy"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rock Fort",
+        "Srirangam",
+        "Kaveri"
+      ],
+      "explore": [
+        "Rock Fort temple",
+        "Srirangam",
+        "Kallanai dam"
+      ],
+      "trivia": "Srirangam is one of the largest working temple complexes in the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_tirunelveli",
       "name": "Tirunelveli",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Tirunelveli is a district of Tamil Nadu.",
+      "description": "A district famous for its halwa and temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tirunelveli halwa",
+        "Nellaiappar temple",
+        "Farming"
+      ],
+      "explore": [
+        "Nellaiappar temple",
+        "Manimuthar falls",
+        "Koonthankulam"
+      ],
+      "trivia": "Tirunelveli halwa is made with wheat and ghee.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_tirupathur",
       "name": "Tirupathur",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Tirupathur is a district of Tamil Nadu.",
+      "description": "A district formed in 2019 with hills and leather.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Yelagiri",
+        "Leather",
+        "Farming"
+      ],
+      "explore": [
+        "Yelagiri hills",
+        "Jalagamparai falls",
+        "Local temples"
+      ],
+      "trivia": "Yelagiri is a small hill station in this district.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_tiruppur",
       "name": "Tiruppur",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Tiruppur is a district of Tamil Nadu.",
+      "description": "The knitwear capital of India.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Knitwear",
+        "T-shirts",
+        "Exports"
+      ],
+      "explore": [
+        "Local temples",
+        "Amaravathi dam",
+        "Markets"
+      ],
+      "trivia": "Tiruppur makes a huge share of India's cotton knitwear exports.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_tiruvallur",
       "name": "Tiruvallur",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Tiruvallur is a district of Tamil Nadu.",
+      "description": "A district north of Chennai with Pulicat lake.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pulicat",
+        "Temples",
+        "Industry"
+      ],
+      "explore": [
+        "Pulicat lake",
+        "Tiruttani temple",
+        "Poondi reservoir"
+      ],
+      "trivia": "Pulicat is India's second-largest brackish-water lake.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_tiruvannamalai",
       "name": "Tiruvannamalai",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Tiruvannamalai is a district of Tamil Nadu.",
+      "description": "A temple town at the foot of the sacred Arunachala hill.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Arunachaleswarar temple",
+        "Karthigai Deepam",
+        "Ramana ashram"
+      ],
+      "explore": [
+        "Arunachaleswarar temple",
+        "Girivalam walk",
+        "Ramana ashram"
+      ],
+      "trivia": "A huge lamp is lit on top of Arunachala hill during Karthigai Deepam.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_tiruvarur",
       "name": "Tiruvarur",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Tiruvarur is a district of Tamil Nadu.",
+      "description": "A delta district with a giant temple chariot.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Temple chariot",
+        "Kaveri delta",
+        "Music"
+      ],
+      "explore": [
+        "Thyagaraja temple",
+        "Kamalalayam tank",
+        "Local markets"
+      ],
+      "trivia": "Tiruvarur's temple chariot is one of the largest in India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_vellore",
       "name": "Vellore",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Vellore is a district of Tamil Nadu.",
+      "description": "A district with a moated fort and a famous hospital.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Vellore fort",
+        "CMC hospital",
+        "Golden temple"
+      ],
+      "explore": [
+        "Vellore fort",
+        "Sripuram Golden temple",
+        "Amirthi zoo"
+      ],
+      "trivia": "The Vellore fort has a moat around it.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_viluppuram",
       "name": "Viluppuram",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Viluppuram is a district of Tamil Nadu.",
+      "description": "A district with Gingee fort.",
       "keywords": [
         "Villupuram"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gingee fort",
+        "Farming",
+        "Temples"
+      ],
+      "explore": [
+        "Gingee fort",
+        "Mel Sithamur Jain math",
+        "Local markets"
+      ],
+      "trivia": "Gingee fort was called the Troy of the East.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tamil_nadu_virudhunagar",
       "name": "Virudhunagar",
       "state_id": "tamil_nadu",
       "state_name": "Tamil Nadu",
-      "description": "Virudhunagar is a district of Tamil Nadu.",
+      "description": "A district known for fireworks and matchboxes.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Fireworks",
+        "Matchboxes",
+        "Printing"
+      ],
+      "explore": [
+        "Sivakasi",
+        "Srivilliputhur temple",
+        "Ayyanar falls"
+      ],
+      "trivia": "Sivakasi makes most of India's fireworks.",
+      "content_status": "editorial"
     }
   ]
 }

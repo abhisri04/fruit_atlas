@@ -7,6 +7,7 @@ import 'package:flutter/services.dart';
 import '../models/celebration_event.dart';
 import '../services/celebration_service.dart';
 import '../theme/app_colors.dart';
+import 'jar_drop.dart';
 
 class RewardFeedbackHost extends StatefulWidget {
   final Widget child;
@@ -26,6 +27,60 @@ class _RewardFeedbackHostState extends State<RewardFeedbackHost>
   CelebrationEvent? current;
   Timer? timer;
 
+  /// Where and when the last tap landed: the jar marble flies from there.
+  Offset? _tapAt;
+  DateTime _tapTime = DateTime(0);
+  Offset? _origin;
+  DateTime _lastJar = DateTime(0);
+  final List<Color> _added = [];
+  Color _marble = AppColors.primary;
+
+  static const _jarTime = Duration(milliseconds: 1250);
+
+  /// The marble's colour says what kind of thing it was.
+  static Color marbleFor(String id) {
+    final parts = id.split(':');
+    final kind = parts.length > 1 ? parts[1] : parts.first;
+    return switch (kind) {
+      'fruit' ||
+      'variety' ||
+      'dish' ||
+      'drink' ||
+      'nut' ||
+      'nutkind' => AppColors.orange,
+      'mix' || 'brew' || 'spice' => AppColors.orange,
+      'state' ||
+      'district' ||
+      'experience' ||
+      'heritage' ||
+      'jyotirlinga' => AppColors.blue,
+      'plant' ||
+      'gardenvisit' ||
+      'gardenskill' ||
+      'my_garden' => AppColors.success,
+      'scent' ||
+      'perfume' ||
+      'note' ||
+      'attar' ||
+      'perfume_collection' => AppColors.purple,
+      'book' ||
+      'phrase' ||
+      'film' ||
+      'live' ||
+      'sky' ||
+      'bird' ||
+      'yoga' => AppColors.gold,
+      _ => AppColors.rose,
+    };
+  }
+
+  Offset? _takeOrigin() {
+    final recent =
+        DateTime.now().difference(_tapTime) <
+        const Duration(milliseconds: 1500);
+    return recent ? _tapAt : null;
+  }
+
   @override
   void initState() {
     super.initState();
@@ -38,6 +93,30 @@ class _RewardFeedbackHostState extends State<RewardFeedbackHost>
   }
 
   void _enqueue(CelebrationEvent event) {
+    if (event.intensity == CelebrationIntensity.small) {
+      final now = DateTime.now();
+      // One tick can be reported twice (the record and the screen); show
+      // it once.
+      if (now.difference(_lastJar) < const Duration(milliseconds: 450)) {
+        return;
+      }
+      _lastJar = now;
+      // Ticking again while the jar is up: the next marble drops into the
+      // same jar instead of starting over.
+      if (current?.intensity == CelebrationIntensity.small) {
+        HapticFeedback.lightImpact();
+        setState(() {
+          _added.add(_marble);
+          _marble = marbleFor(event.id);
+          _origin = _takeOrigin();
+          current = event;
+        });
+        controller.forward(from: .06);
+        timer?.cancel();
+        timer = Timer(_jarTime * .94, _showNext);
+        return;
+      }
+    }
     queue.add(event);
     if (current == null) _showNext();
   }
@@ -49,7 +128,16 @@ class _RewardFeedbackHostState extends State<RewardFeedbackHost>
       return;
     }
     final event = queue.removeAt(0);
-    setState(() => current = event);
+    final small = event.intensity == CelebrationIntensity.small;
+    setState(() {
+      current = event;
+      if (small) {
+        _added.clear();
+        _marble = marbleFor(event.id);
+        _origin = _takeOrigin();
+      }
+    });
+    controller.duration = small ? _jarTime : const Duration(milliseconds: 850);
     controller.forward(from: 0);
     switch (event.intensity) {
       case CelebrationIntensity.small:
@@ -63,7 +151,7 @@ class _RewardFeedbackHostState extends State<RewardFeedbackHost>
         break;
     }
     final duration = switch (event.intensity) {
-      CelebrationIntensity.small => const Duration(milliseconds: 1100),
+      CelebrationIntensity.small => _jarTime,
       CelebrationIntensity.medium => const Duration(milliseconds: 1900),
       CelebrationIntensity.large => const Duration(milliseconds: 3000),
     };
@@ -84,8 +172,30 @@ class _RewardFeedbackHostState extends State<RewardFeedbackHost>
     final reduced = MediaQuery.maybeOf(context)?.disableAnimations ?? false;
     return Stack(
       children: [
-        widget.child,
-        if (event != null)
+        Listener(
+          behavior: HitTestBehavior.translucent,
+          onPointerDown: (e) {
+            _tapAt = e.localPosition;
+            _tapTime = DateTime.now();
+          },
+          child: widget.child,
+        ),
+        if (event != null && event.intensity == CelebrationIntensity.small)
+          Positioned.fill(
+            child: IgnorePointer(
+              child: AnimatedBuilder(
+                animation: controller,
+                builder: (_, _) => JarDrop(
+                  progress: controller.value,
+                  origin: _origin,
+                  marble: _marble,
+                  added: _added,
+                  reducedMotion: reduced,
+                ),
+              ),
+            ),
+          )
+        else if (event != null)
           Positioned.fill(
             child: IgnorePointer(
               ignoring: event.intensity != CelebrationIntensity.large,
@@ -121,34 +231,7 @@ class _CelebrationPresentation extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final entrance = Curves.easeOutBack.transform(progress.clamp(0, 1));
-    if (event.intensity == CelebrationIntensity.small) {
-      return Stack(
-        children: [
-          if (!reducedMotion)
-            CustomPaint(
-              key: const ValueKey('celebration-particles'),
-              painter: _ParticlePainter(progress: progress, count: 12),
-              size: Size.infinite,
-            ),
-          Positioned(
-            left: 0,
-            right: 0,
-            bottom: 116 + (reducedMotion ? 0 : 24 * progress),
-            child: Opacity(
-              opacity: reducedMotion
-                  ? 1
-                  : math.sin(math.pi * progress).clamp(0, 1).toDouble(),
-              child: Center(
-                child: Transform.scale(
-                  scale: reducedMotion ? 1 : .9 + .1 * entrance,
-                  child: _XpPill(event: event),
-                ),
-              ),
-            ),
-          ),
-        ],
-      );
-    }
+    // Small moments are the jar (JarDrop); this is medium and large.
     return Stack(
       children: [
         if (event.intensity == CelebrationIntensity.large)

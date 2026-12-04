@@ -5,22 +5,46 @@
       "name": "Puducherry",
       "state_id": "puducherry",
       "state_name": "Puducherry",
-      "description": "Puducherry administrative district includes Puducherry region and the outlying units of Mahe and Yanam.",
+      "description": "A seaside town with French streets and the Aurobindo Ashram.",
       "keywords": [
         "Pondicherry",
         "Mahe",
         "Yanam"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "French Quarter",
+        "Aurobindo Ashram",
+        "Promenade"
+      ],
+      "explore": [
+        "White Town",
+        "Promenade beach",
+        "Auroville nearby"
+      ],
+      "trivia": "Puducherry was a French colony until 1954.",
+      "content_status": "editorial"
     },
     {
       "id": "district_puducherry_karaikal",
       "name": "Karaikal",
       "state_id": "puducherry",
       "state_name": "Puducherry",
-      "description": "Karaikal is a district of Puducherry.",
+      "description": "A small coastal enclave of Puducherry on the Tamil Nadu coast.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Saturn temple",
+        "Beaches",
+        "French heritage"
+      ],
+      "explore": [
+        "Thirunallar Saturn temple",
+        "Karaikal beach",
+        "Local markets"
+      ],
+      "trivia": "Karaikal was also part of French India.",
+      "content_status": "editorial"
     }
   ]
 }

@@ -348,6 +348,11 @@ class Book {
     verificationNotes: json['verification_notes'] as String?,
     sourceWorkId: json['source_work_id'] as String?,
   );
+
+  /// A book the person added themselves ("Not listed? Add your own").
+  bool get isOwn => id.startsWith(ownBookPrefix);
+  static const ownBookPrefix = 'own_';
+
   Iterable<String> get searchableTitles => {
     canonicalTitle,
     ?originalTitle,
@@ -395,6 +400,10 @@ class BookCatalogue {
   final Map<String, List<Book>> booksByGenre;
   final Map<BookLanguage, List<Book>> booksByLanguage;
   final Map<String, List<Book>> booksBySeries;
+
+  /// Books taken out of the catalogue: duplicates point at the copy that
+  /// stays (so progress can move there), junk points at null.
+  final Map<String, String?> retiredBookIds;
   BookCatalogue({
     required this.authors,
     required this.books,
@@ -402,6 +411,7 @@ class BookCatalogue {
     required this.genres,
     required this.genreEntities,
     required this.series,
+    this.retiredBookIds = const {},
   }) : bookById = {for (final book in books) book.id: book},
        authorById = {for (final author in authors) author.id: author},
        booksByAuthor = _groupByStrings(books, (book) => book.authorIds),
@@ -414,6 +424,19 @@ class BookCatalogue {
          books,
          (book) => [if (book.seriesId != null) book.seriesId!],
        );
+
+  /// This catalogue plus the books someone added themselves.
+  BookCatalogue withBooks(List<Book> extra) => extra.isEmpty
+      ? this
+      : BookCatalogue(
+          authors: authors,
+          books: [...books, ...extra],
+          collections: collections,
+          genres: genres,
+          genreEntities: genreEntities,
+          series: series,
+          retiredBookIds: retiredBookIds,
+        );
   factory BookCatalogue.fromJson(Map<String, dynamic> json) {
     // Parse books once so every index points to the same canonical objects.
     final parsedBooks = (json['books'] as List)
@@ -435,6 +458,9 @@ class BookCatalogue {
       series: (json['series'] as List? ?? const [])
           .map((v) => BookSeries.fromJson(v as Map<String, dynamic>))
           .toList(),
+      retiredBookIds: Map<String, String?>.from(
+        json['retired_book_ids'] as Map? ?? const {},
+      ),
     );
   }
 

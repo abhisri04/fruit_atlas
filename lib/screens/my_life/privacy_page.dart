@@ -29,7 +29,8 @@ class PrivacyPage extends StatelessWidget {
       Icons.insights_outlined,
       'Usage only if you allow it',
       'We count how the app is used, like which collections are popular and '
-          'your country, only after you tap Allow. Never your notes or photos.',
+          'your rough country (from your connection), only after you tap '
+          'Allow. We never ask for your location, photos or contacts.',
     ),
     (
       Icons.block_outlined,

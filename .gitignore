@@ -75,3 +75,6 @@ app.*.map.json
 
 # Local screenshot renders
 /tool/screenshots/shots/
+
+# Tester feedback (private: the repo is public)
+/docs/feedback/

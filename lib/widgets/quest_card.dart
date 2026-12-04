@@ -8,7 +8,11 @@ import 'reward_animations.dart';
 class QuestCard extends StatefulWidget {
   final DailyQuestSummary quest;
 
-  const QuestCard({super.key, required this.quest});
+  /// Opens the place where a task can be done. Tasks tick themselves when
+  /// you log something, so a tap takes you there rather than ticking.
+  final ValueChanged<QuestTask>? onTaskTap;
+
+  const QuestCard({super.key, required this.quest, this.onTaskTap});
 
   @override
   State<QuestCard> createState() => _QuestCardState();
@@ -127,48 +131,7 @@ class _QuestCardState extends State<QuestCard>
               style: TextStyle(color: Colors.white.withValues(alpha: .72)),
             ),
             const SizedBox(height: 14),
-            for (final task in quest.tasks)
-              AnimatedContainer(
-                duration: reduced
-                    ? Duration.zero
-                    : const Duration(milliseconds: 250),
-                margin: const EdgeInsets.only(bottom: 8),
-                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 7),
-                decoration: BoxDecoration(
-                  color: task.completed
-                      ? AppColors.success.withValues(alpha: .12)
-                      : Colors.transparent,
-                  borderRadius: BorderRadius.circular(10),
-                ),
-                child: Row(
-                  children: [
-                    AnimatedSwitcher(
-                      duration: reduced
-                          ? Duration.zero
-                          : const Duration(milliseconds: 220),
-                      transitionBuilder: (child, animation) =>
-                          ScaleTransition(scale: animation, child: child),
-                      child: Icon(
-                        task.completed
-                            ? Icons.check_circle
-                            : Icons.radio_button_unchecked,
-                        key: ValueKey('${task.id}:${task.completed}'),
-                        size: 20,
-                        color: task.completed
-                            ? AppColors.success
-                            : Colors.white54,
-                      ),
-                    ),
-                    const SizedBox(width: 9),
-                    Expanded(
-                      child: Text(
-                        task.label,
-                        style: const TextStyle(color: Colors.white),
-                      ),
-                    ),
-                  ],
-                ),
-              ),
+            for (final task in quest.tasks) _task(task, reduced),
             AnimatedProgressValue(
               value: quest.tasks.isEmpty
                   ? 0
@@ -212,6 +175,62 @@ class _QuestCardState extends State<QuestCard>
               ),
             ),
           ],
+        ),
+      ),
+    );
+  }
+
+  Widget _task(QuestTask task, bool reduced) {
+    final tappable = widget.onTaskTap != null && !task.completed;
+    // Transparent material, so the ripple shows on the dark card.
+    return Material(
+      type: MaterialType.transparency,
+      child: InkWell(
+        key: ValueKey('quest-task-${task.id}'),
+        onTap: tappable ? () => widget.onTaskTap!(task) : null,
+        borderRadius: BorderRadius.circular(10),
+        child: AnimatedContainer(
+          duration: reduced ? Duration.zero : const Duration(milliseconds: 250),
+          margin: const EdgeInsets.only(bottom: 8),
+          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 7),
+          decoration: BoxDecoration(
+            color: task.completed
+                ? AppColors.success.withValues(alpha: .12)
+                : Colors.transparent,
+            borderRadius: BorderRadius.circular(10),
+          ),
+          child: Row(
+            children: [
+              AnimatedSwitcher(
+                duration: reduced
+                    ? Duration.zero
+                    : const Duration(milliseconds: 220),
+                transitionBuilder: (child, animation) =>
+                    ScaleTransition(scale: animation, child: child),
+                child: Icon(
+                  task.completed
+                      ? Icons.check_circle
+                      : Icons.radio_button_unchecked,
+                  key: ValueKey('${task.id}:${task.completed}'),
+                  size: 20,
+                  color: task.completed ? AppColors.success : Colors.white54,
+                ),
+              ),
+              const SizedBox(width: 9),
+              Expanded(
+                child: Text(
+                  task.label,
+                  style: const TextStyle(color: Colors.white),
+                ),
+              ),
+              if (tappable)
+                const Icon(
+                  Icons.chevron_right,
+                  size: 20,
+                  color: Colors.white70,
+                ),
+            ],
+          ),
         ),
       ),
     );

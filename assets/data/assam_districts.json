@@ -5,317 +5,737 @@
       "name": "Bajali",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Bajali is a district of Assam.",
+      "description": "A new district in lower Assam formed in 2020.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Rivers",
+        "Villages"
+      ],
+      "explore": [
+        "Local namghars",
+        "Rural markets",
+        "River banks"
+      ],
+      "trivia": "Bajali was carved out of Barpeta district.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_baksa",
       "name": "Baksa",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Baksa is a district of Assam.",
+      "description": "A Bodoland district near the Bhutan border.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bodo culture",
+        "Manas edge",
+        "Forests"
+      ],
+      "explore": [
+        "Manas National Park edge",
+        "Local villages",
+        "Rivers"
+      ],
+      "trivia": "Baksa borders Bhutan in the north.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_barpeta",
       "name": "Barpeta",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Barpeta is a district of Assam.",
+      "description": "A district known for its satra and Vaishnav culture.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Barpeta Satra",
+        "Manas",
+        "Bell metal"
+      ],
+      "explore": [
+        "Barpeta Satra",
+        "Manas National Park",
+        "Bell metal workshops"
+      ],
+      "trivia": "Barpeta is called the land of satras.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_biswanath",
       "name": "Biswanath",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Biswanath is a district of Assam.",
+      "description": "A district on the Brahmaputra with temples and tea.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Biswanath Ghat",
+        "Tea",
+        "Temples"
+      ],
+      "explore": [
+        "Biswanath Ghat temples",
+        "Tea gardens",
+        "Brahmaputra banks"
+      ],
+      "trivia": "Biswanath Ghat is called the Gupta Kashi of Assam.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_bongaigaon",
       "name": "Bongaigaon",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Bongaigaon is a district of Assam.",
+      "description": "A district with a refinery and forests.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Refinery",
+        "Golden langurs",
+        "Forests"
+      ],
+      "explore": [
+        "Kakoijana forest",
+        "Bagheswari hill",
+        "Local markets"
+      ],
+      "trivia": "Kakoijana is home to the rare golden langur.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_cachar",
       "name": "Cachar",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Cachar is a district of Assam.",
+      "description": "A Barak valley district known for tea.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tea",
+        "Barak river",
+        "Silchar"
+      ],
+      "explore": [
+        "Silchar",
+        "Bhuban hill temple",
+        "Tea gardens"
+      ],
+      "trivia": "Cachar has some of Assam's oldest tea gardens.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_charaideo",
       "name": "Charaideo",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Charaideo is a district of Assam.",
+      "description": "The first capital of the Ahom kingdom.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ahom moidams",
+        "Tea",
+        "History"
+      ],
+      "explore": [
+        "Charaideo moidams",
+        "Tea gardens",
+        "Local villages"
+      ],
+      "trivia": "The Charaideo moidams became a UNESCO World Heritage Site in 2024.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_chirang",
       "name": "Chirang",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Chirang is a district of Assam.",
+      "description": "A Bodoland district near Bhutan.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Bodo culture",
+        "Rivers"
+      ],
+      "explore": [
+        "Local villages",
+        "Forests",
+        "River banks"
+      ],
+      "trivia": "Chirang was formed in 2004.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_darrang",
       "name": "Darrang",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Darrang is a district of Assam.",
+      "description": "A district on the north bank of the Brahmaputra.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Orang National Park",
+        "Rivers"
+      ],
+      "explore": [
+        "Orang National Park",
+        "Local markets",
+        "River banks"
+      ],
+      "trivia": "Orang is called mini Kaziranga for its rhinos.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_dhemaji",
       "name": "Dhemaji",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Dhemaji is a district of Assam.",
+      "description": "A district on the Arunachal border, often flooded.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rivers",
+        "Mising culture",
+        "Farming"
+      ],
+      "explore": [
+        "Local villages",
+        "River banks",
+        "Mising festivals"
+      ],
+      "trivia": "Dhemaji's Mising people build houses on stilts.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_dhubri",
       "name": "Dhubri",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Dhubri is a district of Assam.",
+      "description": "Assam's western gateway on the Brahmaputra.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gurdwara",
+        "Brahmaputra",
+        "Match factory"
+      ],
+      "explore": [
+        "Gurdwara Sri Guru Tegh Bahadur Sahib",
+        "Panbari mosque",
+        "River views"
+      ],
+      "trivia": "Guru Tegh Bahadur visited Dhubri.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_dibrugarh",
       "name": "Dibrugarh",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Dibrugarh is a district of Assam.",
+      "description": "The tea city of India.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tea",
+        "Bogibeel bridge",
+        "Oil"
+      ],
+      "explore": [
+        "Bogibeel bridge",
+        "Tea estates",
+        "Dehing Patkai nearby"
+      ],
+      "trivia": "The Bogibeel bridge is India's longest rail-cum-road bridge.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_dima_hasao",
       "name": "Dima Hasao",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Dima Hasao is a district of Assam.",
+      "description": "Assam's only hill station district.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Haflong",
+        "Hills",
+        "Dimasa culture"
+      ],
+      "explore": [
+        "Haflong lake",
+        "Jatinga",
+        "Maibong"
+      ],
+      "trivia": "Birds mysteriously fall at Jatinga on some monsoon nights.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_goalpara",
       "name": "Goalpara",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Goalpara is a district of Assam.",
+      "description": "A district with hills and old shrines.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sri Surya Pahar",
+        "Rivers",
+        "Farming"
+      ],
+      "explore": [
+        "Sri Surya Pahar",
+        "Urpad beel",
+        "Local markets"
+      ],
+      "trivia": "Sri Surya Pahar has rock-cut carvings from three faiths.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_golaghat",
       "name": "Golaghat",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Golaghat is a district of Assam.",
+      "description": "Home to most of Kaziranga National Park.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kaziranga",
+        "Rhinos",
+        "Tea"
+      ],
+      "explore": [
+        "Kaziranga National Park",
+        "Numaligarh",
+        "Tea gardens"
+      ],
+      "trivia": "Kaziranga has about two-thirds of the world's one-horned rhinos.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_hailakandi",
       "name": "Hailakandi",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Hailakandi is a district of Assam.",
+      "description": "A Barak valley district with tea and forests.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tea",
+        "Forests",
+        "Rivers"
+      ],
+      "explore": [
+        "Local tea gardens",
+        "Pach Pir Mukam",
+        "Villages"
+      ],
+      "trivia": "Hailakandi is in the Barak valley of southern Assam.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_hojai",
       "name": "Hojai",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Hojai is a district of Assam.",
+      "description": "A district known for agarwood.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Agarwood",
+        "Farming",
+        "Trade"
+      ],
+      "explore": [
+        "Local markets",
+        "Agar workshops",
+        "Villages"
+      ],
+      "trivia": "Hojai is a big centre for agarwood oil.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_jorhat",
       "name": "Jorhat",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Jorhat is a district of Assam.",
+      "description": "A tea district and the gateway to Majuli.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tea research",
+        "Majuli ferry",
+        "Gibbon sanctuary"
+      ],
+      "explore": [
+        "Hoollongapar Gibbon Sanctuary",
+        "Tocklai tea research",
+        "Ferry to Majuli"
+      ],
+      "trivia": "Tocklai in Jorhat is one of the world's oldest tea research centres.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_kamrup",
       "name": "Kamrup",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Kamrup is a district of Assam.",
+      "description": "A district around Guwahati with temples and Hajo.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hajo",
+        "Sualkuchi silk",
+        "Temples"
+      ],
+      "explore": [
+        "Sualkuchi silk village",
+        "Hajo temples",
+        "Madan Kamdev"
+      ],
+      "trivia": "Sualkuchi is called the Manchester of the East for silk.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_kamrup_metropolitan",
       "name": "Kamrup Metropolitan",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Kamrup Metropolitan is a district of Assam.",
+      "description": "Home to Guwahati, gateway to the Northeast.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kamakhya temple",
+        "Brahmaputra",
+        "Guwahati"
+      ],
+      "explore": [
+        "Kamakhya temple",
+        "Umananda island",
+        "Brahmaputra cruise"
+      ],
+      "trivia": "Umananda is one of the world's smallest inhabited river islands.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_karbi_anglong",
       "name": "Karbi Anglong",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Karbi Anglong is a district of Assam.",
+      "description": "A hill district of Karbi culture.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Karbi culture",
+        "Hills",
+        "Kaziranga edge"
+      ],
+      "explore": [
+        "Karbi Youth Festival",
+        "Hill views",
+        "Local villages"
+      ],
+      "trivia": "The Karbi Youth Festival is one of the oldest in the region.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_sribhumi",
       "name": "Sribhumi",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Sribhumi is a district of Assam.",
+      "description": "Formerly Karimganj, a Barak valley district on the Bangladesh border.",
       "keywords": [
         "Karimganj"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Border trade",
+        "Tea",
+        "Rivers"
+      ],
+      "explore": [
+        "Local markets",
+        "Tea gardens",
+        "River banks"
+      ],
+      "trivia": "It was renamed Sribhumi in 2024, a name linked to Tagore.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_kokrajhar",
       "name": "Kokrajhar",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Kokrajhar is a district of Assam.",
+      "description": "The heart of Bodoland.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bodo culture",
+        "Forests",
+        "Manas edge"
+      ],
+      "explore": [
+        "Local villages",
+        "Forests",
+        "Bodo festivals"
+      ],
+      "trivia": "Kokrajhar is the headquarters of the Bodoland region.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_lakhimpur",
       "name": "Lakhimpur",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Lakhimpur is a district of Assam.",
+      "description": "A district on the Brahmaputra's north bank, close to the Arunachal foothills.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rivers",
+        "Tea",
+        "Farming"
+      ],
+      "explore": [
+        "Local markets",
+        "River banks",
+        "Tea gardens"
+      ],
+      "trivia": "North Lakhimpur sits near the Arunachal foothills.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_majuli",
       "name": "Majuli",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Majuli is a district of Assam.",
+      "description": "The world's largest river island district.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Satras",
+        "Masks",
+        "River island"
+      ],
+      "explore": [
+        "Satras of Majuli",
+        "Mask-making at Samaguri",
+        "Ferry rides"
+      ],
+      "trivia": "Majuli is one of the largest river islands in the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_morigaon",
       "name": "Morigaon",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Morigaon is a district of Assam.",
+      "description": "A district with the Pobitora rhino sanctuary.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pobitora",
+        "Jonbeel mela",
+        "Rhinos"
+      ],
+      "explore": [
+        "Pobitora Wildlife Sanctuary",
+        "Jonbeel Mela",
+        "Mayong"
+      ],
+      "trivia": "Pobitora has one of the highest rhino densities anywhere.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_nagaon",
       "name": "Nagaon",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Nagaon is a district of Assam.",
+      "description": "A big district in central Assam.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Batadrava Than",
+        "Kaziranga edge"
+      ],
+      "explore": [
+        "Batadrava Than",
+        "Local markets",
+        "Kaziranga edge"
+      ],
+      "trivia": "Batadrava is the birthplace of saint Srimanta Sankardev.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_nalbari",
       "name": "Nalbari",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Nalbari is a district of Assam.",
+      "description": "A district known for temples and farming.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Temples",
+        "Farming",
+        "Bell metal"
+      ],
+      "explore": [
+        "Billeswar temple",
+        "Hariamandir",
+        "Local markets"
+      ],
+      "trivia": "Nalbari has many old temples.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_sivasagar",
       "name": "Sivasagar",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Sivasagar is a district of Assam.",
+      "description": "The old Ahom capital with grand monuments.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ahom monuments",
+        "Rang Ghar",
+        "Tea"
+      ],
+      "explore": [
+        "Rang Ghar",
+        "Talatal Ghar",
+        "Sivadol"
+      ],
+      "trivia": "Rang Ghar is one of Asia's oldest amphitheatres.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_sonitpur",
       "name": "Sonitpur",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Sonitpur is a district of Assam.",
+      "description": "A district home to Tezpur and Nameri.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tezpur",
+        "Nameri",
+        "Agnigarh"
+      ],
+      "explore": [
+        "Agnigarh hill",
+        "Nameri National Park",
+        "Mahabhairab temple"
+      ],
+      "trivia": "Tezpur is linked to the legend of Usha and Aniruddha.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_south_salmara_mankachar",
       "name": "South Salmara-Mankachar",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "South Salmara-Mankachar is a district of Assam.",
+      "description": "A small district on the Bangladesh border.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rivers",
+        "Farming",
+        "Border"
+      ],
+      "explore": [
+        "River banks",
+        "Local markets",
+        "Villages"
+      ],
+      "trivia": "It was formed in 2016.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_tamulpur",
       "name": "Tamulpur",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Tamulpur is a district of Assam.",
+      "description": "A new district formed in 2022 near Bhutan.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Bodo culture",
+        "Farming"
+      ],
+      "explore": [
+        "Local villages",
+        "Forests",
+        "River banks"
+      ],
+      "trivia": "Tamulpur was carved out of Baksa in 2022.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_tinsukia",
       "name": "Tinsukia",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Tinsukia is a district of Assam.",
+      "description": "Assam's eastern district with oil, tea and wetlands.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Digboi refinery",
+        "Tea",
+        "Dibru-Saikhowa"
+      ],
+      "explore": [
+        "Digboi oil museum",
+        "Dibru-Saikhowa National Park",
+        "Margherita"
+      ],
+      "trivia": "Digboi has one of the oldest working oil refineries in the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_udalguri",
       "name": "Udalguri",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "Udalguri is a district of Assam.",
+      "description": "A Bodoland district near Bhutan.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bodo culture",
+        "Forests",
+        "Farming"
+      ],
+      "explore": [
+        "Bhairabkunda",
+        "Local villages",
+        "Forests"
+      ],
+      "trivia": "Bhairabkunda is near the Bhutan border.",
+      "content_status": "editorial"
     },
     {
       "id": "district_assam_west_karbi_anglong",
       "name": "West Karbi Anglong",
       "state_id": "assam",
       "state_name": "Assam",
-      "description": "West Karbi Anglong is a district of Assam.",
+      "description": "A hilly district in the Karbi region.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Karbi culture",
+        "Forests"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Waterfalls"
+      ],
+      "trivia": "It was formed in 2016.",
+      "content_status": "editorial"
     }
   ]
 }

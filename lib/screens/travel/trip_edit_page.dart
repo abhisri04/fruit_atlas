@@ -187,6 +187,10 @@ class _TripEditPageState extends State<TripEditPage> {
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
         children: [
+          if (widget.trip == null) ...[
+            const _PrivateNote(),
+            const SizedBox(height: 16),
+          ],
           Text(
             'Where did you go?',
             style: Theme.of(context).textTheme.titleMedium,
@@ -328,7 +332,7 @@ class _TripEditPageState extends State<TripEditPage> {
           ),
           const SizedBox(height: 8),
           const Text(
-            'Saving stamps these places in your India Passport. Trips stay on '
+            'Saving adds these places to your India map. Trips stay on '
             'your phone unless you share them.',
             style: TextStyle(color: AppColors.muted, fontSize: 12),
           ),
@@ -336,4 +340,35 @@ class _TripEditPageState extends State<TripEditPage> {
       ),
     );
   }
+}
+
+/// What a trip is for, and who sees it: testers asked whether logging a
+/// trip posts it to a community.
+class _PrivateNote extends StatelessWidget {
+  const _PrivateNote();
+
+  @override
+  Widget build(BuildContext context) => Container(
+    key: const ValueKey('trip-private-note'),
+    padding: const EdgeInsets.all(12),
+    decoration: BoxDecoration(
+      color: AppColors.accentSurface,
+      borderRadius: BorderRadius.circular(14),
+    ),
+    child: const Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Icon(Icons.lock_outline, size: 18, color: AppColors.primary),
+        SizedBox(width: 10),
+        Expanded(
+          child: Text(
+            'Just for you. Your trips fill in your India map and become '
+            'memories and share cards. No one else sees them unless you '
+            'share.',
+            style: TextStyle(height: 1.35),
+          ),
+        ),
+      ],
+    ),
+  );
 }

@@ -297,9 +297,9 @@ class _TravelThemePageState extends State<TravelThemePage> {
                       switch (scope) {
                         ThemeScope.wishList =>
                           'Nothing here yet. Add states to your wish list on '
-                              'the India Passport map.',
+                              'My India Map.',
                         ThemeScope.beenThere =>
-                          'Stamp states on your India Passport to see '
+                          'Mark states on My India Map to see '
                               '${theme.label.toLowerCase()} where you have been.',
                         _ => 'Nothing to show here yet.',
                       },

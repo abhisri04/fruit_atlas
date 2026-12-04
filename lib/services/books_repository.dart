@@ -3,6 +3,8 @@ import 'dart:convert';
 import 'package:flutter/services.dart';
 
 import '../models/book.dart';
+import 'own_books_service.dart';
+import 'progress_service.dart';
 
 class BooksRepository {
   static const assetPath = 'assets/data/books.json';
@@ -13,13 +15,27 @@ class BooksRepository {
   static Future<Set<String>>? _cachedIds;
   static Future<List<FeaturedAuthorConfig>>? _cachedFeaturedAuthors;
   const BooksRepository();
-  Future<BookCatalogue> load() => _cachedCatalogue ??= _loadAsset();
+
+  /// The catalogue plus any books the person added themselves.
+  Future<BookCatalogue> load() async {
+    final base = await (_cachedCatalogue ??= _loadAsset());
+    await (_migrated ??= ProgressService.migrateRetiredBooks(
+      base.retiredBookIds,
+    ));
+    return base.withBooks(await OwnBooksService.load());
+  }
+
+  static Future<void>? _migrated;
 
   static Future<BookCatalogue> _loadAsset() async => BookCatalogue.fromJson(
     jsonDecode(await rootBundle.loadString(assetPath)) as Map<String, dynamic>,
   );
 
-  Future<Set<String>> loadCanonicalIds() => _cachedIds ??= _loadIds();
+  /// Every trackable book id, the person's own books included.
+  Future<Set<String>> loadCanonicalIds() async => {
+    ...await (_cachedIds ??= _loadIds()),
+    for (final book in await OwnBooksService.load()) book.id,
+  };
 
   static Future<Set<String>> _loadIds() async {
     final data = jsonDecode(

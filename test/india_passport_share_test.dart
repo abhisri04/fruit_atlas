@@ -31,7 +31,7 @@ class RecordingShareService extends ShareStudioService {
     Uint8List? png,
     required String text,
     Rect? origin,
-    String fileName = 'india-passport.png',
+    String fileName = 'my-india-map.png',
   }) async {
     if (failInvocation) throw StateError('share failed');
     this.png = png;

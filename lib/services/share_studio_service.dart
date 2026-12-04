@@ -77,7 +77,7 @@ class ShareStudioService {
     required GlobalKey boundaryKey,
     required String text,
     Rect? origin,
-    String fileName = 'india-passport.png',
+    String fileName = 'my-india-map.png',
   }) async {
     Uint8List? png;
     try {
@@ -92,7 +92,7 @@ class ShareStudioService {
     Uint8List? png,
     required String text,
     Rect? origin,
-    String fileName = 'india-passport.png',
+    String fileName = 'my-india-map.png',
   }) async {
     final result = await SharePlus.instance.share(
       ShareParams(

@@ -6,6 +6,7 @@ import '../../services/challenge_repository.dart';
 import '../../services/state_exploration_repository.dart';
 import '../challenge/checklist_item_details_page.dart';
 import 'travel_theme_page.dart';
+import '../../models/count_label.dart';
 
 Future<void> openStateExploration(BuildContext context, String id) async {
   final challenge = await const ChallengeRepository().getChallengeById(
@@ -73,7 +74,7 @@ class _ExploreIndiaPageState extends State<ExploreIndiaPage> {
               Padding(
                 padding: const EdgeInsets.all(20),
                 child: Text(
-                  '${completed.length} things done so far\nPlaces to see, activities and local culture in every State & UT.',
+                  '${countLabel(completed.length, 'thing')} done so far\nPlaces to see, activities and local culture in every State & UT.',
                 ),
               ),
               Padding(
@@ -98,7 +99,7 @@ class _ExploreIndiaPageState extends State<ExploreIndiaPage> {
                 ListTile(
                   title: Text(location.name),
                   subtitle: Text(
-                    '${counts![location.id]} of ${totals[location.id]} things done',
+                    '${counts![location.id]} of ${countLabel(totals[location.id] ?? 0, 'thing')} done',
                   ),
                   trailing: const Icon(Icons.chevron_right),
                   onTap: () async {

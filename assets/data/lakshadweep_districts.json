@@ -5,9 +5,21 @@
       "name": "Lakshadweep",
       "state_id": "lakshadweep",
       "state_name": "Lakshadweep",
-      "description": "The entire Union Territory of Lakshadweep forms one administrative district.",
+      "description": "India's smallest union territory, a chain of coral islands in the Arabian Sea.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Coral reefs",
+        "Lagoons",
+        "Water sports"
+      ],
+      "explore": [
+        "Agatti and Bangaram islands",
+        "Snorkelling",
+        "Kavaratti lagoon"
+      ],
+      "trivia": "Lakshadweep means a hundred thousand islands, though it has 36.",
+      "content_status": "editorial"
     }
   ]
 }

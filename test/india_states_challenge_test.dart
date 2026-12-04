@@ -130,6 +130,11 @@ void main() {
     expect(find.text('Jaipur'), findsWidgets);
     expect(find.text('Region'), findsOneWidget);
     expect(find.text('Northwestern India'), findsOneWidget);
+    await tester.scrollUntilVisible(
+      find.text('EXPLORE RAJASTHAN'),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
     expect(find.text('EXPLORE RAJASTHAN'), findsOneWidget);
     expect(find.text('0 of 107'), findsOneWidget);
 

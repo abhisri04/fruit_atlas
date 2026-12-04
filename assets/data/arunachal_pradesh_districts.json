@@ -5,252 +5,588 @@
       "name": "Anjaw",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Anjaw is a district of Arunachal Pradesh.",
+      "description": "India's easternmost district, where the sun rises first.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Dong valley sunrise",
+        "Mishmi culture",
+        "Lohit river"
+      ],
+      "explore": [
+        "Dong village sunrise",
+        "Walong war memorial",
+        "Lohit valley"
+      ],
+      "trivia": "Dong in Anjaw is one of the first places in India to see the sunrise.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_bichom",
       "name": "Bichom",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Bichom is a district of Arunachal Pradesh.",
+      "description": "A new district in western Arunachal formed in 2024.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Forests",
+        "Rivers"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "Bichom was carved out of West Kameng in 2024.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_changlang",
       "name": "Changlang",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Changlang is a district of Arunachal Pradesh.",
+      "description": "A district with Namdapha National Park.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Namdapha",
+        "Stilwell Road",
+        "Forests"
+      ],
+      "explore": [
+        "Namdapha National Park",
+        "Stilwell Road",
+        "Lake of No Return"
+      ],
+      "trivia": "Namdapha has four big cats: tiger, leopard, clouded leopard and snow leopard.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_dibang_valley",
       "name": "Dibang Valley",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Dibang Valley is a district of Arunachal Pradesh.",
+      "description": "Arunachal's least-populated district.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mishmi hills",
+        "Remote valleys",
+        "Forests"
+      ],
+      "explore": [
+        "Dibang Valley trek",
+        "Mishmi villages",
+        "Mayodia pass"
+      ],
+      "trivia": "Dibang Valley is one of the least populated districts in India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_east_kameng",
       "name": "East Kameng",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "East Kameng is a district of Arunachal Pradesh.",
+      "description": "A forested district of the Nyishi people.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Seppa",
+        "Forests",
+        "Rivers"
+      ],
+      "explore": [
+        "Pakke edge",
+        "Seppa",
+        "Local villages"
+      ],
+      "trivia": "Seppa is the district headquarters.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_east_siang",
       "name": "East Siang",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "East Siang is a district of Arunachal Pradesh.",
+      "description": "A district on the Siang river with Pasighat.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pasighat",
+        "Siang river",
+        "Adi culture"
+      ],
+      "explore": [
+        "Pasighat",
+        "Siang river rafting",
+        "Daying Ering sanctuary"
+      ],
+      "trivia": "Pasighat is the oldest town in Arunachal Pradesh.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_itanagar_capital_complex",
       "name": "Itanagar Capital Complex",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Itanagar Capital Complex is a district of Arunachal Pradesh.",
+      "description": "The capital area of Arunachal Pradesh.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ita Fort",
+        "Monastery",
+        "Capital"
+      ],
+      "explore": [
+        "Ita Fort",
+        "Gompa Buddha Vihar",
+        "Ganga lake"
+      ],
+      "trivia": "Ita Fort was built from bricks in the 14th or 15th century.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_kamle",
       "name": "Kamle",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Kamle is a district of Arunachal Pradesh.",
+      "description": "A district formed in 2017 in central Arunachal.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Rivers",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Local villages",
+        "Forests",
+        "River banks"
+      ],
+      "trivia": "Kamle was carved out of Lower Subansiri.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_keyi_panyor",
       "name": "Keyi Panyor",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Keyi Panyor is a district of Arunachal Pradesh.",
+      "description": "A new district formed in 2024.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Forests",
+        "Villages"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "It was carved out of Lower Subansiri in 2024.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_kra_daadi",
       "name": "Kra Daadi",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Kra Daadi is a district of Arunachal Pradesh.",
+      "description": "A district formed in 2015.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Rivers",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Local villages",
+        "Forests",
+        "Rivers"
+      ],
+      "trivia": "Kra Daadi was carved out of Kurung Kumey.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_kurung_kumey",
       "name": "Kurung Kumey",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Kurung Kumey is a district of Arunachal Pradesh.",
+      "description": "A remote, forested district.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Nyishi culture",
+        "Rivers"
+      ],
+      "explore": [
+        "Local villages",
+        "Forests",
+        "River banks"
+      ],
+      "trivia": "Its headquarters is at Koloriang.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_lepa_rada",
       "name": "Lepa Rada",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Lepa Rada is a district of Arunachal Pradesh.",
+      "description": "A district formed in 2018.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Rivers",
+        "Galo culture"
+      ],
+      "explore": [
+        "Local villages",
+        "Forests",
+        "River banks"
+      ],
+      "trivia": "Lepa Rada was carved out of Lower Siang.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_lohit",
       "name": "Lohit",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Lohit is a district of Arunachal Pradesh.",
+      "description": "A district on the Lohit river with the Parshuram Kund.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Parshuram Kund",
+        "Lohit river",
+        "Tea"
+      ],
+      "explore": [
+        "Parshuram Kund",
+        "Tezu",
+        "Kamlang sanctuary"
+      ],
+      "trivia": "Parshuram Kund draws pilgrims on Makar Sankranti.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_longding",
       "name": "Longding",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Longding is a district of Arunachal Pradesh.",
+      "description": "A district bordering Myanmar.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Wancho culture",
+        "Woodcarving",
+        "Forests"
+      ],
+      "explore": [
+        "Wancho villages",
+        "Local crafts",
+        "Forests"
+      ],
+      "trivia": "The Wancho people are known for woodcarving.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_lower_dibang_valley",
       "name": "Lower Dibang Valley",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Lower Dibang Valley is a district of Arunachal Pradesh.",
+      "description": "A district with Roing and Mayodia.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Roing",
+        "Mayodia",
+        "Idu Mishmi culture"
+      ],
+      "explore": [
+        "Mayodia pass",
+        "Mehao lake",
+        "Bhismaknagar ruins"
+      ],
+      "trivia": "Bhismaknagar has ruins of an old fort city.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_lower_siang",
       "name": "Lower Siang",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Lower Siang is a district of Arunachal Pradesh.",
+      "description": "A district formed in 2017.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Rivers",
+        "Galo culture"
+      ],
+      "explore": [
+        "Local villages",
+        "Forests",
+        "River banks"
+      ],
+      "trivia": "Its headquarters is at Likabali.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_lower_subansiri",
       "name": "Lower Subansiri",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Lower Subansiri is a district of Arunachal Pradesh.",
+      "description": "A district home to the Ziro valley.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ziro valley",
+        "Apatani culture",
+        "Ziro Festival"
+      ],
+      "explore": [
+        "Ziro valley",
+        "Talley valley",
+        "Ziro Music Festival"
+      ],
+      "trivia": "The Apatani paddy-cum-fish farming of Ziro is world famous.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_namsai",
       "name": "Namsai",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Namsai is a district of Arunachal Pradesh.",
+      "description": "A district of Tai Khamti Buddhist culture.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Golden Pagoda",
+        "Tai Khamti culture",
+        "Tea"
+      ],
+      "explore": [
+        "Golden Pagoda",
+        "Tea gardens",
+        "Local villages"
+      ],
+      "trivia": "Namsai's Golden Pagoda is one of the largest in the Northeast.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_pakke_kessang",
       "name": "Pakke-Kessang",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Pakke-Kessang is a district of Arunachal Pradesh.",
+      "description": "A district formed in 2018 near the Pakke Tiger Reserve.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pakke Tiger Reserve",
+        "Hornbills",
+        "Forests"
+      ],
+      "explore": [
+        "Pakke Tiger Reserve",
+        "Hornbill festival",
+        "Local villages"
+      ],
+      "trivia": "Pakke is famous for protecting hornbills.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_papum_pare",
       "name": "Papum Pare",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Papum Pare is a district of Arunachal Pradesh.",
+      "description": "A district around the capital region.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Doimukh",
+        "Forests",
+        "Rivers"
+      ],
+      "explore": [
+        "Local villages",
+        "Forests",
+        "River banks"
+      ],
+      "trivia": "Papum Pare is named after the Papum and Pare rivers.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_shi_yomi",
       "name": "Shi Yomi",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Shi Yomi is a district of Arunachal Pradesh.",
+      "description": "A district formed in 2018 in western Arunachal.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mechukha",
+        "Hills",
+        "Memba culture"
+      ],
+      "explore": [
+        "Mechukha valley",
+        "Samten Yongcha monastery",
+        "Local villages"
+      ],
+      "trivia": "Mechukha is a remote valley near the China border.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_siang",
       "name": "Siang",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Siang is a district of Arunachal Pradesh.",
+      "description": "A district formed in 2015 on the Siang river.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Siang river",
+        "Adi culture",
+        "Forests"
+      ],
+      "explore": [
+        "Local villages",
+        "River views",
+        "Forests"
+      ],
+      "trivia": "Its headquarters is at Pangin.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_tawang",
       "name": "Tawang",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Tawang is a district of Arunachal Pradesh.",
+      "description": "A high-altitude district with a famous monastery.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tawang Monastery",
+        "Sela Pass",
+        "Snow"
+      ],
+      "explore": [
+        "Tawang Monastery",
+        "Sela Pass",
+        "Madhuri lake"
+      ],
+      "trivia": "Tawang Monastery is the largest in India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_tirap",
       "name": "Tirap",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Tirap is a district of Arunachal Pradesh.",
+      "description": "A district bordering Myanmar with Nocte culture.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Nocte culture",
+        "Tea",
+        "Forests"
+      ],
+      "explore": [
+        "Local villages",
+        "Tea gardens",
+        "Forests"
+      ],
+      "trivia": "Tirap borders Myanmar.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_upper_siang",
       "name": "Upper Siang",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Upper Siang is a district of Arunachal Pradesh.",
+      "description": "A remote district where the Siang enters India.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Siang river",
+        "Adi culture",
+        "Forests"
+      ],
+      "explore": [
+        "Tuting",
+        "Local villages",
+        "River views"
+      ],
+      "trivia": "The Siang becomes the Brahmaputra further downstream.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_upper_subansiri",
       "name": "Upper Subansiri",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "Upper Subansiri is a district of Arunachal Pradesh.",
+      "description": "A remote, hilly district.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Tagin culture",
+        "Forests"
+      ],
+      "explore": [
+        "Daporijo",
+        "Local villages",
+        "River banks"
+      ],
+      "trivia": "Its headquarters is at Daporijo.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_west_kameng",
       "name": "West Kameng",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "West Kameng is a district of Arunachal Pradesh.",
+      "description": "A district with Bomdila and Dirang.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bomdila",
+        "Dirang",
+        "Monpa culture"
+      ],
+      "explore": [
+        "Bomdila monastery",
+        "Dirang valley",
+        "Sangti valley"
+      ],
+      "trivia": "Sangti valley hosts black-necked cranes in winter.",
+      "content_status": "editorial"
     },
     {
       "id": "district_arunachal_pradesh_west_siang",
       "name": "West Siang",
       "state_id": "arunachal_pradesh",
       "state_name": "Arunachal Pradesh",
-      "description": "West Siang is a district of Arunachal Pradesh.",
+      "description": "A district with Along and the Siyom river.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Aalo",
+        "Galo culture",
+        "Rivers"
+      ],
+      "explore": [
+        "Aalo",
+        "Kane sanctuary",
+        "Local villages"
+      ],
+      "trivia": "Aalo sits where the Siyom and Sipu rivers meet.",
+      "content_status": "editorial"
     }
   ]
 }

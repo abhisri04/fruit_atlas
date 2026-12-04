@@ -6,8 +6,9 @@ import '../services/state_travel_service.dart';
 import '../theme/app_colors.dart';
 import 'india_passport_map.dart';
 import 'india_passport_share_card.dart';
+import '../models/count_label.dart';
 
-/// A small live map of India Passport for the top of a journey card:
+/// A small live My India Map for the top of a journey card:
 /// stamped states in green, states you want to visit in orange.
 class PassportMapThumbnail extends StatefulWidget {
   final double height;
@@ -99,7 +100,7 @@ class _PassportMapThumbnailState extends State<PassportMapThumbnail> {
                         child: Text(
                           travel.visitedCount == 1
                               ? '1 state stamped'
-                              : '${travel.visitedCount} states stamped',
+                              : '${countLabel(travel.visitedCount, 'state')} stamped',
                           style: const TextStyle(
                             color: AppColors.primary,
                             fontSize: 11,

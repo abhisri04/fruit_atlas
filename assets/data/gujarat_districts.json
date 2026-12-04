@@ -5,297 +5,693 @@
       "name": "Ahmedabad",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Ahmedabad is a district of Gujarat.",
+      "description": "Gujarat's biggest city and India's first UNESCO World Heritage City.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sabarmati Ashram",
+        "Old city pols",
+        "Street food"
+      ],
+      "explore": [
+        "Sabarmati Ashram",
+        "Adalaj stepwell",
+        "Manek Chowk food market"
+      ],
+      "trivia": "Ahmedabad became India's first UNESCO World Heritage City in 2017.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_amreli",
       "name": "Amreli",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Amreli is a district of Gujarat.",
+      "description": "A Saurashtra district on the edge of the Gir lion landscape.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Asiatic lions",
+        "Cotton",
+        "Diamond cutting"
+      ],
+      "explore": [
+        "Lion-tracking villages",
+        "Khodiyar dam",
+        "Local markets"
+      ],
+      "trivia": "Lions often roam outside Gir into Amreli's farmland.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_anand",
       "name": "Anand",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Anand is a district of Gujarat.",
+      "description": "The Milk Capital of India, home of Amul.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Amul",
+        "White Revolution",
+        "Dairy research"
+      ],
+      "explore": [
+        "Amul dairy plant tour",
+        "Milk museum",
+        "Charotar villages"
+      ],
+      "trivia": "Amul's success in Anand started India's White Revolution.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_aravalli",
       "name": "Aravalli",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Aravalli is a district of Gujarat.",
+      "description": "A hilly district in north Gujarat formed in 2013.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Shamlaji temple",
+        "Aravalli hills",
+        "Tribal fairs"
+      ],
+      "explore": [
+        "Shamlaji temple",
+        "Shamlaji fair",
+        "Meshwo dam"
+      ],
+      "trivia": "The Shamlaji fair draws tribal communities from Gujarat and Rajasthan.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_banaskantha",
       "name": "Banaskantha",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Banaskantha is a district of Gujarat.",
+      "description": "A large north Gujarat district with Ambaji and a big dairy.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ambaji temple",
+        "Banas Dairy",
+        "Potatoes"
+      ],
+      "explore": [
+        "Ambaji temple",
+        "Balaram palace",
+        "Jessore sloth bear sanctuary"
+      ],
+      "trivia": "Ambaji is one of the major Shakti Peethas.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_bharuch",
       "name": "Bharuch",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Bharuch is a district of Gujarat.",
+      "description": "One of India's oldest ports, on the Narmada.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bharuch port history",
+        "Sujani weaving",
+        "Chemicals industry"
+      ],
+      "explore": [
+        "Golden Bridge",
+        "Narmada riverfront",
+        "Kabirvad banyan tree"
+      ],
+      "trivia": "Bharuch has been a port for over 2,000 years.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_bhavnagar",
       "name": "Bhavnagar",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Bhavnagar is a district of Gujarat.",
+      "description": "A coastal city with Jain hill temples and a ship-breaking yard.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Palitana",
+        "Alang ship breaking",
+        "Gathiya snacks"
+      ],
+      "explore": [
+        "Palitana Jain temples",
+        "Velavadar blackbuck park",
+        "Takhteshwar temple"
+      ],
+      "trivia": "Palitana's Shatrunjaya hill has more than 800 Jain temples.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_botad",
       "name": "Botad",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Botad is a district of Gujarat.",
+      "description": "A Saurashtra district formed in 2013, known for the Salangpur temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Salangpur Hanuman",
+        "Cotton",
+        "Farming"
+      ],
+      "explore": [
+        "Salangpur Hanuman temple",
+        "Gadhada Swaminarayan temple",
+        "Local fairs"
+      ],
+      "trivia": "Salangpur's Hanuman temple has a 54-foot statue unveiled in 2023.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_chhota_udaipur",
       "name": "Chhota Udaipur",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Chhota Udaipur is a district of Gujarat.",
+      "description": "A tribal district known for Pithora paintings.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pithora paintings",
+        "Tribal haat",
+        "Forests"
+      ],
+      "explore": [
+        "Tribal haat markets",
+        "Pithora art villages",
+        "Kawant fair"
+      ],
+      "trivia": "Pithora wall paintings are made by the Rathwa community for rituals.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_dahod",
       "name": "Dahod",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Dahod is a district of Gujarat.",
+      "description": "A tribal district on the borders of Rajasthan and Madhya Pradesh.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tribal culture",
+        "Railway workshop",
+        "Hills"
+      ],
+      "explore": [
+        "Ratanmahal sanctuary",
+        "Tribal haats",
+        "Local temples"
+      ],
+      "trivia": "Dahod has an old railway workshop set up in colonial times.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_dang",
       "name": "Dang",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Dang is a district of Gujarat.",
+      "description": "Gujarat's greenest district, with forests and the hill station Saputara.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Saputara",
+        "Forests",
+        "Dangs Darbar"
+      ],
+      "explore": [
+        "Saputara hill station",
+        "Gira waterfall",
+        "Dangs Darbar festival"
+      ],
+      "trivia": "Saputara is Gujarat's only hill station.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_devbhumi_dwarka",
       "name": "Devbhumi Dwarka",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Devbhumi Dwarka is a district of Gujarat.",
+      "description": "A coastal district home to the Dwarkadhish temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Dwarkadhish temple",
+        "Bet Dwarka",
+        "Shivrajpur beach"
+      ],
+      "explore": [
+        "Dwarkadhish temple",
+        "Bet Dwarka",
+        "Shivrajpur Blue Flag beach"
+      ],
+      "trivia": "Dwarka is one of the four Char Dham pilgrimage sites.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_gandhinagar",
       "name": "Gandhinagar",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Gandhinagar is a district of Gujarat.",
+      "description": "Gujarat's planned capital, full of green spaces.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Akshardham",
+        "Planned capital",
+        "GIFT City"
+      ],
+      "explore": [
+        "Akshardham Gandhinagar",
+        "Indroda Nature Park",
+        "Adalaj stepwell"
+      ],
+      "trivia": "Gandhinagar is one of the greenest capitals in India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_gir_somnath",
       "name": "Gir Somnath",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Gir Somnath is a district of Gujarat.",
+      "description": "Home to the Somnath temple and part of the Gir lion forest.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Somnath temple",
+        "Gir lions",
+        "Kesar mangoes"
+      ],
+      "explore": [
+        "Somnath temple",
+        "Gir National Park",
+        "Diu nearby"
+      ],
+      "trivia": "Somnath is the first of the twelve Jyotirlingas.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_jamnagar",
       "name": "Jamnagar",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Jamnagar is a district of Gujarat.",
+      "description": "A city of lakes, bandhani tie-dye and one of the world's largest refineries.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bandhani",
+        "Refinery",
+        "Marine National Park"
+      ],
+      "explore": [
+        "Lakhota Lake",
+        "Marine National Park",
+        "Balachadi coast"
+      ],
+      "trivia": "Jamnagar's refinery complex is one of the largest in the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_junagadh",
       "name": "Junagadh",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Junagadh is a district of Gujarat.",
+      "description": "A historic city below Girnar hill, close to the Gir forest.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Girnar hill",
+        "Uparkot fort",
+        "Kesar mangoes"
+      ],
+      "explore": [
+        "Girnar ropeway",
+        "Uparkot fort",
+        "Mahabat Maqbara"
+      ],
+      "trivia": "Junagadh has rock edicts of Emperor Ashoka.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_kheda",
       "name": "Kheda",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Kheda is a district of Gujarat.",
+      "description": "A Charotar district with historic temples and farming.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Dakor temple",
+        "Kheda satyagraha",
+        "Tobacco"
+      ],
+      "explore": [
+        "Dakor Ranchhodrai temple",
+        "Galteshwar",
+        "Local farms"
+      ],
+      "trivia": "The Kheda Satyagraha of 1918 was one of Gandhi's early movements.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_kutch",
       "name": "Kutch",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Kutch is a district of Gujarat.",
+      "description": "India's largest district, with the white desert of the Rann and rich crafts.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rann of Kutch",
+        "Embroidery",
+        "Rann Utsav"
+      ],
+      "explore": [
+        "White Rann at Dhordo",
+        "Bhuj",
+        "Dholavira"
+      ],
+      "trivia": "Kutch is the largest district in India by area.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_mahisagar",
       "name": "Mahisagar",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Mahisagar is a district of Gujarat.",
+      "description": "A district on the Mahi river, formed in 2013.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mahi river",
+        "Forests",
+        "Dinosaur fossils"
+      ],
+      "explore": [
+        "Balasinor dinosaur fossil park",
+        "Kadana dam",
+        "Lunawada"
+      ],
+      "trivia": "Balasinor has one of India's richest dinosaur fossil sites.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_mehsana",
       "name": "Mehsana",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Mehsana is a district of Gujarat.",
+      "description": "A north Gujarat district known for dairy and the Modhera Sun Temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Modhera Sun Temple",
+        "Dudhsagar Dairy",
+        "Vadnagar"
+      ],
+      "explore": [
+        "Modhera Sun Temple",
+        "Vadnagar heritage town",
+        "Taranga Jain temple"
+      ],
+      "trivia": "Modhera village was declared India's first solar-powered village in 2022.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_morbi",
       "name": "Morbi",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Morbi is a district of Gujarat.",
+      "description": "A ceramic tile capital, on the Machchhu river.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ceramic tiles",
+        "Wall clocks",
+        "Mani Mandir"
+      ],
+      "explore": [
+        "Mani Mandir palace",
+        "Machchhu dam",
+        "Tile factories"
+      ],
+      "trivia": "Morbi makes most of India's ceramic tiles.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_narmada",
       "name": "Narmada",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Narmada is a district of Gujarat.",
+      "description": "A district home to the Statue of Unity and the Sardar Sarovar dam.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Statue of Unity",
+        "Sardar Sarovar Dam",
+        "Forests"
+      ],
+      "explore": [
+        "Statue of Unity",
+        "Sardar Sarovar Dam",
+        "Zarwani waterfall"
+      ],
+      "trivia": "The Statue of Unity is the tallest statue in the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_navsari",
       "name": "Navsari",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Navsari is a district of Gujarat.",
+      "description": "A south Gujarat district with Dandi and Parsi heritage.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Dandi March",
+        "Parsi heritage",
+        "Chikoo"
+      ],
+      "explore": [
+        "Dandi beach memorial",
+        "Udvada nearby",
+        "Parsi fire temples"
+      ],
+      "trivia": "Gandhi ended the Salt March at Dandi in Navsari in 1930.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_panchmahal",
       "name": "Panchmahal",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Panchmahal is a district of Gujarat.",
+      "description": "A district with Champaner-Pavagadh, a UNESCO heritage site.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Champaner-Pavagadh",
+        "Pavagadh temple",
+        "Forests"
+      ],
+      "explore": [
+        "Champaner-Pavagadh Archaeological Park",
+        "Pavagadh Kalika temple",
+        "Jambughoda sanctuary"
+      ],
+      "trivia": "Champaner-Pavagadh is a UNESCO World Heritage Site.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_patan",
       "name": "Patan",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Patan is a district of Gujarat.",
+      "description": "An old capital of Gujarat, known for its stepwell and patola silk.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rani ki Vav",
+        "Patola saris",
+        "Sahastralinga Talav"
+      ],
+      "explore": [
+        "Rani ki Vav",
+        "Patola weaving homes",
+        "Sahastralinga Talav"
+      ],
+      "trivia": "Rani ki Vav appears on India's 100-rupee note.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_porbandar",
       "name": "Porbandar",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Porbandar is a district of Gujarat.",
+      "description": "A coastal town and the birthplace of Mahatma Gandhi.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kirti Mandir",
+        "Gandhi's birthplace",
+        "Coast"
+      ],
+      "explore": [
+        "Kirti Mandir",
+        "Sudama temple",
+        "Porbandar beach"
+      ],
+      "trivia": "Mahatma Gandhi was born in Porbandar in 1869.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_rajkot",
       "name": "Rajkot",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Rajkot is a district of Gujarat.",
+      "description": "A busy Saurashtra city with Gandhi links and lively food.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gandhi's school days",
+        "Engineering industry",
+        "Rajkot chevdo"
+      ],
+      "explore": [
+        "Kaba Gandhi no Delo",
+        "Watson Museum",
+        "Ishwariya Park"
+      ],
+      "trivia": "Gandhi spent part of his childhood in Rajkot.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_sabarkantha",
       "name": "Sabarkantha",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Sabarkantha is a district of Gujarat.",
+      "description": "A north Gujarat district with hills, temples and Idar's forts.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Idar fort",
+        "Polo forest",
+        "Hills"
+      ],
+      "explore": [
+        "Polo Forest",
+        "Idar fort",
+        "Vijaynagar temples"
+      ],
+      "trivia": "Polo Forest has the ruins of old Jain and Hindu temples.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_surat",
       "name": "Surat",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Surat is a district of Gujarat.",
+      "description": "The Diamond City and textile hub of Gujarat.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Diamond cutting",
+        "Textiles",
+        "Surti food"
+      ],
+      "explore": [
+        "Dumas beach",
+        "Surat Castle",
+        "Diamond markets"
+      ],
+      "trivia": "Most of the world's diamonds are cut and polished in Surat.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_surendranagar",
       "name": "Surendranagar",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Surendranagar is a district of Gujarat.",
+      "description": "A district with the Little Rann and its wild asses.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Little Rann of Kutch",
+        "Wild ass",
+        "Salt pans"
+      ],
+      "explore": [
+        "Wild Ass Sanctuary",
+        "Salt pans",
+        "Tarnetar fair"
+      ],
+      "trivia": "The Indian wild ass lives only in the Rann of Kutch.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_tapi",
       "name": "Tapi",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Tapi is a district of Gujarat.",
+      "description": "A tribal district along the Tapi river.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tapi river",
+        "Ukai dam",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Ukai dam",
+        "Tribal villages",
+        "Padamdungri eco-campsite"
+      ],
+      "trivia": "Tapi was carved out of Surat district in 2007.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_vadodara",
       "name": "Vadodara",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Vadodara is a district of Gujarat.",
+      "description": "A cultured city with a grand palace and a famous university.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Laxmi Vilas Palace",
+        "MS University",
+        "Garba"
+      ],
+      "explore": [
+        "Laxmi Vilas Palace",
+        "Sayaji Baug",
+        "Garba at Navratri"
+      ],
+      "trivia": "Laxmi Vilas Palace is about four times the size of Buckingham Palace.",
+      "content_status": "editorial"
     },
     {
       "id": "district_gujarat_valsad",
       "name": "Valsad",
       "state_id": "gujarat",
       "state_name": "Gujarat",
-      "description": "Valsad is a district of Gujarat.",
+      "description": "Gujarat's southern district, known for Alphonso mangoes and the Udvada fire temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Alphonso mangoes",
+        "Udvada Atash Behram",
+        "Beaches"
+      ],
+      "explore": [
+        "Udvada fire temple",
+        "Tithal beach",
+        "Wilson Hills"
+      ],
+      "trivia": "Udvada's sacred fire has burned for over 1,200 years.",
+      "content_status": "editorial"
     }
   ]
 }

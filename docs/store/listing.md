@@ -18,7 +18,7 @@ TriJar is a jar for everything you try: a new hobby, a fruit you'd never tasted,
 **Find something new to try**
 • 150+ easy hobbies you can start this week
 • 125 fruits of India, plus dishes, drinks, teas, spices and nuts
-• 44 UNESCO World Heritage Sites and an India Passport for every state
+• 44 UNESCO World Heritage Sites and My India Map to mark every state you visit
 • 87 birds to spot and the night sky above India
 • Live shows, festivals and nature's great moments, plus Indian cinema classics
 • Yoga poses, books, games, gardening, collecting and more

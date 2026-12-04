@@ -349,6 +349,8 @@ class _LanguagePageState extends State<LanguagePage> {
                 const SizedBox(height: 14),
                 for (final p in l.phrases)
                   PhraseTile(phrase: p, learned: learned.contains(p.id)),
+                const SizedBox(height: 16),
+                _FirstWordsNote(language: l.name),
               ],
             ),
     );
@@ -524,5 +526,47 @@ class _PracticePageState extends State<PracticePage> {
           ],
         ),
     ],
+  );
+}
+
+/// Sets expectations: testers asked whether there is more to learn here.
+/// These are first words, a taste of the language, not a full course.
+class _FirstWordsNote extends StatelessWidget {
+  final String language;
+  const _FirstWordsNote({required this.language});
+
+  @override
+  Widget build(BuildContext context) => Container(
+    key: const ValueKey('language-first-words'),
+    padding: const EdgeInsets.all(14),
+    decoration: BoxDecoration(
+      color: AppColors.accentSurface,
+      borderRadius: BorderRadius.circular(16),
+    ),
+    child: Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        const Icon(Icons.school_outlined, color: AppColors.primary),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                'Your first words in $language',
+                style: const TextStyle(fontWeight: FontWeight.w800),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                'Enough to say hello and be polite. If $language clicks, '
+                'keep going with a class, a friend who speaks it or a '
+                'language app.',
+                style: const TextStyle(height: 1.4),
+              ),
+            ],
+          ),
+        ),
+      ],
+    ),
   );
 }

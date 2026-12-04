@@ -14,27 +14,28 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+  setUp(() => SharedPreferences.setMockInitialValues({}));
 
-  test('1,000-book catalogue has canonical relationship integrity', () async {
+  test('900-book catalogue has canonical relationship integrity', () async {
     final catalogue = await const BooksRepository().load();
-    expect(catalogue.books.length, 1000);
-    expect(catalogue.books.map((b) => b.id).toSet().length, 1000);
-    expect(catalogue.authors.map((a) => a.id).toSet().length, 873);
+    expect(catalogue.books.length, 900);
+    expect(catalogue.books.map((b) => b.id).toSet().length, 900);
+    expect(catalogue.authors.map((a) => a.id).toSet().length, 590);
     expect(
       catalogue.books
           .where((b) => b.availableLanguages.contains(BookLanguage.english))
           .length,
-      953,
+      868,
     );
     expect(
       catalogue.books
           .where((b) => b.availableLanguages.contains(BookLanguage.hindi))
           .length,
-      162,
+      131,
     );
     expect(
       catalogue.books.where((b) => b.availableLanguages.length == 2).length,
-      115,
+      99,
     );
     expect(
       catalogue.books,
@@ -78,9 +79,9 @@ void main() {
         isTrue,
       );
     }
-    expect(catalogue.bookById.length, 1000);
-    expect(catalogue.booksByLanguage[BookLanguage.english]!.length, 953);
-    expect(catalogue.booksByLanguage[BookLanguage.hindi]!.length, 162);
+    expect(catalogue.bookById.length, 900);
+    expect(catalogue.booksByLanguage[BookLanguage.english]!.length, 868);
+    expect(catalogue.booksByLanguage[BookLanguage.hindi]!.length, 131);
     expect(catalogue.series, hasLength(4));
     expect(catalogue.collections, hasLength(17));
     for (final collection in catalogue.collections) {
@@ -100,14 +101,14 @@ void main() {
         catalogue.books,
         language: BookLanguage.english,
       ).length,
-      953,
+      868,
     );
     expect(
       BooksRepository.filter(
         catalogue.books,
         language: BookLanguage.hindi,
       ).length,
-      162,
+      131,
     );
   });
 
@@ -558,7 +559,7 @@ void main() {
         1,
       );
       final culture = summary.challenges['explore_great_books']!;
-      expect((culture.completed, culture.total), (1, 1000));
+      expect((culture.completed, culture.total), (1, 900));
       expect(summary.experiencesExplored, 1);
       expect(await ProgressService.getRewardedXp(), 10);
       expect(

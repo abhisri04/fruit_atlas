@@ -5,6 +5,7 @@ import '../../services/book_collection_service.dart';
 import '../../services/books_repository.dart';
 import '../../services/progress_service.dart';
 import '../../theme/app_colors.dart';
+import 'add_own_book.dart';
 import 'book_browse_pages.dart';
 import '../../widgets/share_kit.dart';
 import '../../widgets/category_share_cards.dart';
@@ -293,6 +294,7 @@ class _BooksPageState extends State<BooksPage> {
                     open(AllBooksPage(catalogue: data, progress: progress)),
               ),
             ),
+            AddOwnBookTile(catalogue: data, onAdded: (_) => load()),
           ],
         ),
       ),
@@ -325,7 +327,7 @@ class _ReadingHero extends StatelessWidget {
         const Icon(Icons.auto_stories, color: AppColors.gold, size: 34),
         const SizedBox(height: 16),
         Text(
-          '$read books read',
+          '$read ${read == 1 ? 'book' : 'books'} read',
           style: Theme.of(context).textTheme.headlineMedium
               ?.copyWith(color: Colors.white, fontWeight: FontWeight.w900),
         ),

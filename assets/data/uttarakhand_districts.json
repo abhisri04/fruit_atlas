@@ -5,117 +5,273 @@
       "name": "Almora",
       "state_id": "uttarakhand",
       "state_name": "Uttarakhand",
-      "description": "Almora is a district of Uttarakhand.",
+      "description": "A Kumaon hill town known for its views, temples and sweets.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bal mithai",
+        "Jageshwar temples",
+        "Kumaoni culture"
+      ],
+      "explore": [
+        "Jageshwar temples",
+        "Kasar Devi",
+        "Binsar sanctuary"
+      ],
+      "trivia": "Swami Vivekananda meditated at Kasar Devi near Almora.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttarakhand_bageshwar",
       "name": "Bageshwar",
       "state_id": "uttarakhand",
       "state_name": "Uttarakhand",
-      "description": "Bageshwar is a district of Uttarakhand.",
+      "description": "A Kumaon district of glaciers and confluence temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pindari glacier",
+        "Bagnath temple",
+        "Uttarayani fair"
+      ],
+      "explore": [
+        "Pindari glacier trek",
+        "Bagnath temple",
+        "Kausani"
+      ],
+      "trivia": "Kausani's Himalayan views inspired Mahatma Gandhi to call it the Switzerland of India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttarakhand_chamoli",
       "name": "Chamoli",
       "state_id": "uttarakhand",
       "state_name": "Uttarakhand",
-      "description": "Chamoli is a district of Uttarakhand.",
+      "description": "A Garhwal district with Badrinath, Valley of Flowers and Hemkund Sahib.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Badrinath",
+        "Valley of Flowers",
+        "Auli"
+      ],
+      "explore": [
+        "Valley of Flowers",
+        "Badrinath temple",
+        "Auli ski slopes"
+      ],
+      "trivia": "The Chipko movement to save trees started in Chamoli in 1973.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttarakhand_champawat",
       "name": "Champawat",
       "state_id": "uttarakhand",
       "state_name": "Uttarakhand",
-      "description": "Champawat is a district of Uttarakhand.",
+      "description": "A small Kumaon district with old temples and tiger legends.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Baleshwar temple",
+        "Lohaghat",
+        "Tiger stories"
+      ],
+      "explore": [
+        "Baleshwar temple",
+        "Abbott Mount",
+        "Mayawati Ashram"
+      ],
+      "trivia": "Jim Corbett hunted the man-eating Champawat tigress here.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttarakhand_dehradun",
       "name": "Dehradun",
       "state_id": "uttarakhand",
       "state_name": "Uttarakhand",
-      "description": "Dehradun is a district of Uttarakhand.",
+      "description": "Uttarakhand's capital, known for schools, basmati and Mussoorie.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mussoorie",
+        "Doon schools",
+        "Forest Research Institute"
+      ],
+      "explore": [
+        "Forest Research Institute",
+        "Robber's Cave",
+        "Mussoorie"
+      ],
+      "trivia": "The Forest Research Institute's building is one of India's grandest colonial campuses.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttarakhand_haridwar",
       "name": "Haridwar",
       "state_id": "uttarakhand",
       "state_name": "Uttarakhand",
-      "description": "Haridwar is a district of Uttarakhand.",
+      "description": "A holy city where the Ganga leaves the hills, famous for its Ganga aarti.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Har Ki Pauri",
+        "Kumbh Mela",
+        "Ganga aarti"
+      ],
+      "explore": [
+        "Har Ki Pauri aarti",
+        "Mansa Devi temple",
+        "Rajaji National Park"
+      ],
+      "trivia": "The Kumbh Mela is held in Haridwar every 12 years.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttarakhand_nainital",
       "name": "Nainital",
       "state_id": "uttarakhand",
       "state_name": "Uttarakhand",
-      "description": "Nainital is a district of Uttarakhand.",
+      "description": "The Lake District of India, with lakes and colonial hill stations.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Naini Lake",
+        "Corbett National Park",
+        "Bhimtal"
+      ],
+      "explore": [
+        "Naini Lake",
+        "Jim Corbett National Park",
+        "Mukteshwar"
+      ],
+      "trivia": "Corbett, India's first national park, opened in 1936.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttarakhand_pauri_garhwal",
       "name": "Pauri Garhwal",
       "state_id": "uttarakhand",
       "state_name": "Uttarakhand",
-      "description": "Pauri Garhwal is a district of Uttarakhand.",
+      "description": "A hilly Garhwal district with forests and pilgrim towns.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Lansdowne",
+        "Khirsu",
+        "Garhwali culture"
+      ],
+      "explore": [
+        "Lansdowne",
+        "Tarkeshwar Mahadev",
+        "Khirsu"
+      ],
+      "trivia": "Lansdowne is home to the Garhwal Rifles regiment.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttarakhand_pithoragarh",
       "name": "Pithoragarh",
       "state_id": "uttarakhand",
       "state_name": "Uttarakhand",
-      "description": "Pithoragarh is a district of Uttarakhand.",
+      "description": "A border district known as little Kashmir, gateway to Kailash.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Munsiyari",
+        "Panchachuli peaks",
+        "Kailash route"
+      ],
+      "explore": [
+        "Munsiyari",
+        "Patal Bhuvaneshwar cave",
+        "Askot sanctuary"
+      ],
+      "trivia": "The Kailash Mansarovar yatra passes through Pithoragarh.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttarakhand_rudraprayag",
       "name": "Rudraprayag",
       "state_id": "uttarakhand",
       "state_name": "Uttarakhand",
-      "description": "Rudraprayag is a district of Uttarakhand.",
+      "description": "A district of confluences, home to Kedarnath.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kedarnath",
+        "Tungnath",
+        "Chopta"
+      ],
+      "explore": [
+        "Kedarnath temple",
+        "Tungnath and Chandrashila",
+        "Deoria Tal"
+      ],
+      "trivia": "Tungnath is the highest Shiva temple in the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttarakhand_tehri_garhwal",
       "name": "Tehri Garhwal",
       "state_id": "uttarakhand",
       "state_name": "Uttarakhand",
-      "description": "Tehri Garhwal is a district of Uttarakhand.",
+      "description": "A district known for the Tehri dam and its huge lake.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tehri dam",
+        "Water sports",
+        "Dhanaulti"
+      ],
+      "explore": [
+        "Tehri Lake",
+        "Dhanaulti",
+        "Surkanda Devi"
+      ],
+      "trivia": "The Tehri dam is one of the tallest dams in India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttarakhand_udham_singh_nagar",
       "name": "Udham Singh Nagar",
       "state_id": "uttarakhand",
       "state_name": "Uttarakhand",
-      "description": "Udham Singh Nagar is a district of Uttarakhand.",
+      "description": "A plains district in the Terai, known for farming and industry.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pantnagar university",
+        "Farming",
+        "Industry"
+      ],
+      "explore": [
+        "Nanakmatta Sahib",
+        "Pantnagar",
+        "Atariya temple"
+      ],
+      "trivia": "India's first agricultural university opened in Pantnagar in 1960.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttarakhand_uttarkashi",
       "name": "Uttarkashi",
       "state_id": "uttarakhand",
       "state_name": "Uttarakhand",
-      "description": "Uttarkashi is a district of Uttarakhand.",
+      "description": "A Garhwal district with Gangotri, Yamunotri and Himalayan treks.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gangotri",
+        "Yamunotri",
+        "Dayara Bugyal"
+      ],
+      "explore": [
+        "Gangotri temple",
+        "Gaumukh trek",
+        "Dayara Bugyal"
+      ],
+      "trivia": "The Ganga begins at the Gaumukh snout of the Gangotri glacier.",
+      "content_status": "editorial"
     }
   ]
 }

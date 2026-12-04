@@ -153,14 +153,18 @@ abstract final class AppTheme {
         backgroundColor: AppColors.surface,
         selectedColor: AppColors.primary,
         side: const BorderSide(color: AppColors.outline),
-        labelStyle: WidgetStateTextStyle.resolveWith(
-          (states) => TextStyle(
-            fontSize: 12,
-            color: states.contains(WidgetState.selected)
+        // The colour itself follows the state: a state-dependent TextStyle
+        // lost its colour inside chips, so unselected labels painted white
+        // on white on Android (blank chips in Books and Authors).
+        labelStyle: TextStyle(
+          fontSize: 12,
+          color: WidgetStateColor.resolveWith(
+            (states) => states.contains(WidgetState.selected)
                 ? Colors.white
                 : AppColors.ink,
           ),
         ),
+        checkmarkColor: Colors.white,
       ),
     );
   }

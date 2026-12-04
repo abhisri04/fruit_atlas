@@ -67,12 +67,7 @@ class _VarietyDetailsPageState extends State<VarietyDetailsPage> {
       isCompleted = newValue;
     });
     if (newValue) {
-      showCompletionFeedback(
-        context,
-        before: 0,
-        after: 1,
-        message: 'Variety tried. A new taste to remember.',
-      );
+      showCompletionFeedback(context, before: 0, after: 1);
     }
   }
 

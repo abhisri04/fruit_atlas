@@ -314,7 +314,7 @@ class DailyDiscoveryService {
         );
       }
     }
-    for (final book in bookCatalogue.books) {
+    for (final book in bookCatalogue.books.where((b) => !b.isOwn)) {
       if (excludeCompleted && (bookProgress[book.id]?.isRead ?? false)) {
         continue;
       }

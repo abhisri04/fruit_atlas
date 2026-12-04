@@ -5,72 +5,168 @@
       "name": "Dhalai",
       "state_id": "tripura",
       "state_name": "Tripura",
-      "description": "Dhalai is a district of Tripura.",
+      "description": "A hilly district with forests.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Forests",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Dumboor lake",
+        "Local villages",
+        "Forests"
+      ],
+      "trivia": "Dumboor lake has dozens of tiny islands.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tripura_gomati",
       "name": "Gomati",
       "state_id": "tripura",
       "state_name": "Tripura",
-      "description": "Gomati is a district of Tripura.",
+      "description": "A district with the Tripura Sundari temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tripura Sundari",
+        "Gomati river",
+        "Temples"
+      ],
+      "explore": [
+        "Tripura Sundari temple",
+        "Chabimura carvings",
+        "Local markets"
+      ],
+      "trivia": "Chabimura has rock carvings on a river cliff.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tripura_khowai",
       "name": "Khowai",
       "state_id": "tripura",
       "state_name": "Tripura",
-      "description": "Khowai is a district of Tripura.",
+      "description": "A district known for its tea and rubber.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tea",
+        "Rubber",
+        "Farming"
+      ],
+      "explore": [
+        "Local tea gardens",
+        "Villages",
+        "Markets"
+      ],
+      "trivia": "Khowai was formed in 2012.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tripura_north_tripura",
       "name": "North Tripura",
       "state_id": "tripura",
       "state_name": "Tripura",
-      "description": "North Tripura is a district of Tripura.",
+      "description": "A district with Jampui Hills.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Jampui Hills",
+        "Oranges",
+        "Mizo culture"
+      ],
+      "explore": [
+        "Jampui Hills",
+        "Unakoti nearby",
+        "Local villages"
+      ],
+      "trivia": "Jampui Hills hosts an orange festival.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tripura_sepahijala",
       "name": "Sepahijala",
       "state_id": "tripura",
       "state_name": "Tripura",
-      "description": "Sepahijala is a district of Tripura.",
+      "description": "A district with a wildlife sanctuary and lake palace.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Neermahal",
+        "Sepahijala sanctuary",
+        "Rubber"
+      ],
+      "explore": [
+        "Neermahal water palace",
+        "Sepahijala sanctuary",
+        "Local markets"
+      ],
+      "trivia": "Neermahal is a palace in the middle of Rudrasagar lake.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tripura_south_tripura",
       "name": "South Tripura",
       "state_id": "tripura",
       "state_name": "Tripura",
-      "description": "South Tripura is a district of Tripura.",
+      "description": "Tripura's southern district.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pilak ruins",
+        "Farming",
+        "Border"
+      ],
+      "explore": [
+        "Pilak archaeological site",
+        "Local villages",
+        "Markets"
+      ],
+      "trivia": "Pilak has Buddhist and Hindu ruins.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tripura_unakoti",
       "name": "Unakoti",
       "state_id": "tripura",
       "state_name": "Tripura",
-      "description": "Unakoti is a district of Tripura.",
+      "description": "A district with huge rock carvings.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Unakoti carvings",
+        "Hills",
+        "Forests"
+      ],
+      "explore": [
+        "Unakoti rock carvings",
+        "Local villages",
+        "Forests"
+      ],
+      "trivia": "Unakoti means one less than a crore.",
+      "content_status": "editorial"
     },
     {
       "id": "district_tripura_west_tripura",
       "name": "West Tripura",
       "state_id": "tripura",
       "state_name": "Tripura",
-      "description": "West Tripura is a district of Tripura.",
+      "description": "Home to Agartala, Tripura's capital.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ujjayanta Palace",
+        "Agartala",
+        "Handicrafts"
+      ],
+      "explore": [
+        "Ujjayanta Palace",
+        "Heritage Park",
+        "Local markets"
+      ],
+      "trivia": "Ujjayanta Palace was named by Rabindranath Tagore.",
+      "content_status": "editorial"
     }
   ]
 }

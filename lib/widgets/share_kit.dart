@@ -167,7 +167,7 @@ class ShareStat {
   const ShareStat(this.value, this.label);
 }
 
-/// The frame every category card shares, modelled on the India Passport card:
+/// The frame every category card shares, modelled on the My India Map card:
 /// a headline, a progress ring, a big picture, scenery, stats and branding.
 class VisualShareCard extends StatelessWidget {
   final ShareCardFormat format;
@@ -454,26 +454,45 @@ class StampBoard extends StatelessWidget {
 
   static const _tilts = [-.12, .08, -.04, .1, -.09, .05, -.07, .12, -.02, .06];
 
+  /// Smallest stamp worth showing; a long record packs stamps down to this
+  /// before falling back to a "+N more" stamp.
+  static const _minStamp = 58.0;
+  static const _most = 30;
+
+  /// The biggest stamp size, and its column count, for [count] stamps.
+  static (double, int) _fit(BoxConstraints box, int count) {
+    var best = 0.0;
+    var cols = 1;
+    for (var c = 1; c <= count; c++) {
+      final rows = (count / c).ceil();
+      final s = min(box.maxWidth / c, box.maxHeight / rows);
+      if (s > best) {
+        best = s;
+        cols = c;
+      }
+    }
+    return (best, cols);
+  }
+
   @override
   Widget build(BuildContext context) => LayoutBuilder(
     builder: (context, box) {
-      final extra = stamps.length > max ? stamps.length - (max - 1) : 0;
-      final shown = extra > 0 ? stamps.take(max - 1).toList() : stamps;
+      // A long record should still look full, not cut short: show more,
+      // smaller stamps when they still read well.
+      var limit = max;
+      while (limit < stamps.length &&
+          limit < _most &&
+          _fit(box, limit + 1).$1 >= _minStamp) {
+        limit++;
+      }
+      final extra = stamps.length > limit ? stamps.length - (limit - 1) : 0;
+      final shown = extra > 0 ? stamps.take(limit - 1).toList() : stamps;
       final count = shown.length + (extra > 0 ? 1 : 0);
       if (count == 0) {
         return Center(child: Icon(theme.icon, size: 64, color: theme.soft));
       }
       // Pick the number of columns that gives the biggest stamps.
-      var best = 0.0;
-      var cols = 1;
-      for (var c = 1; c <= count; c++) {
-        final rows = (count / c).ceil();
-        final s = min(box.maxWidth / c, box.maxHeight / rows);
-        if (s > best) {
-          best = s;
-          cols = c;
-        }
-      }
+      final (best, cols) = _fit(box, count);
       final size = min(best, 104.0);
       final cells = [
         for (final (i, s) in shown.indexed) _stamp(s, size, i),
@@ -1294,14 +1313,23 @@ class TicketBoard extends StatelessWidget {
 
   static const _tilts = [-.035, .03, -.02, .04, -.03, .02, -.04, .025];
 
+  /// Shortest ticket worth showing in the two-column layout.
+  static const _minTicket = 44.0;
+
   @override
   Widget build(BuildContext context) => LayoutBuilder(
     builder: (context, box) {
+      // Two columns only where there's width for readable stubs (the tall
+      // story card); the square card keeps one roomy column.
+      if (tickets.length > max && box.maxWidth >= 260) {
+        final perColumn = (box.maxHeight / _minTicket).floor();
+        if (perColumn * 2 > max) return _twoColumns(box, perColumn);
+      }
       final extra = tickets.length > max ? tickets.length - (max - 1) : 0;
       final shown = extra > 0 ? tickets.take(max - 1).toList() : tickets;
       final rows = [
         ...shown,
-        if (extra > 0) ShareTicket('+$extra more', 'and counting'),
+        if (extra > 0) ShareTicket('+$extra more', '${tickets.length} in all'),
       ];
       if (rows.isEmpty) {
         return Center(child: Icon(theme.icon, size: 64, color: theme.soft));
@@ -1329,6 +1357,51 @@ class TicketBoard extends StatelessWidget {
       );
     },
   );
+
+  /// A long watch list: two columns of smaller stubs, so the card shows
+  /// the record rather than a "+15 more" stub.
+  Widget _twoColumns(BoxConstraints box, int perColumn) {
+    final room = perColumn * 2;
+    final extra = tickets.length > room ? tickets.length - (room - 1) : 0;
+    final cells = [
+      ...(extra > 0 ? tickets.take(room - 1) : tickets),
+      if (extra > 0) ShareTicket('+$extra more', '${tickets.length} in all'),
+    ];
+    final rows = (cells.length / 2).ceil();
+    final height = min(box.maxHeight / rows, 72.0);
+    final width = box.maxWidth * .48;
+    return Center(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          for (var r = 0; r < rows; r++)
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                for (var c = 0; c < 2; c++)
+                  if (r * 2 + c < cells.length)
+                    Transform.rotate(
+                      angle: _tilts[(r * 2 + c) % _tilts.length] * .6,
+                      child: SizedBox(
+                        width: width,
+                        height: height,
+                        child: Padding(
+                          padding: EdgeInsets.symmetric(
+                            vertical: height * .07,
+                            horizontal: width * .02,
+                          ),
+                          child: _ticket(cells[r * 2 + c], r * 2 + c),
+                        ),
+                      ),
+                    )
+                  else
+                    SizedBox(width: width),
+              ],
+            ),
+        ],
+      ),
+    );
+  }
 
   Widget _ticket(ShareTicket t, int i) {
     final colors = [theme.accent, theme.ink, theme.scenery[2]];
