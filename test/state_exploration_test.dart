@@ -100,7 +100,14 @@ void main() {
         )
         .map((fruit) => fruit['name'])
         .toSet();
-    expect(associated, {'Mango', 'Grapes', 'Pomegranate', 'Olive'});
+    expect(associated, {
+      'Mango',
+      'Grapes',
+      'Pomegranate',
+      'Olive',
+      'Pilu',
+      'Ker',
+    });
   });
 
   testWidgets('visited state and completed experiences remain independent', (
@@ -156,7 +163,10 @@ void main() {
     );
     await tester.pump();
 
-    expect(find.text('Mark as Visited'), findsOneWidget);
+    expect(
+      find.textContaining('Track State & UT visits separately in My India Map'),
+      findsOneWidget,
+    );
     expect(find.text('EXPLORE RAJASTHAN'), findsOneWidget);
     expect(find.textContaining(RegExp(r'^1 of \d+$')), findsOneWidget);
     await tester.scrollUntilVisible(
@@ -233,7 +243,7 @@ void main() {
     expect(find.text('Place · Jodhpur, Rajasthan'), findsOneWidget);
     expect(find.text('Location'), findsOneWidget);
     expect(find.text('Part of'), findsOneWidget);
-    expect(find.text('Explore Rajasthan'), findsOneWidget);
+    expect(find.text('More in Rajasthan'), findsOneWidget);
 
     await tester.pageBack();
     await tester.pumpAndSettle();

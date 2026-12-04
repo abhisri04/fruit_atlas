@@ -5,63 +5,147 @@
       "name": "Leh",
       "state_id": "ladakh",
       "state_name": "Ladakh",
-      "description": "Leh is a district of Ladakh.",
+      "description": "The high-altitude heart of Ladakh, full of monasteries and mountain views.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Monasteries",
+        "Pangong Tso",
+        "Khardung La"
+      ],
+      "explore": [
+        "Leh Palace",
+        "Thiksey Monastery",
+        "Pangong Tso"
+      ],
+      "trivia": "Leh sits at about 3,500 metres above sea level.",
+      "content_status": "editorial"
     },
     {
       "id": "district_ladakh_kargil",
       "name": "Kargil",
       "state_id": "ladakh",
       "state_name": "Ladakh",
-      "description": "Kargil is a district of Ladakh.",
+      "description": "A district of high valleys and apricot orchards on the road to Srinagar.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Apricots",
+        "Suru valley",
+        "Kargil War memorial"
+      ],
+      "explore": [
+        "Kargil War Memorial at Drass",
+        "Suru valley",
+        "Mulbekh Maitreya"
+      ],
+      "trivia": "Kargil is known for sun-dried apricots.",
+      "content_status": "editorial"
     },
     {
       "id": "district_ladakh_sham",
       "name": "Sham",
       "state_id": "ladakh",
       "state_name": "Ladakh",
-      "description": "Sham is a district of Ladakh.",
+      "description": "A Ladakh valley west of Leh with ancient monasteries and apricot villages.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Lamayuru",
+        "Alchi",
+        "Apricot villages"
+      ],
+      "explore": [
+        "Alchi Monastery",
+        "Lamayuru moonland",
+        "Likir Monastery"
+      ],
+      "trivia": "Alchi's monastery has some of the oldest surviving wall paintings in Ladakh.",
+      "content_status": "editorial"
     },
     {
       "id": "district_ladakh_nubra",
       "name": "Nubra",
       "state_id": "ladakh",
       "state_name": "Ladakh",
-      "description": "Nubra is a district of Ladakh.",
+      "description": "A high valley of sand dunes, Bactrian camels and the Shyok river.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sand dunes",
+        "Bactrian camels",
+        "Diskit Monastery"
+      ],
+      "explore": [
+        "Hunder sand dunes",
+        "Diskit Monastery",
+        "Turtuk village"
+      ],
+      "trivia": "Double-humped Bactrian camels live in the dunes of Hunder.",
+      "content_status": "editorial"
     },
     {
       "id": "district_ladakh_changthang",
       "name": "Changthang",
       "state_id": "ladakh",
       "state_name": "Ladakh",
-      "description": "Changthang is a district of Ladakh.",
+      "description": "A vast high plateau of nomads, lakes and pashmina goats.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pashmina",
+        "Nomadic herders",
+        "High-altitude lakes"
+      ],
+      "explore": [
+        "Tso Moriri",
+        "Hanle observatory",
+        "Nomad camps"
+      ],
+      "trivia": "Hanle has one of the world's highest astronomical observatories.",
+      "content_status": "editorial"
     },
     {
       "id": "district_ladakh_zanskar",
       "name": "Zanskar",
       "state_id": "ladakh",
       "state_name": "Ladakh",
-      "description": "Zanskar is a district of Ladakh.",
+      "description": "A remote valley known for the frozen river trek and old monasteries.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Chadar trek",
+        "Monasteries",
+        "Remote villages"
+      ],
+      "explore": [
+        "Phugtal Monastery",
+        "Padum",
+        "Chadar frozen river trek"
+      ],
+      "trivia": "Phugtal Monastery is built into a cliff around a cave.",
+      "content_status": "editorial"
     },
     {
       "id": "district_ladakh_drass",
       "name": "Drass",
       "state_id": "ladakh",
       "state_name": "Ladakh",
-      "description": "Drass is a district of Ladakh.",
+      "description": "One of the coldest inhabited places in India, on the Srinagar-Leh road.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kargil War memorial",
+        "Extreme cold",
+        "Mountain views"
+      ],
+      "explore": [
+        "Kargil War Memorial",
+        "Tololing views",
+        "Mushkoh valley"
+      ],
+      "trivia": "Drass is often called the gateway to Ladakh.",
+      "content_status": "editorial"
     }
   ]
 }

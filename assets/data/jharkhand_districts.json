@@ -5,216 +5,504 @@
       "name": "Bokaro",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Bokaro is a district of Jharkhand.",
+      "description": "A steel city with a big lake and planned layout.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bokaro Steel Plant",
+        "City park",
+        "Industry"
+      ],
+      "explore": [
+        "City Park",
+        "Garga dam",
+        "Jawaharlal Nehru Biological Park"
+      ],
+      "trivia": "Bokaro Steel Plant is one of India's largest.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_chatra",
       "name": "Chatra",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Chatra is a district of Jharkhand.",
+      "description": "A forested district on the Bihar border.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Itkhori",
+        "Waterfalls"
+      ],
+      "explore": [
+        "Itkhori temples",
+        "Tamasin falls",
+        "Forests"
+      ],
+      "trivia": "Itkhori is sacred to Hindus, Buddhists and Jains.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_deoghar",
       "name": "Deoghar",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Deoghar is a district of Jharkhand.",
+      "description": "A temple town with the Baidyanath Jyotirlinga.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Baidyanath Dham",
+        "Shravani Mela",
+        "Pedas"
+      ],
+      "explore": [
+        "Baidyanath temple",
+        "Trikut hill ropeway",
+        "Naulakha temple"
+      ],
+      "trivia": "Millions carry Ganga water to Deoghar during the Shravani Mela.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_dhanbad",
       "name": "Dhanbad",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Dhanbad is a district of Jharkhand.",
+      "description": "The coal capital of India.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Coal mines",
+        "IIT (ISM)",
+        "Maithon dam"
+      ],
+      "explore": [
+        "Maithon dam",
+        "Panchet dam",
+        "Topchanchi lake"
+      ],
+      "trivia": "Dhanbad's Indian School of Mines opened in 1926.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_dumka",
       "name": "Dumka",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Dumka is a district of Jharkhand.",
+      "description": "The Santhal Pargana headquarters, with temples and dams.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Santhal culture",
+        "Massanjore dam",
+        "Maluti temples"
+      ],
+      "explore": [
+        "Maluti terracotta temples",
+        "Massanjore dam",
+        "Basukinath temple"
+      ],
+      "trivia": "Maluti has over 70 old terracotta temples.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_east_singhbhum",
       "name": "East Singhbhum",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "East Singhbhum is a district of Jharkhand.",
+      "description": "Home to Jamshedpur, India's first planned industrial city.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tata Steel",
+        "Jamshedpur",
+        "Dalma hills"
+      ],
+      "explore": [
+        "Jubilee Park",
+        "Dalma sanctuary",
+        "Dimna lake"
+      ],
+      "trivia": "Jamshedpur was founded by the Tatas in the early 1900s.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_garhwa",
       "name": "Garhwa",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Garhwa is a district of Jharkhand.",
+      "description": "A district in northwest Jharkhand with forests.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Temples",
+        "Farming"
+      ],
+      "explore": [
+        "Bansidhar temple",
+        "Sukhaldari falls",
+        "Local markets"
+      ],
+      "trivia": "Garhwa's Bansidhar temple has a large gold-coated Krishna idol.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_giridih",
       "name": "Giridih",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Giridih is a district of Jharkhand.",
+      "description": "A district with Parasnath, Jharkhand's highest peak.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Parasnath",
+        "Jain pilgrimage",
+        "Mica"
+      ],
+      "explore": [
+        "Shikharji (Parasnath hill)",
+        "Usri falls",
+        "Khandoli dam"
+      ],
+      "trivia": "Twenty of the 24 Jain Tirthankaras attained nirvana on Parasnath hill.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_godda",
       "name": "Godda",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Godda is a district of Jharkhand.",
+      "description": "A Santhal Pargana district with coal mines.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Coal",
+        "Santhal culture",
+        "Farming"
+      ],
+      "explore": [
+        "Local temples",
+        "Village haats",
+        "Rural markets"
+      ],
+      "trivia": "Godda has large coal deposits at Rajmahal.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_gumla",
       "name": "Gumla",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Gumla is a district of Jharkhand.",
+      "description": "A tribal district with ancient hill sites.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tribal culture",
+        "Anjan Dham",
+        "Forests"
+      ],
+      "explore": [
+        "Anjan Dham",
+        "Tangi Nath",
+        "Forests"
+      ],
+      "trivia": "Anjan Dham is believed to be the birthplace of Hanuman.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_hazaribagh",
       "name": "Hazaribagh",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Hazaribagh is a district of Jharkhand.",
+      "description": "A plateau district of forests and lakes.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hazaribagh sanctuary",
+        "Lakes",
+        "Rock art"
+      ],
+      "explore": [
+        "Hazaribagh National Park",
+        "Canary hill",
+        "Isko rock art"
+      ],
+      "trivia": "The name means a thousand gardens.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_jamtara",
       "name": "Jamtara",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Jamtara is a district of Jharkhand.",
+      "description": "A small district in Santhal Pargana.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Santhal culture",
+        "Villages"
+      ],
+      "explore": [
+        "Local temples",
+        "Village haats",
+        "Rural markets"
+      ],
+      "trivia": "Jamtara was carved out of Dumka in 2001.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_khunti",
       "name": "Khunti",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Khunti is a district of Jharkhand.",
+      "description": "The land of Birsa Munda.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Birsa Munda",
+        "Waterfalls",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Ulihatu, Birsa Munda's birthplace",
+        "Panchghagh falls",
+        "Perwaghagh falls"
+      ],
+      "trivia": "Tribal hero Birsa Munda was born in Ulihatu in Khunti.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_koderma",
       "name": "Koderma",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Koderma is a district of Jharkhand.",
+      "description": "The mica capital of India.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mica",
+        "Tilaiya dam",
+        "Farming"
+      ],
+      "explore": [
+        "Tilaiya dam",
+        "Dhwajadhari hill",
+        "Local markets"
+      ],
+      "trivia": "Koderma was once the world's top source of mica.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_latehar",
       "name": "Latehar",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Latehar is a district of Jharkhand.",
+      "description": "A forested district with Betla National Park.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Betla",
+        "Netarhat",
+        "Forests"
+      ],
+      "explore": [
+        "Betla National Park",
+        "Netarhat sunset",
+        "Lodh falls"
+      ],
+      "trivia": "Lodh falls is Jharkhand's highest waterfall.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_lohardaga",
       "name": "Lohardaga",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Lohardaga is a district of Jharkhand.",
+      "description": "A small district known for bauxite.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bauxite",
+        "Tribal culture",
+        "Hills"
+      ],
+      "explore": [
+        "Local hills",
+        "Village haats",
+        "Rural markets"
+      ],
+      "trivia": "Lohardaga has large bauxite mines.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_pakur",
       "name": "Pakur",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Pakur is a district of Jharkhand.",
+      "description": "A district known for black stone quarries.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Stone chips",
+        "Santhal culture",
+        "Farming"
+      ],
+      "explore": [
+        "Local temples",
+        "Village haats",
+        "Rural markets"
+      ],
+      "trivia": "Pakur's black stone is used in construction across India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_palamu",
       "name": "Palamu",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Palamu is a district of Jharkhand.",
+      "description": "A historic district with old forts and forests.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Palamu forts",
+        "Betla",
+        "Forests"
+      ],
+      "explore": [
+        "Palamu forts",
+        "Betla edge",
+        "Local temples"
+      ],
+      "trivia": "Palamu was one of the first places in India to count tigers by pugmarks.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_ramgarh",
       "name": "Ramgarh",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Ramgarh is a district of Jharkhand.",
+      "description": "A district with old cantonment and coal mines.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rajrappa temple",
+        "Coal",
+        "Cantonment"
+      ],
+      "explore": [
+        "Rajrappa Chhinnamasta temple",
+        "Patratu valley",
+        "Local markets"
+      ],
+      "trivia": "Rajrappa sits where the Bhairavi meets the Damodar.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_ranchi",
       "name": "Ranchi",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Ranchi is a district of Jharkhand.",
+      "description": "Jharkhand's capital, the city of waterfalls.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Waterfalls",
+        "MS Dhoni",
+        "Pleasant climate"
+      ],
+      "explore": [
+        "Hundru falls",
+        "Dassam falls",
+        "Pahari Mandir"
+      ],
+      "trivia": "Cricketer MS Dhoni grew up in Ranchi.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_sahibganj",
       "name": "Sahibganj",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Sahibganj is a district of Jharkhand.",
+      "description": "A district on the Ganga with the Rajmahal hills.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rajmahal hills",
+        "Fossils",
+        "Ganga"
+      ],
+      "explore": [
+        "Rajmahal hills",
+        "Udhwa bird sanctuary",
+        "Mangalhat fossils"
+      ],
+      "trivia": "The Rajmahal hills have plant fossils millions of years old.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_seraikela_kharsawan",
       "name": "Seraikela Kharsawan",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Seraikela Kharsawan is a district of Jharkhand.",
+      "description": "A district known for the Chhau dance.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Seraikela Chhau",
+        "Industry",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Chhau dance festival",
+        "Local temples",
+        "Village haats"
+      ],
+      "trivia": "Seraikela Chhau dancers wear masks.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_simdega",
       "name": "Simdega",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "Simdega is a district of Jharkhand.",
+      "description": "A district in southwest Jharkhand known for hockey.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hockey",
+        "Forests",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Kelaghagh dam",
+        "Ram Rekha Dham",
+        "Local villages"
+      ],
+      "trivia": "Simdega is called the nursery of Indian hockey.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jharkhand_west_singhbhum",
       "name": "West Singhbhum",
       "state_id": "jharkhand",
       "state_name": "Jharkhand",
-      "description": "West Singhbhum is a district of Jharkhand.",
+      "description": "A large district of forests and iron ore.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Saranda forest",
+        "Iron ore",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Saranda forest",
+        "Hirni falls",
+        "Chaibasa"
+      ],
+      "trivia": "Saranda is one of Asia's biggest sal forests.",
+      "content_status": "editorial"
     }
   ]
 }

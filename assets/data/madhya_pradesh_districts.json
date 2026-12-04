@@ -5,495 +5,1155 @@
       "name": "Agar Malwa",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Agar Malwa is a district of Madhya Pradesh.",
+      "description": "A Malwa district formed in 2013, known for its old temple town.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Baijnath Mahadev temple",
+        "Malwa farmland",
+        "Soybean"
+      ],
+      "explore": [
+        "Baijnath Mahadev temple",
+        "Local fairs",
+        "Malwa villages"
+      ],
+      "trivia": "Agar Malwa was carved out of Shajapur district in 2013.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_alirajpur",
       "name": "Alirajpur",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Alirajpur is a district of Madhya Pradesh.",
+      "description": "A tribal district in western MP, known for the Bhagoria festival.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bhagoria festival",
+        "Bhil culture",
+        "Forests"
+      ],
+      "explore": [
+        "Bhagoria haats before Holi",
+        "Kathiwada forests",
+        "Tribal villages"
+      ],
+      "trivia": "Freedom fighter Chandrashekhar Azad was born in Bhabhra, now in Alirajpur.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_anuppur",
       "name": "Anuppur",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Anuppur is a district of Madhya Pradesh.",
+      "description": "A forested district home to Amarkantak, source of the Narmada.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Amarkantak",
+        "Narmada source",
+        "Forests"
+      ],
+      "explore": [
+        "Narmada Udgam temple",
+        "Kapildhara waterfall",
+        "Amarkantak temples"
+      ],
+      "trivia": "The Narmada and the Son rivers both begin near Amarkantak.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_ashoknagar",
       "name": "Ashoknagar",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Ashoknagar is a district of Madhya Pradesh.",
+      "description": "A Malwa district with old temples and Chanderi nearby.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Chanderi saris nearby",
+        "Karila Mata fair",
+        "Temples"
+      ],
+      "explore": [
+        "Chanderi",
+        "Karila Mata temple",
+        "Tumain"
+      ],
+      "trivia": "Chanderi silk saris come from Ashoknagar district.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_balaghat",
       "name": "Balaghat",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Balaghat is a district of Madhya Pradesh.",
+      "description": "A forest and mineral-rich district bordering Maharashtra.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Manganese",
+        "Kanha's southern edge",
+        "Forests"
+      ],
+      "explore": [
+        "Kanha Tiger Reserve (Mukki side)",
+        "Lanji fort",
+        "Gangulpara waterfall"
+      ],
+      "trivia": "Balaghat has some of India's biggest manganese mines.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_barwani",
       "name": "Barwani",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Barwani is a district of Madhya Pradesh.",
+      "description": "A district on the Narmada, with the Bawangaja Jain site.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bawangaja statue",
+        "Narmada",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Bawangaja Jain hill",
+        "Narmada ghats",
+        "Tribal haats"
+      ],
+      "trivia": "Bawangaja has a giant 84-foot rock-cut Jain statue.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_betul",
       "name": "Betul",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Betul is a district of Madhya Pradesh.",
+      "description": "A forested Satpura district in central India.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Satpura hills",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Kukru Khamla",
+        "Muktagiri Jain temples",
+        "Sarni lake"
+      ],
+      "trivia": "Betul has a point said to mark the geographic centre of India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_bhind",
       "name": "Bhind",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Bhind is a district of Madhya Pradesh.",
+      "description": "A Chambal district known for its ravines and old forts.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Chambal ravines",
+        "Ater fort",
+        "Temples"
+      ],
+      "explore": [
+        "Ater fort",
+        "Chambal river",
+        "Vankhandeshwar temple"
+      ],
+      "trivia": "The Chambal ravines were once famous for dacoits.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_bhopal",
       "name": "Bhopal",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Bhopal is a district of Madhya Pradesh.",
+      "description": "The City of Lakes and capital of Madhya Pradesh.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Upper Lake",
+        "Taj-ul-Masajid",
+        "Bhimbetka nearby"
+      ],
+      "explore": [
+        "Upper Lake",
+        "Tribal Museum",
+        "Bhimbetka rock shelters"
+      ],
+      "trivia": "Taj-ul-Masajid is one of the largest mosques in India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_burhanpur",
       "name": "Burhanpur",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Burhanpur is a district of Madhya Pradesh.",
+      "description": "A Mughal-era city on the Tapti, known for textiles.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mughal heritage",
+        "Powerlooms",
+        "Bananas"
+      ],
+      "explore": [
+        "Asirgarh fort",
+        "Shahi Qila",
+        "Kundi Bhandara waterworks"
+      ],
+      "trivia": "Mumtaz Mahal died in Burhanpur and was first buried there.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_chhatarpur",
       "name": "Chhatarpur",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Chhatarpur is a district of Madhya Pradesh.",
+      "description": "Home to Khajuraho's world-famous temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Khajuraho",
+        "Bundelkhand",
+        "Panna nearby"
+      ],
+      "explore": [
+        "Khajuraho temples",
+        "Raneh falls",
+        "Bageshwar Dham"
+      ],
+      "trivia": "The Khajuraho temples are a UNESCO World Heritage Site.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_chhindwara",
       "name": "Chhindwara",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Chhindwara is a district of Madhya Pradesh.",
+      "description": "A Satpura district with Patalkot valley and tribal life.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Patalkot",
+        "Tamia",
+        "Gond culture"
+      ],
+      "explore": [
+        "Patalkot valley",
+        "Tamia hills",
+        "Pench Tiger Reserve edge"
+      ],
+      "trivia": "Patalkot is a deep valley where villages lie far below the plateau.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_damoh",
       "name": "Damoh",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Damoh is a district of Madhya Pradesh.",
+      "description": "A Bundelkhand district with temples and forests.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kundalpur Jain temples",
+        "Nauradehi",
+        "Forests"
+      ],
+      "explore": [
+        "Kundalpur",
+        "Nohleshwar temple",
+        "Nauradehi sanctuary"
+      ],
+      "trivia": "Kundalpur has one of the biggest Jain temple complexes in central India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_datia",
       "name": "Datia",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Datia is a district of Madhya Pradesh.",
+      "description": "A small district with a seven-storey palace and a famous temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Datia Palace",
+        "Pitambara Peeth",
+        "Bundela heritage"
+      ],
+      "explore": [
+        "Datia Palace",
+        "Pitambara Peeth",
+        "Sonagiri Jain temples"
+      ],
+      "trivia": "Datia's palace was built in the 1600s without any king ever living in it.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_dewas",
       "name": "Dewas",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Dewas is a district of Madhya Pradesh.",
+      "description": "A Malwa district below a hill temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Chamunda Tekri",
+        "Industries",
+        "Kumar Gandharva"
+      ],
+      "explore": [
+        "Chamunda Tekri",
+        "Kheoni sanctuary",
+        "Local markets"
+      ],
+      "trivia": "Classical singer Kumar Gandharva made Dewas his home.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_dhar",
       "name": "Dhar",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Dhar is a district of Madhya Pradesh.",
+      "description": "A historic district with the ruined city of Mandu.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mandu",
+        "Bagh prints",
+        "Bhoj heritage"
+      ],
+      "explore": [
+        "Mandu's Jahaz Mahal",
+        "Bagh caves",
+        "Bagh print workshops"
+      ],
+      "trivia": "Mandu's Jahaz Mahal looks like a ship floating between two lakes.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_dindori",
       "name": "Dindori",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Dindori is a district of Madhya Pradesh.",
+      "description": "A tribal district on the upper Narmada.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gond art",
+        "Baiga tribe",
+        "Forests"
+      ],
+      "explore": [
+        "Ghughua fossil park",
+        "Narmada villages",
+        "Gond painting villages"
+      ],
+      "trivia": "Ghughua has fossils of plants millions of years old.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_guna",
       "name": "Guna",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Guna is a district of Madhya Pradesh.",
+      "description": "A district in northern MP with forts and farmland.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Coriander",
+        "Bajrang garh fort",
+        "Farming"
+      ],
+      "explore": [
+        "Bajrang garh fort",
+        "Gopi Krishna Sagar dam",
+        "Local temples"
+      ],
+      "trivia": "Guna is a big coriander-growing area.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_gwalior",
       "name": "Gwalior",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Gwalior is a district of Madhya Pradesh.",
+      "description": "A historic city of forts and music.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gwalior Fort",
+        "Tansen",
+        "Jai Vilas Palace"
+      ],
+      "explore": [
+        "Gwalior Fort",
+        "Jai Vilas Palace",
+        "Tansen's tomb"
+      ],
+      "trivia": "The oldest known written zero is in a temple inscription at Gwalior Fort.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_harda",
       "name": "Harda",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Harda is a district of Madhya Pradesh.",
+      "description": "A small, fertile district on the Narmada.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Wheat",
+        "Narmada",
+        "Handia"
+      ],
+      "explore": [
+        "Handia ghats",
+        "Narmada banks",
+        "Local fairs"
+      ],
+      "trivia": "Harda was carved out of Hoshangabad district in 1998.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_indore",
       "name": "Indore",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Indore is a district of Madhya Pradesh.",
+      "description": "MP's biggest city and repeatedly India's cleanest.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Street food",
+        "Rajwada",
+        "Cleanest city"
+      ],
+      "explore": [
+        "Sarafa night food market",
+        "Rajwada",
+        "Lal Bagh Palace"
+      ],
+      "trivia": "Indore has been ranked India's cleanest city many years in a row.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_jabalpur",
       "name": "Jabalpur",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Jabalpur is a district of Madhya Pradesh.",
+      "description": "A city on the Narmada with marble rocks and waterfalls.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bhedaghat",
+        "Marble rocks",
+        "Dhuandhar falls"
+      ],
+      "explore": [
+        "Bhedaghat boat ride",
+        "Dhuandhar falls",
+        "Madan Mahal fort"
+      ],
+      "trivia": "The Narmada flows through towering marble cliffs at Bhedaghat.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_jhabua",
       "name": "Jhabua",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Jhabua is a district of Madhya Pradesh.",
+      "description": "A tribal district known for Bhil crafts and Bhagoria.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bhagoria",
+        "Bead jewellery",
+        "Kadaknath chicken"
+      ],
+      "explore": [
+        "Bhagoria festival",
+        "Tribal haats",
+        "Deomal temples"
+      ],
+      "trivia": "Kadaknath, a black-meat chicken breed, comes from Jhabua.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_katni",
       "name": "Katni",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Katni is a district of Madhya Pradesh.",
+      "description": "A district known for limestone and its railway junction.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Limestone",
+        "Railway junction",
+        "Vijayraghavgarh fort"
+      ],
+      "explore": [
+        "Vijayraghavgarh fort",
+        "Bandhavgarh route",
+        "Local markets"
+      ],
+      "trivia": "Katni is one of India's busiest railway junctions.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_khandwa",
       "name": "Khandwa",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Khandwa is a district of Madhya Pradesh.",
+      "description": "A district on the Narmada with Omkareshwar.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Omkareshwar",
+        "Kishore Kumar",
+        "Indira Sagar dam"
+      ],
+      "explore": [
+        "Omkareshwar temple",
+        "Kishore Kumar memorial",
+        "Indira Sagar lake"
+      ],
+      "trivia": "Singer Kishore Kumar was born in Khandwa.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_khargone",
       "name": "Khargone",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Khargone is a district of Madhya Pradesh.",
+      "description": "A Narmada district with the temple town of Maheshwar.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Maheshwar",
+        "Maheshwari saris",
+        "Narmada ghats"
+      ],
+      "explore": [
+        "Maheshwar fort and ghats",
+        "Saree weaving",
+        "Ahilya Bai's palace"
+      ],
+      "trivia": "Maheshwari saris were promoted by queen Ahilyabai Holkar.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_maihar",
       "name": "Maihar",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Maihar is a district of Madhya Pradesh.",
+      "description": "A new district formed in 2023, home to the Sharda Mata temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sharda Mata temple",
+        "Maihar gharana",
+        "Hill temple"
+      ],
+      "explore": [
+        "Sharda Mata temple",
+        "Ustad Allauddin Khan's home",
+        "Hill views"
+      ],
+      "trivia": "The Maihar gharana of music was shaped by Ustad Allauddin Khan.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_mandla",
       "name": "Mandla",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Mandla is a district of Madhya Pradesh.",
+      "description": "A forest district on the Narmada, home to Kanha National Park.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kanha",
+        "Barasingha",
+        "Gond kingdom"
+      ],
+      "explore": [
+        "Kanha National Park",
+        "Ramnagar palace",
+        "Narmada ghats"
+      ],
+      "trivia": "Kanha saved the hard-ground barasingha deer from near extinction.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_mandsaur",
       "name": "Mandsaur",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Mandsaur is a district of Madhya Pradesh.",
+      "description": "A Malwa district known for opium and the Pashupatinath temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pashupatinath temple",
+        "Opium farming",
+        "Gandhi Sagar"
+      ],
+      "explore": [
+        "Pashupatinath temple",
+        "Gandhi Sagar dam",
+        "Yashodharman pillars"
+      ],
+      "trivia": "Mandsaur's Pashupatinath idol has eight faces.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_mauganj",
       "name": "Mauganj",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Mauganj is a district of Madhya Pradesh.",
+      "description": "A new district formed in 2023 in the Rewa region.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rewa region",
+        "Forests",
+        "Farming"
+      ],
+      "explore": [
+        "Local temples",
+        "Rural markets",
+        "Forest drives"
+      ],
+      "trivia": "Mauganj was carved out of Rewa district in 2023.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_morena",
       "name": "Morena",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Morena is a district of Madhya Pradesh.",
+      "description": "A Chambal district with temples and gharial sanctuary.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Chambal sanctuary",
+        "Bateshwar temples",
+        "Mitawali"
+      ],
+      "explore": [
+        "Bateshwar temple complex",
+        "Mitawali Chausath Yogini",
+        "National Chambal Sanctuary"
+      ],
+      "trivia": "Mitawali's circular temple is said to have inspired the old Parliament building's design.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_narmadapuram",
       "name": "Narmadapuram",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Narmadapuram is a district of Madhya Pradesh.",
+      "description": "Formerly Hoshangabad, home to Pachmarhi hill station.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pachmarhi",
+        "Satpura",
+        "Narmada ghats"
+      ],
+      "explore": [
+        "Pachmarhi",
+        "Satpura Tiger Reserve",
+        "Sethani ghat"
+      ],
+      "trivia": "Pachmarhi is MP's only hill station.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_narsinghpur",
       "name": "Narsinghpur",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Narsinghpur is a district of Madhya Pradesh.",
+      "description": "A fertile district on the Narmada.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pulses",
+        "Narmada",
+        "Temples"
+      ],
+      "explore": [
+        "Narmada ghats",
+        "Narsingh temple",
+        "Local fairs"
+      ],
+      "trivia": "Narsinghpur is known for its rich black soil and pulses.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_neemuch",
       "name": "Neemuch",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Neemuch is a district of Madhya Pradesh.",
+      "description": "A Malwa district known for medicinal plants.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Medicinal herbs",
+        "Opium",
+        "Cantonment"
+      ],
+      "explore": [
+        "Bhadwa Mata temple",
+        "Gandhi Sagar edge",
+        "Herb market"
+      ],
+      "trivia": "Neemuch has one of India's biggest herb markets.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_niwari",
       "name": "Niwari",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Niwari is a district of Madhya Pradesh.",
+      "description": "MP's smallest district, home to Orchha.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Orchha",
+        "Bundela palaces",
+        "Ram Raja temple"
+      ],
+      "explore": [
+        "Orchha Fort",
+        "Ram Raja temple",
+        "Betwa river cenotaphs"
+      ],
+      "trivia": "In Orchha, Ram is worshipped as a king.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_pandhurna",
       "name": "Pandhurna",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Pandhurna is a district of Madhya Pradesh.",
+      "description": "A new district formed in 2023, known for oranges and the Gotmar fair.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gotmar Mela",
+        "Oranges",
+        "Farming"
+      ],
+      "explore": [
+        "Gotmar Mela",
+        "Orange orchards",
+        "Local temples"
+      ],
+      "trivia": "Pandhurna was carved out of Chhindwara district in 2023.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_panna",
       "name": "Panna",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Panna is a district of Madhya Pradesh.",
+      "description": "A district famous for diamonds and its tiger reserve.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Diamonds",
+        "Panna Tiger Reserve",
+        "Temples"
+      ],
+      "explore": [
+        "Panna Tiger Reserve",
+        "Ken river gorge",
+        "Diamond mines"
+      ],
+      "trivia": "Panna has India's only working diamond mine.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_raisen",
       "name": "Raisen",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Raisen is a district of Madhya Pradesh.",
+      "description": "A district with the great stupa of Sanchi.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sanchi",
+        "Bhojpur temple",
+        "Raisen fort"
+      ],
+      "explore": [
+        "Sanchi Stupa",
+        "Bhojpur Shiva temple",
+        "Udayagiri caves"
+      ],
+      "trivia": "The Sanchi Stupa is a UNESCO World Heritage Site.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_rajgarh",
       "name": "Rajgarh",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Rajgarh is a district of Madhya Pradesh.",
+      "description": "A Malwa district with forts and the Narsinghgarh lake.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Narsinghgarh",
+        "Forts",
+        "Farming"
+      ],
+      "explore": [
+        "Narsinghgarh fort",
+        "Jalpa Mata temple",
+        "Kota Kanar"
+      ],
+      "trivia": "Narsinghgarh is called the mini Kashmir of Malwa.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_ratlam",
       "name": "Ratlam",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Ratlam is a district of Madhya Pradesh.",
+      "description": "A Malwa town famous for namkeen and gold.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ratlami sev",
+        "Gold",
+        "Railway junction"
+      ],
+      "explore": [
+        "Sev markets",
+        "Cactus garden at Sailana",
+        "Local temples"
+      ],
+      "trivia": "Ratlami sev is famous across India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_rewa",
       "name": "Rewa",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Rewa is a district of Madhya Pradesh.",
+      "description": "A city known for the white tigers and waterfalls.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "White tigers",
+        "Waterfalls",
+        "Rewa fort"
+      ],
+      "explore": [
+        "White Tiger Safari Mukundpur",
+        "Keoti falls",
+        "Chachai falls"
+      ],
+      "trivia": "The first white tiger found in the wild, Mohan, came from the Rewa region.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_sagar",
       "name": "Sagar",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Sagar is a district of Madhya Pradesh.",
+      "description": "A district with a big lake and university.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Lakha Banjara lake",
+        "University",
+        "Bundelkhand"
+      ],
+      "explore": [
+        "Lakha Banjara lake",
+        "Rahatgarh falls",
+        "Eran ruins"
+      ],
+      "trivia": "Sagar's university was founded by Hari Singh Gour in 1946.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_satna",
       "name": "Satna",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Satna is a district of Madhya Pradesh.",
+      "description": "A cement city close to Chitrakoot and Maihar.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Cement",
+        "Chitrakoot nearby",
+        "Bharhut"
+      ],
+      "explore": [
+        "Bharhut stupa site",
+        "Chitrakoot",
+        "Local temples"
+      ],
+      "trivia": "Bharhut's carved stupa railings are among the oldest Buddhist art in India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_sehore",
       "name": "Sehore",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Sehore is a district of Madhya Pradesh.",
+      "description": "A district near Bhopal known for wheat and old temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sharbati wheat",
+        "Temples",
+        "Gandhi Sagar"
+      ],
+      "explore": [
+        "Kubereshwar Dham",
+        "Salkanpur temple",
+        "Local markets"
+      ],
+      "trivia": "Sehore's sharbati wheat is prized for chapatis.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_seoni",
       "name": "Seoni",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Seoni is a district of Madhya Pradesh.",
+      "description": "A forested district with Pench National Park.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pench",
+        "Jungle Book",
+        "Forests"
+      ],
+      "explore": [
+        "Pench National Park",
+        "Kalpi forests",
+        "Local temples"
+      ],
+      "trivia": "Pench's forests are said to be the setting of The Jungle Book.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_shahdol",
       "name": "Shahdol",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Shahdol is a district of Madhya Pradesh.",
+      "description": "A tribal district in eastern MP.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Coal",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Virateshwar temple",
+        "Ban Sagar dam",
+        "Tribal villages"
+      ],
+      "trivia": "Shahdol has rich coal deposits.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_shajapur",
       "name": "Shajapur",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Shajapur is a district of Madhya Pradesh.",
+      "description": "A Malwa district on the Lakhundar river.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Malwa culture",
+        "Temples"
+      ],
+      "explore": [
+        "Local temples",
+        "Shajapur fort",
+        "Rural markets"
+      ],
+      "trivia": "The city is named after Mughal emperor Shah Jahan.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_sheopur",
       "name": "Sheopur",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Sheopur is a district of Madhya Pradesh.",
+      "description": "A district on the Chambal home to Kuno National Park.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kuno cheetahs",
+        "Chambal",
+        "Forts"
+      ],
+      "explore": [
+        "Kuno National Park",
+        "Sheopur fort",
+        "Chambal river"
+      ],
+      "trivia": "Cheetahs were reintroduced to India at Kuno in 2022.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_shivpuri",
       "name": "Shivpuri",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Shivpuri is a district of Madhya Pradesh.",
+      "description": "A district with lakes, forests and royal cenotaphs.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Madhav National Park",
+        "Chhatris",
+        "Lakes"
+      ],
+      "explore": [
+        "Madhav National Park",
+        "Scindia chhatris",
+        "Sakhya Sagar lake"
+      ],
+      "trivia": "Shivpuri was the Scindias' summer capital.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_sidhi",
       "name": "Sidhi",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Sidhi is a district of Madhya Pradesh.",
+      "description": "A forested district in eastern MP.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sanjay Tiger Reserve",
+        "Son river",
+        "Forests"
+      ],
+      "explore": [
+        "Sanjay-Dubri Tiger Reserve",
+        "Son Gharial sanctuary",
+        "Local villages"
+      ],
+      "trivia": "Sidhi has a sanctuary for gharials on the Son river.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_singrauli",
       "name": "Singrauli",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Singrauli is a district of Madhya Pradesh.",
+      "description": "The energy capital of India, with coal mines and power plants.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Coal",
+        "Power plants",
+        "Rihand reservoir"
+      ],
+      "explore": [
+        "Rihand dam",
+        "Industrial townships",
+        "Hill views"
+      ],
+      "trivia": "Singrauli produces a large share of India's coal-based power.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_tikamgarh",
       "name": "Tikamgarh",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Tikamgarh is a district of Madhya Pradesh.",
+      "description": "A Bundelkhand district with temples and lakes.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kundeshwar temple",
+        "Lakes",
+        "Bundela heritage"
+      ],
+      "explore": [
+        "Kundeshwar temple",
+        "Papora Jain temples",
+        "Ahar ji"
+      ],
+      "trivia": "Tikamgarh has hundreds of old water tanks built by the Chandelas.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_ujjain",
       "name": "Ujjain",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Ujjain is a district of Madhya Pradesh.",
+      "description": "An ancient temple city on the Kshipra and a Kumbh city.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mahakaleshwar",
+        "Simhastha Kumbh",
+        "Astronomy"
+      ],
+      "explore": [
+        "Mahakaleshwar temple",
+        "Ram ghat",
+        "Vedh Shala observatory"
+      ],
+      "trivia": "Ujjain was once the prime meridian of Indian astronomy.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_umaria",
       "name": "Umaria",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Umaria is a district of Madhya Pradesh.",
+      "description": "Home to Bandhavgarh, known for its high tiger density.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bandhavgarh",
+        "Tigers",
+        "Fort ruins"
+      ],
+      "explore": [
+        "Bandhavgarh National Park",
+        "Bandhavgarh fort",
+        "Cave shelters"
+      ],
+      "trivia": "Bandhavgarh has one of the highest tiger densities in India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_madhya_pradesh_vidisha",
       "name": "Vidisha",
       "state_id": "madhya_pradesh",
       "state_name": "Madhya Pradesh",
-      "description": "Vidisha is a district of Madhya Pradesh.",
+      "description": "An ancient district near Sanchi with caves and temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Udayagiri caves",
+        "Heliodorus pillar",
+        "History"
+      ],
+      "explore": [
+        "Udayagiri caves",
+        "Heliodorus pillar",
+        "Bijamandal"
+      ],
+      "trivia": "The Heliodorus pillar was put up by a Greek envoy around 113 BCE.",
+      "content_status": "editorial"
     }
   ]
 }

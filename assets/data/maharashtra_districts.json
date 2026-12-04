@@ -5,324 +5,756 @@
       "name": "Mumbai City",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Mumbai City is a district of Maharashtra.",
+      "description": "The island city at the heart of India's financial capital.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gateway of India",
+        "Marine Drive",
+        "Vada pav"
+      ],
+      "explore": [
+        "Gateway of India",
+        "Chhatrapati Shivaji Terminus",
+        "Marine Drive at night"
+      ],
+      "trivia": "Chhatrapati Shivaji Terminus is a UNESCO World Heritage Site.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_mumbai_suburban",
       "name": "Mumbai Suburban",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Mumbai Suburban is a district of Maharashtra.",
+      "description": "The northern suburbs of Mumbai, home to Bollywood and a national park.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bollywood",
+        "Juhu beach",
+        "Sanjay Gandhi National Park"
+      ],
+      "explore": [
+        "Sanjay Gandhi National Park",
+        "Kanheri Caves",
+        "Juhu beach"
+      ],
+      "trivia": "Mumbai has a national park with leopards inside city limits.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_thane",
       "name": "Thane",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Thane is a district of Maharashtra.",
+      "description": "A city of lakes next to Mumbai.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Lakes",
+        "Yeoor hills",
+        "Thane creek flamingos"
+      ],
+      "explore": [
+        "Upvan Lake",
+        "Yeoor hills",
+        "Thane creek flamingo sanctuary"
+      ],
+      "trivia": "India's first passenger train ran from Mumbai to Thane in 1853.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_palghar",
       "name": "Palghar",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Palghar is a district of Maharashtra.",
+      "description": "A coastal district north of Mumbai, home to Warli art.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Warli painting",
+        "Chikoo",
+        "Beaches"
+      ],
+      "explore": [
+        "Kelva beach",
+        "Warli villages",
+        "Dahanu chikoo farms"
+      ],
+      "trivia": "Warli paintings use simple white shapes to show daily life.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_raigad",
       "name": "Raigad",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Raigad is a district of Maharashtra.",
+      "description": "A coastal district with forts, beaches and Shivaji's capital.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Raigad Fort",
+        "Alibaug",
+        "Konkan beaches"
+      ],
+      "explore": [
+        "Raigad Fort",
+        "Murud-Janjira sea fort",
+        "Alibaug beaches"
+      ],
+      "trivia": "Shivaji was crowned at Raigad Fort in 1674.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_ratnagiri",
       "name": "Ratnagiri",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Ratnagiri is a district of Maharashtra.",
+      "description": "A Konkan district famous for Alphonso mangoes.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Alphonso mangoes",
+        "Ganpatipule",
+        "Konkan coast"
+      ],
+      "explore": [
+        "Ganpatipule temple and beach",
+        "Ratnadurg fort",
+        "Tilak's birthplace"
+      ],
+      "trivia": "Freedom fighter Bal Gangadhar Tilak was born in Ratnagiri.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_sindhudurg",
       "name": "Sindhudurg",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Sindhudurg is a district of Maharashtra.",
+      "description": "Maharashtra's southern coast, with a sea fort and clear waters.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sindhudurg sea fort",
+        "Malvani food",
+        "Tarkarli"
+      ],
+      "explore": [
+        "Sindhudurg Fort",
+        "Tarkarli snorkelling",
+        "Vengurla beach"
+      ],
+      "trivia": "Sindhudurg Fort was built by Shivaji on an island in 1664.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_pune",
       "name": "Pune",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Pune is a district of Maharashtra.",
+      "description": "A cultural and education city in the Sahyadris.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Shaniwar Wada",
+        "Universities",
+        "Ganesh festival"
+      ],
+      "explore": [
+        "Shaniwar Wada",
+        "Aga Khan Palace",
+        "Sinhagad Fort"
+      ],
+      "trivia": "Lokmanya Tilak turned Ganeshotsav into a public festival in Pune.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_satara",
       "name": "Satara",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Satara is a district of Maharashtra.",
+      "description": "A district of hills, flower plateaus and Mahabaleshwar.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kaas plateau",
+        "Mahabaleshwar",
+        "Strawberries"
+      ],
+      "explore": [
+        "Kaas Plateau",
+        "Mahabaleshwar",
+        "Thoseghar waterfall"
+      ],
+      "trivia": "Kaas Plateau is a UNESCO-listed valley of flowers in monsoon.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_sangli",
       "name": "Sangli",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Sangli is a district of Maharashtra.",
+      "description": "The turmeric city of India, also known for grapes and raisins.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Turmeric",
+        "Raisins",
+        "Krishna river"
+      ],
+      "explore": [
+        "Ganapati temple",
+        "Chandoli National Park",
+        "Krishna riverfront"
+      ],
+      "trivia": "Sangli is one of Asia's biggest turmeric markets.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_kolhapur",
       "name": "Kolhapur",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Kolhapur is a district of Maharashtra.",
+      "description": "A city of Mahalaxmi temple, spicy food and leather chappals.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kolhapuri chappals",
+        "Tambda-pandhra rassa",
+        "Mahalaxmi temple"
+      ],
+      "explore": [
+        "Mahalaxmi temple",
+        "New Palace museum",
+        "Rankala Lake"
+      ],
+      "trivia": "Kolhapuri chappals have a GI tag.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_solapur",
       "name": "Solapur",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Solapur is a district of Maharashtra.",
+      "description": "A textile town known for chaddars and towels.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Solapur chaddars",
+        "Siddheshwar temple",
+        "Bhuikot fort"
+      ],
+      "explore": [
+        "Siddheshwar temple",
+        "Bhuikot fort",
+        "Great Indian Bustard sanctuary"
+      ],
+      "trivia": "Solapur chaddars have a GI tag.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_nashik",
       "name": "Nashik",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Nashik is a district of Maharashtra.",
+      "description": "India's wine capital and a Kumbh city on the Godavari.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Vineyards",
+        "Kumbh Mela",
+        "Trimbakeshwar"
+      ],
+      "explore": [
+        "Sula and other vineyards",
+        "Trimbakeshwar temple",
+        "Pandavleni caves"
+      ],
+      "trivia": "Nashik hosts the Kumbh Mela every 12 years.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_dhule",
       "name": "Dhule",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Dhule is a district of Maharashtra.",
+      "description": "A north Maharashtra district on the Panjhra river.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Laling fort",
+        "Farming",
+        "Samarth Vagdevata"
+      ],
+      "explore": [
+        "Laling fort",
+        "Rajwade museum",
+        "Songir fort"
+      ],
+      "trivia": "Dhule's Rajwade museum holds rare historical manuscripts.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_nandurbar",
       "name": "Nandurbar",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Nandurbar is a district of Maharashtra.",
+      "description": "A tribal district on the borders of Gujarat and Madhya Pradesh.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Toranmal",
+        "Tribal culture",
+        "Prakasha"
+      ],
+      "explore": [
+        "Toranmal hill station",
+        "Prakasha temples",
+        "Tribal haats"
+      ],
+      "trivia": "Toranmal is one of Maharashtra's quieter hill stations.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_jalgaon",
       "name": "Jalgaon",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Jalgaon is a district of Maharashtra.",
+      "description": "The banana city of India, near the Ajanta caves.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bananas",
+        "Ajanta caves nearby",
+        "Gold markets"
+      ],
+      "explore": [
+        "Ajanta caves",
+        "Patnadevi",
+        "Gandhi Research Foundation"
+      ],
+      "trivia": "Jalgaon produces a large share of India's bananas.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_ahilyanagar",
       "name": "Ahilyanagar",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Ahilyanagar is a district of Maharashtra.",
+      "description": "Formerly Ahmednagar, a historic district with Shirdi and old forts.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Shirdi",
+        "Ahmednagar fort",
+        "Shani Shingnapur"
+      ],
+      "explore": [
+        "Shirdi Sai Baba temple",
+        "Shani Shingnapur",
+        "Ahmednagar fort"
+      ],
+      "trivia": "Nehru wrote The Discovery of India while jailed in Ahmednagar Fort.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_chhatrapati_sambhajinagar",
       "name": "Chhatrapati Sambhajinagar",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Chhatrapati Sambhajinagar is a district of Maharashtra.",
+      "description": "Formerly Aurangabad, the gateway to Ajanta and Ellora.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ellora and Ajanta",
+        "Bibi ka Maqbara",
+        "Himroo shawls"
+      ],
+      "explore": [
+        "Ellora caves",
+        "Bibi ka Maqbara",
+        "Daulatabad fort"
+      ],
+      "trivia": "Both Ajanta and Ellora are UNESCO World Heritage Sites.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_jalna",
       "name": "Jalna",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Jalna is a district of Maharashtra.",
+      "description": "A Marathwada district known for seeds and sweet lime.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Seed industry",
+        "Mosambi",
+        "Steel"
+      ],
+      "explore": [
+        "Rajur Ganapati",
+        "Jalna fort",
+        "Local markets"
+      ],
+      "trivia": "Jalna is called India's seed capital.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_beed",
       "name": "Beed",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Beed is a district of Maharashtra.",
+      "description": "A Marathwada district with old temples and Parli's Jyotirlinga.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Parli Vaijnath",
+        "Kankaleshwar temple",
+        "Farming"
+      ],
+      "explore": [
+        "Parli Vaijnath temple",
+        "Kankaleshwar temple",
+        "Kapildhar waterfall"
+      ],
+      "trivia": "Parli Vaijnath is one of the twelve Jyotirlingas.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_dharashiv",
       "name": "Dharashiv",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Dharashiv is a district of Maharashtra.",
+      "description": "Formerly Osmanabad, home to the Tuljapur temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tuljabhavani temple",
+        "Naldurg fort",
+        "Farming"
+      ],
+      "explore": [
+        "Tuljabhavani temple",
+        "Naldurg fort",
+        "Paranda fort"
+      ],
+      "trivia": "Tuljabhavani was the family deity of Shivaji.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_latur",
       "name": "Latur",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Latur is a district of Maharashtra.",
+      "description": "A Marathwada district known for education and pulses.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Education",
+        "Pulses",
+        "Kharosa caves"
+      ],
+      "explore": [
+        "Kharosa caves",
+        "Ganj Golai market",
+        "Ausa fort"
+      ],
+      "trivia": "Latur's coaching model became famous across Maharashtra.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_nanded",
       "name": "Nanded",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Nanded is a district of Maharashtra.",
+      "description": "A Sikh holy city on the Godavari.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hazur Sahib",
+        "Godavari",
+        "Kandhar fort"
+      ],
+      "explore": [
+        "Takht Sachkhand Hazur Sahib",
+        "Kandhar fort",
+        "Sahastrakund waterfall"
+      ],
+      "trivia": "Guru Gobind Singh spent his last days at Nanded.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_parbhani",
       "name": "Parbhani",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Parbhani is a district of Maharashtra.",
+      "description": "A farming district in Marathwada.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Agriculture university",
+        "Cotton",
+        "Jintur"
+      ],
+      "explore": [
+        "Jintur Jain caves",
+        "Pathri",
+        "Local markets"
+      ],
+      "trivia": "Parbhani is home to a big agricultural university.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_hingoli",
       "name": "Hingoli",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Hingoli is a district of Maharashtra.",
+      "description": "A small Marathwada district with the Aundha Nagnath temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Aundha Nagnath",
+        "Turmeric",
+        "Farming"
+      ],
+      "explore": [
+        "Aundha Nagnath temple",
+        "Siddheshwar dam",
+        "Local fairs"
+      ],
+      "trivia": "Aundha Nagnath is considered one of the twelve Jyotirlingas.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_amravati",
       "name": "Amravati",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Amravati is a district of Maharashtra.",
+      "description": "A Vidarbha district with the Melghat tiger reserve and Chikhaldara.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Melghat",
+        "Chikhaldara",
+        "Oranges"
+      ],
+      "explore": [
+        "Melghat Tiger Reserve",
+        "Chikhaldara",
+        "Ambadevi temple"
+      ],
+      "trivia": "Chikhaldara is Vidarbha's only hill station.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_akola",
       "name": "Akola",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Akola is a district of Maharashtra.",
+      "description": "A cotton district in Vidarbha.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Cotton",
+        "Narnala fort",
+        "Agricultural university"
+      ],
+      "explore": [
+        "Narnala fort",
+        "Raj Rajeshwar temple",
+        "Katepurna sanctuary"
+      ],
+      "trivia": "Akola is a major cotton trading centre.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_washim",
       "name": "Washim",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Washim is a district of Maharashtra.",
+      "description": "A small Vidarbha district with Jain and Hindu temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Shirpur Jain temple",
+        "Farming",
+        "Temples"
+      ],
+      "explore": [
+        "Antariksha Parshvanath temple",
+        "Padmatirth",
+        "Local markets"
+      ],
+      "trivia": "Shirpur's Jain idol is said to float slightly above the ground.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_buldhana",
       "name": "Buldhana",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Buldhana is a district of Maharashtra.",
+      "description": "A district with Lonar, a lake formed by a meteorite.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Lonar crater lake",
+        "Sindkhed Raja",
+        "Farming"
+      ],
+      "explore": [
+        "Lonar crater lake",
+        "Sindkhed Raja",
+        "Shegaon temple"
+      ],
+      "trivia": "Lonar Lake sits in a crater made by a meteorite about 50,000 years ago.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_yavatmal",
       "name": "Yavatmal",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Yavatmal is a district of Maharashtra.",
+      "description": "A cotton and forest district in Vidarbha.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Cotton",
+        "Tipeshwar sanctuary",
+        "Forests"
+      ],
+      "explore": [
+        "Tipeshwar Wildlife Sanctuary",
+        "Painganga sanctuary",
+        "Sahastrakund falls"
+      ],
+      "trivia": "Yavatmal is one of the largest cotton-growing districts in India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_wardha",
       "name": "Wardha",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Wardha is a district of Maharashtra.",
+      "description": "Gandhi's base in later years, with Sevagram Ashram.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sevagram Ashram",
+        "Gandhi",
+        "Cotton"
+      ],
+      "explore": [
+        "Sevagram Ashram",
+        "Paunar Ashram",
+        "Bor Tiger Reserve"
+      ],
+      "trivia": "Gandhi lived at Sevagram from 1936.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_nagpur",
       "name": "Nagpur",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Nagpur is a district of Maharashtra.",
+      "description": "The orange city at the centre of India.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Oranges",
+        "Zero Mile",
+        "Deekshabhoomi"
+      ],
+      "explore": [
+        "Deekshabhoomi",
+        "Zero Mile Stone",
+        "Futala Lake"
+      ],
+      "trivia": "Nagpur's Zero Mile marks the geographic centre of colonial India's survey.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_bhandara",
       "name": "Bhandara",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Bhandara is a district of Maharashtra.",
+      "description": "The district of lakes in eastern Vidarbha.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Lakes",
+        "Rice",
+        "Forests"
+      ],
+      "explore": [
+        "Nagzira sanctuary",
+        "Ambagad fort",
+        "Gosikhurd dam"
+      ],
+      "trivia": "Bhandara is called the district of lakes.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_gondia",
       "name": "Gondia",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Gondia is a district of Maharashtra.",
+      "description": "A rice and forest district on the Madhya Pradesh border.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rice mills",
+        "Navegaon",
+        "Forests"
+      ],
+      "explore": [
+        "Navegaon National Park",
+        "Nagzira",
+        "Hazra falls"
+      ],
+      "trivia": "Gondia has hundreds of rice mills.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_chandrapur",
       "name": "Chandrapur",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Chandrapur is a district of Maharashtra.",
+      "description": "A district with the Tadoba tiger reserve and coal mines.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tadoba",
+        "Coal",
+        "Chandrapur fort"
+      ],
+      "explore": [
+        "Tadoba-Andhari Tiger Reserve",
+        "Mahakali temple",
+        "Chandrapur fort"
+      ],
+      "trivia": "Tadoba is Maharashtra's oldest national park.",
+      "content_status": "editorial"
     },
     {
       "id": "district_maharashtra_gadchiroli",
       "name": "Gadchiroli",
       "state_id": "maharashtra",
       "state_name": "Maharashtra",
-      "description": "Gadchiroli is a district of Maharashtra.",
+      "description": "A forested, tribal district in Maharashtra's far east.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Tribal culture",
+        "Markanda temples"
+      ],
+      "explore": [
+        "Markanda temples",
+        "Chaprala sanctuary",
+        "Forest villages"
+      ],
+      "trivia": "Over two-thirds of Gadchiroli is covered by forest.",
+      "content_status": "editorial"
     }
   ]
 }

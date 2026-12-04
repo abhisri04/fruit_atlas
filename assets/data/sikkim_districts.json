@@ -5,56 +5,128 @@
       "name": "Gangtok",
       "state_id": "sikkim",
       "state_name": "Sikkim",
-      "description": "Gangtok is a district of Sikkim.",
+      "description": "Sikkim's capital, with Himalayan views.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "MG Marg",
+        "Rumtek",
+        "Tsomgo Lake"
+      ],
+      "explore": [
+        "MG Marg",
+        "Rumtek Monastery",
+        "Tsomgo Lake"
+      ],
+      "trivia": "MG Marg is a spitting-free, littering-free walking street.",
+      "content_status": "editorial"
     },
     {
       "id": "district_sikkim_gyalshing",
       "name": "Gyalshing",
       "state_id": "sikkim",
       "state_name": "Sikkim",
-      "description": "Gyalshing is a district of Sikkim.",
+      "description": "West Sikkim, with Pelling and old monasteries.",
       "keywords": [
         "Geyzing"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pelling",
+        "Pemayangtse",
+        "Kanchenjunga views"
+      ],
+      "explore": [
+        "Pemayangtse Monastery",
+        "Khecheopalri lake",
+        "Rabdentse ruins"
+      ],
+      "trivia": "Yuksom was Sikkim's first capital.",
+      "content_status": "editorial"
     },
     {
       "id": "district_sikkim_mangan",
       "name": "Mangan",
       "state_id": "sikkim",
       "state_name": "Sikkim",
-      "description": "Mangan is a district of Sikkim.",
+      "description": "North Sikkim, with high valleys and lakes.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Yumthang",
+        "Gurudongmar",
+        "Lachung"
+      ],
+      "explore": [
+        "Yumthang valley",
+        "Gurudongmar Lake",
+        "Lachung"
+      ],
+      "trivia": "Gurudongmar is one of the highest lakes in the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_sikkim_namchi",
       "name": "Namchi",
       "state_id": "sikkim",
       "state_name": "Sikkim",
-      "description": "Namchi is a district of Sikkim.",
+      "description": "South Sikkim, with a giant statue and tea estate.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Samdruptse",
+        "Char Dham",
+        "Temi tea"
+      ],
+      "explore": [
+        "Samdruptse statue",
+        "Char Dham",
+        "Temi Tea Garden"
+      ],
+      "trivia": "Temi is Sikkim's only tea estate.",
+      "content_status": "editorial"
     },
     {
       "id": "district_sikkim_pakyong",
       "name": "Pakyong",
       "state_id": "sikkim",
       "state_name": "Sikkim",
-      "description": "Pakyong is a district of Sikkim.",
+      "description": "A district with Sikkim's airport.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pakyong airport",
+        "Hills",
+        "Villages"
+      ],
+      "explore": [
+        "Pakyong airport views",
+        "Local monasteries",
+        "Villages"
+      ],
+      "trivia": "Pakyong airport is one of the highest airports in India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_sikkim_soreng",
       "name": "Soreng",
       "state_id": "sikkim",
       "state_name": "Sikkim",
-      "description": "Soreng is a district of Sikkim.",
+      "description": "A district formed in 2021 in west Sikkim.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Villages",
+        "Farming"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Monasteries"
+      ],
+      "trivia": "Soreng is Sikkim's newest district.",
+      "content_status": "editorial"
     }
   ]
 }

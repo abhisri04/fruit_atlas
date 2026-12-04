@@ -1,5 +1,5 @@
 name: fruit_atlas
-description: "A new Flutter project."
+description: "TriJar — Experience more."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -16,7 +16,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 1.0.0+1
+version: 1.0.0+4
 
 environment:
   sdk: ^3.13.2
@@ -35,6 +35,15 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
   shared_preferences: ^2.5.5
+  share_plus: ^12.0.1
+  image_picker: ^1.2.4
+  firebase_core: ^5.2.0
+  firebase_analytics: ^13.1.0
+  firebase_auth: ^7.1.0
+  cloud_firestore: ^7.2.0
+  firebase_crashlytics: ^6.1.0
+  path_provider: ^2.1.6
+  google_sign_in: ^7.2.0
 
 dev_dependencies:
   flutter_test:
@@ -59,6 +68,7 @@ flutter:
     - assets/data/jyotirlingas.json
     - assets/data/yoga_poses.json
     - assets/data/india_states_uts.json
+    - assets/data/india_passport_boundaries.json
     - assets/data/experience_sources.json
     - assets/data/rajasthan_experiences.json
     - assets/data/district_sources.json
@@ -172,11 +182,40 @@ flutter:
     - assets/data/search_keywords.json
     - assets/data/indian_dishes.json
     - assets/data/indian_drinks.json
+    - assets/data/easy_hobbies.json
+    - assets/data/games.json
+    - assets/data/scent_families.json
+    - assets/data/famous_perfumes.json
+    - assets/data/scent_notes.json
+    - assets/data/indian_attars.json
+    - assets/data/garden_ways.json
+    - assets/data/collecting.json
+    - assets/data/making.json
+    - assets/data/nuts.json
+    - assets/data/mixed_drinks.json
+    - assets/data/brews.json
+    - assets/data/heritage_sites.json
+    - assets/data/birds.json
+    - assets/data/night_sky.json
+    - assets/data/spices.json
+    - assets/data/phrases.json
+    - assets/data/garden_plants.json
+    - assets/data/garden_skills.json
+    - assets/data/garden_visits.json
+    - assets/data/books.json
+    - assets/data/book_index.json
+    - assets/data/featured_book_authors.json
     - assets/data/state_exploration/
     - assets/images/india_map_borders.png
     - assets/images/yoga/
     - assets/images/fruits/
     - assets/images/dishes/
+    - assets/images/birds/
+    - assets/images/heritage/
+    - assets/data/item_photos.json
+    - assets/data/photo_credits.json
+    - assets/data/watch_live.json
+    - assets/data/watch_films.json
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
   # the material Icons class.

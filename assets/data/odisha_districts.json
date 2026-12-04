@@ -5,270 +5,630 @@
       "name": "Angul",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Angul is a district of Odisha.",
+      "description": "An industrial district with coal and an aluminium plant.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Industry",
+        "Coal",
+        "Satkosia"
+      ],
+      "explore": [
+        "Satkosia gorge",
+        "Local temples",
+        "Rural markets"
+      ],
+      "trivia": "The Mahanadi cuts through the Satkosia gorge here.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_balangir",
       "name": "Balangir",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Balangir is a district of Odisha.",
+      "description": "A district known for Sambalpuri-style weaving.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Weaving",
+        "Temples",
+        "Farming"
+      ],
+      "explore": [
+        "Ranipur-Jharial temples",
+        "Harishankar temple",
+        "Local markets"
+      ],
+      "trivia": "Ranipur-Jharial has a rare Chausath Yogini temple.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_balasore",
       "name": "Balasore",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Balasore is a district of Odisha.",
+      "description": "A coastal district known for missile tests.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Chandipur beach",
+        "Missile range",
+        "Fish"
+      ],
+      "explore": [
+        "Chandipur beach",
+        "Panchalingeswar",
+        "Local markets"
+      ],
+      "trivia": "At Chandipur the sea recedes several kilometres at low tide.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_bargarh",
       "name": "Bargarh",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Bargarh is a district of Odisha.",
+      "description": "A district known for the Dhanu Yatra festival.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Dhanu Yatra",
+        "Sambalpuri saris",
+        "Rice"
+      ],
+      "explore": [
+        "Dhanu Yatra",
+        "Nrusinghnath temple",
+        "Hirakud edge"
+      ],
+      "trivia": "Bargarh's Dhanu Yatra is called the world's largest open-air theatre.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_bhadrak",
       "name": "Bhadrak",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Bhadrak is a district of Odisha.",
+      "description": "A coastal district with temples and farmland.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Temples",
+        "Farming",
+        "Coast"
+      ],
+      "explore": [
+        "Akhandalamani temple",
+        "Local markets",
+        "Coast"
+      ],
+      "trivia": "Bhadrak is named after the goddess Bhadrakali.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_boudh",
       "name": "Boudh",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Boudh is a district of Odisha.",
+      "description": "A small district on the Mahanadi.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Buddhist history",
+        "Mahanadi",
+        "Farming"
+      ],
+      "explore": [
+        "Local temples",
+        "Buddha statue",
+        "Mahanadi banks"
+      ],
+      "trivia": "Boudh has an old seated Buddha statue.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_cuttack",
       "name": "Cuttack",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Cuttack is a district of Odisha.",
+      "description": "Odisha's old capital, known for silver filigree.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Silver filigree",
+        "Bali Yatra",
+        "Barabati fort"
+      ],
+      "explore": [
+        "Barabati fort",
+        "Bali Yatra fair",
+        "Netaji's birthplace museum"
+      ],
+      "trivia": "Netaji Subhas Chandra Bose was born in Cuttack.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_deogarh",
       "name": "Deogarh",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Deogarh is a district of Odisha.",
+      "description": "A small, hilly district with waterfalls.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Waterfalls",
+        "Forests",
+        "Pradhanpat"
+      ],
+      "explore": [
+        "Pradhanpat falls",
+        "Local temples",
+        "Forests"
+      ],
+      "trivia": "Deogarh is one of Odisha's least populated districts.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_dhenkanal",
       "name": "Dhenkanal",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Dhenkanal is a district of Odisha.",
+      "description": "A district of forests, elephants and brass work.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Brass craft",
+        "Elephants",
+        "Kapilash"
+      ],
+      "explore": [
+        "Kapilash temple",
+        "Joranda Mahima temple",
+        "Saptasajya"
+      ],
+      "trivia": "Dhenkanal's dhokra craft is made in villages like Sadeibereni.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_gajapati",
       "name": "Gajapati",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Gajapati is a district of Odisha.",
+      "description": "A hilly district with forests and old temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mahendragiri",
+        "Forests",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Mahendragiri hill",
+        "Gandahati falls",
+        "Local villages"
+      ],
+      "trivia": "Mahendragiri is one of Odisha's highest peaks.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_ganjam",
       "name": "Ganjam",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Ganjam is a district of Odisha.",
+      "description": "A coastal district with a famous sea-turtle beach.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Olive ridleys",
+        "Taratarini temple",
+        "Chilika's south"
+      ],
+      "explore": [
+        "Rushikulya turtle nesting",
+        "Taratarini temple",
+        "Gopalpur beach"
+      ],
+      "trivia": "Thousands of olive ridley turtles nest at Rushikulya.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_jagatsinghpur",
       "name": "Jagatsinghpur",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Jagatsinghpur is a district of Odisha.",
+      "description": "A coastal district home to Paradip port.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Paradip port",
+        "Coast",
+        "Farming"
+      ],
+      "explore": [
+        "Paradip beach",
+        "Local temples",
+        "Markets"
+      ],
+      "trivia": "Paradip is one of India's major ports.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_jajpur",
       "name": "Jajpur",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Jajpur is a district of Odisha.",
+      "description": "A district with temples and the Sukinda chromite mines.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Biraja temple",
+        "Chromite",
+        "Farming"
+      ],
+      "explore": [
+        "Biraja temple",
+        "Ratnagiri Buddhist site",
+        "Udayagiri"
+      ],
+      "trivia": "Ratnagiri, Udayagiri and Lalitgiri form Odisha's Diamond Triangle of Buddhist sites.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_jharsuguda",
       "name": "Jharsuguda",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Jharsuguda is a district of Odisha.",
+      "description": "An industrial district with an airport and aluminium plant.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Industry",
+        "Airport",
+        "Coal"
+      ],
+      "explore": [
+        "Local temples",
+        "Ib river",
+        "Markets"
+      ],
+      "trivia": "Jharsuguda's airport is named after Veer Surendra Sai.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_kalahandi",
       "name": "Kalahandi",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Kalahandi is a district of Odisha.",
+      "description": "A western Odisha district with waterfalls and ancient sites.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Waterfalls",
+        "Tribal culture",
+        "Rice"
+      ],
+      "explore": [
+        "Rabandhara falls",
+        "Asurgarh fort",
+        "Phurlijharan"
+      ],
+      "trivia": "Kalahandi has rich historic sites at Asurgarh.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_kandhamal",
       "name": "Kandhamal",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Kandhamal is a district of Odisha.",
+      "description": "A hilly district known for turmeric and Daringbadi.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Turmeric",
+        "Daringbadi",
+        "Forests"
+      ],
+      "explore": [
+        "Daringbadi hill station",
+        "Putudi falls",
+        "Turmeric farms"
+      ],
+      "trivia": "Kandhamal turmeric has a GI tag.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_kendrapara",
       "name": "Kendrapara",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Kendrapara is a district of Odisha.",
+      "description": "A coastal district with Bhitarkanika mangroves.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bhitarkanika",
+        "Crocodiles",
+        "Turtles"
+      ],
+      "explore": [
+        "Bhitarkanika National Park",
+        "Gahirmatha beach",
+        "Local temples"
+      ],
+      "trivia": "Gahirmatha is one of the world's biggest olive ridley nesting beaches.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_keonjhar",
       "name": "Keonjhar",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Keonjhar is a district of Odisha.",
+      "description": "A district of waterfalls and iron ore.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Waterfalls",
+        "Iron ore",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Sanaghagara falls",
+        "Gonasika",
+        "Badaghagara"
+      ],
+      "trivia": "Gonasika is the source of the Baitarani river.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_khordha",
       "name": "Khordha",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Khordha is a district of Odisha.",
+      "description": "Home to Bhubaneswar, the Temple City.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bhubaneswar",
+        "Lingaraj temple",
+        "Chilika's north"
+      ],
+      "explore": [
+        "Lingaraj temple",
+        "Udayagiri and Khandagiri caves",
+        "Nandankanan zoo"
+      ],
+      "trivia": "Bhubaneswar once had thousands of temples.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_koraput",
       "name": "Koraput",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Koraput is a district of Odisha.",
+      "description": "A hilly tribal district famous for coffee and Araku nearby.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Coffee",
+        "Tribal culture",
+        "Hills"
+      ],
+      "explore": [
+        "Duduma falls",
+        "Deomali peak",
+        "Tribal museum"
+      ],
+      "trivia": "Deomali is Odisha's highest peak.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_malkangiri",
       "name": "Malkangiri",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Malkangiri is a district of Odisha.",
+      "description": "A remote tribal district with the Bonda people.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bonda tribe",
+        "Forests",
+        "Rivers"
+      ],
+      "explore": [
+        "Balimela reservoir",
+        "Gupteswar cave",
+        "Tribal haats"
+      ],
+      "trivia": "The Bonda are one of India's oldest tribes.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_mayurbhanj",
       "name": "Mayurbhanj",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Mayurbhanj is a district of Odisha.",
+      "description": "A large district with Simlipal National Park.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Simlipal",
+        "Chhau dance",
+        "Sabai grass"
+      ],
+      "explore": [
+        "Simlipal National Park",
+        "Barehipani falls",
+        "Khiching temples"
+      ],
+      "trivia": "Simlipal has a rare population of melanistic black tigers.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_nabarangpur",
       "name": "Nabarangpur",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Nabarangpur is a district of Odisha.",
+      "description": "A tribal district known for maize.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Maize",
+        "Tribal culture",
+        "Farming"
+      ],
+      "explore": [
+        "Local temples",
+        "Tribal haats",
+        "Rural markets"
+      ],
+      "trivia": "Nabarangpur is one of Odisha's biggest maize growers.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_nayagarh",
       "name": "Nayagarh",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Nayagarh is a district of Odisha.",
+      "description": "A district of forests and old palaces.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Palaces",
+        "Forests",
+        "Temples"
+      ],
+      "explore": [
+        "Satkosia edge",
+        "Local temples",
+        "Palaces"
+      ],
+      "trivia": "Nayagarh had many small princely states.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_nuapada",
       "name": "Nuapada",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Nuapada is a district of Odisha.",
+      "description": "A western district with forests and wildlife.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sunabeda sanctuary",
+        "Forests",
+        "Farming"
+      ],
+      "explore": [
+        "Sunabeda Wildlife Sanctuary",
+        "Patora dam",
+        "Local villages"
+      ],
+      "trivia": "Sunabeda is a forested plateau on the Chhattisgarh border.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_puri",
       "name": "Puri",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Puri is a district of Odisha.",
+      "description": "The holy city of Jagannath and the Rath Yatra.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Jagannath temple",
+        "Rath Yatra",
+        "Konark"
+      ],
+      "explore": [
+        "Jagannath temple",
+        "Konark Sun Temple",
+        "Puri beach"
+      ],
+      "trivia": "The Konark Sun Temple is a UNESCO World Heritage Site.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_rayagada",
       "name": "Rayagada",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Rayagada is a district of Odisha.",
+      "description": "A hilly, tribal district with temples and waterfalls.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tribal culture",
+        "Hills",
+        "Waterfalls"
+      ],
+      "explore": [
+        "Maa Majhighariani temple",
+        "Chatikona falls",
+        "Tribal haats"
+      ],
+      "trivia": "The Dongria Kondh live in the Niyamgiri hills here.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_sambalpur",
       "name": "Sambalpur",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Sambalpur is a district of Odisha.",
+      "description": "A district known for Sambalpuri saris and the Hirakud dam.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sambalpuri saris",
+        "Hirakud dam",
+        "Samaleswari temple"
+      ],
+      "explore": [
+        "Hirakud dam",
+        "Samaleswari temple",
+        "Huma leaning temple"
+      ],
+      "trivia": "The Hirakud dam is one of the longest earthen dams in the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_subarnapur",
       "name": "Subarnapur",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Subarnapur is a district of Odisha.",
+      "description": "A temple town on the Mahanadi.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Temples",
+        "Weaving",
+        "Mahanadi"
+      ],
+      "explore": [
+        "Subarnameru temple",
+        "Local weaving",
+        "Mahanadi banks"
+      ],
+      "trivia": "Subarnapur is called the second Varanasi for its many temples.",
+      "content_status": "editorial"
     },
     {
       "id": "district_odisha_sundargarh",
       "name": "Sundargarh",
       "state_id": "odisha",
       "state_name": "Odisha",
-      "description": "Sundargarh is a district of Odisha.",
+      "description": "A tribal district with the Rourkela steel plant.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rourkela",
+        "Hockey",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Vedvyas",
+        "Mandira dam",
+        "Hockey stadium"
+      ],
+      "trivia": "Sundargarh has produced many of India's hockey players.",
+      "content_status": "editorial"
     }
   ]
 }

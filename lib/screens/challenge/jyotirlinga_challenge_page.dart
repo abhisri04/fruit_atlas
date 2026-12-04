@@ -17,6 +17,10 @@ import '../../services/progress_service.dart';
 import '../../widgets/achievement_card.dart';
 import '../../widgets/saved_challenge_button.dart';
 import '../jyotirlinga/jyotirlinga_details_page.dart';
+import '../../widgets/share_kit.dart';
+import '../../widgets/category_share_cards.dart';
+import '../../services/india_map_repository.dart';
+import '../../models/india_location_registry.dart';
 
 class JyotirlingaChallengePage extends StatefulWidget {
   final Challenge challenge;
@@ -94,6 +98,52 @@ class _JyotirlingaChallengePageState extends State<JyotirlingaChallengePage> {
     }
   }
 
+  Future<void> _share() async {
+    final regions = await IndiaMapRepository.load();
+    if (!mounted) return;
+    final visited = [
+      for (final s in sites)
+        if (completedSiteIds.contains(s.id)) s,
+    ];
+    final states = {
+      for (final s in visited)
+        for (final MapEntry(key: id, value: name)
+            in IndiaLocationRegistry.names.entries)
+          if (s.location.contains(name)) id,
+    };
+    final n = visited.length;
+    await openShareCard(
+      context,
+      title: 'Share my yatra',
+      fileName: 'my-jyotirlinga-yatra.png',
+      shareText: "I've visited $n of the 12 Jyotirlingas. Made with TriJar.",
+      empty: n == 0,
+      emptyLabel: 'Visit a Jyotirlinga to share',
+      card: (format, branding) => IndiaMapShareCard(
+        format: format,
+        branding: branding,
+        title: 'My Jyotirlinga Yatra',
+        subtitle: 'The 12 Jyotirlingas I have visited',
+        theme: themeFor(const Color(0xFFD08A2E), Icons.temple_hindu_outlined),
+        regions: regions,
+        states: states,
+        ratio: sites.isEmpty ? 0 : n / sites.length,
+        ringTitle: '$n of ${sites.length} visited',
+        ringDetail:
+            'in ${states.length} ${states.length == 1 ? 'state' : 'states'}',
+        fallback: [for (final s in visited) s.name],
+        stats: [
+          ShareStat('$n', 'Visited'),
+          ShareStat(
+            '${states.length}',
+            states.length == 1 ? 'State' : 'States',
+          ),
+          ShareStat('${sites.length - n}', 'Still to visit'),
+        ],
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final completedCount = sites
@@ -105,7 +155,15 @@ class _JyotirlingaChallengePageState extends State<JyotirlingaChallengePage> {
     return Scaffold(
       appBar: AppBar(
         toolbarHeight: 48,
-        actions: [SavedChallengeButton(challengeId: widget.challenge.id)],
+        actions: [
+          IconButton(
+            key: const ValueKey('jyotirlinga-share'),
+            tooltip: 'Share',
+            icon: const Icon(Icons.ios_share),
+            onPressed: _share,
+          ),
+          SavedChallengeButton(challengeId: widget.challenge.id),
+        ],
       ),
       body: isLoading
           ? const Center(child: CircularProgressIndicator())

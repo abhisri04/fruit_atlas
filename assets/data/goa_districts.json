@@ -5,27 +5,63 @@
       "name": "North Goa",
       "state_id": "goa",
       "state_name": "Goa",
-      "description": "North Goa is a district of Goa.",
+      "description": "Goa's lively north, full of beaches, forts and nightlife.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Beaches",
+        "Old Goa churches",
+        "Feni"
+      ],
+      "explore": [
+        "Basilica of Bom Jesus",
+        "Fort Aguada",
+        "Anjuna flea market"
+      ],
+      "trivia": "Old Goa's churches are a UNESCO World Heritage Site.",
+      "content_status": "editorial"
     },
     {
       "id": "district_goa_south_goa",
       "name": "South Goa",
       "state_id": "goa",
       "state_name": "Goa",
-      "description": "South Goa is a district of Goa.",
+      "description": "Goa's quieter south, with long beaches and old Portuguese houses.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Palolem beach",
+        "Portuguese houses",
+        "Cabo de Rama"
+      ],
+      "explore": [
+        "Palolem beach",
+        "Cabo de Rama fort",
+        "Braganza House"
+      ],
+      "trivia": "South Goa's Colva beach is one of the longest in Goa.",
+      "content_status": "editorial"
     },
     {
       "id": "district_goa_kushavati",
       "name": "Kushavati",
       "state_id": "goa",
       "state_name": "Goa",
-      "description": "Kushavati is a district of Goa.",
+      "description": "Goa's newest district, formed in 2025 from parts of the south and the hinterland.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Forests",
+        "Waterfalls",
+        "Temples"
+      ],
+      "explore": [
+        "Netravali sanctuary",
+        "Mainapi waterfall",
+        "Local temples"
+      ],
+      "trivia": "Kushavati takes its name from the Kushavati river.",
+      "content_status": "editorial"
     }
   ]
 }

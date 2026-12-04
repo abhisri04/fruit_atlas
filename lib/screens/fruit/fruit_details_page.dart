@@ -6,12 +6,17 @@ import '../../widgets/circular_progress_widget.dart';
 import '../../theme/app_colors.dart';
 
 import '../../models/fruit.dart';
+import '../../models/fruit_identity.dart';
+import '../../widgets/completion_feedback.dart';
+import '../../widgets/log_photo_tile.dart';
 import '../../widgets/data_notice.dart';
+import '../../services/log_photo_service.dart';
 import '../../services/progress_service.dart';
 import '../../widgets/progress_card.dart';
 import '../../widgets/metadata_chip.dart';
 import '../../widgets/fruit_image.dart';
 import 'variety_details_page.dart';
+import '../../widgets/photo_credit_line.dart';
 
 // FRUIT DETAILS PAGE
 // =================================================================
@@ -32,6 +37,7 @@ class FruitDetailsPage extends StatefulWidget {
 
 class _FruitDetailsPageState extends State<FruitDetailsPage> {
   Set<String> completedVarietyIds = {};
+  bool tasted = false;
   bool isLoadingVarietyProgress = true;
   bool showAllGrowingStates = false;
 
@@ -43,13 +49,33 @@ class _FruitDetailsPageState extends State<FruitDetailsPage> {
 
   Future<void> loadVarietyProgress() async {
     final completedIds = await ProgressService.getCompletedVarietyIds();
+    final fruits = await ProgressService.getCompletedFruitIds();
 
     if (!mounted) return;
 
     setState(() {
       completedVarietyIds = completedIds;
+      tasted = fruits.contains(_fruitId);
       isLoadingVarietyProgress = false;
     });
+  }
+
+  String get _fruitId => FruitIdentity.canonicalId(widget.fruit.id);
+
+  Future<void> _toggleTasted() async {
+    final all = await ProgressService.getCompletedFruitIds();
+    final before = all.length;
+    tasted ? all.remove(_fruitId) : all.add(_fruitId);
+    await ProgressService.setCompletedFruitIds(all);
+    if (tasted) await LogPhotoService.remove('fruit:$_fruitId');
+    if (!mounted) return;
+    setState(() => tasted = !tasted);
+    showCompletionFeedback(
+      context,
+      before: before,
+      after: all.length,
+      challengeId: 'taste_fruits_of_india',
+    );
   }
 
   String stateNameFromId(String id) {
@@ -100,6 +126,7 @@ class _FruitDetailsPageState extends State<FruitDetailsPage> {
                   iconSize: 56,
                 ),
               ),
+              PhotoCreditLine(itemId: widget.fruit.id),
               const SizedBox(height: 16),
               ExplorationHero(
                 title: widget.fruit.name,
@@ -116,15 +143,39 @@ class _FruitDetailsPageState extends State<FruitDetailsPage> {
                   style: const TextStyle(color: AppColors.muted, height: 1.4),
                 ),
               ],
-              ProgressCard(
-                prominent: true,
-                variant: ProgressSize.medium,
-                title: 'Varieties explored',
-                summary:
-                    '$completedVarietyCount / ${varieties.length} varieties explored',
-                progress: varietyProgress,
-                isLoading: isLoadingVarietyProgress,
+              const SizedBox(height: 12),
+              Card(
+                child: Column(
+                  children: [
+                    CheckboxListTile(
+                      key: const ValueKey('fruit-tasted'),
+                      value: tasted,
+                      onChanged: isLoadingVarietyProgress
+                          ? null
+                          : (_) => _toggleTasted(),
+                      title: Text(
+                        tasted ? 'Tasted' : 'I tasted this',
+                        style: const TextStyle(fontWeight: FontWeight.w800),
+                      ),
+                      subtitle: const Text(
+                        'One tap adds it to your fruit list.',
+                      ),
+                    ),
+                    if (tasted) LogPhotoTile(reference: 'fruit:$_fruitId'),
+                  ],
+                ),
               ),
+              if (varieties.isNotEmpty)
+                ProgressCard(
+                  prominent: true,
+                  variant: ProgressSize.medium,
+                  title: 'Varieties tried',
+                  summary: completedVarietyCount == 0
+                      ? '${varieties.length} ${varieties.length == 1 ? 'variety' : 'varieties'} to try'
+                      : '$completedVarietyCount of ${varieties.length} varieties tried',
+                  progress: varietyProgress,
+                  isLoading: isLoadingVarietyProgress,
+                ),
 
               const SizedBox(height: 24),
               if (widget.fruit.cropGroup != null)

@@ -1,0 +1,2116 @@
+{
+  "challenge_id": "watch_live",
+  "version": 1,
+  "kinds": [
+    "Dance & theatre",
+    "Music",
+    "Festivals & ceremonies",
+    "Sport",
+    "Nature"
+  ],
+  "source_note": "Yearly or daily events and performances only; dates are the usual season.",
+  "items": [
+    {
+      "id": "watch_kathakali",
+      "challenge_id": "watch_live",
+      "name": "Kathakali",
+      "category": "Kochi, Kerala · All year",
+      "filter_group": "Dance & theatre",
+      "about": "Classical dance-drama from Kerala, with painted green faces and huge skirts.",
+      "aliases": [],
+      "howToSteps": [
+        "Arrive early: many shows in Kochi let you watch the make-up being applied."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "dance & theatre",
+        "kathakali",
+        "kerala",
+        "kochi",
+        "live",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Kochi, Kerala",
+        "When": "All year"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "KL"
+        ]
+      }
+    },
+    {
+      "id": "watch_koodiyattam",
+      "challenge_id": "watch_live",
+      "name": "Koodiyattam",
+      "category": "Kerala · All year",
+      "filter_group": "Dance & theatre",
+      "about": "One of the oldest living forms of Sanskrit theatre, recognised by UNESCO.",
+      "aliases": [],
+      "howToSteps": [
+        "Look for a short performance at a cultural centre if a temple night is too long."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "dance & theatre",
+        "kerala",
+        "koodiyattam",
+        "live",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Kerala",
+        "When": "All year"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "KL"
+        ]
+      }
+    },
+    {
+      "id": "watch_theyyam",
+      "challenge_id": "watch_live",
+      "name": "Theyyam",
+      "category": "Kannur and Kasaragod, Kerala · Winter to early summer",
+      "filter_group": "Dance & theatre",
+      "about": "A ritual performance where a dancer in towering costume becomes a deity.",
+      "aliases": [],
+      "howToSteps": [
+        "Shows often run through the night in village shrines; dress modestly and keep a respectful distance."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "dance & theatre",
+        "kannur",
+        "kasaragod",
+        "kerala",
+        "live",
+        "theyyam",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Kannur and Kasaragod, Kerala",
+        "When": "Winter to early summer"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "KL"
+        ]
+      }
+    },
+    {
+      "id": "watch_mohiniyattam",
+      "challenge_id": "watch_live",
+      "name": "Mohiniyattam",
+      "category": "Kerala · All year",
+      "filter_group": "Dance & theatre",
+      "about": "A graceful classical dance of Kerala, performed in white and gold.",
+      "aliases": [],
+      "howToSteps": [
+        "Watch the hands and eyes: the story is told through them."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "dance & theatre",
+        "kerala",
+        "live",
+        "mohiniyattam",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Kerala",
+        "When": "All year"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "KL"
+        ]
+      }
+    },
+    {
+      "id": "watch_bharatanatyam",
+      "challenge_id": "watch_live",
+      "name": "Bharatanatyam",
+      "category": "Chennai, Tamil Nadu · December is the peak",
+      "filter_group": "Dance & theatre",
+      "about": "Tamil Nadu's classical dance, precise and full of storytelling.",
+      "aliases": [],
+      "howToSteps": [
+        "Chennai's December music and dance season packs in hundreds of performances."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "bharatanatyam",
+        "chennai",
+        "dance & theatre",
+        "live",
+        "nadu",
+        "tamil",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Chennai, Tamil Nadu",
+        "When": "December is the peak"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "TN"
+        ]
+      }
+    },
+    {
+      "id": "watch_kuchipudi",
+      "challenge_id": "watch_live",
+      "name": "Kuchipudi",
+      "category": "Andhra Pradesh · All year",
+      "filter_group": "Dance & theatre",
+      "about": "A classical dance-drama from Andhra Pradesh, quick and expressive.",
+      "aliases": [],
+      "howToSteps": [
+        "Look out for a dancer balancing on the rim of a brass plate."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "andhra",
+        "dance & theatre",
+        "kuchipudi",
+        "live",
+        "pradesh",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Andhra Pradesh",
+        "When": "All year"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "AP"
+        ]
+      }
+    },
+    {
+      "id": "watch_odissi",
+      "challenge_id": "watch_live",
+      "name": "Odissi",
+      "category": "Konark, Odisha · December",
+      "filter_group": "Dance & theatre",
+      "about": "Odisha's classical dance, with sculptural poses like temple carvings.",
+      "aliases": [],
+      "howToSteps": [
+        "The Konark Dance Festival is held each December by the Sun Temple."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "dance & theatre",
+        "konark",
+        "live",
+        "odisha",
+        "odissi",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Konark, Odisha",
+        "When": "December"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "OD"
+        ]
+      }
+    },
+    {
+      "id": "watch_kathak",
+      "challenge_id": "watch_live",
+      "name": "Kathak",
+      "category": "Lucknow, Jaipur or Varanasi · All year",
+      "filter_group": "Dance & theatre",
+      "about": "North India's classical dance of fast spins and ringing ankle bells.",
+      "aliases": [],
+      "howToSteps": [
+        "The Khajuraho Dance Festival each February stages classical dance by the temples."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "dance & theatre",
+        "jaipur",
+        "kathak",
+        "live",
+        "lucknow",
+        "varanasi",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Lucknow, Jaipur or Varanasi",
+        "When": "All year"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "UP",
+          "RJ"
+        ]
+      }
+    },
+    {
+      "id": "watch_manipuri_dance",
+      "challenge_id": "watch_live",
+      "name": "Manipuri dance",
+      "category": "Imphal, Manipur · All year",
+      "filter_group": "Dance & theatre",
+      "about": "A gentle, flowing classical dance from Manipur, often about Krishna.",
+      "aliases": [],
+      "howToSteps": [
+        "Look for a Ras Lila performance around the full-moon festivals."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "dance & theatre",
+        "imphal",
+        "live",
+        "manipur",
+        "manipuri dance",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Imphal, Manipur",
+        "When": "All year"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "MN"
+        ]
+      }
+    },
+    {
+      "id": "watch_sattriya",
+      "challenge_id": "watch_live",
+      "name": "Sattriya",
+      "category": "Majuli, Assam · All year",
+      "filter_group": "Dance & theatre",
+      "about": "A classical dance born in Assam's Vaishnava monasteries, the satras.",
+      "aliases": [],
+      "howToSteps": [
+        "The satras on Majuli island are the place to see it in its home."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "assam",
+        "dance & theatre",
+        "live",
+        "majuli",
+        "sattriya",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Majuli, Assam",
+        "When": "All year"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "AS"
+        ]
+      }
+    },
+    {
+      "id": "watch_yakshagana",
+      "challenge_id": "watch_live",
+      "name": "Yakshagana",
+      "category": "Coastal Karnataka · Winter to early summer",
+      "filter_group": "Dance & theatre",
+      "about": "Coastal Karnataka's dance-drama of epic stories, often through the night.",
+      "aliases": [],
+      "howToSteps": [
+        "Open-air village shows are part of the experience: bring a shawl."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "coastal",
+        "dance & theatre",
+        "karnataka",
+        "live",
+        "watch",
+        "yakshagana"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Coastal Karnataka",
+        "When": "Winter to early summer"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "KA"
+        ]
+      }
+    },
+    {
+      "id": "watch_chhau",
+      "challenge_id": "watch_live",
+      "name": "Chhau",
+      "category": "Purulia, Seraikela or Mayurbhanj · Spring festivals",
+      "filter_group": "Dance & theatre",
+      "about": "A martial dance of eastern India; in Purulia and Seraikela it is danced in masks.",
+      "aliases": [],
+      "howToSteps": [
+        "The Chaitra Parva festival in spring is the traditional season."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "chhau",
+        "dance & theatre",
+        "live",
+        "mayurbhanj",
+        "purulia",
+        "seraikela",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Purulia, Seraikela or Mayurbhanj",
+        "When": "Spring festivals"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "WB",
+          "JH",
+          "OD"
+        ]
+      }
+    },
+    {
+      "id": "watch_bihu_dance",
+      "challenge_id": "watch_live",
+      "name": "Bihu dance",
+      "category": "Assam · Mid-April",
+      "filter_group": "Dance & theatre",
+      "about": "Joyful, fast dancing that marks the Assamese new year, Rongali Bihu.",
+      "aliases": [],
+      "howToSteps": [
+        "Every town has stages and village fields fill with dancers and drummers."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "assam",
+        "bihu dance",
+        "dance & theatre",
+        "live",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Assam",
+        "When": "Mid-April"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "AS"
+        ]
+      }
+    },
+    {
+      "id": "watch_ghoomar",
+      "challenge_id": "watch_live",
+      "name": "Ghoomar",
+      "category": "Rajasthan · Festivals and weddings",
+      "filter_group": "Dance & theatre",
+      "about": "Rajasthan's twirling dance in swirling, mirror-worked skirts.",
+      "aliases": [],
+      "howToSteps": [
+        "Teej and Gangaur festivals are good times to catch it."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "dance & theatre",
+        "ghoomar",
+        "live",
+        "rajasthan",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Rajasthan",
+        "When": "Festivals and weddings"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "RJ"
+        ]
+      }
+    },
+    {
+      "id": "watch_lavani",
+      "challenge_id": "watch_live",
+      "name": "Lavani",
+      "category": "Maharashtra · All year",
+      "filter_group": "Dance & theatre",
+      "about": "Maharashtra's fast, powerful song-and-dance to the beat of the dholki.",
+      "aliases": [],
+      "howToSteps": [
+        "Traditional Lavani theatres in Pune keep the form alive."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "dance & theatre",
+        "lavani",
+        "live",
+        "maharashtra",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Maharashtra",
+        "When": "All year"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "MH"
+        ]
+      }
+    },
+    {
+      "id": "watch_garba_night",
+      "challenge_id": "watch_live",
+      "name": "Garba night",
+      "category": "Gujarat · Navratri (September or October)",
+      "filter_group": "Dance & theatre",
+      "about": "Nine nights of circle dances for Navratri, with whole cities joining in.",
+      "aliases": [],
+      "howToSteps": [
+        "Even if you don't dance, the sound and colour are worth watching."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "dance & theatre",
+        "garba night",
+        "gujarat",
+        "live",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Gujarat",
+        "When": "Navratri (September or October)"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "GJ"
+        ]
+      }
+    },
+    {
+      "id": "watch_ramlila",
+      "challenge_id": "watch_live",
+      "name": "Ramlila",
+      "category": "Across North India · Before Dussehra",
+      "filter_group": "Dance & theatre",
+      "about": "The story of Rama performed on open stages over many nights.",
+      "aliases": [],
+      "howToSteps": [
+        "Ramnagar near Varanasi stages one that lasts about a month, across the town."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "across",
+        "dance & theatre",
+        "india",
+        "live",
+        "north",
+        "ramlila",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Across North India",
+        "When": "Before Dussehra"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "UP",
+          "DL"
+        ]
+      }
+    },
+    {
+      "id": "watch_jatra",
+      "challenge_id": "watch_live",
+      "name": "Jatra",
+      "category": "West Bengal · Autumn and winter",
+      "filter_group": "Dance & theatre",
+      "about": "Bengal's travelling folk theatre: loud, musical and full of drama.",
+      "aliases": [],
+      "howToSteps": [
+        "Shows start late and run long, much like a festival in themselves."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "bengal",
+        "dance & theatre",
+        "jatra",
+        "live",
+        "watch",
+        "west"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "West Bengal",
+        "When": "Autumn and winter"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "WB"
+        ]
+      }
+    },
+    {
+      "id": "watch_kathputli_puppet_show",
+      "challenge_id": "watch_live",
+      "name": "Kathputli puppet show",
+      "category": "Rajasthan · All year",
+      "filter_group": "Dance & theatre",
+      "about": "Rajasthan's string puppets act out folk tales to live music.",
+      "aliases": [],
+      "howToSteps": [
+        "Small shows in Jaipur and Udaipur are good with children."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "dance & theatre",
+        "kathputli puppet show",
+        "live",
+        "rajasthan",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Rajasthan",
+        "When": "All year"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": [
+          "RJ"
+        ]
+      }
+    },
+    {
+      "id": "watch_a_play_at_a_theatre",
+      "challenge_id": "watch_live",
+      "name": "A play at a theatre",
+      "category": "Any city · All year",
+      "filter_group": "Dance & theatre",
+      "about": "Watch actors live on stage, a few metres away.",
+      "aliases": [],
+      "howToSteps": [
+        "Pick something in your own language, or a short play to start."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "a play at a theatre",
+        "city",
+        "dance & theatre",
+        "live",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Dance & theatre",
+        "Where": "Any city",
+        "When": "All year"
+      },
+      "watch": {
+        "kind": "Dance & theatre",
+        "states": []
+      }
+    },
+    {
+      "id": "watch_hindustani_classical_concert",
+      "challenge_id": "watch_live",
+      "name": "Hindustani classical concert",
+      "category": "Any city · Winter is festival season",
+      "filter_group": "Music",
+      "about": "Raga music of the north: a slow start that builds to a fast finish.",
+      "aliases": [],
+      "howToSteps": [
+        "Pune's Sawai Gandharva festival each December runs late into the night."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "city",
+        "hindustani classical concert",
+        "live",
+        "music",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Music",
+        "Where": "Any city",
+        "When": "Winter is festival season"
+      },
+      "watch": {
+        "kind": "Music",
+        "states": []
+      }
+    },
+    {
+      "id": "watch_carnatic_music_concert",
+      "challenge_id": "watch_live",
+      "name": "Carnatic music concert",
+      "category": "Chennai, Tamil Nadu · December is the peak",
+      "filter_group": "Music",
+      "about": "South India's classical music, rich in rhythm and devotional songs.",
+      "aliases": [],
+      "howToSteps": [
+        "During the December season, morning concerts are short and easy to drop into."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "carnatic music concert",
+        "chennai",
+        "live",
+        "music",
+        "nadu",
+        "tamil",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Music",
+        "Where": "Chennai, Tamil Nadu",
+        "When": "December is the peak"
+      },
+      "watch": {
+        "kind": "Music",
+        "states": [
+          "TN"
+        ]
+      }
+    },
+    {
+      "id": "watch_qawwali_at_nizamuddin",
+      "challenge_id": "watch_live",
+      "name": "Qawwali at Nizamuddin",
+      "category": "Delhi · Thursday evenings",
+      "filter_group": "Music",
+      "about": "Sufi devotional singing at the dargah of Hazrat Nizamuddin.",
+      "aliases": [],
+      "howToSteps": [
+        "Cover your head, leave shoes outside, and go before sunset to find a place."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "delhi",
+        "live",
+        "music",
+        "qawwali at nizamuddin",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Music",
+        "Where": "Delhi",
+        "When": "Thursday evenings"
+      },
+      "watch": {
+        "kind": "Music",
+        "states": [
+          "DL"
+        ]
+      }
+    },
+    {
+      "id": "watch_baul_singers",
+      "challenge_id": "watch_live",
+      "name": "Baul singers",
+      "category": "West Bengal · January",
+      "filter_group": "Music",
+      "about": "Wandering mystic singers of Bengal with the one-stringed ektara.",
+      "aliases": [],
+      "howToSteps": [
+        "The Joydev Kenduli fair in January gathers Bauls from across Bengal."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "baul singers",
+        "bengal",
+        "live",
+        "music",
+        "watch",
+        "west"
+      ],
+      "metadata": {
+        "Type": "Music",
+        "Where": "West Bengal",
+        "When": "January"
+      },
+      "watch": {
+        "kind": "Music",
+        "states": [
+          "WB"
+        ]
+      }
+    },
+    {
+      "id": "watch_tyagaraja_aradhana",
+      "challenge_id": "watch_live",
+      "name": "Tyagaraja Aradhana",
+      "category": "Thiruvaiyaru, Tamil Nadu · January",
+      "filter_group": "Music",
+      "about": "Musicians gather by the Kaveri to sing the saint-composer Tyagaraja's songs together.",
+      "aliases": [],
+      "howToSteps": [
+        "The massed group singing on the main day is unforgettable."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "live",
+        "music",
+        "nadu",
+        "tamil",
+        "thiruvaiyaru",
+        "tyagaraja aradhana",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Music",
+        "Where": "Thiruvaiyaru, Tamil Nadu",
+        "When": "January"
+      },
+      "watch": {
+        "kind": "Music",
+        "states": [
+          "TN"
+        ]
+      }
+    },
+    {
+      "id": "watch_ziro_music_festival",
+      "challenge_id": "watch_live",
+      "name": "Ziro Music Festival",
+      "category": "Ziro, Arunachal Pradesh · September",
+      "filter_group": "Music",
+      "about": "An outdoor music festival in the rice fields of the Ziro valley.",
+      "aliases": [],
+      "howToSteps": [
+        "Pack for rain and cold nights; it's in the hills."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "arunachal",
+        "live",
+        "music",
+        "pradesh",
+        "watch",
+        "ziro",
+        "ziro music festival"
+      ],
+      "metadata": {
+        "Type": "Music",
+        "Where": "Ziro, Arunachal Pradesh",
+        "When": "September"
+      },
+      "watch": {
+        "kind": "Music",
+        "states": [
+          "AR"
+        ]
+      }
+    },
+    {
+      "id": "watch_a_live_concert",
+      "challenge_id": "watch_live",
+      "name": "A live concert",
+      "category": "Any city · All year",
+      "filter_group": "Music",
+      "about": "Any music you love, played live in front of you.",
+      "aliases": [],
+      "howToSteps": [
+        "A small venue can feel more special than a stadium."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "a live concert",
+        "city",
+        "live",
+        "music",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Music",
+        "Where": "Any city",
+        "When": "All year"
+      },
+      "watch": {
+        "kind": "Music",
+        "states": []
+      }
+    },
+    {
+      "id": "watch_ganga_aarti_in_varanasi",
+      "challenge_id": "watch_live",
+      "name": "Ganga Aarti in Varanasi",
+      "category": "Dashashwamedh Ghat, Varanasi · Every evening",
+      "filter_group": "Festivals & ceremonies",
+      "about": "Priests swing great flaming lamps by the river as bells ring at dusk.",
+      "aliases": [],
+      "howToSteps": [
+        "Watch from a boat on the river for the best view."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "dashashwamedh",
+        "festivals & ceremonies",
+        "ganga aarti in varanasi",
+        "ghat",
+        "live",
+        "varanasi",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "Dashashwamedh Ghat, Varanasi",
+        "When": "Every evening"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "UP"
+        ]
+      }
+    },
+    {
+      "id": "watch_ganga_aarti_in_haridwar",
+      "challenge_id": "watch_live",
+      "name": "Ganga Aarti in Haridwar",
+      "category": "Har Ki Pauri, Haridwar · Every evening",
+      "filter_group": "Festivals & ceremonies",
+      "about": "Hundreds of floating lamps set off on the Ganga at sunset.",
+      "aliases": [],
+      "howToSteps": [
+        "Arrive early; the ghat fills up well before it starts."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "festivals & ceremonies",
+        "ganga aarti in haridwar",
+        "haridwar",
+        "live",
+        "pauri",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "Har Ki Pauri, Haridwar",
+        "When": "Every evening"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "UK"
+        ]
+      }
+    },
+    {
+      "id": "watch_beating_retreat_at_attari_wagah",
+      "challenge_id": "watch_live",
+      "name": "Beating Retreat at Attari–Wagah",
+      "category": "Attari, Punjab · Every evening",
+      "filter_group": "Festivals & ceremonies",
+      "about": "The high-kicking flag-lowering ceremony at the India–Pakistan border.",
+      "aliases": [],
+      "howToSteps": [
+        "Carry ID and reach a couple of hours early; bags are usually not allowed."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "attari",
+        "beating retreat at attari–wagah",
+        "festivals & ceremonies",
+        "live",
+        "punjab",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "Attari, Punjab",
+        "When": "Every evening"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "PB"
+        ]
+      }
+    },
+    {
+      "id": "watch_republic_day_parade",
+      "challenge_id": "watch_live",
+      "name": "Republic Day Parade",
+      "category": "Kartavya Path, New Delhi · 26 January",
+      "filter_group": "Festivals & ceremonies",
+      "about": "India's grand parade of the armed forces and state tableaux.",
+      "aliases": [],
+      "howToSteps": [
+        "Passes are needed; the full dress rehearsal a few days before is another chance."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "delhi",
+        "festivals & ceremonies",
+        "kartavya",
+        "live",
+        "path",
+        "republic day parade",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "Kartavya Path, New Delhi",
+        "When": "26 January"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "DL"
+        ]
+      }
+    },
+    {
+      "id": "watch_beating_retreat_at_vijay_chowk",
+      "challenge_id": "watch_live",
+      "name": "Beating Retreat at Vijay Chowk",
+      "category": "New Delhi · 29 January",
+      "filter_group": "Festivals & ceremonies",
+      "about": "Military bands close the Republic Day celebrations at sunset.",
+      "aliases": [],
+      "howToSteps": [
+        "It ends with Raisina Hill lit up as the bands march away."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "beating retreat at vijay chowk",
+        "delhi",
+        "festivals & ceremonies",
+        "live",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "New Delhi",
+        "When": "29 January"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "DL"
+        ]
+      }
+    },
+    {
+      "id": "watch_hornbill_festival",
+      "challenge_id": "watch_live",
+      "name": "Hornbill Festival",
+      "category": "Kisama, near Kohima, Nagaland · 1 to 10 December",
+      "filter_group": "Festivals & ceremonies",
+      "about": "Nagaland's tribes share their dances, songs, games and food in one place.",
+      "aliases": [],
+      "howToSteps": [
+        "Each day has different events; mornings are best for the dances."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "festivals & ceremonies",
+        "hornbill festival",
+        "kisama",
+        "kohima",
+        "live",
+        "nagaland",
+        "near",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "Kisama, near Kohima, Nagaland",
+        "When": "1 to 10 December"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "NL"
+        ]
+      }
+    },
+    {
+      "id": "watch_durga_puja_pandals",
+      "challenge_id": "watch_live",
+      "name": "Durga Puja pandals",
+      "category": "Kolkata, West Bengal · September or October",
+      "filter_group": "Festivals & ceremonies",
+      "about": "Kolkata turns into a city of art installations for the goddess Durga.",
+      "aliases": [],
+      "howToSteps": [
+        "Go late at night or early morning to avoid the biggest crowds."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "bengal",
+        "durga puja pandals",
+        "festivals & ceremonies",
+        "kolkata",
+        "live",
+        "watch",
+        "west"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "Kolkata, West Bengal",
+        "When": "September or October"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "WB"
+        ]
+      }
+    },
+    {
+      "id": "watch_ganesh_chaturthi_immersion",
+      "challenge_id": "watch_live",
+      "name": "Ganesh Chaturthi immersion",
+      "category": "Mumbai, Maharashtra · August or September",
+      "filter_group": "Festivals & ceremonies",
+      "about": "Giant Ganesh idols are carried to the sea with drums and dancing.",
+      "aliases": [],
+      "howToSteps": [
+        "The last day, Anant Chaturdashi, has the biggest processions."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "festivals & ceremonies",
+        "ganesh chaturthi immersion",
+        "live",
+        "maharashtra",
+        "mumbai",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "Mumbai, Maharashtra",
+        "When": "August or September"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "MH"
+        ]
+      }
+    },
+    {
+      "id": "watch_pushkar_camel_fair",
+      "challenge_id": "watch_live",
+      "name": "Pushkar Camel Fair",
+      "category": "Pushkar, Rajasthan · October or November",
+      "filter_group": "Festivals & ceremonies",
+      "about": "Thousands of camels, traders and pilgrims gather by Pushkar's lake.",
+      "aliases": [],
+      "howToSteps": [
+        "The first days are for the livestock trading; the full moon brings the pilgrims."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "festivals & ceremonies",
+        "live",
+        "pushkar",
+        "pushkar camel fair",
+        "rajasthan",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "Pushkar, Rajasthan",
+        "When": "October or November"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "RJ"
+        ]
+      }
+    },
+    {
+      "id": "watch_hemis_festival",
+      "challenge_id": "watch_live",
+      "name": "Hemis Festival",
+      "category": "Hemis Monastery, Ladakh · June or July",
+      "filter_group": "Festivals & ceremonies",
+      "about": "Masked cham dances in the courtyard of Ladakh's largest monastery.",
+      "aliases": [],
+      "howToSteps": [
+        "Bring sun protection: you'll be outdoors at high altitude for hours."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "festivals & ceremonies",
+        "hemis",
+        "hemis festival",
+        "ladakh",
+        "live",
+        "monastery",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "Hemis Monastery, Ladakh",
+        "When": "June or July"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "LA"
+        ]
+      }
+    },
+    {
+      "id": "watch_rath_yatra",
+      "challenge_id": "watch_live",
+      "name": "Rath Yatra",
+      "category": "Puri, Odisha · June or July",
+      "filter_group": "Festivals & ceremonies",
+      "about": "Huge wooden chariots of Jagannath are pulled through Puri's streets.",
+      "aliases": [],
+      "howToSteps": [
+        "Find a raised spot early: the crowds are enormous."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "festivals & ceremonies",
+        "live",
+        "odisha",
+        "puri",
+        "rath yatra",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "Puri, Odisha",
+        "When": "June or July"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "OD"
+        ]
+      }
+    },
+    {
+      "id": "watch_thrissur_pooram",
+      "challenge_id": "watch_live",
+      "name": "Thrissur Pooram",
+      "category": "Thrissur, Kerala · April or May",
+      "filter_group": "Festivals & ceremonies",
+      "about": "Caparisoned elephants, parasol displays and drumming before a temple.",
+      "aliases": [],
+      "howToSteps": [
+        "The 'Kudamattam' parasol exchange in the evening is the highlight."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "festivals & ceremonies",
+        "kerala",
+        "live",
+        "thrissur",
+        "thrissur pooram",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "Thrissur, Kerala",
+        "When": "April or May"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "KL"
+        ]
+      }
+    },
+    {
+      "id": "watch_nehru_trophy_boat_race",
+      "challenge_id": "watch_live",
+      "name": "Nehru Trophy Boat Race",
+      "category": "Punnamada Lake, Alappuzha, Kerala · August",
+      "filter_group": "Festivals & ceremonies",
+      "about": "Long snake boats with over a hundred rowers race on the backwaters.",
+      "aliases": [],
+      "howToSteps": [
+        "Book a seat in a stand by the finish to see the end of each race."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "alappuzha",
+        "festivals & ceremonies",
+        "kerala",
+        "lake",
+        "live",
+        "nehru trophy boat race",
+        "punnamada",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "Punnamada Lake, Alappuzha, Kerala",
+        "When": "August"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "KL"
+        ]
+      }
+    },
+    {
+      "id": "watch_dev_deepawali",
+      "challenge_id": "watch_live",
+      "name": "Dev Deepawali",
+      "category": "Varanasi, Uttar Pradesh · Kartik Purnima (November)",
+      "filter_group": "Festivals & ceremonies",
+      "about": "The ghats of Varanasi glow with countless clay lamps.",
+      "aliases": [],
+      "howToSteps": [
+        "Watch from a boat to see the whole riverfront lit up."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "dev deepawali",
+        "festivals & ceremonies",
+        "live",
+        "pradesh",
+        "uttar",
+        "varanasi",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "Varanasi, Uttar Pradesh",
+        "When": "Kartik Purnima (November)"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "UP"
+        ]
+      }
+    },
+    {
+      "id": "watch_lathmar_holi",
+      "challenge_id": "watch_live",
+      "name": "Lathmar Holi",
+      "category": "Barsana, Uttar Pradesh · Days before Holi",
+      "filter_group": "Festivals & ceremonies",
+      "about": "A playful Holi where women chase the men with sticks.",
+      "aliases": [],
+      "howToSteps": [
+        "Wear old clothes and protect your phone: you will get coloured."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "barsana",
+        "festivals & ceremonies",
+        "lathmar holi",
+        "live",
+        "pradesh",
+        "uttar",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "Barsana, Uttar Pradesh",
+        "When": "Days before Holi"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "UP"
+        ]
+      }
+    },
+    {
+      "id": "watch_kite_festival_on_uttarayan",
+      "challenge_id": "watch_live",
+      "name": "Kite festival on Uttarayan",
+      "category": "Ahmedabad, Gujarat · 14 January",
+      "filter_group": "Festivals & ceremonies",
+      "about": "The whole sky over Ahmedabad fills with kites from every rooftop.",
+      "aliases": [],
+      "howToSteps": [
+        "Find a rooftop: that's where the festival really is."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "ahmedabad",
+        "festivals & ceremonies",
+        "gujarat",
+        "kite festival on uttarayan",
+        "live",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "Ahmedabad, Gujarat",
+        "When": "14 January"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "GJ"
+        ]
+      }
+    },
+    {
+      "id": "watch_palki_sahib_at_the_golden_temple",
+      "challenge_id": "watch_live",
+      "name": "Palki Sahib at the Golden Temple",
+      "category": "Amritsar, Punjab · Every night",
+      "filter_group": "Festivals & ceremonies",
+      "about": "The Guru Granth Sahib is carried in a palanquin to its resting place at night.",
+      "aliases": [],
+      "howToSteps": [
+        "Cover your head, and stay for the reflection of the lit temple in the pool."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "amritsar",
+        "festivals & ceremonies",
+        "live",
+        "palki sahib at the golden temple",
+        "punjab",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "Amritsar, Punjab",
+        "When": "Every night"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "PB"
+        ]
+      }
+    },
+    {
+      "id": "watch_rann_utsav_under_a_full_moon",
+      "challenge_id": "watch_live",
+      "name": "Rann Utsav under a full moon",
+      "category": "White Rann, Kutch, Gujarat · November to February",
+      "filter_group": "Festivals & ceremonies",
+      "about": "The white salt desert of Kutch turns silver under the full moon.",
+      "aliases": [],
+      "howToSteps": [
+        "Plan around a full-moon night for the brightest view."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "festivals & ceremonies",
+        "gujarat",
+        "kutch",
+        "live",
+        "rann",
+        "rann utsav under a full moon",
+        "watch",
+        "white"
+      ],
+      "metadata": {
+        "Type": "Festivals & ceremonies",
+        "Where": "White Rann, Kutch, Gujarat",
+        "When": "November to February"
+      },
+      "watch": {
+        "kind": "Festivals & ceremonies",
+        "states": [
+          "GJ"
+        ]
+      }
+    },
+    {
+      "id": "watch_a_cricket_match_in_a_stadium",
+      "challenge_id": "watch_live",
+      "name": "A cricket match in a stadium",
+      "category": "Any big city · Season varies",
+      "filter_group": "Sport",
+      "about": "The roar of a full stadium is something TV can't give you.",
+      "aliases": [],
+      "howToSteps": [
+        "A domestic match is easier to get into and still great to watch."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "a cricket match in a stadium",
+        "city",
+        "live",
+        "sport",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Sport",
+        "Where": "Any big city",
+        "When": "Season varies"
+      },
+      "watch": {
+        "kind": "Sport",
+        "states": []
+      }
+    },
+    {
+      "id": "watch_a_kabaddi_match",
+      "challenge_id": "watch_live",
+      "name": "A kabaddi match",
+      "category": "Any city or village · All year",
+      "filter_group": "Sport",
+      "about": "India's fast contact sport of raids and tackles.",
+      "aliases": [],
+      "howToSteps": [
+        "Village matches during festivals are full of energy."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "a kabaddi match",
+        "city",
+        "live",
+        "sport",
+        "village",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Sport",
+        "Where": "Any city or village",
+        "When": "All year"
+      },
+      "watch": {
+        "kind": "Sport",
+        "states": []
+      }
+    },
+    {
+      "id": "watch_polo_in_imphal",
+      "challenge_id": "watch_live",
+      "name": "Polo in Imphal",
+      "category": "Imphal, Manipur · Winter",
+      "filter_group": "Sport",
+      "about": "Manipur, where modern polo grew from, still plays on small, quick ponies.",
+      "aliases": [],
+      "howToSteps": [
+        "Look for matches at the Mapal Kangjeibung ground, one of the oldest polo grounds."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "imphal",
+        "live",
+        "manipur",
+        "polo in imphal",
+        "sport",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Sport",
+        "Where": "Imphal, Manipur",
+        "When": "Winter"
+      },
+      "watch": {
+        "kind": "Sport",
+        "states": [
+          "MN"
+        ]
+      }
+    },
+    {
+      "id": "watch_kambala_buffalo_race",
+      "challenge_id": "watch_live",
+      "name": "Kambala buffalo race",
+      "category": "Coastal Karnataka · November to March",
+      "filter_group": "Sport",
+      "about": "Pairs of buffaloes race through flooded paddy-field tracks.",
+      "aliases": [],
+      "howToSteps": [
+        "Weekends in the season usually have a race somewhere in the region."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "coastal",
+        "kambala buffalo race",
+        "karnataka",
+        "live",
+        "sport",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Sport",
+        "Where": "Coastal Karnataka",
+        "When": "November to March"
+      },
+      "watch": {
+        "kind": "Sport",
+        "states": [
+          "KA"
+        ]
+      }
+    },
+    {
+      "id": "watch_a_football_derby_in_kolkata",
+      "challenge_id": "watch_live",
+      "name": "A football derby in Kolkata",
+      "category": "Kolkata, West Bengal · Season varies",
+      "filter_group": "Sport",
+      "about": "Kolkata's big football derbies fill the stands with noise and colour.",
+      "aliases": [],
+      "howToSteps": [
+        "Wear neutral colours if you haven't picked a side yet."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "a football derby in kolkata",
+        "bengal",
+        "kolkata",
+        "live",
+        "sport",
+        "watch",
+        "west"
+      ],
+      "metadata": {
+        "Type": "Sport",
+        "Where": "Kolkata, West Bengal",
+        "When": "Season varies"
+      },
+      "watch": {
+        "kind": "Sport",
+        "states": []
+      }
+    },
+    {
+      "id": "watch_mallakhamb_display",
+      "challenge_id": "watch_live",
+      "name": "Mallakhamb display",
+      "category": "Maharashtra or Madhya Pradesh · All year",
+      "filter_group": "Sport",
+      "about": "Gymnasts perform yoga-like feats on a wooden pole or rope.",
+      "aliases": [],
+      "howToSteps": [
+        "Schools and akharas often hold displays on festival days."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "live",
+        "madhya",
+        "maharashtra",
+        "mallakhamb display",
+        "pradesh",
+        "sport",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Sport",
+        "Where": "Maharashtra or Madhya Pradesh",
+        "When": "All year"
+      },
+      "watch": {
+        "kind": "Sport",
+        "states": [
+          "MH",
+          "MP"
+        ]
+      }
+    },
+    {
+      "id": "watch_sunrise_over_kanchenjunga",
+      "challenge_id": "watch_live",
+      "name": "Sunrise over Kanchenjunga",
+      "category": "Tiger Hill, Darjeeling · October to March",
+      "filter_group": "Nature",
+      "about": "The first light turns the world's third-highest mountain pink and gold.",
+      "aliases": [],
+      "howToSteps": [
+        "Leave before 4 am and wear warm layers; clear mornings are best in autumn and winter."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "darjeeling",
+        "hill",
+        "live",
+        "nature",
+        "sunrise over kanchenjunga",
+        "tiger",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Nature",
+        "Where": "Tiger Hill, Darjeeling",
+        "When": "October to March"
+      },
+      "watch": {
+        "kind": "Nature",
+        "states": [
+          "WB"
+        ]
+      }
+    },
+    {
+      "id": "watch_sunset_at_kanyakumari",
+      "challenge_id": "watch_live",
+      "name": "Sunset at Kanyakumari",
+      "category": "Kanyakumari, Tamil Nadu · All year",
+      "filter_group": "Nature",
+      "about": "At India's southern tip you can watch the sun both rise and set over the sea.",
+      "aliases": [],
+      "howToSteps": [
+        "Come for sunset and stay for sunrise the next morning."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "kanyakumari",
+        "live",
+        "nadu",
+        "nature",
+        "sunset at kanyakumari",
+        "tamil",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Nature",
+        "Where": "Kanyakumari, Tamil Nadu",
+        "When": "All year"
+      },
+      "watch": {
+        "kind": "Nature",
+        "states": [
+          "TN"
+        ]
+      }
+    },
+    {
+      "id": "watch_flamingos_in_the_rann_of_kutch",
+      "challenge_id": "watch_live",
+      "name": "Flamingos in the Rann of Kutch",
+      "category": "Kutch, Gujarat · Winter",
+      "filter_group": "Nature",
+      "about": "Thousands of pink flamingos gather on the salt flats.",
+      "aliases": [],
+      "howToSteps": [
+        "Binoculars help, and keep a quiet distance so the birds stay."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "flamingos in the rann of kutch",
+        "gujarat",
+        "kutch",
+        "live",
+        "nature",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Nature",
+        "Where": "Kutch, Gujarat",
+        "When": "Winter"
+      },
+      "watch": {
+        "kind": "Nature",
+        "states": [
+          "GJ"
+        ]
+      }
+    },
+    {
+      "id": "watch_fireflies_before_the_monsoon",
+      "challenge_id": "watch_live",
+      "name": "Fireflies before the monsoon",
+      "category": "Purushwadi, Maharashtra · May to June",
+      "filter_group": "Nature",
+      "about": "Trees light up with flashing fireflies just before the rains.",
+      "aliases": [],
+      "howToSteps": [
+        "Go on a dark night after sunset and switch off torches."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "fireflies before the monsoon",
+        "live",
+        "maharashtra",
+        "nature",
+        "purushwadi",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Nature",
+        "Where": "Purushwadi, Maharashtra",
+        "When": "May to June"
+      },
+      "watch": {
+        "kind": "Nature",
+        "states": [
+          "MH"
+        ]
+      }
+    },
+    {
+      "id": "watch_olive_ridley_turtle_nesting",
+      "challenge_id": "watch_live",
+      "name": "Olive ridley turtle nesting",
+      "category": "Rushikulya or Gahirmatha, Odisha · February to March",
+      "filter_group": "Nature",
+      "about": "Thousands of sea turtles come ashore together to lay their eggs.",
+      "aliases": [],
+      "howToSteps": [
+        "Go only with local guides and never shine lights at the turtles."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "gahirmatha",
+        "live",
+        "nature",
+        "odisha",
+        "olive ridley turtle nesting",
+        "rushikulya",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Nature",
+        "Where": "Rushikulya or Gahirmatha, Odisha",
+        "When": "February to March"
+      },
+      "watch": {
+        "kind": "Nature",
+        "states": [
+          "OD"
+        ]
+      }
+    },
+    {
+      "id": "watch_dudhsagar_falls_in_the_monsoon",
+      "challenge_id": "watch_live",
+      "name": "Dudhsagar Falls in the monsoon",
+      "category": "Goa–Karnataka border · June to September",
+      "filter_group": "Nature",
+      "about": "A four-tiered waterfall pouring white down the Western Ghats.",
+      "aliases": [],
+      "howToSteps": [
+        "Check access before you go: routes close in very heavy rain."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "border",
+        "dudhsagar falls in the monsoon",
+        "karnataka",
+        "live",
+        "nature",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Nature",
+        "Where": "Goa–Karnataka border",
+        "When": "June to September"
+      },
+      "watch": {
+        "kind": "Nature",
+        "states": [
+          "GA"
+        ]
+      }
+    },
+    {
+      "id": "watch_valley_of_flowers_in_bloom",
+      "challenge_id": "watch_live",
+      "name": "Valley of Flowers in bloom",
+      "category": "Chamoli, Uttarakhand · July to August",
+      "filter_group": "Nature",
+      "about": "A high Himalayan valley carpeted with wildflowers.",
+      "aliases": [],
+      "howToSteps": [
+        "It's a full-day trek from Ghangaria; start early to be back before dark."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "chamoli",
+        "live",
+        "nature",
+        "uttarakhand",
+        "valley of flowers in bloom",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Nature",
+        "Where": "Chamoli, Uttarakhand",
+        "When": "July to August"
+      },
+      "watch": {
+        "kind": "Nature",
+        "states": [
+          "UK"
+        ]
+      }
+    },
+    {
+      "id": "watch_a_tiger_in_the_wild",
+      "challenge_id": "watch_live",
+      "name": "A tiger in the wild",
+      "category": "India's tiger reserves · October to June",
+      "filter_group": "Nature",
+      "about": "Seeing a wild tiger walk past is a moment people never forget.",
+      "aliases": [],
+      "howToSteps": [
+        "Book a safari early and be patient: many trips see only pugmarks."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "a tiger in the wild",
+        "india",
+        "live",
+        "nature",
+        "reserves",
+        "tiger",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Nature",
+        "Where": "India's tiger reserves",
+        "When": "October to June"
+      },
+      "watch": {
+        "kind": "Nature",
+        "states": []
+      }
+    },
+    {
+      "id": "watch_a_night_of_shooting_stars",
+      "challenge_id": "watch_live",
+      "name": "A night of shooting stars",
+      "category": "Anywhere dark · Mid-December",
+      "filter_group": "Nature",
+      "about": "The Geminids are the year's richest meteor shower.",
+      "aliases": [],
+      "howToSteps": [
+        "Lie back away from city lights; see Night Sky for other showers."
+      ],
+      "tags": [
+        "watch",
+        "live"
+      ],
+      "keywords": [
+        "a night of shooting stars",
+        "anywhere",
+        "dark",
+        "live",
+        "nature",
+        "watch"
+      ],
+      "metadata": {
+        "Type": "Nature",
+        "Where": "Anywhere dark",
+        "When": "Mid-December"
+      },
+      "watch": {
+        "kind": "Nature",
+        "states": []
+      }
+    }
+  ]
+}

@@ -1,45 +1,881 @@
 {
   "districts": [
-    {"id":"district_rajasthan_ajmer","name":"Ajmer","state_id":"rajasthan","state_name":"Rajasthan","description":"Ajmer is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_alwar","name":"Alwar","state_id":"rajasthan","state_name":"Rajasthan","description":"Alwar is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_balotra","name":"Balotra","state_id":"rajasthan","state_name":"Rajasthan","description":"Balotra is a district of Rajasthan.","keywords":["Balotara"],"status":"active"},
-    {"id":"district_rajasthan_banswara","name":"Banswara","state_id":"rajasthan","state_name":"Rajasthan","description":"Banswara is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_baran","name":"Baran","state_id":"rajasthan","state_name":"Rajasthan","description":"Baran is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_barmer","name":"Barmer","state_id":"rajasthan","state_name":"Rajasthan","description":"Barmer is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_beawar","name":"Beawar","state_id":"rajasthan","state_name":"Rajasthan","description":"Beawar is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_bharatpur","name":"Bharatpur","state_id":"rajasthan","state_name":"Rajasthan","description":"Bharatpur is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_bhilwara","name":"Bhilwara","state_id":"rajasthan","state_name":"Rajasthan","description":"Bhilwara is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_bikaner","name":"Bikaner","state_id":"rajasthan","state_name":"Rajasthan","description":"Bikaner is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_bundi","name":"Bundi","state_id":"rajasthan","state_name":"Rajasthan","description":"Bundi is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_chittorgarh","name":"Chittorgarh","state_id":"rajasthan","state_name":"Rajasthan","description":"Chittorgarh is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_churu","name":"Churu","state_id":"rajasthan","state_name":"Rajasthan","description":"Churu is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_dausa","name":"Dausa","state_id":"rajasthan","state_name":"Rajasthan","description":"Dausa is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_deeg","name":"Deeg","state_id":"rajasthan","state_name":"Rajasthan","description":"Deeg is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_dholpur","name":"Dholpur","state_id":"rajasthan","state_name":"Rajasthan","description":"Dholpur is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_didwana_kuchaman","name":"Didwana-Kuchaman","state_id":"rajasthan","state_name":"Rajasthan","description":"Didwana-Kuchaman is a district of Rajasthan.","keywords":["Deedwana Kuchaman","Didwana Kuchaman"],"status":"active"},
-    {"id":"district_rajasthan_dungarpur","name":"Dungarpur","state_id":"rajasthan","state_name":"Rajasthan","description":"Dungarpur is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_hanumangarh","name":"Hanumangarh","state_id":"rajasthan","state_name":"Rajasthan","description":"Hanumangarh is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_jaipur","name":"Jaipur","state_id":"rajasthan","state_name":"Rajasthan","description":"Jaipur is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_jaisalmer","name":"Jaisalmer","state_id":"rajasthan","state_name":"Rajasthan","description":"Jaisalmer is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_jalore","name":"Jalore","state_id":"rajasthan","state_name":"Rajasthan","description":"Jalore is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_jhalawar","name":"Jhalawar","state_id":"rajasthan","state_name":"Rajasthan","description":"Jhalawar is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_jhunjhunu","name":"Jhunjhunu","state_id":"rajasthan","state_name":"Rajasthan","description":"Jhunjhunu is a district of Rajasthan.","keywords":["Jhunjhunun"],"status":"active"},
-    {"id":"district_rajasthan_jodhpur","name":"Jodhpur","state_id":"rajasthan","state_name":"Rajasthan","description":"Jodhpur is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_karauli","name":"Karauli","state_id":"rajasthan","state_name":"Rajasthan","description":"Karauli is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_khairthal_tijara","name":"Khairthal-Tijara","state_id":"rajasthan","state_name":"Rajasthan","description":"Khairthal-Tijara is a district of Rajasthan.","keywords":["Khairtal Tijara","Kherthal Tijara"],"status":"active"},
-    {"id":"district_rajasthan_kota","name":"Kota","state_id":"rajasthan","state_name":"Rajasthan","description":"Kota is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_kotputli_behror","name":"Kotputli-Behror","state_id":"rajasthan","state_name":"Rajasthan","description":"Kotputli-Behror is a district of Rajasthan.","keywords":["Kotputli Behror"],"status":"active"},
-    {"id":"district_rajasthan_nagaur","name":"Nagaur","state_id":"rajasthan","state_name":"Rajasthan","description":"Nagaur is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_pali","name":"Pali","state_id":"rajasthan","state_name":"Rajasthan","description":"Pali is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_phalodi","name":"Phalodi","state_id":"rajasthan","state_name":"Rajasthan","description":"Phalodi is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_pratapgarh","name":"Pratapgarh","state_id":"rajasthan","state_name":"Rajasthan","description":"Pratapgarh is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_rajsamand","name":"Rajsamand","state_id":"rajasthan","state_name":"Rajasthan","description":"Rajsamand is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_salumber","name":"Salumber","state_id":"rajasthan","state_name":"Rajasthan","description":"Salumber is a district of Rajasthan.","keywords":["Salumbar"],"status":"active"},
-    {"id":"district_rajasthan_sawai_madhopur","name":"Sawai Madhopur","state_id":"rajasthan","state_name":"Rajasthan","description":"Sawai Madhopur is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_sikar","name":"Sikar","state_id":"rajasthan","state_name":"Rajasthan","description":"Sikar is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_sirohi","name":"Sirohi","state_id":"rajasthan","state_name":"Rajasthan","description":"Sirohi is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_sri_ganganagar","name":"Sri Ganganagar","state_id":"rajasthan","state_name":"Rajasthan","description":"Sri Ganganagar is a district of Rajasthan.","keywords":["Ganganagar"],"status":"active"},
-    {"id":"district_rajasthan_tonk","name":"Tonk","state_id":"rajasthan","state_name":"Rajasthan","description":"Tonk is a district of Rajasthan.","keywords":[],"status":"active"},
-    {"id":"district_rajasthan_udaipur","name":"Udaipur","state_id":"rajasthan","state_name":"Rajasthan","description":"Udaipur is a district of Rajasthan.","keywords":[],"status":"active"}
+    {
+      "id": "district_rajasthan_ajmer",
+      "name": "Ajmer",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A district around the Aravalli hills, home to a famous Sufi shrine and the holy town of Pushkar.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Ajmer Sharif Dargah",
+        "Pushkar",
+        "Mayo College"
+      ],
+      "explore": [
+        "Ajmer Sharif Dargah",
+        "Pushkar Lake and camel fair",
+        "Ana Sagar Lake"
+      ],
+      "trivia": "Pushkar has one of the very few temples in the world dedicated to Brahma.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_alwar",
+      "name": "Alwar",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A district of forts, lakes and the Sariska tiger reserve, close to Delhi.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Sariska Tiger Reserve",
+        "Bala Quila",
+        "Alwar milk cake"
+      ],
+      "explore": [
+        "Sariska Tiger Reserve",
+        "Bhangarh Fort",
+        "Siliserh Lake"
+      ],
+      "trivia": "Alwar's kalakand-style milk cake is famous across north India.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_balotra",
+      "name": "Balotra",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A new district formed in 2023, known for textile dyeing and printing.",
+      "keywords": [
+        "Balotara"
+      ],
+      "status": "active",
+      "famous_for": [
+        "Textile printing",
+        "Nakoda Jain temple",
+        "Luni river"
+      ],
+      "explore": [
+        "Nakoda Parshvanath temple",
+        "Textile markets",
+        "Rural Marwar"
+      ],
+      "trivia": "Balotra is one of Rajasthan's big centres for fabric dyeing.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_banswara",
+      "name": "Banswara",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "The city of a hundred islands, green with the Mahi river and dams.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Mahi river islands",
+        "Tribal culture",
+        "Mahi Bajaj Sagar dam"
+      ],
+      "explore": [
+        "Mahi dam backwaters",
+        "Tripura Sundari temple",
+        "Anand Sagar Lake"
+      ],
+      "trivia": "Banswara is named after the bamboo forests that once covered it.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_baran",
+      "name": "Baran",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A forested district in southeast Rajasthan with old temples and Sahariya villages.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Ramgarh crater",
+        "Shergarh fort",
+        "Sita Bari"
+      ],
+      "explore": [
+        "Bhand Devra temple",
+        "Shergarh fort",
+        "Ramgarh crater"
+      ],
+      "trivia": "The Ramgarh crater near Baran is a meteorite impact crater.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_barmer",
+      "name": "Barmer",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A desert district on the Pakistan border, famous for crafts and oil fields.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Appliqué and embroidery",
+        "Thar desert",
+        "Oil fields"
+      ],
+      "explore": [
+        "Kiradu temples",
+        "Barmer fort",
+        "Desert villages"
+      ],
+      "trivia": "India's large onshore oil field at Mangala is in Barmer.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_beawar",
+      "name": "Beawar",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A new district formed in 2023, once a busy wool and cotton trade town.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Tilpatti sweet",
+        "Textile trade",
+        "Aravalli hills"
+      ],
+      "explore": [
+        "Old markets",
+        "Aravalli views",
+        "Local temples"
+      ],
+      "trivia": "Beawar is famous for tilpatti, a sesame sweet.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_bharatpur",
+      "name": "Bharatpur",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A district famous for its bird sanctuary and the Lohagarh fort.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Keoladeo National Park",
+        "Lohagarh fort",
+        "Birdwatching"
+      ],
+      "explore": [
+        "Keoladeo National Park",
+        "Lohagarh fort",
+        "Deeg palaces nearby"
+      ],
+      "trivia": "Keoladeo is a UNESCO World Heritage Site and winter home for many migratory birds.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_bhilwara",
+      "name": "Bhilwara",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "The textile city of Rajasthan, known for suiting fabrics.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Textile mills",
+        "Phad painting",
+        "Mandalgarh fort"
+      ],
+      "explore": [
+        "Menal waterfall",
+        "Mandalgarh fort",
+        "Phad painting workshops"
+      ],
+      "trivia": "Phad scroll paintings tell folk epics and come from the Bhilwara region.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_bikaner",
+      "name": "Bikaner",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A desert city of forts, havelis, camels and bhujia.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Bikaneri bhujia",
+        "Junagarh Fort",
+        "Camel research"
+      ],
+      "explore": [
+        "Junagarh Fort",
+        "Karni Mata temple",
+        "Camel Festival"
+      ],
+      "trivia": "The Karni Mata temple is famous for its thousands of rats.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_bundi",
+      "name": "Bundi",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A town of stepwells and wall paintings below a dramatic hill fort.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Stepwells",
+        "Taragarh fort",
+        "Bundi paintings"
+      ],
+      "explore": [
+        "Raniji ki Baori",
+        "Taragarh and Garh Palace",
+        "Sukh Mahal"
+      ],
+      "trivia": "Rudyard Kipling stayed in Bundi and wrote part of Kim there.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_chittorgarh",
+      "name": "Chittorgarh",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "Home to one of India's largest forts and stories of Rajput courage.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Chittorgarh Fort",
+        "Rani Padmini",
+        "Meera Bai"
+      ],
+      "explore": [
+        "Chittorgarh Fort",
+        "Vijay Stambh",
+        "Padmini Palace"
+      ],
+      "trivia": "Chittorgarh Fort is a UNESCO World Heritage Site.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_churu",
+      "name": "Churu",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A desert district of painted havelis and extreme temperatures.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Painted havelis",
+        "Tal Chhapar blackbucks",
+        "Extreme weather"
+      ],
+      "explore": [
+        "Tal Chhapar sanctuary",
+        "Kanhaiya Lal Bagla haveli",
+        "Salasar Balaji"
+      ],
+      "trivia": "Churu has recorded some of India's hottest and coldest temperatures.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_dausa",
+      "name": "Dausa",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A district between Jaipur and Agra with the famous Chand Baori stepwell.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Chand Baori",
+        "Mehandipur Balaji",
+        "Bhandarej"
+      ],
+      "explore": [
+        "Chand Baori at Abhaneri",
+        "Mehandipur Balaji temple",
+        "Bhandarej stepwell"
+      ],
+      "trivia": "Chand Baori has about 3,500 steps in 13 levels.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_deeg",
+      "name": "Deeg",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A new district formed in 2023, known for its water palaces and fountains.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Deeg palaces",
+        "Fountains",
+        "Braj culture"
+      ],
+      "explore": [
+        "Deeg water palaces",
+        "Monsoon fountain festival",
+        "Braj villages"
+      ],
+      "trivia": "Deeg Palace's fountains still run during a yearly festival.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_dholpur",
+      "name": "Dholpur",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A district on the Chambal, known for red sandstone.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Dholpur sandstone",
+        "Chambal ravines",
+        "Machkund"
+      ],
+      "explore": [
+        "Machkund lake",
+        "Chambal river safari",
+        "Talab-e-Shahi"
+      ],
+      "trivia": "Red sandstone from Dholpur was used in Rashtrapati Bhavan and the Red Fort.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_didwana_kuchaman",
+      "name": "Didwana-Kuchaman",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A new district formed in 2023, with salt lakes and old forts.",
+      "keywords": [
+        "Deedwana Kuchaman",
+        "Didwana Kuchaman"
+      ],
+      "status": "active",
+      "famous_for": [
+        "Salt lakes",
+        "Kuchaman fort",
+        "Marwari culture"
+      ],
+      "explore": [
+        "Kuchaman fort",
+        "Didwana salt lake",
+        "Old havelis"
+      ],
+      "trivia": "Didwana's salt lake has been worked for salt for centuries.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_dungarpur",
+      "name": "Dungarpur",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A tribal district with a unique green-grey stone architecture.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Juna Mahal",
+        "Pareva stone",
+        "Baneshwar fair"
+      ],
+      "explore": [
+        "Juna Mahal",
+        "Gaib Sagar Lake",
+        "Baneshwar fair"
+      ],
+      "trivia": "Dungarpur's palaces are built from a local green-grey stone called pareva.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_hanumangarh",
+      "name": "Hanumangarh",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A northern district on the Ghaggar, with the ancient site of Kalibangan.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Kalibangan",
+        "Bhatner fort",
+        "Farming"
+      ],
+      "explore": [
+        "Kalibangan Harappan site",
+        "Bhatner fort",
+        "Gogamedi fair"
+      ],
+      "trivia": "Kalibangan has some of the world's oldest ploughed fields, from Harappan times.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_jaipur",
+      "name": "Jaipur",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "The Pink City and Rajasthan's capital, full of palaces and bazaars.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Hawa Mahal",
+        "Amber Fort",
+        "Blue pottery"
+      ],
+      "explore": [
+        "Amber Fort",
+        "Hawa Mahal and City Palace",
+        "Jantar Mantar"
+      ],
+      "trivia": "Jaipur was painted pink in 1876 to welcome the Prince of Wales.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_jaisalmer",
+      "name": "Jaisalmer",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "The Golden City, rising from the Thar desert with a living fort.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Jaisalmer Fort",
+        "Sam sand dunes",
+        "Havelis"
+      ],
+      "explore": [
+        "Jaisalmer Fort",
+        "Sam dunes camel safari",
+        "Patwon ki Haveli"
+      ],
+      "trivia": "People still live inside Jaisalmer Fort, one of the few living forts in the world.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_jalore",
+      "name": "Jalore",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A granite-rich district with a hill fort and Jain temples.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Granite",
+        "Jalore fort",
+        "Sundha Mata temple"
+      ],
+      "explore": [
+        "Jalore fort",
+        "Sundha Mata temple",
+        "Jain temples"
+      ],
+      "trivia": "Jalore is one of India's biggest granite-producing areas.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_jhalawar",
+      "name": "Jhalawar",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A green district in the Hadoti region with forts and old temples.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Gagron fort",
+        "Sun temple",
+        "Oranges"
+      ],
+      "explore": [
+        "Gagron water fort",
+        "Jhalrapatan Sun temple",
+        "Chandrabhaga temples"
+      ],
+      "trivia": "Gagron is a rare fort surrounded by water on three sides.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_jhunjhunu",
+      "name": "Jhunjhunu",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A Shekhawati district famous for painted havelis and soldiers.",
+      "keywords": [
+        "Jhunjhunun"
+      ],
+      "status": "active",
+      "famous_for": [
+        "Shekhawati frescoes",
+        "Army tradition",
+        "Rani Sati temple"
+      ],
+      "explore": [
+        "Mandawa havelis",
+        "Nawalgarh",
+        "Rani Sati temple"
+      ],
+      "trivia": "Jhunjhunu has sent more soldiers to the Indian Army than almost any other district.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_jodhpur",
+      "name": "Jodhpur",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "The Blue City, below the giant Mehrangarh fort.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Mehrangarh Fort",
+        "Blue houses",
+        "Mirchi vada"
+      ],
+      "explore": [
+        "Mehrangarh Fort",
+        "Umaid Bhawan Palace",
+        "Clock tower market"
+      ],
+      "trivia": "Umaid Bhawan is one of the largest private residences in the world.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_karauli",
+      "name": "Karauli",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A district known for red sandstone, its palace and the Kaila Devi temple.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Kaila Devi temple",
+        "Madan Mohan temple",
+        "Karauli sandstone"
+      ],
+      "explore": [
+        "Kaila Devi temple",
+        "City Palace",
+        "Kaila Devi sanctuary"
+      ],
+      "trivia": "Karauli's red sandstone is prized for buildings.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_khairthal_tijara",
+      "name": "Khairthal-Tijara",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A new district formed in 2023, between Alwar and Haryana.",
+      "keywords": [
+        "Khairtal Tijara",
+        "Kherthal Tijara"
+      ],
+      "status": "active",
+      "famous_for": [
+        "Tijara fort",
+        "Jain temple",
+        "Farming"
+      ],
+      "explore": [
+        "Tijara fort palace",
+        "Tijara Jain temple",
+        "Rural markets"
+      ],
+      "trivia": "Tijara's Jain temple attracts many pilgrims.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_kota",
+      "name": "Kota",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A city on the Chambal known for coaching institutes and Kota doria saris.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Coaching hub",
+        "Kota doria",
+        "Chambal river"
+      ],
+      "explore": [
+        "Chambal river front",
+        "Garh Palace",
+        "Seven Wonders Park"
+      ],
+      "trivia": "Kota doria saris are woven with tiny square checks.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_kotputli_behror",
+      "name": "Kotputli-Behror",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A new district formed in 2023, on the Delhi-Jaipur highway.",
+      "keywords": [
+        "Kotputli Behror"
+      ],
+      "status": "active",
+      "famous_for": [
+        "Highway towns",
+        "Farming",
+        "Industry"
+      ],
+      "explore": [
+        "Local temples",
+        "Highway dhabas",
+        "Rural Rajasthan"
+      ],
+      "trivia": "It sits halfway between Delhi and Jaipur.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_nagaur",
+      "name": "Nagaur",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A Marwar district famous for its cattle fair and fort.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Nagaur cattle fair",
+        "Ahhichatragarh fort",
+        "Kasuri methi"
+      ],
+      "explore": [
+        "Ahhichatragarh fort",
+        "Nagaur cattle fair",
+        "Khinvsar fort"
+      ],
+      "trivia": "Nagaur's kasuri methi (dried fenugreek) is used in kitchens across India.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_pali",
+      "name": "Pali",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A district of the Aravallis with the famous Ranakpur Jain temple.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Ranakpur temple",
+        "Leopards of Jawai",
+        "Om Banna"
+      ],
+      "explore": [
+        "Ranakpur Jain temple",
+        "Jawai leopard hills",
+        "Om Banna shrine"
+      ],
+      "trivia": "Ranakpur's marble temple has over 1,400 carved pillars, no two alike.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_phalodi",
+      "name": "Phalodi",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A new district formed in 2023, known for salt and demoiselle cranes.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Khichan cranes",
+        "Salt",
+        "Desert"
+      ],
+      "explore": [
+        "Khichan crane feeding",
+        "Phalodi havelis",
+        "Salt pans"
+      ],
+      "trivia": "Thousands of demoiselle cranes visit Khichan village each winter.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_pratapgarh",
+      "name": "Pratapgarh",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A small, forested district in southern Rajasthan known for Thewa jewellery.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Thewa art",
+        "Sita Mata sanctuary",
+        "Forests"
+      ],
+      "explore": [
+        "Sita Mata Wildlife Sanctuary",
+        "Thewa workshops",
+        "Gautameshwar temple"
+      ],
+      "trivia": "Thewa is a technique of fusing gold onto glass.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_rajsamand",
+      "name": "Rajsamand",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A district around a big lake, with Nathdwara and Kumbhalgarh.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Nathdwara",
+        "Kumbhalgarh",
+        "Marble"
+      ],
+      "explore": [
+        "Kumbhalgarh Fort",
+        "Shrinathji temple",
+        "Rajsamand Lake"
+      ],
+      "trivia": "Kumbhalgarh's wall is one of the longest continuous walls in the world.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_salumber",
+      "name": "Salumber",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A new district formed in 2023, south of Udaipur.",
+      "keywords": [
+        "Salumbar"
+      ],
+      "status": "active",
+      "famous_for": [
+        "Jaisamand Lake",
+        "Forests",
+        "Tribal culture"
+      ],
+      "explore": [
+        "Jaisamand Lake",
+        "Salumber palace",
+        "Forest drives"
+      ],
+      "trivia": "Jaisamand is one of the largest artificial lakes in Asia.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_sawai_madhopur",
+      "name": "Sawai Madhopur",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "Home to Ranthambore, one of India's best tiger reserves.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Ranthambore",
+        "Tigers",
+        "Guavas"
+      ],
+      "explore": [
+        "Ranthambore National Park",
+        "Ranthambore Fort",
+        "Trinetra Ganesh temple"
+      ],
+      "trivia": "Ranthambore Fort is a UNESCO World Heritage Site inside the tiger reserve.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_sikar",
+      "name": "Sikar",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "A Shekhawati district with painted havelis and coaching towns.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Shekhawati havelis",
+        "Khatu Shyam",
+        "Harshnath"
+      ],
+      "explore": [
+        "Khatu Shyam temple",
+        "Fatehpur havelis",
+        "Harshnath hill"
+      ],
+      "trivia": "Khatu Shyam ji temple draws huge crowds every Phalgun fair.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_sirohi",
+      "name": "Sirohi",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "Home to Mount Abu, Rajasthan's only hill station.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Mount Abu",
+        "Dilwara temples",
+        "Sirohi swords"
+      ],
+      "explore": [
+        "Dilwara Jain temples",
+        "Nakki Lake",
+        "Guru Shikhar"
+      ],
+      "trivia": "Guru Shikhar on Mount Abu is the highest point of the Aravallis.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_sri_ganganagar",
+      "name": "Sri Ganganagar",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "The food basket of Rajasthan, watered by the Gang canal.",
+      "keywords": [
+        "Ganganagar"
+      ],
+      "status": "active",
+      "famous_for": [
+        "Kinnow",
+        "Gang canal",
+        "Farming"
+      ],
+      "explore": [
+        "Gang canal",
+        "Kinnow orchards",
+        "Hindumalkot border"
+      ],
+      "trivia": "The Gang canal, built in 1927, turned desert into farmland.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_tonk",
+      "name": "Tonk",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "The Nawabi city of Rajasthan, known for its library and leatherwork.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Sunehri Kothi",
+        "Arabic library",
+        "Namda craft"
+      ],
+      "explore": [
+        "Sunehri Kothi",
+        "Maulana Abul Kalam Azad Institute",
+        "Bisalpur dam"
+      ],
+      "trivia": "Tonk's institute holds rare Arabic and Persian manuscripts.",
+      "content_status": "editorial"
+    },
+    {
+      "id": "district_rajasthan_udaipur",
+      "name": "Udaipur",
+      "state_id": "rajasthan",
+      "state_name": "Rajasthan",
+      "description": "The City of Lakes, with palaces reflected in the water.",
+      "keywords": [],
+      "status": "active",
+      "famous_for": [
+        "Lake Pichola",
+        "City Palace",
+        "Miniature painting"
+      ],
+      "explore": [
+        "City Palace",
+        "Lake Pichola boat ride",
+        "Sajjangarh Monsoon Palace"
+      ],
+      "trivia": "Udaipur's Lake Palace seems to float on Lake Pichola.",
+      "content_status": "editorial"
+    }
   ]
 }

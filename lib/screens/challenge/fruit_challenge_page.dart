@@ -19,6 +19,9 @@ import '../../widgets/achievement_card.dart';
 import '../../widgets/saved_challenge_button.dart';
 import '../../widgets/fruit_image.dart';
 import '../fruit/fruit_details_page.dart';
+import '../../widgets/share_kit.dart';
+import '../../widgets/category_share_cards.dart';
+import '../../services/india_map_repository.dart';
 
 // FRUIT CHALLENGE PAGE
 // =================================================================
@@ -114,9 +117,70 @@ class _FruitChallengePageState extends State<FruitChallengePage> {
     return Achievement.latestFor(widget.challenge.id, completedCount);
   }
 
+  /// Fruit data uses a few older state codes.
+  static const _fruitStateAliases = {
+    'CG': 'chhattisgarh',
+    'TS': 'telangana',
+    'UK': 'uttarakhand',
+  };
+
   List<Widget> get appBarActions => [
+    IconButton(
+      key: const ValueKey('fruits-share'),
+      tooltip: 'Share',
+      icon: const Icon(Icons.ios_share),
+      onPressed: _share,
+    ),
     SavedChallengeButton(challengeId: widget.challenge.id),
   ];
+
+  Future<void> _share() async {
+    final regions = await IndiaMapRepository.load();
+    final varieties = await ProgressService.getCompletedVarietyIds();
+    if (!mounted) return;
+    final tasted = [
+      for (final f in fruits)
+        if (completedFruitIds.contains(f.id)) f,
+    ];
+    final states = {
+      for (final f in tasted)
+        for (final r in f.states)
+          _fruitStateAliases[r.stateId] ??
+              IndiaMapRepository.sourceIds[r.stateId] ??
+              r.stateId,
+    };
+    final n = tasted.length;
+    await openShareCard(
+      context,
+      title: 'Share my fruits',
+      fileName: 'my-fruits-of-india.png',
+      shareText:
+          "I've tasted $n of India's ${fruits.length} fruits. Made with TriJar.",
+      empty: n == 0,
+      emptyLabel: 'Taste a fruit to share',
+      card: (format, branding) => IndiaMapShareCard(
+        format: format,
+        branding: branding,
+        title: 'My Fruits of India',
+        subtitle: 'Fruits I have tasted, and the states that grow them',
+        theme: themeFor(AppColors.orange, Icons.eco_outlined),
+        regions: regions,
+        states: states,
+        ratio: fruits.isEmpty ? 0 : n / fruits.length,
+        ringTitle: '$n ${n == 1 ? 'fruit' : 'fruits'} tasted',
+        ringDetail: 'grown across ${states.length} states',
+        fallback: [for (final f in tasted) f.name],
+        stats: [
+          ShareStat('$n', n == 1 ? 'Fruit' : 'Fruits'),
+          ShareStat(
+            '${varieties.length}',
+            varieties.length == 1 ? 'Variety' : 'Varieties',
+          ),
+          ShareStat('${states.length}', 'States'),
+        ],
+      ),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -166,7 +230,8 @@ class _FruitChallengePageState extends State<FruitChallengePage> {
             ProgressCard(
               prominent: true,
               title: 'Your progress',
-              summary: '$completedCount / ${fruits.length} fruits explored',
+              summary:
+                  '$completedCount of ${fruits.length} ${widget.challenge.progressVerb}',
               progress: progress,
             ),
             const SizedBox(height: 8),

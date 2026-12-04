@@ -5,138 +5,306 @@
       "name": "Alappuzha",
       "state_id": "kerala",
       "state_name": "Kerala",
-      "description": "Alappuzha is a district of Kerala.",
+      "description": "The Venice of the East, famous for backwaters and boat races.",
       "keywords": [
         "Alleppey"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Backwaters",
+        "Houseboats",
+        "Snake boat races"
+      ],
+      "explore": [
+        "Houseboat cruise",
+        "Nehru Trophy Boat Race",
+        "Marari beach"
+      ],
+      "trivia": "The Nehru Trophy Boat Race is held on Punnamada lake.",
+      "content_status": "editorial"
     },
     {
       "id": "district_kerala_ernakulam",
       "name": "Ernakulam",
       "state_id": "kerala",
       "state_name": "Kerala",
-      "description": "Ernakulam is a district of Kerala.",
+      "description": "Home to Kochi, Kerala's busiest port city.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Fort Kochi",
+        "Chinese fishing nets",
+        "Spices"
+      ],
+      "explore": [
+        "Fort Kochi",
+        "Mattancherry Palace",
+        "Kochi-Muziris Biennale"
+      ],
+      "trivia": "Kochi hosts India's biggest contemporary art biennale.",
+      "content_status": "editorial"
     },
     {
       "id": "district_kerala_idukki",
       "name": "Idukki",
       "state_id": "kerala",
       "state_name": "Kerala",
-      "description": "Idukki is a district of Kerala.",
+      "description": "A hilly district of tea gardens and spice farms.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Munnar",
+        "Tea",
+        "Idukki arch dam"
+      ],
+      "explore": [
+        "Munnar",
+        "Eravikulam National Park",
+        "Thekkady"
+      ],
+      "trivia": "Neelakurinji flowers bloom in Munnar once every 12 years.",
+      "content_status": "editorial"
     },
     {
       "id": "district_kerala_kannur",
       "name": "Kannur",
       "state_id": "kerala",
       "state_name": "Kerala",
-      "description": "Kannur is a district of Kerala.",
+      "description": "The land of looms and lores, famous for Theyyam.",
       "keywords": [
         "Cannanore"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Theyyam",
+        "Handlooms",
+        "Beaches"
+      ],
+      "explore": [
+        "Theyyam performances",
+        "St Angelo fort",
+        "Muzhappilangad drive-in beach"
+      ],
+      "trivia": "Muzhappilangad is one of Asia's longest drive-in beaches.",
+      "content_status": "editorial"
     },
     {
       "id": "district_kerala_kasaragod",
       "name": "Kasaragod",
       "state_id": "kerala",
       "state_name": "Kerala",
-      "description": "Kasaragod is a district of Kerala.",
+      "description": "Kerala's northernmost district with a big fort.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bekal fort",
+        "Theyyam",
+        "Languages"
+      ],
+      "explore": [
+        "Bekal fort",
+        "Ananthapura lake temple",
+        "Ranipuram"
+      ],
+      "trivia": "Kasaragod is known as the land of seven languages.",
+      "content_status": "editorial"
     },
     {
       "id": "district_kerala_kollam",
       "name": "Kollam",
       "state_id": "kerala",
       "state_name": "Kerala",
-      "description": "Kollam is a district of Kerala.",
+      "description": "An old port town with cashews and backwaters.",
       "keywords": [
         "Quilon"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Cashew",
+        "Ashtamudi lake",
+        "Coir"
+      ],
+      "explore": [
+        "Ashtamudi lake",
+        "Jatayu Earth's Center",
+        "Thangassery"
+      ],
+      "trivia": "Jatayu Earth's Center has one of the world's largest bird sculptures.",
+      "content_status": "editorial"
     },
     {
       "id": "district_kerala_kottayam",
       "name": "Kottayam",
       "state_id": "kerala",
       "state_name": "Kerala",
-      "description": "Kottayam is a district of Kerala.",
+      "description": "The land of letters, lakes and latex.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rubber",
+        "Kumarakom",
+        "Literacy"
+      ],
+      "explore": [
+        "Kumarakom bird sanctuary",
+        "Vembanad lake",
+        "Ettumanoor temple"
+      ],
+      "trivia": "Kottayam was India's first fully literate town.",
+      "content_status": "editorial"
     },
     {
       "id": "district_kerala_kozhikode",
       "name": "Kozhikode",
       "state_id": "kerala",
       "state_name": "Kerala",
-      "description": "Kozhikode is a district of Kerala.",
+      "description": "A city of spices, history and halwa.",
       "keywords": [
         "Calicut"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kozhikode halwa",
+        "Vasco da Gama landing",
+        "Beach"
+      ],
+      "explore": [
+        "Kappad beach",
+        "Mishkal mosque",
+        "Kozhikode beach"
+      ],
+      "trivia": "Vasco da Gama landed at Kappad in 1498.",
+      "content_status": "editorial"
     },
     {
       "id": "district_kerala_malappuram",
       "name": "Malappuram",
       "state_id": "kerala",
       "state_name": "Kerala",
-      "description": "Malappuram is a district of Kerala.",
+      "description": "A district of football, mosques and temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Football",
+        "Kottakkal Ayurveda",
+        "History"
+      ],
+      "explore": [
+        "Kottakkal Arya Vaidya Sala",
+        "Kadalundi bird sanctuary",
+        "Thirunavaya"
+      ],
+      "trivia": "Malappuram is famous for its love of football.",
+      "content_status": "editorial"
     },
     {
       "id": "district_kerala_palakkad",
       "name": "Palakkad",
       "state_id": "kerala",
       "state_name": "Kerala",
-      "description": "Palakkad is a district of Kerala.",
+      "description": "The gateway to Kerala through the Western Ghats.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Palakkad gap",
+        "Rice",
+        "Silent Valley"
+      ],
+      "explore": [
+        "Silent Valley National Park",
+        "Palakkad fort",
+        "Malampuzha dam"
+      ],
+      "trivia": "The Palakkad gap is the biggest break in the Western Ghats.",
+      "content_status": "editorial"
     },
     {
       "id": "district_kerala_pathanamthitta",
       "name": "Pathanamthitta",
       "state_id": "kerala",
       "state_name": "Kerala",
-      "description": "Pathanamthitta is a district of Kerala.",
+      "description": "A hilly district with the Sabarimala temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sabarimala",
+        "Aranmula mirror",
+        "Forests"
+      ],
+      "explore": [
+        "Sabarimala",
+        "Aranmula boat race",
+        "Gavi"
+      ],
+      "trivia": "Aranmula mirrors are made of metal, not glass.",
+      "content_status": "editorial"
     },
     {
       "id": "district_kerala_thiruvananthapuram",
       "name": "Thiruvananthapuram",
       "state_id": "kerala",
       "state_name": "Kerala",
-      "description": "Thiruvananthapuram is a district of Kerala.",
+      "description": "Kerala's capital with temples and beaches.",
       "keywords": [
         "Trivandrum"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Padmanabhaswamy temple",
+        "Kovalam",
+        "Varkala"
+      ],
+      "explore": [
+        "Kovalam beach",
+        "Padmanabhaswamy temple",
+        "Varkala cliffs"
+      ],
+      "trivia": "Padmanabhaswamy temple holds one of the world's richest temple treasures.",
+      "content_status": "editorial"
     },
     {
       "id": "district_kerala_thrissur",
       "name": "Thrissur",
       "state_id": "kerala",
       "state_name": "Kerala",
-      "description": "Thrissur is a district of Kerala.",
+      "description": "The cultural capital of Kerala, famous for Thrissur Pooram.",
       "keywords": [
         "Trichur"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Thrissur Pooram",
+        "Guruvayur",
+        "Elephants"
+      ],
+      "explore": [
+        "Thrissur Pooram",
+        "Athirappilly falls",
+        "Guruvayur temple"
+      ],
+      "trivia": "Athirappilly is called the Niagara of India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_kerala_wayanad",
       "name": "Wayanad",
       "state_id": "kerala",
       "state_name": "Kerala",
-      "description": "Wayanad is a district of Kerala.",
+      "description": "A green, hilly district with caves and spice farms.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Edakkal caves",
+        "Spices",
+        "Wildlife"
+      ],
+      "explore": [
+        "Edakkal caves",
+        "Chembra peak",
+        "Banasura Sagar dam"
+      ],
+      "trivia": "Edakkal caves have carvings thousands of years old.",
+      "content_status": "editorial"
     }
   ]
 }

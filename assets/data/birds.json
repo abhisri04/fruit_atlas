@@ -1,0 +1,5281 @@
+{
+  "challenge_id": "india_birds",
+  "version": 1,
+  "groups": [
+    "Garden & city",
+    "Wetland & water",
+    "Forest",
+    "Fields & grassland",
+    "Birds of prey",
+    "Mountains",
+    "Coast & islands"
+  ],
+  "sizes": [
+    "Sparrow-sized",
+    "Myna-sized",
+    "Crow-sized",
+    "Bigger than a crow"
+  ],
+  "seasons": [
+    "Lives here all year",
+    "Winter visitor",
+    "Summer visitor",
+    "Passes through"
+  ],
+  "regions": [
+    "All India",
+    "North",
+    "South",
+    "East",
+    "West",
+    "Central",
+    "Northeast",
+    "Himalayas",
+    "Islands"
+  ],
+  "statuses": [
+    "Least concern",
+    "Near threatened",
+    "Vulnerable",
+    "Endangered",
+    "Critically endangered"
+  ],
+  "items": [
+    {
+      "id": "bird_house_sparrow",
+      "challenge_id": "india_birds",
+      "name": "House Sparrow",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Passer domesticus",
+      "about": "Males have a grey crown and black bib; females are plain brown.",
+      "aliases": [
+        "Gauraiya"
+      ],
+      "howToSteps": [
+        "Males have a grey crown and black bib; females are plain brown.",
+        "Listen for: Busy chirps: 'chirrup, chirrup'."
+      ],
+      "keywords": [
+        "house sparrow",
+        "gauraiya",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Gauraiya",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Gauraiya",
+        "group": "Garden & city",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Males have a grey crown and black bib; females are plain brown.",
+        "call": "Busy chirps: 'chirrup, chirrup'.",
+        "fact": "World Sparrow Day is on 20 March, after numbers fell in big cities.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_common_myna",
+      "challenge_id": "india_birds",
+      "name": "Common Myna",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Acridotheres tristis",
+      "about": "Brown body, yellow bill, legs and eye patch; white wing patches flash in flight.",
+      "aliases": [
+        "Maina"
+      ],
+      "howToSteps": [
+        "Brown body, yellow bill, legs and eye patch; white wing patches flash in flight.",
+        "Listen for: Noisy chatter, gurgles and whistles; it can copy other sounds."
+      ],
+      "keywords": [
+        "common myna",
+        "maina",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Maina",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Maina",
+        "group": "Garden & city",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Brown body, yellow bill, legs and eye patch; white wing patches flash in flight.",
+        "call": "Noisy chatter, gurgles and whistles; it can copy other sounds.",
+        "fact": "Mynas often pair for life and walk instead of hopping.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_house_crow",
+      "challenge_id": "india_birds",
+      "name": "House Crow",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Corvus splendens",
+      "about": "Black with a grey neck and chest.",
+      "aliases": [
+        "Kauwa"
+      ],
+      "howToSteps": [
+        "Black with a grey neck and chest.",
+        "Listen for: A flat 'kaaw-kaaw'."
+      ],
+      "keywords": [
+        "house crow",
+        "kauwa",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Kauwa",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Crow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Kauwa",
+        "group": "Garden & city",
+        "size": "Crow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Black with a grey neck and chest.",
+        "call": "A flat 'kaaw-kaaw'.",
+        "fact": "Crows recognise human faces and remember people who were unkind to them.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_rock_pigeon",
+      "challenge_id": "india_birds",
+      "name": "Rock Pigeon",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Columba livia",
+      "about": "Blue-grey with two black wing bars and a shiny green-purple neck.",
+      "aliases": [
+        "Kabutar"
+      ],
+      "howToSteps": [
+        "Blue-grey with two black wing bars and a shiny green-purple neck.",
+        "Listen for: A soft 'gutr-goo'."
+      ],
+      "keywords": [
+        "rock pigeon",
+        "kabutar",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Kabutar",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Kabutar",
+        "group": "Garden & city",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Blue-grey with two black wing bars and a shiny green-purple neck.",
+        "call": "A soft 'gutr-goo'.",
+        "fact": "Pigeons can find their way home from hundreds of kilometres away.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_rose_ringed_parakeet",
+      "challenge_id": "india_birds",
+      "name": "Rose-ringed Parakeet",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Psittacula krameri",
+      "about": "Bright green with a red hooked bill; males have a black and pink neck ring.",
+      "aliases": [
+        "Tota"
+      ],
+      "howToSteps": [
+        "Bright green with a red hooked bill; males have a black and pink neck ring.",
+        "Listen for: A shrill 'kee-ak' in flight."
+      ],
+      "keywords": [
+        "rose-ringed parakeet",
+        "tota",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Tota",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Tota",
+        "group": "Garden & city",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Bright green with a red hooked bill; males have a black and pink neck ring.",
+        "call": "A shrill 'kee-ak' in flight.",
+        "fact": "Escaped pets now live wild in London, Amsterdam and Tokyo.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_asian_koel",
+      "challenge_id": "india_birds",
+      "name": "Asian Koel",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Eudynamys scolopaceus",
+      "about": "Males are glossy black with red eyes; females are brown with white spots.",
+      "aliases": [
+        "Koyal"
+      ],
+      "howToSteps": [
+        "Males are glossy black with red eyes; females are brown with white spots.",
+        "Listen for: A rising 'ku-oo, ku-oo' that gets faster, loudest in summer."
+      ],
+      "keywords": [
+        "asian koel",
+        "koyal",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Koyal",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Crow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Koyal",
+        "group": "Garden & city",
+        "size": "Crow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Males are glossy black with red eyes; females are brown with white spots.",
+        "call": "A rising 'ku-oo, ku-oo' that gets faster, loudest in summer.",
+        "fact": "The koel lays its eggs in crows' nests and lets the crows raise its chicks.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_red_vented_bulbul",
+      "challenge_id": "india_birds",
+      "name": "Red-vented Bulbul",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Pycnonotus cafer",
+      "about": "Dark crested head and a red patch under the tail.",
+      "aliases": [
+        "Bulbul"
+      ],
+      "howToSteps": [
+        "Dark crested head and a red patch under the tail.",
+        "Listen for: Cheerful 'be-care-ful' notes."
+      ],
+      "keywords": [
+        "red-vented bulbul",
+        "bulbul",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Bulbul",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Bulbul",
+        "group": "Garden & city",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Dark crested head and a red patch under the tail.",
+        "call": "Cheerful 'be-care-ful' notes.",
+        "fact": "It is one of the most common birds in Indian gardens.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_red_whiskered_bulbul",
+      "challenge_id": "india_birds",
+      "name": "Red-whiskered Bulbul",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Pycnonotus jocosus",
+      "about": "Tall pointed black crest, red cheek patch and white throat.",
+      "aliases": [
+        "Sipahi bulbul"
+      ],
+      "howToSteps": [
+        "Tall pointed black crest, red cheek patch and white throat.",
+        "Listen for: A rolling 'kink-a-joo'."
+      ],
+      "keywords": [
+        "red-whiskered bulbul",
+        "sipahi bulbul",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Sipahi bulbul",
+        "Where": "South, West, Northeast, East",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Sipahi bulbul",
+        "group": "Garden & city",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "South",
+          "West",
+          "Northeast",
+          "East"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Tall pointed black crest, red cheek patch and white throat.",
+        "call": "A rolling 'kink-a-joo'.",
+        "fact": "Its pointed crest makes it look like a little soldier: 'sipahi'.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_oriental_magpie_robin",
+      "challenge_id": "india_birds",
+      "name": "Oriental Magpie-Robin",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Copsychus saularis",
+      "about": "Black and white; often holds its tail up straight.",
+      "aliases": [
+        "Dayal"
+      ],
+      "howToSteps": [
+        "Black and white; often holds its tail up straight.",
+        "Listen for: Rich, varied whistling songs at dawn."
+      ],
+      "keywords": [
+        "oriental magpie-robin",
+        "dayal",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Dayal",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Dayal",
+        "group": "Garden & city",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Black and white; often holds its tail up straight.",
+        "call": "Rich, varied whistling songs at dawn.",
+        "fact": "It's the national bird of Bangladesh.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_indian_robin",
+      "challenge_id": "india_birds",
+      "name": "Indian Robin",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Saxicoloides fulicatus",
+      "about": "Males are black with a white wing patch and chestnut under the cocked tail.",
+      "aliases": [
+        "Kalchuri"
+      ],
+      "howToSteps": [
+        "Males are black with a white wing patch and chestnut under the cocked tail.",
+        "Listen for: A short, sweet warble."
+      ],
+      "keywords": [
+        "indian robin",
+        "kalchuri",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Kalchuri",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Kalchuri",
+        "group": "Garden & city",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Males are black with a white wing patch and chestnut under the cocked tail.",
+        "call": "A short, sweet warble.",
+        "fact": "It flicks its tail up over its back as it hops about.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_purple_sunbird",
+      "challenge_id": "india_birds",
+      "name": "Purple Sunbird",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Cinnyris asiaticus",
+      "about": "Tiny with a curved bill; breeding males are glossy purple-black.",
+      "aliases": [
+        "Shakarkhora"
+      ],
+      "howToSteps": [
+        "Tiny with a curved bill; breeding males are glossy purple-black.",
+        "Listen for: Sharp 'chweet' notes."
+      ],
+      "keywords": [
+        "purple sunbird",
+        "shakarkhora",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Shakarkhora",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Shakarkhora",
+        "group": "Garden & city",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Tiny with a curved bill; breeding males are glossy purple-black.",
+        "call": "Sharp 'chweet' notes.",
+        "fact": "Sunbirds sip nectar like hummingbirds, though they usually perch to feed.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_common_tailorbird",
+      "challenge_id": "india_birds",
+      "name": "Common Tailorbird",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Orthotomus sutorius",
+      "about": "Small and green with a rusty cap and upright tail.",
+      "aliases": [
+        "Darzi"
+      ],
+      "howToSteps": [
+        "Small and green with a rusty cap and upright tail.",
+        "Listen for: A loud, repeated 'towit-towit'."
+      ],
+      "keywords": [
+        "common tailorbird",
+        "darzi",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Darzi",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Darzi",
+        "group": "Garden & city",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Small and green with a rusty cap and upright tail.",
+        "call": "A loud, repeated 'towit-towit'.",
+        "fact": "It stitches leaves together with spider silk to make a nest pouch.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_spotted_owlet",
+      "challenge_id": "india_birds",
+      "name": "Spotted Owlet",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Athene brama",
+      "about": "A small owl with white spots and big yellow eyes, often in old trees.",
+      "aliases": [
+        "Khusattiya"
+      ],
+      "howToSteps": [
+        "A small owl with white spots and big yellow eyes, often in old trees.",
+        "Listen for: Squabbling chatter at dusk."
+      ],
+      "keywords": [
+        "spotted owlet",
+        "khusattiya",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Khusattiya",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Khusattiya",
+        "group": "Garden & city",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "A small owl with white spots and big yellow eyes, often in old trees.",
+        "call": "Squabbling chatter at dusk.",
+        "fact": "Pairs huddle together in tree holes during the day.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_coppersmith_barbet",
+      "challenge_id": "india_birds",
+      "name": "Coppersmith Barbet",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Psilopogon haemacephalus",
+      "about": "Green with a red forehead, yellow throat and streaked belly.",
+      "aliases": [
+        "Chhota basanta"
+      ],
+      "howToSteps": [
+        "Green with a red forehead, yellow throat and streaked belly.",
+        "Listen for: A steady 'tuk-tuk-tuk', like a coppersmith hammering."
+      ],
+      "keywords": [
+        "coppersmith barbet",
+        "chhota basanta",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Chhota basanta",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Chhota basanta",
+        "group": "Garden & city",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Green with a red forehead, yellow throat and streaked belly.",
+        "call": "A steady 'tuk-tuk-tuk', like a coppersmith hammering.",
+        "fact": "It calls for hours in the hot season and turns its head so the sound seems to move.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_indian_grey_hornbill",
+      "challenge_id": "india_birds",
+      "name": "Indian Grey Hornbill",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Ocyceros birostris",
+      "about": "Grey with a long curved bill and a small casque on top.",
+      "aliases": [
+        "Dhanesh"
+      ],
+      "howToSteps": [
+        "Grey with a long curved bill and a small casque on top.",
+        "Listen for: Squealing 'kee' calls."
+      ],
+      "keywords": [
+        "indian grey hornbill",
+        "dhanesh",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Dhanesh",
+        "Where": "North, Central, West, South, East",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Crow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Dhanesh",
+        "group": "Garden & city",
+        "size": "Crow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "North",
+          "Central",
+          "West",
+          "South",
+          "East"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Grey with a long curved bill and a small casque on top.",
+        "call": "Squealing 'kee' calls.",
+        "fact": "The female seals herself inside a tree hole to nest, and the male feeds her through a slit.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_black_drongo",
+      "challenge_id": "india_birds",
+      "name": "Black Drongo",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Dicrurus macrocercus",
+      "about": "Glossy black with a long forked tail; often perches on wires or cattle.",
+      "aliases": [
+        "Kotwal"
+      ],
+      "howToSteps": [
+        "Glossy black with a long forked tail; often perches on wires or cattle.",
+        "Listen for: Harsh 'ti-tiu' calls."
+      ],
+      "keywords": [
+        "black drongo",
+        "kotwal",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Kotwal",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Kotwal",
+        "group": "Garden & city",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Glossy black with a long forked tail; often perches on wires or cattle.",
+        "call": "Harsh 'ti-tiu' calls.",
+        "fact": "It's called 'kotwal' (policeman) because it chases away crows and even eagles.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_greater_coucal",
+      "challenge_id": "india_birds",
+      "name": "Greater Coucal",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Centropus sinensis",
+      "about": "Black with chestnut wings and red eyes; walks through bushes.",
+      "aliases": [
+        "Mahoka"
+      ],
+      "howToSteps": [
+        "Black with chestnut wings and red eyes; walks through bushes.",
+        "Listen for: Deep, booming 'hoop-hoop-hoop'."
+      ],
+      "keywords": [
+        "greater coucal",
+        "mahoka",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Mahoka",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Crow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Mahoka",
+        "group": "Garden & city",
+        "size": "Crow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Black with chestnut wings and red eyes; walks through bushes.",
+        "call": "Deep, booming 'hoop-hoop-hoop'.",
+        "fact": "It's also called the crow-pheasant, though it's really a cuckoo.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_jungle_babbler",
+      "challenge_id": "india_birds",
+      "name": "Jungle Babbler",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Argya striata",
+      "about": "Untidy grey-brown with a pale eye, always in noisy groups.",
+      "aliases": [
+        "Satbhai"
+      ],
+      "howToSteps": [
+        "Untidy grey-brown with a pale eye, always in noisy groups.",
+        "Listen for: Constant squeaky chatter."
+      ],
+      "keywords": [
+        "jungle babbler",
+        "satbhai",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Satbhai",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Satbhai",
+        "group": "Garden & city",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Untidy grey-brown with a pale eye, always in noisy groups.",
+        "call": "Constant squeaky chatter.",
+        "fact": "'Satbhai' means seven brothers: they usually move in groups of about seven.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_ashy_prinia",
+      "challenge_id": "india_birds",
+      "name": "Ashy Prinia",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Prinia socialis",
+      "about": "Tiny, grey above and buff below, with a long tail it flicks up.",
+      "aliases": [
+        "Phutki"
+      ],
+      "howToSteps": [
+        "Tiny, grey above and buff below, with a long tail it flicks up.",
+        "Listen for: A loud 'jimmy-jimmy-jimmy'."
+      ],
+      "keywords": [
+        "ashy prinia",
+        "phutki",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Phutki",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Phutki",
+        "group": "Garden & city",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Tiny, grey above and buff below, with a long tail it flicks up.",
+        "call": "A loud 'jimmy-jimmy-jimmy'.",
+        "fact": "It's one of the loudest birds for its size in any garden.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_laughing_dove",
+      "challenge_id": "india_birds",
+      "name": "Laughing Dove",
+      "category": "Garden & city",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Spilopelia senegalensis",
+      "about": "Pinkish-brown with a chequered neck.",
+      "aliases": [
+        "Chhoti fakhta"
+      ],
+      "howToSteps": [
+        "Pinkish-brown with a chequered neck.",
+        "Listen for: A soft, bubbling 'coo-coo-coo-coo'."
+      ],
+      "keywords": [
+        "laughing dove",
+        "chhoti fakhta",
+        "bird",
+        "garden & city"
+      ],
+      "metadata": {
+        "Indian name": "Chhoti fakhta",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Garden & city",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Chhoti fakhta",
+        "group": "Garden & city",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Pinkish-brown with a chequered neck.",
+        "call": "A soft, bubbling 'coo-coo-coo-coo'.",
+        "fact": "Its call sounds like quiet laughter, which gives it its name.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_white_throated_kingfisher",
+      "challenge_id": "india_birds",
+      "name": "White-throated Kingfisher",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Halcyon smyrnensis",
+      "about": "Electric blue back, chocolate head, white throat and a big red bill.",
+      "aliases": [
+        "Kilkila"
+      ],
+      "howToSteps": [
+        "Electric blue back, chocolate head, white throat and a big red bill.",
+        "Listen for: A loud laughing rattle."
+      ],
+      "keywords": [
+        "white-throated kingfisher",
+        "kilkila",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Kilkila",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Kilkila",
+        "group": "Wetland & water",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Electric blue back, chocolate head, white throat and a big red bill.",
+        "call": "A loud laughing rattle.",
+        "fact": "It eats lizards and insects too, so you'll see it far from water.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_common_kingfisher",
+      "challenge_id": "india_birds",
+      "name": "Common Kingfisher",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Alcedo atthis",
+      "about": "Tiny, bright blue and orange, sitting very still over water.",
+      "aliases": [
+        "Chhota kilkila"
+      ],
+      "howToSteps": [
+        "Tiny, bright blue and orange, sitting very still over water.",
+        "Listen for: A sharp, high 'tsee'."
+      ],
+      "keywords": [
+        "common kingfisher",
+        "chhota kilkila",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Chhota kilkila",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Chhota kilkila",
+        "group": "Wetland & water",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Tiny, bright blue and orange, sitting very still over water.",
+        "call": "A sharp, high 'tsee'.",
+        "fact": "Its beak shape inspired the nose of Japan's bullet trains.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_pied_kingfisher",
+      "challenge_id": "india_birds",
+      "name": "Pied Kingfisher",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Ceryle rudis",
+      "about": "Black and white, hovering in one spot over water before diving.",
+      "aliases": [
+        "Kilkila"
+      ],
+      "howToSteps": [
+        "Black and white, hovering in one spot over water before diving.",
+        "Listen for: Sharp 'chirruk' calls."
+      ],
+      "keywords": [
+        "pied kingfisher",
+        "kilkila",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Kilkila",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Kilkila",
+        "group": "Wetland & water",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Black and white, hovering in one spot over water before diving.",
+        "call": "Sharp 'chirruk' calls.",
+        "fact": "It's one of the few birds that can hover in place to fish.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_indian_pond_heron",
+      "challenge_id": "india_birds",
+      "name": "Indian Pond Heron",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Ardeola grayii",
+      "about": "Brown and streaky when still, but flashes pure white wings when it flies.",
+      "aliases": [
+        "Andha bagla"
+      ],
+      "howToSteps": [
+        "Brown and streaky when still, but flashes pure white wings when it flies.",
+        "Listen for: A harsh croak when disturbed."
+      ],
+      "keywords": [
+        "indian pond heron",
+        "andha bagla",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Andha bagla",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Andha bagla",
+        "group": "Wetland & water",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Brown and streaky when still, but flashes pure white wings when it flies.",
+        "call": "A harsh croak when disturbed.",
+        "fact": "It's called 'blind heron' because it sits so still you can walk right up to it.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_cattle_egret",
+      "challenge_id": "india_birds",
+      "name": "Cattle Egret",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Bubulcus ibis",
+      "about": "White with a yellow bill; orange plumes in the breeding season.",
+      "aliases": [
+        "Bagla"
+      ],
+      "howToSteps": [
+        "White with a yellow bill; orange plumes in the breeding season.",
+        "Listen for: Quiet croaks."
+      ],
+      "keywords": [
+        "cattle egret",
+        "bagla",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Bagla",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Bagla",
+        "group": "Wetland & water",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "White with a yellow bill; orange plumes in the breeding season.",
+        "call": "Quiet croaks.",
+        "fact": "It follows cows and tractors to catch the insects they stir up.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_little_egret",
+      "challenge_id": "india_birds",
+      "name": "Little Egret",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Egretta garzetta",
+      "about": "Slim and white with a black bill, black legs and yellow feet.",
+      "aliases": [
+        "Karchiya bagla"
+      ],
+      "howToSteps": [
+        "Slim and white with a black bill, black legs and yellow feet.",
+        "Listen for: A rough croak."
+      ],
+      "keywords": [
+        "little egret",
+        "karchiya bagla",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Karchiya bagla",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Crow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Karchiya bagla",
+        "group": "Wetland & water",
+        "size": "Crow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Slim and white with a black bill, black legs and yellow feet.",
+        "call": "A rough croak.",
+        "fact": "It shuffles its yellow feet in the water to flush out fish.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_grey_heron",
+      "challenge_id": "india_birds",
+      "name": "Grey Heron",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Ardea cinerea",
+      "about": "Tall and grey with a black stripe over the eye.",
+      "aliases": [
+        "Anjan"
+      ],
+      "howToSteps": [
+        "Tall and grey with a black stripe over the eye.",
+        "Listen for: A loud 'fraank'."
+      ],
+      "keywords": [
+        "grey heron",
+        "anjan",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Anjan",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Bigger than a crow",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Anjan",
+        "group": "Wetland & water",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Tall and grey with a black stripe over the eye.",
+        "call": "A loud 'fraank'.",
+        "fact": "It can stand perfectly still for an hour waiting for a fish.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_little_cormorant",
+      "challenge_id": "india_birds",
+      "name": "Little Cormorant",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Microcarbo niger",
+      "about": "Small and black, often perched with its wings spread out to dry.",
+      "aliases": [
+        "Chhota pankaua"
+      ],
+      "howToSteps": [
+        "Small and black, often perched with its wings spread out to dry.",
+        "Listen for: Grunts at the nest."
+      ],
+      "keywords": [
+        "little cormorant",
+        "chhota pankaua",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Chhota pankaua",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Chhota pankaua",
+        "group": "Wetland & water",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Small and black, often perched with its wings spread out to dry.",
+        "call": "Grunts at the nest.",
+        "fact": "Cormorant feathers soak up water, so it dives well but must dry off afterwards.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_oriental_darter",
+      "challenge_id": "india_birds",
+      "name": "Oriental Darter",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Anhinga melanogaster",
+      "about": "Long thin snake-like neck; swims with only its head above water.",
+      "aliases": [
+        "Banwa"
+      ],
+      "howToSteps": [
+        "Long thin snake-like neck; swims with only its head above water.",
+        "Listen for: Croaks and clicks."
+      ],
+      "keywords": [
+        "oriental darter",
+        "banwa",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Banwa",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Bigger than a crow",
+        "Status": "Near threatened"
+      },
+      "bird": {
+        "local": "Banwa",
+        "group": "Wetland & water",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Near threatened",
+        "rarity": "Uncommon",
+        "identify": "Long thin snake-like neck; swims with only its head above water.",
+        "call": "Croaks and clicks.",
+        "fact": "It's nicknamed the snake bird for the way it swims.",
+        "places": [
+          {
+            "name": "Keoladeo",
+            "heritage_id": "heritage_keoladeo_national_park"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_white_breasted_waterhen",
+      "challenge_id": "india_birds",
+      "name": "White-breasted Waterhen",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Amaurornis phoenicurus",
+      "about": "Dark grey above, white face and breast, and rusty under the tail.",
+      "aliases": [
+        "Jal murgi"
+      ],
+      "howToSteps": [
+        "Dark grey above, white face and breast, and rusty under the tail.",
+        "Listen for: Loud, strange croaks at dusk: 'kr-kwaak'."
+      ],
+      "keywords": [
+        "white-breasted waterhen",
+        "jal murgi",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Jal murgi",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Jal murgi",
+        "group": "Wetland & water",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Dark grey above, white face and breast, and rusty under the tail.",
+        "call": "Loud, strange croaks at dusk: 'kr-kwaak'.",
+        "fact": "It walks on floating plants with its long toes.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_red_wattled_lapwing",
+      "challenge_id": "india_birds",
+      "name": "Red-wattled Lapwing",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Vanellus indicus",
+      "about": "Black, white and brown with a red face patch and long yellow legs.",
+      "aliases": [
+        "Titeeri"
+      ],
+      "howToSteps": [
+        "Black, white and brown with a red face patch and long yellow legs.",
+        "Listen for: An alarm call that sounds like 'did-he-do-it?'."
+      ],
+      "keywords": [
+        "red-wattled lapwing",
+        "titeeri",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Titeeri",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Titeeri",
+        "group": "Wetland & water",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Black, white and brown with a red face patch and long yellow legs.",
+        "call": "An alarm call that sounds like 'did-he-do-it?'.",
+        "fact": "It lays its eggs on bare ground and loudly dive-bombs anyone who comes close.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_black_winged_stilt",
+      "challenge_id": "india_birds",
+      "name": "Black-winged Stilt",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Himantopus himantopus",
+      "about": "Black and white with extremely long pink legs.",
+      "aliases": [
+        "Gaj paon"
+      ],
+      "howToSteps": [
+        "Black and white with extremely long pink legs.",
+        "Listen for: Yapping 'kek-kek' calls."
+      ],
+      "keywords": [
+        "black-winged stilt",
+        "gaj paon",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Gaj paon",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Gaj paon",
+        "group": "Wetland & water",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Black and white with extremely long pink legs.",
+        "call": "Yapping 'kek-kek' calls.",
+        "fact": "For its size, it has some of the longest legs of any bird.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_indian_spot_billed_duck",
+      "challenge_id": "india_birds",
+      "name": "Indian Spot-billed Duck",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Anas poecilorhyncha",
+      "about": "Scaly brown with a black bill tipped bright yellow.",
+      "aliases": [
+        "Garmpai"
+      ],
+      "howToSteps": [
+        "Scaly brown with a black bill tipped bright yellow.",
+        "Listen for: A loud 'quack'."
+      ],
+      "keywords": [
+        "indian spot-billed duck",
+        "garmpai",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Garmpai",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Crow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Garmpai",
+        "group": "Wetland & water",
+        "size": "Crow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Scaly brown with a black bill tipped bright yellow.",
+        "call": "A loud 'quack'.",
+        "fact": "It's one of the few ducks that stays in India all year.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_painted_stork",
+      "challenge_id": "india_birds",
+      "name": "Painted Stork",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Mycteria leucocephala",
+      "about": "White with pink back feathers, a black chest band and a long yellow bill.",
+      "aliases": [
+        "Janghil"
+      ],
+      "howToSteps": [
+        "White with pink back feathers, a black chest band and a long yellow bill.",
+        "Listen for: Mostly silent; clatters its bill at the nest."
+      ],
+      "keywords": [
+        "painted stork",
+        "janghil",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Janghil",
+        "Where": "North, West, Central, South",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Bigger than a crow",
+        "Status": "Near threatened"
+      },
+      "bird": {
+        "local": "Janghil",
+        "group": "Wetland & water",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "North",
+          "West",
+          "Central",
+          "South"
+        ],
+        "iucn": "Near threatened",
+        "rarity": "Uncommon",
+        "identify": "White with pink back feathers, a black chest band and a long yellow bill.",
+        "call": "Mostly silent; clatters its bill at the nest.",
+        "fact": "Thousands nest together in the trees of Keoladeo each monsoon.",
+        "places": [
+          {
+            "name": "Keoladeo",
+            "heritage_id": "heritage_keoladeo_national_park"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_asian_openbill",
+      "challenge_id": "india_birds",
+      "name": "Asian Openbill",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Anastomus oscitans",
+      "about": "Greyish-white stork with a gap between the two halves of its bill.",
+      "aliases": [
+        "Ghonghila"
+      ],
+      "howToSteps": [
+        "Greyish-white stork with a gap between the two halves of its bill.",
+        "Listen for: Mostly silent."
+      ],
+      "keywords": [
+        "asian openbill",
+        "ghonghila",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Ghonghila",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Bigger than a crow",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Ghonghila",
+        "group": "Wetland & water",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Greyish-white stork with a gap between the two halves of its bill.",
+        "call": "Mostly silent.",
+        "fact": "The gap in its bill helps it hold snails while it pulls them out.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_black_headed_ibis",
+      "challenge_id": "india_birds",
+      "name": "Black-headed Ibis",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Threskiornis melanocephalus",
+      "about": "White body, bare black head and a long down-curved black bill.",
+      "aliases": [
+        "Safed baza"
+      ],
+      "howToSteps": [
+        "White body, bare black head and a long down-curved black bill.",
+        "Listen for: Mostly silent."
+      ],
+      "keywords": [
+        "black-headed ibis",
+        "safed baza",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Safed baza",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Bigger than a crow",
+        "Status": "Near threatened"
+      },
+      "bird": {
+        "local": "Safed baza",
+        "group": "Wetland & water",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Near threatened",
+        "rarity": "Common",
+        "identify": "White body, bare black head and a long down-curved black bill.",
+        "call": "Mostly silent.",
+        "fact": "It feeds by probing mud with its curved bill.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_sarus_crane",
+      "challenge_id": "india_birds",
+      "name": "Sarus Crane",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Antigone antigone",
+      "about": "Very tall and grey with a red head and neck.",
+      "aliases": [
+        "Sarus"
+      ],
+      "howToSteps": [
+        "Very tall and grey with a red head and neck.",
+        "Listen for: Loud, trumpeting duets between pairs."
+      ],
+      "keywords": [
+        "sarus crane",
+        "sarus",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Sarus",
+        "Where": "North, Central, West",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Bigger than a crow",
+        "Status": "Vulnerable"
+      },
+      "bird": {
+        "local": "Sarus",
+        "group": "Wetland & water",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "North",
+          "Central",
+          "West"
+        ],
+        "iucn": "Vulnerable",
+        "rarity": "Uncommon",
+        "identify": "Very tall and grey with a red head and neck.",
+        "call": "Loud, trumpeting duets between pairs.",
+        "fact": "It's the tallest flying bird in the world and the state bird of Uttar Pradesh.",
+        "places": [
+          {
+            "name": "Keoladeo",
+            "heritage_id": "heritage_keoladeo_national_park"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_greater_flamingo",
+      "challenge_id": "india_birds",
+      "name": "Greater Flamingo",
+      "category": "Wetland & water",
+      "filter_group": "Winter visitor",
+      "scientific_name": "Phoenicopterus roseus",
+      "about": "Tall and pale pink with bright pink wings and a bent pink bill.",
+      "aliases": [
+        "Bada raj hans"
+      ],
+      "howToSteps": [
+        "Tall and pale pink with bright pink wings and a bent pink bill.",
+        "Listen for: Goose-like honking in flocks."
+      ],
+      "keywords": [
+        "greater flamingo",
+        "bada raj hans",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Bada raj hans",
+        "Where": "West, South",
+        "When": "Winter visitor",
+        "Habitat": "Wetland & water",
+        "Size": "Bigger than a crow",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Bada raj hans",
+        "group": "Wetland & water",
+        "size": "Bigger than a crow",
+        "season": "Winter visitor",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "regions": [
+          "West",
+          "South"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Tall and pale pink with bright pink wings and a bent pink bill.",
+        "call": "Goose-like honking in flocks.",
+        "fact": "Huge flocks breed in the Rann of Kutch, nicknamed 'Flamingo City'.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_bar_headed_goose",
+      "challenge_id": "india_birds",
+      "name": "Bar-headed Goose",
+      "category": "Wetland & water",
+      "filter_group": "Winter visitor",
+      "scientific_name": "Anser indicus",
+      "about": "Pale grey with two black bars across a white head.",
+      "aliases": [
+        "Raj hans"
+      ],
+      "howToSteps": [
+        "Pale grey with two black bars across a white head.",
+        "Listen for: Musical honking in flight."
+      ],
+      "keywords": [
+        "bar-headed goose",
+        "raj hans",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Raj hans",
+        "Where": "North, Central, Northeast, Himalayas",
+        "When": "Winter visitor",
+        "Habitat": "Wetland & water",
+        "Size": "Bigger than a crow",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Raj hans",
+        "group": "Wetland & water",
+        "size": "Bigger than a crow",
+        "season": "Winter visitor",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "regions": [
+          "North",
+          "Central",
+          "Northeast",
+          "Himalayas"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Pale grey with two black bars across a white head.",
+        "call": "Musical honking in flight.",
+        "fact": "It flies over the Himalayas, one of the highest migrations of any bird.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_northern_pintail",
+      "challenge_id": "india_birds",
+      "name": "Northern Pintail",
+      "category": "Wetland & water",
+      "filter_group": "Winter visitor",
+      "scientific_name": "Anas acuta",
+      "about": "Males have a chocolate head, white neck stripe and long pointed tail.",
+      "aliases": [
+        "Sinkpar"
+      ],
+      "howToSteps": [
+        "Males have a chocolate head, white neck stripe and long pointed tail.",
+        "Listen for: Soft whistles."
+      ],
+      "keywords": [
+        "northern pintail",
+        "sinkpar",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Sinkpar",
+        "Where": "All India",
+        "When": "Winter visitor",
+        "Habitat": "Wetland & water",
+        "Size": "Crow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Sinkpar",
+        "group": "Wetland & water",
+        "size": "Crow-sized",
+        "season": "Winter visitor",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Males have a chocolate head, white neck stripe and long pointed tail.",
+        "call": "Soft whistles.",
+        "fact": "It flies thousands of kilometres from Siberia and Central Asia each winter.",
+        "places": [
+          {
+            "name": "Keoladeo",
+            "heritage_id": "heritage_keoladeo_national_park"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_brown_headed_gull",
+      "challenge_id": "india_birds",
+      "name": "Brown-headed Gull",
+      "category": "Wetland & water",
+      "filter_group": "Winter visitor",
+      "scientific_name": "Chroicocephalus brunnicephalus",
+      "about": "White and grey gull; a brown hood in summer, just a smudge in winter.",
+      "aliases": [
+        "Dhomra"
+      ],
+      "howToSteps": [
+        "White and grey gull; a brown hood in summer, just a smudge in winter.",
+        "Listen for: Harsh 'kreeah' calls."
+      ],
+      "keywords": [
+        "brown-headed gull",
+        "dhomra",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Dhomra",
+        "Where": "All India",
+        "When": "Winter visitor",
+        "Habitat": "Wetland & water",
+        "Size": "Crow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Dhomra",
+        "group": "Wetland & water",
+        "size": "Crow-sized",
+        "season": "Winter visitor",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "White and grey gull; a brown hood in summer, just a smudge in winter.",
+        "call": "Harsh 'kreeah' calls.",
+        "fact": "Flocks follow the boats at Varanasi and Mumbai each winter.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_indian_skimmer",
+      "challenge_id": "india_birds",
+      "name": "Indian Skimmer",
+      "category": "Wetland & water",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Rynchops albicollis",
+      "about": "Black and white tern-like bird with an orange bill, the lower half longer.",
+      "aliases": [
+        "Pancheera"
+      ],
+      "howToSteps": [
+        "Black and white tern-like bird with an orange bill, the lower half longer.",
+        "Listen for: Nasal 'kap-kap' calls."
+      ],
+      "keywords": [
+        "indian skimmer",
+        "pancheera",
+        "bird",
+        "wetland & water"
+      ],
+      "metadata": {
+        "Indian name": "Pancheera",
+        "Where": "North, Central, East",
+        "When": "Lives here all year",
+        "Habitat": "Wetland & water",
+        "Size": "Myna-sized",
+        "Status": "Endangered"
+      },
+      "bird": {
+        "local": "Pancheera",
+        "group": "Wetland & water",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "North",
+          "Central",
+          "East"
+        ],
+        "iucn": "Endangered",
+        "rarity": "Rare",
+        "identify": "Black and white tern-like bird with an orange bill, the lower half longer.",
+        "call": "Nasal 'kap-kap' calls.",
+        "fact": "It skims the water with its lower bill to catch fish. The Chambal river is a stronghold.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_black_kite",
+      "challenge_id": "india_birds",
+      "name": "Black Kite",
+      "category": "Birds of prey",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Milvus migrans",
+      "about": "Dark brown with a slightly forked tail, circling over cities.",
+      "aliases": [
+        "Cheel"
+      ],
+      "howToSteps": [
+        "Dark brown with a slightly forked tail, circling over cities.",
+        "Listen for: A whinnying whistle."
+      ],
+      "keywords": [
+        "black kite",
+        "cheel",
+        "bird",
+        "birds of prey"
+      ],
+      "metadata": {
+        "Indian name": "Cheel",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Birds of prey",
+        "Size": "Bigger than a crow",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Cheel",
+        "group": "Birds of prey",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Dark brown with a slightly forked tail, circling over cities.",
+        "call": "A whinnying whistle.",
+        "fact": "Some carry burning sticks to spread grass fires and catch fleeing prey.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_shikra",
+      "challenge_id": "india_birds",
+      "name": "Shikra",
+      "category": "Birds of prey",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Accipiter badius",
+      "about": "A small grey hawk with red eyes and a barred chest.",
+      "aliases": [
+        "Shikra"
+      ],
+      "howToSteps": [
+        "A small grey hawk with red eyes and a barred chest.",
+        "Listen for: A sharp 'ti-tui'."
+      ],
+      "keywords": [
+        "shikra",
+        "shikra",
+        "bird",
+        "birds of prey"
+      ],
+      "metadata": {
+        "Indian name": "Shikra",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Birds of prey",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Shikra",
+        "group": "Birds of prey",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "A small grey hawk with red eyes and a barred chest.",
+        "call": "A sharp 'ti-tui'.",
+        "fact": "It hunts lizards and small birds in gardens, even in big cities.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_brahminy_kite",
+      "challenge_id": "india_birds",
+      "name": "Brahminy Kite",
+      "category": "Birds of prey",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Haliastur indus",
+      "about": "Rich chestnut with a white head and chest.",
+      "aliases": [
+        "Brahmini cheel"
+      ],
+      "howToSteps": [
+        "Rich chestnut with a white head and chest.",
+        "Listen for: A wheezy mewing call."
+      ],
+      "keywords": [
+        "brahminy kite",
+        "brahmini cheel",
+        "bird",
+        "birds of prey"
+      ],
+      "metadata": {
+        "Indian name": "Brahmini cheel",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Birds of prey",
+        "Size": "Bigger than a crow",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Brahmini cheel",
+        "group": "Birds of prey",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Rich chestnut with a white head and chest.",
+        "call": "A wheezy mewing call.",
+        "fact": "In coastal India it's linked to Garuda, Lord Vishnu's mount.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_crested_serpent_eagle",
+      "challenge_id": "india_birds",
+      "name": "Crested Serpent Eagle",
+      "category": "Birds of prey",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Spilornis cheela",
+      "about": "Dark brown with a short crest, yellow face and white spots below.",
+      "aliases": [
+        "Dogra cheel"
+      ],
+      "howToSteps": [
+        "Dark brown with a short crest, yellow face and white spots below.",
+        "Listen for: A loud, ringing 'kee-kee-kee' over forests."
+      ],
+      "keywords": [
+        "crested serpent eagle",
+        "dogra cheel",
+        "bird",
+        "birds of prey"
+      ],
+      "metadata": {
+        "Indian name": "Dogra cheel",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Birds of prey",
+        "Size": "Bigger than a crow",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Dogra cheel",
+        "group": "Birds of prey",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Dark brown with a short crest, yellow face and white spots below.",
+        "call": "A loud, ringing 'kee-kee-kee' over forests.",
+        "fact": "As its name says, it hunts snakes.",
+        "places": [
+          {
+            "name": "Kaziranga",
+            "heritage_id": "heritage_kaziranga_national_park"
+          },
+          {
+            "name": "Western Ghats",
+            "heritage_id": "heritage_western_ghats"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_osprey",
+      "challenge_id": "india_birds",
+      "name": "Osprey",
+      "category": "Birds of prey",
+      "filter_group": "Winter visitor",
+      "scientific_name": "Pandion haliaetus",
+      "about": "Brown above, white below, with a dark stripe through the eye.",
+      "aliases": [
+        "Machhmar"
+      ],
+      "howToSteps": [
+        "Brown above, white below, with a dark stripe through the eye.",
+        "Listen for: High whistles."
+      ],
+      "keywords": [
+        "osprey",
+        "machhmar",
+        "bird",
+        "birds of prey"
+      ],
+      "metadata": {
+        "Indian name": "Machhmar",
+        "Where": "All India",
+        "When": "Winter visitor",
+        "Habitat": "Birds of prey",
+        "Size": "Bigger than a crow",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Machhmar",
+        "group": "Birds of prey",
+        "size": "Bigger than a crow",
+        "season": "Winter visitor",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Brown above, white below, with a dark stripe through the eye.",
+        "call": "High whistles.",
+        "fact": "It dives feet-first into water and can turn one toe backwards to grip fish.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_indian_vulture",
+      "challenge_id": "india_birds",
+      "name": "Indian Vulture",
+      "category": "Birds of prey",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Gyps indicus",
+      "about": "Large and pale brown with a bare dark head and neck.",
+      "aliases": [
+        "Gidh"
+      ],
+      "howToSteps": [
+        "Large and pale brown with a bare dark head and neck.",
+        "Listen for: Hisses and grunts at carcasses."
+      ],
+      "keywords": [
+        "indian vulture",
+        "gidh",
+        "bird",
+        "birds of prey"
+      ],
+      "metadata": {
+        "Indian name": "Gidh",
+        "Where": "North, Central, West, South",
+        "When": "Lives here all year",
+        "Habitat": "Birds of prey",
+        "Size": "Bigger than a crow",
+        "Status": "Critically endangered"
+      },
+      "bird": {
+        "local": "Gidh",
+        "group": "Birds of prey",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "North",
+          "Central",
+          "West",
+          "South"
+        ],
+        "iucn": "Critically endangered",
+        "rarity": "Rare",
+        "identify": "Large and pale brown with a bare dark head and neck.",
+        "call": "Hisses and grunts at carcasses.",
+        "fact": "Its numbers fell by over 95% after cattle were given a medicine that poisoned vultures; it's now banned.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_peregrine_falcon",
+      "challenge_id": "india_birds",
+      "name": "Peregrine Falcon",
+      "category": "Birds of prey",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Falco peregrinus",
+      "about": "Grey-blue back with a black 'moustache' on a pale face.",
+      "aliases": [
+        "Shaheen"
+      ],
+      "howToSteps": [
+        "Grey-blue back with a black 'moustache' on a pale face.",
+        "Listen for: A harsh 'kek-kek-kek'."
+      ],
+      "keywords": [
+        "peregrine falcon",
+        "shaheen",
+        "bird",
+        "birds of prey"
+      ],
+      "metadata": {
+        "Indian name": "Shaheen",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Birds of prey",
+        "Size": "Crow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Shaheen",
+        "group": "Birds of prey",
+        "size": "Crow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Rare",
+        "identify": "Grey-blue back with a black 'moustache' on a pale face.",
+        "call": "A harsh 'kek-kek-kek'.",
+        "fact": "In a dive it's the fastest animal on Earth, over 300 km/h.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_amur_falcon",
+      "challenge_id": "india_birds",
+      "name": "Amur Falcon",
+      "category": "Birds of prey",
+      "filter_group": "Passes through",
+      "scientific_name": "Falco amurensis",
+      "about": "A small grey falcon with orange-red legs and eye ring.",
+      "aliases": [
+        "Amur baaz"
+      ],
+      "howToSteps": [
+        "A small grey falcon with orange-red legs and eye ring.",
+        "Listen for: Shrill chatter at roosts."
+      ],
+      "keywords": [
+        "amur falcon",
+        "amur baaz",
+        "bird",
+        "birds of prey"
+      ],
+      "metadata": {
+        "Indian name": "Amur baaz",
+        "Where": "Northeast",
+        "When": "Passes through",
+        "Habitat": "Birds of prey",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Amur baaz",
+        "group": "Birds of prey",
+        "size": "Myna-sized",
+        "season": "Passes through",
+        "months": [
+          10,
+          11
+        ],
+        "regions": [
+          "Northeast"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "A small grey falcon with orange-red legs and eye ring.",
+        "call": "Shrill chatter at roosts.",
+        "fact": "Millions stop over in Nagaland each October on their way from Siberia to Africa; villagers now protect them.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_barn_owl",
+      "challenge_id": "india_birds",
+      "name": "Barn Owl",
+      "category": "Birds of prey",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Tyto alba",
+      "about": "Pale and ghostly with a heart-shaped white face.",
+      "aliases": [
+        "Kuraya"
+      ],
+      "howToSteps": [
+        "Pale and ghostly with a heart-shaped white face.",
+        "Listen for: A long, hissing screech at night."
+      ],
+      "keywords": [
+        "barn owl",
+        "kuraya",
+        "bird",
+        "birds of prey"
+      ],
+      "metadata": {
+        "Indian name": "Kuraya",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Birds of prey",
+        "Size": "Crow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Kuraya",
+        "group": "Birds of prey",
+        "size": "Crow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Pale and ghostly with a heart-shaped white face.",
+        "call": "A long, hissing screech at night.",
+        "fact": "It can catch mice in complete darkness, by sound alone.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_indian_eagle_owl",
+      "challenge_id": "india_birds",
+      "name": "Indian Eagle-Owl",
+      "category": "Birds of prey",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Bubo bengalensis",
+      "about": "Big brown owl with ear tufts and orange eyes, often on rocky hills.",
+      "aliases": [
+        "Ghughu"
+      ],
+      "howToSteps": [
+        "Big brown owl with ear tufts and orange eyes, often on rocky hills.",
+        "Listen for: A deep, booming 'bu-boo' at dusk."
+      ],
+      "keywords": [
+        "indian eagle-owl",
+        "ghughu",
+        "bird",
+        "birds of prey"
+      ],
+      "metadata": {
+        "Indian name": "Ghughu",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Birds of prey",
+        "Size": "Bigger than a crow",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Ghughu",
+        "group": "Birds of prey",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Big brown owl with ear tufts and orange eyes, often on rocky hills.",
+        "call": "A deep, booming 'bu-boo' at dusk.",
+        "fact": "It's also called the rock eagle-owl because it nests on cliffs.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_indian_peafowl",
+      "challenge_id": "india_birds",
+      "name": "Indian Peafowl",
+      "category": "Forest",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Pavo cristatus",
+      "about": "Males have a blue neck and a long train of eye-spotted feathers.",
+      "aliases": [
+        "Mor"
+      ],
+      "howToSteps": [
+        "Males have a blue neck and a long train of eye-spotted feathers.",
+        "Listen for: A loud 'may-awe', especially before rain."
+      ],
+      "keywords": [
+        "indian peafowl",
+        "mor",
+        "bird",
+        "forest"
+      ],
+      "metadata": {
+        "Indian name": "Mor",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Forest",
+        "Size": "Bigger than a crow",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Mor",
+        "group": "Forest",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Males have a blue neck and a long train of eye-spotted feathers.",
+        "call": "A loud 'may-awe', especially before rain.",
+        "fact": "It's India's national bird. The 'tail' is actually long back feathers.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_red_junglefowl",
+      "challenge_id": "india_birds",
+      "name": "Red Junglefowl",
+      "category": "Forest",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Gallus gallus",
+      "about": "Like a slim, brightly coloured rooster with golden neck feathers.",
+      "aliases": [
+        "Jungli murgi"
+      ],
+      "howToSteps": [
+        "Like a slim, brightly coloured rooster with golden neck feathers.",
+        "Listen for: A short cock-a-doodle crow, cut off at the end."
+      ],
+      "keywords": [
+        "red junglefowl",
+        "jungli murgi",
+        "bird",
+        "forest"
+      ],
+      "metadata": {
+        "Indian name": "Jungli murgi",
+        "Where": "North, Central, East, Northeast, Himalayas",
+        "When": "Lives here all year",
+        "Habitat": "Forest",
+        "Size": "Crow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Jungli murgi",
+        "group": "Forest",
+        "size": "Crow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "North",
+          "Central",
+          "East",
+          "Northeast",
+          "Himalayas"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Like a slim, brightly coloured rooster with golden neck feathers.",
+        "call": "A short cock-a-doodle crow, cut off at the end.",
+        "fact": "It's the wild ancestor of every chicken on Earth.",
+        "places": [
+          {
+            "name": "Kaziranga",
+            "heritage_id": "heritage_kaziranga_national_park"
+          },
+          {
+            "name": "Manas",
+            "heritage_id": "heritage_manas_wildlife_sanctuary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_great_hornbill",
+      "challenge_id": "india_birds",
+      "name": "Great Hornbill",
+      "category": "Forest",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Buceros bicornis",
+      "about": "Huge black and white bird with a big yellow casque on its bill.",
+      "aliases": [
+        "Homrai"
+      ],
+      "howToSteps": [
+        "Huge black and white bird with a big yellow casque on its bill.",
+        "Listen for: Loud roars and barks; its wingbeats whoosh like a steam engine."
+      ],
+      "keywords": [
+        "great hornbill",
+        "homrai",
+        "bird",
+        "forest"
+      ],
+      "metadata": {
+        "Indian name": "Homrai",
+        "Where": "South, Northeast",
+        "When": "Lives here all year",
+        "Habitat": "Forest",
+        "Size": "Bigger than a crow",
+        "Status": "Vulnerable"
+      },
+      "bird": {
+        "local": "Homrai",
+        "group": "Forest",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "South",
+          "Northeast"
+        ],
+        "iucn": "Vulnerable",
+        "rarity": "Rare",
+        "identify": "Huge black and white bird with a big yellow casque on its bill.",
+        "call": "Loud roars and barks; its wingbeats whoosh like a steam engine.",
+        "fact": "It's the state bird of Kerala and Arunachal Pradesh.",
+        "places": [
+          {
+            "name": "Western Ghats",
+            "heritage_id": "heritage_western_ghats"
+          },
+          {
+            "name": "Manas",
+            "heritage_id": "heritage_manas_wildlife_sanctuary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_malabar_grey_hornbill",
+      "challenge_id": "india_birds",
+      "name": "Malabar Grey Hornbill",
+      "category": "Forest",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Ocyceros griseus",
+      "about": "Grey with an orange bill and no casque.",
+      "aliases": [
+        "Kosu"
+      ],
+      "howToSteps": [
+        "Grey with an orange bill and no casque.",
+        "Listen for: Laughing, cackling calls."
+      ],
+      "keywords": [
+        "malabar grey hornbill",
+        "kosu",
+        "bird",
+        "forest"
+      ],
+      "metadata": {
+        "Indian name": "Kosu",
+        "Where": "South, West",
+        "When": "Lives here all year",
+        "Habitat": "Forest",
+        "Size": "Crow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Kosu",
+        "group": "Forest",
+        "size": "Crow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "South",
+          "West"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Grey with an orange bill and no casque.",
+        "call": "Laughing, cackling calls.",
+        "fact": "It's found only in the Western Ghats.",
+        "places": [
+          {
+            "name": "Western Ghats",
+            "heritage_id": "heritage_western_ghats"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_indian_paradise_flycatcher",
+      "challenge_id": "india_birds",
+      "name": "Indian Paradise Flycatcher",
+      "category": "Forest",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Terpsiphone paradisi",
+      "about": "Males trail ribbon-like white or rufous tail feathers longer than their body.",
+      "aliases": [
+        "Doodhraj"
+      ],
+      "howToSteps": [
+        "Males trail ribbon-like white or rufous tail feathers longer than their body.",
+        "Listen for: A harsh 'chee'."
+      ],
+      "keywords": [
+        "indian paradise flycatcher",
+        "doodhraj",
+        "bird",
+        "forest"
+      ],
+      "metadata": {
+        "Indian name": "Doodhraj",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Forest",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Doodhraj",
+        "group": "Forest",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Males trail ribbon-like white or rufous tail feathers longer than their body.",
+        "call": "A harsh 'chee'.",
+        "fact": "It's the state bird of Madhya Pradesh.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_malabar_whistling_thrush",
+      "challenge_id": "india_birds",
+      "name": "Malabar Whistling Thrush",
+      "category": "Forest",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Myophonus horsfieldii",
+      "about": "Dark blue-black with a shiny blue forehead, near forest streams.",
+      "aliases": [
+        "Kastoor"
+      ],
+      "howToSteps": [
+        "Dark blue-black with a shiny blue forehead, near forest streams.",
+        "Listen for: Human-like whistled tunes."
+      ],
+      "keywords": [
+        "malabar whistling thrush",
+        "kastoor",
+        "bird",
+        "forest"
+      ],
+      "metadata": {
+        "Indian name": "Kastoor",
+        "Where": "South, West",
+        "When": "Lives here all year",
+        "Habitat": "Forest",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Kastoor",
+        "group": "Forest",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "South",
+          "West"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Dark blue-black with a shiny blue forehead, near forest streams.",
+        "call": "Human-like whistled tunes.",
+        "fact": "It's nicknamed the 'whistling schoolboy' for its rambling whistle.",
+        "places": [
+          {
+            "name": "Western Ghats",
+            "heritage_id": "heritage_western_ghats"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_asian_fairy_bluebird",
+      "challenge_id": "india_birds",
+      "name": "Asian Fairy-bluebird",
+      "category": "Forest",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Irena puella",
+      "about": "Males are shining blue on top and velvet black below, with red eyes.",
+      "aliases": [
+        "Neelpari"
+      ],
+      "howToSteps": [
+        "Males are shining blue on top and velvet black below, with red eyes.",
+        "Listen for: Liquid 'wee-it' whistles."
+      ],
+      "keywords": [
+        "asian fairy-bluebird",
+        "neelpari",
+        "bird",
+        "forest"
+      ],
+      "metadata": {
+        "Indian name": "Neelpari",
+        "Where": "South, Northeast, Islands",
+        "When": "Lives here all year",
+        "Habitat": "Forest",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Neelpari",
+        "group": "Forest",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "South",
+          "Northeast",
+          "Islands"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Males are shining blue on top and velvet black below, with red eyes.",
+        "call": "Liquid 'wee-it' whistles.",
+        "fact": "It feeds on fruiting fig trees with hornbills and barbets.",
+        "places": [
+          {
+            "name": "Western Ghats",
+            "heritage_id": "heritage_western_ghats"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_indian_golden_oriole",
+      "challenge_id": "india_birds",
+      "name": "Indian Golden Oriole",
+      "category": "Forest",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Oriolus kundoo",
+      "about": "Bright yellow with black wings and a black eye stripe.",
+      "aliases": [
+        "Peelak"
+      ],
+      "howToSteps": [
+        "Bright yellow with black wings and a black eye stripe.",
+        "Listen for: A fluty 'pee-lo-lo'."
+      ],
+      "keywords": [
+        "indian golden oriole",
+        "peelak",
+        "bird",
+        "forest"
+      ],
+      "metadata": {
+        "Indian name": "Peelak",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Forest",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Peelak",
+        "group": "Forest",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Bright yellow with black wings and a black eye stripe.",
+        "call": "A fluty 'pee-lo-lo'.",
+        "fact": "Despite its bright colour it's hard to spot among leaves.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_greater_racket_tailed_drongo",
+      "challenge_id": "india_birds",
+      "name": "Greater Racket-tailed Drongo",
+      "category": "Forest",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Dicrurus paradiseus",
+      "about": "Black with a crest and two long tail wires ending in rackets.",
+      "aliases": [
+        "Bhimraj"
+      ],
+      "howToSteps": [
+        "Black with a crest and two long tail wires ending in rackets.",
+        "Listen for: Endless whistles and copied calls."
+      ],
+      "keywords": [
+        "greater racket-tailed drongo",
+        "bhimraj",
+        "bird",
+        "forest"
+      ],
+      "metadata": {
+        "Indian name": "Bhimraj",
+        "Where": "South, East, Northeast, Himalayas",
+        "When": "Lives here all year",
+        "Habitat": "Forest",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Bhimraj",
+        "group": "Forest",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "South",
+          "East",
+          "Northeast",
+          "Himalayas"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Black with a crest and two long tail wires ending in rackets.",
+        "call": "Endless whistles and copied calls.",
+        "fact": "It copies other birds so well that mixed flocks follow it through the forest.",
+        "places": [
+          {
+            "name": "Western Ghats",
+            "heritage_id": "heritage_western_ghats"
+          },
+          {
+            "name": "Kaziranga",
+            "heritage_id": "heritage_kaziranga_national_park"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_indian_pitta",
+      "challenge_id": "india_birds",
+      "name": "Indian Pitta",
+      "category": "Forest",
+      "filter_group": "Summer visitor",
+      "scientific_name": "Pitta brachyura",
+      "about": "Chubby and colourful: green, blue, buff, black and red.",
+      "aliases": [
+        "Navrang"
+      ],
+      "howToSteps": [
+        "Chubby and colourful: green, blue, buff, black and red.",
+        "Listen for: A clear two-note whistle: 'wheet-tew', often at dawn."
+      ],
+      "keywords": [
+        "indian pitta",
+        "navrang",
+        "bird",
+        "forest"
+      ],
+      "metadata": {
+        "Indian name": "Navrang",
+        "Where": "North, Central, West, East",
+        "When": "Summer visitor",
+        "Habitat": "Forest",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Navrang",
+        "group": "Forest",
+        "size": "Sparrow-sized",
+        "season": "Summer visitor",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "regions": [
+          "North",
+          "Central",
+          "West",
+          "East"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Chubby and colourful: green, blue, buff, black and red.",
+        "call": "A clear two-note whistle: 'wheet-tew', often at dawn.",
+        "fact": "'Navrang' means nine colours. It arrives just before the monsoon.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_black_rumped_flameback",
+      "challenge_id": "india_birds",
+      "name": "Black-rumped Flameback",
+      "category": "Forest",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Dinopium benghalense",
+      "about": "A golden-backed woodpecker with a red crest and black rump.",
+      "aliases": [
+        "Kathphora"
+      ],
+      "howToSteps": [
+        "A golden-backed woodpecker with a red crest and black rump.",
+        "Listen for: A laughing rattle."
+      ],
+      "keywords": [
+        "black-rumped flameback",
+        "kathphora",
+        "bird",
+        "forest"
+      ],
+      "metadata": {
+        "Indian name": "Kathphora",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Forest",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Kathphora",
+        "group": "Forest",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "A golden-backed woodpecker with a red crest and black rump.",
+        "call": "A laughing rattle.",
+        "fact": "Woodpeckers have shock-absorbing skulls so drilling doesn't hurt.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_sri_lanka_frogmouth",
+      "challenge_id": "india_birds",
+      "name": "Sri Lanka Frogmouth",
+      "category": "Forest",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Batrachostomus moniliger",
+      "about": "Brown and mottled like bark, with a wide frog-like mouth.",
+      "aliases": [
+        "Medak-mukh"
+      ],
+      "howToSteps": [
+        "Brown and mottled like bark, with a wide frog-like mouth.",
+        "Listen for: A cackling 'keek-keek' at night."
+      ],
+      "keywords": [
+        "sri lanka frogmouth",
+        "medak-mukh",
+        "bird",
+        "forest"
+      ],
+      "metadata": {
+        "Indian name": "Medak-mukh",
+        "Where": "South",
+        "When": "Lives here all year",
+        "Habitat": "Forest",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Medak-mukh",
+        "group": "Forest",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "South"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Rare",
+        "identify": "Brown and mottled like bark, with a wide frog-like mouth.",
+        "call": "A cackling 'keek-keek' at night.",
+        "fact": "By day it sits so still on a branch that it looks like a dead stump.",
+        "places": [
+          {
+            "name": "Western Ghats",
+            "heritage_id": "heritage_western_ghats"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_asian_emerald_dove",
+      "challenge_id": "india_birds",
+      "name": "Asian Emerald Dove",
+      "category": "Forest",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Chalcophaps indica",
+      "about": "Shining emerald-green wings and a pinkish body.",
+      "aliases": [
+        "Raj kapot"
+      ],
+      "howToSteps": [
+        "Shining emerald-green wings and a pinkish body.",
+        "Listen for: A soft, low moaning coo."
+      ],
+      "keywords": [
+        "asian emerald dove",
+        "raj kapot",
+        "bird",
+        "forest"
+      ],
+      "metadata": {
+        "Indian name": "Raj kapot",
+        "Where": "South, East, Northeast, Himalayas, Islands",
+        "When": "Lives here all year",
+        "Habitat": "Forest",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Raj kapot",
+        "group": "Forest",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "South",
+          "East",
+          "Northeast",
+          "Himalayas",
+          "Islands"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Shining emerald-green wings and a pinkish body.",
+        "call": "A soft, low moaning coo.",
+        "fact": "It flies fast and low through forests.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_indian_roller",
+      "challenge_id": "india_birds",
+      "name": "Indian Roller",
+      "category": "Fields & grassland",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Coracias benghalensis",
+      "about": "Dull when perched, but bursts into bright blue when it flies.",
+      "aliases": [
+        "Neelkanth"
+      ],
+      "howToSteps": [
+        "Dull when perched, but bursts into bright blue when it flies.",
+        "Listen for: Harsh 'chack' calls."
+      ],
+      "keywords": [
+        "indian roller",
+        "neelkanth",
+        "bird",
+        "fields & grassland"
+      ],
+      "metadata": {
+        "Indian name": "Neelkanth",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Fields & grassland",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Neelkanth",
+        "group": "Fields & grassland",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Dull when perched, but bursts into bright blue when it flies.",
+        "call": "Harsh 'chack' calls.",
+        "fact": "It's the state bird of Karnataka, Odisha, Telangana and Andhra Pradesh.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_green_bee_eater",
+      "challenge_id": "india_birds",
+      "name": "Green Bee-eater",
+      "category": "Fields & grassland",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Merops orientalis",
+      "about": "Slim and green with a black eye stripe and two long tail pins.",
+      "aliases": [
+        "Hari patringa"
+      ],
+      "howToSteps": [
+        "Slim and green with a black eye stripe and two long tail pins.",
+        "Listen for: A trilling 'tree-tree-tree'."
+      ],
+      "keywords": [
+        "green bee-eater",
+        "hari patringa",
+        "bird",
+        "fields & grassland"
+      ],
+      "metadata": {
+        "Indian name": "Hari patringa",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Fields & grassland",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Hari patringa",
+        "group": "Fields & grassland",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Slim and green with a black eye stripe and two long tail pins.",
+        "call": "A trilling 'tree-tree-tree'.",
+        "fact": "It knocks the sting off bees against a branch before eating them.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_baya_weaver",
+      "challenge_id": "india_birds",
+      "name": "Baya Weaver",
+      "category": "Fields & grassland",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Ploceus philippinus",
+      "about": "Sparrow-like; breeding males have a bright yellow crown.",
+      "aliases": [
+        "Baya"
+      ],
+      "howToSteps": [
+        "Sparrow-like; breeding males have a bright yellow crown.",
+        "Listen for: Busy chattering at the colony."
+      ],
+      "keywords": [
+        "baya weaver",
+        "baya",
+        "bird",
+        "fields & grassland"
+      ],
+      "metadata": {
+        "Indian name": "Baya",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Fields & grassland",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Baya",
+        "group": "Fields & grassland",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Sparrow-like; breeding males have a bright yellow crown.",
+        "call": "Busy chattering at the colony.",
+        "fact": "Males weave hanging nests from grass blades, and females choose the best one.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_common_hoopoe",
+      "challenge_id": "india_birds",
+      "name": "Common Hoopoe",
+      "category": "Fields & grassland",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Upupa epops",
+      "about": "Orange-brown with zebra-striped wings and a crest that opens like a fan.",
+      "aliases": [
+        "Hudhud"
+      ],
+      "howToSteps": [
+        "Orange-brown with zebra-striped wings and a crest that opens like a fan.",
+        "Listen for: A soft 'hoo-po-po'."
+      ],
+      "keywords": [
+        "common hoopoe",
+        "hudhud",
+        "bird",
+        "fields & grassland"
+      ],
+      "metadata": {
+        "Indian name": "Hudhud",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Fields & grassland",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Hudhud",
+        "group": "Fields & grassland",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Orange-brown with zebra-striped wings and a crest that opens like a fan.",
+        "call": "A soft 'hoo-po-po'.",
+        "fact": "It's named after its call in almost every language.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_grey_francolin",
+      "challenge_id": "india_birds",
+      "name": "Grey Francolin",
+      "category": "Fields & grassland",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Ortygornis pondicerianus",
+      "about": "Grey-brown and finely barred, running through dry scrub.",
+      "aliases": [
+        "Teetar"
+      ],
+      "howToSteps": [
+        "Grey-brown and finely barred, running through dry scrub.",
+        "Listen for: A loud, ringing 'ka-tee-tar' at dawn."
+      ],
+      "keywords": [
+        "grey francolin",
+        "teetar",
+        "bird",
+        "fields & grassland"
+      ],
+      "metadata": {
+        "Indian name": "Teetar",
+        "Where": "North, Central, West, South",
+        "When": "Lives here all year",
+        "Habitat": "Fields & grassland",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Teetar",
+        "group": "Fields & grassland",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "North",
+          "Central",
+          "West",
+          "South"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Grey-brown and finely barred, running through dry scrub.",
+        "call": "A loud, ringing 'ka-tee-tar' at dawn.",
+        "fact": "Its Hindi name, 'teetar', copies its call.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_indian_silverbill",
+      "challenge_id": "india_birds",
+      "name": "Indian Silverbill",
+      "category": "Fields & grassland",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Euodice malabarica",
+      "about": "Tiny and sandy-brown with a silver-grey bill and a black pointed tail.",
+      "aliases": [
+        "Charchara"
+      ],
+      "howToSteps": [
+        "Tiny and sandy-brown with a silver-grey bill and a black pointed tail.",
+        "Listen for: Soft, twittering calls."
+      ],
+      "keywords": [
+        "indian silverbill",
+        "charchara",
+        "bird",
+        "fields & grassland"
+      ],
+      "metadata": {
+        "Indian name": "Charchara",
+        "Where": "All India",
+        "When": "Lives here all year",
+        "Habitat": "Fields & grassland",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Charchara",
+        "group": "Fields & grassland",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Tiny and sandy-brown with a silver-grey bill and a black pointed tail.",
+        "call": "Soft, twittering calls.",
+        "fact": "Small flocks huddle together on one branch.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_rosy_starling",
+      "challenge_id": "india_birds",
+      "name": "Rosy Starling",
+      "category": "Fields & grassland",
+      "filter_group": "Winter visitor",
+      "scientific_name": "Pastor roseus",
+      "about": "Pink body with a glossy black head, chest and wings.",
+      "aliases": [
+        "Tilyar"
+      ],
+      "howToSteps": [
+        "Pink body with a glossy black head, chest and wings.",
+        "Listen for: Noisy chattering in huge flocks."
+      ],
+      "keywords": [
+        "rosy starling",
+        "tilyar",
+        "bird",
+        "fields & grassland"
+      ],
+      "metadata": {
+        "Indian name": "Tilyar",
+        "Where": "All India",
+        "When": "Winter visitor",
+        "Habitat": "Fields & grassland",
+        "Size": "Myna-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Tilyar",
+        "group": "Fields & grassland",
+        "size": "Myna-sized",
+        "season": "Winter visitor",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Pink body with a glossy black head, chest and wings.",
+        "call": "Noisy chattering in huge flocks.",
+        "fact": "Farmers welcome its flocks because they eat locusts.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_bluethroat",
+      "challenge_id": "india_birds",
+      "name": "Bluethroat",
+      "category": "Fields & grassland",
+      "filter_group": "Winter visitor",
+      "scientific_name": "Luscinia svecica",
+      "about": "Plain brown, but males show a bright blue throat with a red spot.",
+      "aliases": [
+        "Neelkanthi"
+      ],
+      "howToSteps": [
+        "Plain brown, but males show a bright blue throat with a red spot.",
+        "Listen for: A sharp 'tack'."
+      ],
+      "keywords": [
+        "bluethroat",
+        "neelkanthi",
+        "bird",
+        "fields & grassland"
+      ],
+      "metadata": {
+        "Indian name": "Neelkanthi",
+        "Where": "All India",
+        "When": "Winter visitor",
+        "Habitat": "Fields & grassland",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Neelkanthi",
+        "group": "Fields & grassland",
+        "size": "Sparrow-sized",
+        "season": "Winter visitor",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "regions": [
+          "All India"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Plain brown, but males show a bright blue throat with a red spot.",
+        "call": "A sharp 'tack'.",
+        "fact": "It hides in reeds and tall grass, so seeing one feels like luck.",
+        "places": [
+          {
+            "name": "Keoladeo",
+            "heritage_id": "heritage_keoladeo_national_park"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_great_indian_bustard",
+      "challenge_id": "india_birds",
+      "name": "Great Indian Bustard",
+      "category": "Fields & grassland",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Ardeotis nigriceps",
+      "about": "Very large, upright, buff and white, with a black crown.",
+      "aliases": [
+        "Godawan"
+      ],
+      "howToSteps": [
+        "Very large, upright, buff and white, with a black crown.",
+        "Listen for: A deep booming call in the breeding season."
+      ],
+      "keywords": [
+        "great indian bustard",
+        "godawan",
+        "bird",
+        "fields & grassland"
+      ],
+      "metadata": {
+        "Indian name": "Godawan",
+        "Where": "West",
+        "When": "Lives here all year",
+        "Habitat": "Fields & grassland",
+        "Size": "Bigger than a crow",
+        "Status": "Critically endangered"
+      },
+      "bird": {
+        "local": "Godawan",
+        "group": "Fields & grassland",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "West"
+        ],
+        "iucn": "Critically endangered",
+        "rarity": "Rare",
+        "identify": "Very large, upright, buff and white, with a black crown.",
+        "call": "A deep booming call in the breeding season.",
+        "fact": "Fewer than 150 are left, mostly in Rajasthan's Thar desert. Please watch only from a distance.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_himalayan_monal",
+      "challenge_id": "india_birds",
+      "name": "Himalayan Monal",
+      "category": "Mountains",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Lophophorus impejanus",
+      "about": "Males shimmer in green, blue, purple and copper, with a white rump.",
+      "aliases": [
+        "Monal"
+      ],
+      "howToSteps": [
+        "Males shimmer in green, blue, purple and copper, with a white rump.",
+        "Listen for: A loud, ringing whistle."
+      ],
+      "keywords": [
+        "himalayan monal",
+        "monal",
+        "bird",
+        "mountains"
+      ],
+      "metadata": {
+        "Indian name": "Monal",
+        "Where": "Himalayas",
+        "When": "Lives here all year",
+        "Habitat": "Mountains",
+        "Size": "Bigger than a crow",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Monal",
+        "group": "Mountains",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "Himalayas"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Males shimmer in green, blue, purple and copper, with a white rump.",
+        "call": "A loud, ringing whistle.",
+        "fact": "It's the state bird of Uttarakhand.",
+        "places": [
+          {
+            "name": "Valley of Flowers",
+            "heritage_id": "heritage_nanda_devi_and_valley_of_flowers"
+          },
+          {
+            "name": "Great Himalayan NP",
+            "heritage_id": "heritage_great_himalayan_national_park"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_western_tragopan",
+      "challenge_id": "india_birds",
+      "name": "Western Tragopan",
+      "category": "Mountains",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Tragopan melanocephalus",
+      "about": "Males are dark with white spots, a red neck and a blue throat patch.",
+      "aliases": [
+        "Jujurana"
+      ],
+      "howToSteps": [
+        "Males are dark with white spots, a red neck and a blue throat patch.",
+        "Listen for: A wailing 'waa-waa' at dawn."
+      ],
+      "keywords": [
+        "western tragopan",
+        "jujurana",
+        "bird",
+        "mountains"
+      ],
+      "metadata": {
+        "Indian name": "Jujurana",
+        "Where": "Himalayas",
+        "When": "Lives here all year",
+        "Habitat": "Mountains",
+        "Size": "Crow-sized",
+        "Status": "Vulnerable"
+      },
+      "bird": {
+        "local": "Jujurana",
+        "group": "Mountains",
+        "size": "Crow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "Himalayas"
+        ],
+        "iucn": "Vulnerable",
+        "rarity": "Rare",
+        "identify": "Males are dark with white spots, a red neck and a blue throat patch.",
+        "call": "A wailing 'waa-waa' at dawn.",
+        "fact": "'Jujurana' means 'king of birds'. It's Himachal Pradesh's state bird.",
+        "places": [
+          {
+            "name": "Great Himalayan NP",
+            "heritage_id": "heritage_great_himalayan_national_park"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_blood_pheasant",
+      "challenge_id": "india_birds",
+      "name": "Blood Pheasant",
+      "category": "Mountains",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Ithaginis cruentus",
+      "about": "Grey with streaks and splashes of crimson, as if splashed with blood.",
+      "aliases": [
+        "Chilime"
+      ],
+      "howToSteps": [
+        "Grey with streaks and splashes of crimson, as if splashed with blood.",
+        "Listen for: Squealing 'chee-ee' calls."
+      ],
+      "keywords": [
+        "blood pheasant",
+        "chilime",
+        "bird",
+        "mountains"
+      ],
+      "metadata": {
+        "Indian name": "Chilime",
+        "Where": "Himalayas",
+        "When": "Lives here all year",
+        "Habitat": "Mountains",
+        "Size": "Crow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Chilime",
+        "group": "Mountains",
+        "size": "Crow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "Himalayas"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Grey with streaks and splashes of crimson, as if splashed with blood.",
+        "call": "Squealing 'chee-ee' calls.",
+        "fact": "It's the state bird of Sikkim.",
+        "places": [
+          {
+            "name": "Khangchendzonga",
+            "heritage_id": "heritage_khangchendzonga_national_park"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_lammergeier",
+      "challenge_id": "india_birds",
+      "name": "Lammergeier",
+      "category": "Mountains",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Gypaetus barbatus",
+      "about": "Huge vulture with a diamond-shaped tail and a black 'beard'.",
+      "aliases": [
+        "Haddfod"
+      ],
+      "howToSteps": [
+        "Huge vulture with a diamond-shaped tail and a black 'beard'.",
+        "Listen for: Mostly silent."
+      ],
+      "keywords": [
+        "lammergeier",
+        "haddfod",
+        "bird",
+        "mountains"
+      ],
+      "metadata": {
+        "Indian name": "Haddfod",
+        "Where": "Himalayas",
+        "When": "Lives here all year",
+        "Habitat": "Mountains",
+        "Size": "Bigger than a crow",
+        "Status": "Near threatened"
+      },
+      "bird": {
+        "local": "Haddfod",
+        "group": "Mountains",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "Himalayas"
+        ],
+        "iucn": "Near threatened",
+        "rarity": "Rare",
+        "identify": "Huge vulture with a diamond-shaped tail and a black 'beard'.",
+        "call": "Mostly silent.",
+        "fact": "It drops bones on rocks to crack them, and eats the marrow.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_red_billed_blue_magpie",
+      "challenge_id": "india_birds",
+      "name": "Red-billed Blue Magpie",
+      "category": "Mountains",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Urocissa erythroryncha",
+      "about": "Blue with a black head, red bill and a very long white-tipped tail.",
+      "aliases": [
+        "Neelkant"
+      ],
+      "howToSteps": [
+        "Blue with a black head, red bill and a very long white-tipped tail.",
+        "Listen for: Loud, harsh chatter."
+      ],
+      "keywords": [
+        "red-billed blue magpie",
+        "neelkant",
+        "bird",
+        "mountains"
+      ],
+      "metadata": {
+        "Indian name": "Neelkant",
+        "Where": "Himalayas, Northeast",
+        "When": "Lives here all year",
+        "Habitat": "Mountains",
+        "Size": "Crow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Neelkant",
+        "group": "Mountains",
+        "size": "Crow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "Himalayas",
+          "Northeast"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Blue with a black head, red bill and a very long white-tipped tail.",
+        "call": "Loud, harsh chatter.",
+        "fact": "It's a clever, bold crow that raids other birds' nests.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_himalayan_bulbul",
+      "challenge_id": "india_birds",
+      "name": "Himalayan Bulbul",
+      "category": "Mountains",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Pycnonotus leucogenys",
+      "about": "Brown with white cheeks, a pointy crest and a yellow patch under the tail.",
+      "aliases": [
+        "Pahadi bulbul"
+      ],
+      "howToSteps": [
+        "Brown with white cheeks, a pointy crest and a yellow patch under the tail.",
+        "Listen for: Cheery whistled notes."
+      ],
+      "keywords": [
+        "himalayan bulbul",
+        "pahadi bulbul",
+        "bird",
+        "mountains"
+      ],
+      "metadata": {
+        "Indian name": "Pahadi bulbul",
+        "Where": "Himalayas",
+        "When": "Lives here all year",
+        "Habitat": "Mountains",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Pahadi bulbul",
+        "group": "Mountains",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "Himalayas"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Brown with white cheeks, a pointy crest and a yellow patch under the tail.",
+        "call": "Cheery whistled notes.",
+        "fact": "It's one of the commonest birds in hill towns like Shimla and Nainital.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_verditer_flycatcher",
+      "challenge_id": "india_birds",
+      "name": "Verditer Flycatcher",
+      "category": "Mountains",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Eumyias thalassinus",
+      "about": "Bright turquoise blue all over.",
+      "aliases": [
+        "Neel phutki"
+      ],
+      "howToSteps": [
+        "Bright turquoise blue all over.",
+        "Listen for: A sweet, high song."
+      ],
+      "keywords": [
+        "verditer flycatcher",
+        "neel phutki",
+        "bird",
+        "mountains"
+      ],
+      "metadata": {
+        "Indian name": "Neel phutki",
+        "Where": "Himalayas, Northeast, North",
+        "When": "Lives here all year",
+        "Habitat": "Mountains",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Neel phutki",
+        "group": "Mountains",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "Himalayas",
+          "Northeast",
+          "North"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Common",
+        "identify": "Bright turquoise blue all over.",
+        "call": "A sweet, high song.",
+        "fact": "It breeds in the Himalayas and drops to the plains in winter.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_fire_tailed_sunbird",
+      "challenge_id": "india_birds",
+      "name": "Fire-tailed Sunbird",
+      "category": "Mountains",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Aethopyga ignicauda",
+      "about": "Males have a long fiery-red tail, red back and yellow belly.",
+      "aliases": [
+        "Agni-poonch"
+      ],
+      "howToSteps": [
+        "Males have a long fiery-red tail, red back and yellow belly.",
+        "Listen for: Thin twittering."
+      ],
+      "keywords": [
+        "fire-tailed sunbird",
+        "agni-poonch",
+        "bird",
+        "mountains"
+      ],
+      "metadata": {
+        "Indian name": "Agni-poonch",
+        "Where": "Himalayas",
+        "When": "Lives here all year",
+        "Habitat": "Mountains",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Agni-poonch",
+        "group": "Mountains",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "Himalayas"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Males have a long fiery-red tail, red back and yellow belly.",
+        "call": "Thin twittering.",
+        "fact": "It lives high in rhododendron forests, up to about 4,000 metres.",
+        "places": [
+          {
+            "name": "Khangchendzonga",
+            "heritage_id": "heritage_khangchendzonga_national_park"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_black_necked_crane",
+      "challenge_id": "india_birds",
+      "name": "Black-necked Crane",
+      "category": "Mountains",
+      "filter_group": "Summer visitor",
+      "scientific_name": "Grus nigricollis",
+      "about": "Tall and grey with a black neck and head and a red crown.",
+      "aliases": [
+        "Trung trung"
+      ],
+      "howToSteps": [
+        "Tall and grey with a black neck and head and a red crown.",
+        "Listen for: Loud trumpeting duets."
+      ],
+      "keywords": [
+        "black-necked crane",
+        "trung trung",
+        "bird",
+        "mountains"
+      ],
+      "metadata": {
+        "Indian name": "Trung trung",
+        "Where": "Himalayas",
+        "When": "Summer visitor",
+        "Habitat": "Mountains",
+        "Size": "Bigger than a crow",
+        "Status": "Near threatened"
+      },
+      "bird": {
+        "local": "Trung trung",
+        "group": "Mountains",
+        "size": "Bigger than a crow",
+        "season": "Summer visitor",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "regions": [
+          "Himalayas"
+        ],
+        "iucn": "Near threatened",
+        "rarity": "Rare",
+        "identify": "Tall and grey with a black neck and head and a red crown.",
+        "call": "Loud trumpeting duets.",
+        "fact": "It breeds in Ladakh and winters in Arunachal Pradesh; it's sacred to Buddhists there.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_white_bellied_sea_eagle",
+      "challenge_id": "india_birds",
+      "name": "White-bellied Sea Eagle",
+      "category": "Coast & islands",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Haliaeetus leucogaster",
+      "about": "Grey back with a white head and belly; soars over coasts.",
+      "aliases": [
+        "Samudri baaz"
+      ],
+      "howToSteps": [
+        "Grey back with a white head and belly; soars over coasts.",
+        "Listen for: Loud honking 'ank-ank'."
+      ],
+      "keywords": [
+        "white-bellied sea eagle",
+        "samudri baaz",
+        "bird",
+        "coast & islands"
+      ],
+      "metadata": {
+        "Indian name": "Samudri baaz",
+        "Where": "South, West, East, Islands",
+        "When": "Lives here all year",
+        "Habitat": "Coast & islands",
+        "Size": "Bigger than a crow",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Samudri baaz",
+        "group": "Coast & islands",
+        "size": "Bigger than a crow",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "South",
+          "West",
+          "East",
+          "Islands"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Grey back with a white head and belly; soars over coasts.",
+        "call": "Loud honking 'ank-ank'.",
+        "fact": "It snatches fish and sea snakes from the water surface.",
+        "places": [
+          {
+            "name": "Sundarbans",
+            "heritage_id": "heritage_sundarbans_national_park"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bird_nicobar_pigeon",
+      "challenge_id": "india_birds",
+      "name": "Nicobar Pigeon",
+      "category": "Coast & islands",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Caloenas nicobarica",
+      "about": "Shimmering green and copper with a mane of long neck feathers.",
+      "aliases": [
+        "Nicobari kabutar"
+      ],
+      "howToSteps": [
+        "Shimmering green and copper with a mane of long neck feathers.",
+        "Listen for: Mostly silent."
+      ],
+      "keywords": [
+        "nicobar pigeon",
+        "nicobari kabutar",
+        "bird",
+        "coast & islands"
+      ],
+      "metadata": {
+        "Indian name": "Nicobari kabutar",
+        "Where": "Islands",
+        "When": "Lives here all year",
+        "Habitat": "Coast & islands",
+        "Size": "Myna-sized",
+        "Status": "Near threatened"
+      },
+      "bird": {
+        "local": "Nicobari kabutar",
+        "group": "Coast & islands",
+        "size": "Myna-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "Islands"
+        ],
+        "iucn": "Near threatened",
+        "rarity": "Rare",
+        "identify": "Shimmering green and copper with a mane of long neck feathers.",
+        "call": "Mostly silent.",
+        "fact": "It's thought to be the closest living relative of the extinct dodo.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_narcondam_hornbill",
+      "challenge_id": "india_birds",
+      "name": "Narcondam Hornbill",
+      "category": "Coast & islands",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Rhyticeros narcondami",
+      "about": "Small hornbill; males have a rufous head and a ridged casque.",
+      "aliases": [
+        "Narcondam dhanesh"
+      ],
+      "howToSteps": [
+        "Small hornbill; males have a rufous head and a ridged casque.",
+        "Listen for: Cackling calls."
+      ],
+      "keywords": [
+        "narcondam hornbill",
+        "narcondam dhanesh",
+        "bird",
+        "coast & islands"
+      ],
+      "metadata": {
+        "Indian name": "Narcondam dhanesh",
+        "Where": "Islands",
+        "When": "Lives here all year",
+        "Habitat": "Coast & islands",
+        "Size": "Crow-sized",
+        "Status": "Endangered"
+      },
+      "bird": {
+        "local": "Narcondam dhanesh",
+        "group": "Coast & islands",
+        "size": "Crow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "Islands"
+        ],
+        "iucn": "Endangered",
+        "rarity": "Rare",
+        "identify": "Small hornbill; males have a rufous head and a ridged casque.",
+        "call": "Cackling calls.",
+        "fact": "It lives on just one tiny island, Narcondam, in the Andaman Sea.",
+        "places": []
+      }
+    },
+    {
+      "id": "bird_mangrove_whistler",
+      "challenge_id": "india_birds",
+      "name": "Mangrove Whistler",
+      "category": "Coast & islands",
+      "filter_group": "Lives here all year",
+      "scientific_name": "Pachycephala cinerea",
+      "about": "Plain grey-brown with a pale throat.",
+      "aliases": [
+        "Seetee"
+      ],
+      "howToSteps": [
+        "Plain grey-brown with a pale throat.",
+        "Listen for: A rich, rising whistle."
+      ],
+      "keywords": [
+        "mangrove whistler",
+        "seetee",
+        "bird",
+        "coast & islands"
+      ],
+      "metadata": {
+        "Indian name": "Seetee",
+        "Where": "East, Islands",
+        "When": "Lives here all year",
+        "Habitat": "Coast & islands",
+        "Size": "Sparrow-sized",
+        "Status": "Least concern"
+      },
+      "bird": {
+        "local": "Seetee",
+        "group": "Coast & islands",
+        "size": "Sparrow-sized",
+        "season": "Lives here all year",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "regions": [
+          "East",
+          "Islands"
+        ],
+        "iucn": "Least concern",
+        "rarity": "Uncommon",
+        "identify": "Plain grey-brown with a pale throat.",
+        "call": "A rich, rising whistle.",
+        "fact": "It's one of the special birds of mangrove forests.",
+        "places": [
+          {
+            "name": "Sundarbans",
+            "heritage_id": "heritage_sundarbans_national_park"
+          }
+        ]
+      }
+    }
+  ]
+}

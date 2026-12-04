@@ -5,262 +5,598 @@
       "name": "Alluri Sitharama Raju",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Alluri Sitharama Raju is a district of Andhra Pradesh.",
+      "description": "A hilly tribal district in the Eastern Ghats, home to the Araku valley.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Araku valley",
+        "Araku coffee",
+        "Borra caves"
+      ],
+      "explore": [
+        "Araku valley",
+        "Borra caves",
+        "Lambasingi"
+      ],
+      "trivia": "Lambasingi is one of the few places in south India that can see near-freezing winters.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_anakapalli",
       "name": "Anakapalli",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Anakapalli is a district of Andhra Pradesh.",
+      "description": "A district near Visakhapatnam known for its jaggery market.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Jaggery",
+        "Buddhist sites",
+        "Sugarcane"
+      ],
+      "explore": [
+        "Bojjannakonda caves",
+        "Jaggery market",
+        "Local beaches"
+      ],
+      "trivia": "Anakapalli has one of India's biggest jaggery markets.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_ananthapuramu",
       "name": "Ananthapuramu",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Ananthapuramu is a district of Andhra Pradesh.",
+      "description": "A dry district known for groundnuts and the Lepakshi temple.",
       "keywords": [
         "Anantapur"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Lepakshi",
+        "Groundnuts",
+        "Puttaparthi nearby"
+      ],
+      "explore": [
+        "Lepakshi temple",
+        "Penukonda fort",
+        "Thimmamma Marrimanu banyan"
+      ],
+      "trivia": "Thimmamma Marrimanu is one of the world's largest banyan trees.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_annamayya",
       "name": "Annamayya",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Annamayya is a district of Andhra Pradesh.",
+      "description": "A district named after the poet-saint Annamacharya.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Annamacharya",
+        "Gandikota nearby",
+        "Hills"
+      ],
+      "explore": [
+        "Horsley Hills",
+        "Tallapaka",
+        "Local temples"
+      ],
+      "trivia": "Horsley Hills is a small hill station in this district.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_bapatla",
       "name": "Bapatla",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Bapatla is a district of Andhra Pradesh.",
+      "description": "A coastal district with long beaches.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Suryalanka beach",
+        "Farming",
+        "Coast"
+      ],
+      "explore": [
+        "Suryalanka beach",
+        "Bhavanarayana temple",
+        "Local markets"
+      ],
+      "trivia": "Bapatla's Bhavanarayana temple is very old.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_chittoor",
       "name": "Chittoor",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Chittoor is a district of Andhra Pradesh.",
+      "description": "A district known for mangoes and dairy.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mangoes",
+        "Dairy",
+        "Temples"
+      ],
+      "explore": [
+        "Kanipakam Ganesha temple",
+        "Horsley Hills",
+        "Talakona falls"
+      ],
+      "trivia": "Kanipakam's Ganesha idol is said to keep growing.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_dr_b_r_ambedkar_konaseema",
       "name": "Dr. B.R. Ambedkar Konaseema",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Dr. B.R. Ambedkar Konaseema is a district of Andhra Pradesh.",
+      "description": "A lush delta district between branches of the Godavari.",
       "keywords": [
         "Konaseema"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Coconut groves",
+        "Godavari delta",
+        "Backwaters"
+      ],
+      "explore": [
+        "Delta villages",
+        "Godavari boat rides",
+        "Coconut groves"
+      ],
+      "trivia": "Konaseema is often called the Kerala of Andhra.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_east_godavari",
       "name": "East Godavari",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "East Godavari is a district of Andhra Pradesh.",
+      "description": "A district on the Godavari known for temples and rice.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Godavari",
+        "Rajahmundry",
+        "Temples"
+      ],
+      "explore": [
+        "Rajahmundry riverfront",
+        "Papikondalu cruise",
+        "Annavaram temple"
+      ],
+      "trivia": "Rajahmundry is called Andhra's cultural capital.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_eluru",
       "name": "Eluru",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Eluru is a district of Andhra Pradesh.",
+      "description": "A district with Kolleru lake and carpets.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kolleru lake",
+        "Carpets",
+        "Rice"
+      ],
+      "explore": [
+        "Kolleru Bird Sanctuary",
+        "Dwaraka Tirumala",
+        "Local markets"
+      ],
+      "trivia": "Kolleru is one of India's largest freshwater lakes.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_guntur",
       "name": "Guntur",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Guntur is a district of Andhra Pradesh.",
+      "description": "A district famous for chillies and Amaravati.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Guntur chillies",
+        "Amaravati",
+        "Tobacco"
+      ],
+      "explore": [
+        "Amaravati stupa",
+        "Undavalli caves",
+        "Kondaveedu fort"
+      ],
+      "trivia": "Guntur has one of Asia's biggest chilli markets.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_kakinada",
       "name": "Kakinada",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Kakinada is a district of Andhra Pradesh.",
+      "description": "A coastal port city known for its sweet kaja.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kakinada kaja",
+        "Port",
+        "Coringa mangroves"
+      ],
+      "explore": [
+        "Coringa Wildlife Sanctuary",
+        "Kakinada beach",
+        "Annavaram"
+      ],
+      "trivia": "Kakinada's kaja sweet is famous across Andhra.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_krishna",
       "name": "Krishna",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Krishna is a district of Andhra Pradesh.",
+      "description": "A district on the Krishna river delta.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Machilipatnam",
+        "Kalamkari",
+        "Rice"
+      ],
+      "explore": [
+        "Machilipatnam beach",
+        "Kalamkari workshops",
+        "Kondapalli"
+      ],
+      "trivia": "Kondapalli toys are carved from soft wood.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_kurnool",
       "name": "Kurnool",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Kurnool is a district of Andhra Pradesh.",
+      "description": "A district with caves, forts and the Srisailam temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Belum caves",
+        "Srisailam",
+        "Konda Reddy fort"
+      ],
+      "explore": [
+        "Belum caves",
+        "Srisailam temple",
+        "Yaganti temple"
+      ],
+      "trivia": "Belum is the second-longest cave system in the Indian plains.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_markapuram",
       "name": "Markapuram",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Markapuram is a district of Andhra Pradesh.",
+      "description": "A new district in the Prakasam region, known for slate.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Slate",
+        "Temples",
+        "Hills"
+      ],
+      "explore": [
+        "Local temples",
+        "Slate workshops",
+        "Hills"
+      ],
+      "trivia": "Markapuram is known for its slate.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_nandyal",
       "name": "Nandyal",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Nandyal is a district of Andhra Pradesh.",
+      "description": "A district with temples and the Nallamala forest.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mahanandi",
+        "Nallamala",
+        "Ahobilam"
+      ],
+      "explore": [
+        "Mahanandi temple",
+        "Ahobilam",
+        "Nallamala forests"
+      ],
+      "trivia": "Ahobilam has nine shrines of Narasimha.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_ntr",
       "name": "NTR",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "NTR is a district of Andhra Pradesh.",
+      "description": "A district around the city of Vijayawada.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Vijayawada",
+        "Kanaka Durga",
+        "Prakasam barrage"
+      ],
+      "explore": [
+        "Kanaka Durga temple",
+        "Prakasam barrage",
+        "Bhavani island"
+      ],
+      "trivia": "The district is named after actor and leader N. T. Rama Rao.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_palnadu",
       "name": "Palnadu",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Palnadu is a district of Andhra Pradesh.",
+      "description": "A district known for the battle of Palnadu.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Battle of Palnadu",
+        "Nagarjunasagar",
+        "History"
+      ],
+      "explore": [
+        "Nagarjunasagar dam",
+        "Kotappakonda",
+        "Ethipothala falls"
+      ],
+      "trivia": "The Palnati Yuddham is a famous medieval war epic.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_parvathipuram_manyam",
       "name": "Parvathipuram Manyam",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Parvathipuram Manyam is a district of Andhra Pradesh.",
+      "description": "A tribal district in northern Andhra.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tribal culture",
+        "Hills",
+        "Forests"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Tribal haats"
+      ],
+      "trivia": "It was formed in 2022.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_polavaram",
       "name": "Polavaram",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Polavaram is a district of Andhra Pradesh.",
+      "description": "A new district around the Polavaram project on the Godavari.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Polavaram project",
+        "Godavari",
+        "Forests"
+      ],
+      "explore": [
+        "Papikondalu",
+        "Godavari banks",
+        "Local villages"
+      ],
+      "trivia": "The Polavaram project is one of India's biggest irrigation projects.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_prakasam",
       "name": "Prakasam",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Prakasam is a district of Andhra Pradesh.",
+      "description": "A district named after freedom fighter Tanguturi Prakasam.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Coast",
+        "Granite",
+        "Farming"
+      ],
+      "explore": [
+        "Kothapatnam beach",
+        "Bhairavakona",
+        "Local markets"
+      ],
+      "trivia": "Prakasam was known as the Andhra Kesari.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_sri_potti_sriramulu_nellore",
       "name": "Sri Potti Sriramulu Nellore",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Sri Potti Sriramulu Nellore is a district of Andhra Pradesh.",
+      "description": "A district known for rice, prawns and Pulicat lake.",
       "keywords": [
         "SPSR Nellore",
         "Nellore"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pulicat lake",
+        "Rice",
+        "Prawns"
+      ],
+      "explore": [
+        "Pulicat lake",
+        "Nelapattu bird sanctuary",
+        "Mypadu beach"
+      ],
+      "trivia": "Sriharikota, India's rocket launch site, is near Pulicat lake.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_sri_sathya_sai",
       "name": "Sri Sathya Sai",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Sri Sathya Sai is a district of Andhra Pradesh.",
+      "description": "A district home to Puttaparthi.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Puttaparthi",
+        "Lepakshi area",
+        "Farming"
+      ],
+      "explore": [
+        "Prasanthi Nilayam",
+        "Lepakshi",
+        "Hills"
+      ],
+      "trivia": "Puttaparthi draws visitors from around the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_srikakulam",
       "name": "Srikakulam",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Srikakulam is a district of Andhra Pradesh.",
+      "description": "Andhra's northernmost district, with sun temples and beaches.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Arasavalli Sun temple",
+        "Srimukhalingam",
+        "Coast"
+      ],
+      "explore": [
+        "Arasavalli temple",
+        "Srikurmam temple",
+        "Kalingapatnam beach"
+      ],
+      "trivia": "Srikurmam has a rare temple to Vishnu's tortoise avatar.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_tirupati",
       "name": "Tirupati",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Tirupati is a district of Andhra Pradesh.",
+      "description": "A district home to the Tirumala temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tirumala",
+        "Laddu",
+        "Hills"
+      ],
+      "explore": [
+        "Tirumala temple",
+        "Sri Kalahasti",
+        "Talakona falls"
+      ],
+      "trivia": "Tirumala is one of the most visited temples in the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_visakhapatnam",
       "name": "Visakhapatnam",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Visakhapatnam is a district of Andhra Pradesh.",
+      "description": "A port city with beaches and a submarine museum.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Beaches",
+        "Port",
+        "Navy"
+      ],
+      "explore": [
+        "RK beach",
+        "INS Kursura submarine museum",
+        "Kailasagiri"
+      ],
+      "trivia": "Visakhapatnam has a real submarine you can walk through.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_vizianagaram",
       "name": "Vizianagaram",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "Vizianagaram is a district of Andhra Pradesh.",
+      "description": "A historic town with a fort and music.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Vizianagaram fort",
+        "Music",
+        "History"
+      ],
+      "explore": [
+        "Vizianagaram fort",
+        "Ramatheertham",
+        "Bobbili"
+      ],
+      "trivia": "Bobbili is famous for its veena makers.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_west_godavari",
       "name": "West Godavari",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "West Godavari is a district of Andhra Pradesh.",
+      "description": "A rich delta district known for aquaculture.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Aquaculture",
+        "Godavari delta",
+        "Rice"
+      ],
+      "explore": [
+        "Bhimavaram temples",
+        "Delta villages",
+        "Local markets"
+      ],
+      "trivia": "West Godavari is a big centre for fish and prawn farming.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andhra_pradesh_ysr_kadapa",
       "name": "YSR Kadapa",
       "state_id": "andhra_pradesh",
       "state_name": "Andhra Pradesh",
-      "description": "YSR Kadapa is a district of Andhra Pradesh.",
+      "description": "A district with the Gandikota canyon.",
       "keywords": [
         "Kadapa",
         "YSR"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gandikota",
+        "Hills",
+        "Temples"
+      ],
+      "explore": [
+        "Gandikota canyon",
+        "Vontimitta temple",
+        "Sidhout fort"
+      ],
+      "trivia": "Gandikota is called the Grand Canyon of India.",
+      "content_status": "editorial"
     }
   ]
 }

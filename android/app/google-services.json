@@ -1,0 +1,86 @@
+{
+  "project_info": {
+    "project_number": "724078329247",
+    "project_id": "trijar-33b2e",
+    "storage_bucket": "trijar-33b2e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:724078329247:android:fb9c64243a2a41bf6151aa",
+        "android_client_info": {
+          "package_name": "com.trijar.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "724078329247-6710blag1pr3l799dgmg1h42lf80ercr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.trijar.app",
+            "certificate_hash": "104bc4e85abf53f432dac19665074fedc2ab536b"
+          }
+        },
+        {
+          "client_id": "724078329247-e31fub1i37nlvnl8fitu5eg5prd65aop.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.trijar.app",
+            "certificate_hash": "7ff18640552cb71b91755562e248d2731608d63c"
+          }
+        },
+        {
+          "client_id": "724078329247-in7v0qum4trormm56u9564h4gqav3ugr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.trijar.app",
+            "certificate_hash": "7bf8d3e5ef03401f99a4ed17938512230f41bf7f"
+          }
+        },
+        {
+          "client_id": "724078329247-qmkrub9d4re4i7tflf3rtvtugj1542u0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.trijar.app",
+            "certificate_hash": "bd3aaf5225a81c3f73fe5f6799daa2ea883c3ecf"
+          }
+        },
+        {
+          "client_id": "724078329247-ti1thvol0fbrs5ikar72gh9ei0jqn9m9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.trijar.app",
+            "certificate_hash": "975e88ee2715fdbbf7d9cc76ad94b465beaff9b4"
+          }
+        },
+        {
+          "client_id": "724078329247-1eq6r8grcbi8sf13c35oa2m6dfg7hrfi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-saypCsMQU3JNSpKZvuxIBWzrOeu4Lb4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "724078329247-1eq6r8grcbi8sf13c35oa2m6dfg7hrfi.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "724078329247-4oa4r1sma49mmmrs9uvjn7sia13pldg3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.trijar.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

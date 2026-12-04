@@ -5,344 +5,800 @@
       "name": "Araria",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Araria is a district of Bihar.",
+      "description": "A district in the Kosi region bordering Nepal.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kosi plains",
+        "Farming",
+        "Border trade"
+      ],
+      "explore": [
+        "Local markets",
+        "Village fairs",
+        "River banks"
+      ],
+      "trivia": "Writer Phanishwar Nath Renu came from Araria.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_arwal",
       "name": "Arwal",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Arwal is a district of Bihar.",
+      "description": "A small district on the Son river, carved out of Jehanabad.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Son river",
+        "Farming",
+        "Villages"
+      ],
+      "explore": [
+        "Son river banks",
+        "Local temples",
+        "Rural markets"
+      ],
+      "trivia": "Arwal became a district in 2001.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_aurangabad",
       "name": "Aurangabad",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Aurangabad is a district of Bihar.",
+      "description": "A Magadh district with the famous Deo Sun temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Deo Surya Mandir",
+        "Chhath Puja",
+        "Umga hills"
+      ],
+      "explore": [
+        "Deo Sun temple",
+        "Umga hill temples",
+        "Local fairs"
+      ],
+      "trivia": "The Deo Sun temple faces west, unusual for a sun temple.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_banka",
       "name": "Banka",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Banka is a district of Bihar.",
+      "description": "A hilly district with the Mandar hill of legend.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mandar hill",
+        "Tussar silk",
+        "Forests"
+      ],
+      "explore": [
+        "Mandar hill",
+        "Papharni pond",
+        "Local fairs"
+      ],
+      "trivia": "Mandar is said to be the mountain used to churn the ocean in the Samudra Manthan.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_begusarai",
       "name": "Begusarai",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Begusarai is a district of Bihar.",
+      "description": "An industrial district on the Ganga with a large wetland.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kanwar lake",
+        "Refinery",
+        "Farming"
+      ],
+      "explore": [
+        "Kanwar lake bird sanctuary",
+        "Barauni refinery area",
+        "Simaria ghat"
+      ],
+      "trivia": "Kanwar lake is one of Asia's largest freshwater oxbow lakes.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_bhagalpur",
       "name": "Bhagalpur",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Bhagalpur is a district of Bihar.",
+      "description": "The silk city of Bihar on the Ganga.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bhagalpuri silk",
+        "Vikramshila",
+        "Dolphins"
+      ],
+      "explore": [
+        "Vikramshila university ruins",
+        "Vikramshila dolphin sanctuary",
+        "Silk weaving"
+      ],
+      "trivia": "Bhagalpur's stretch of the Ganga protects the endangered Gangetic dolphin.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_bhojpur",
       "name": "Bhojpur",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Bhojpur is a district of Bihar.",
+      "description": "A district with the town of Arrah and a 1857 hero.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Veer Kunwar Singh",
+        "Bhojpuri culture",
+        "Farming"
+      ],
+      "explore": [
+        "Kunwar Singh's memorials",
+        "Arrah house",
+        "Local markets"
+      ],
+      "trivia": "Veer Kunwar Singh led the 1857 revolt here at about 80 years old.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_buxar",
       "name": "Buxar",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Buxar is a district of Bihar.",
+      "description": "A district on the Ganga known for its historic battle.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Battle of Buxar",
+        "Ganga",
+        "Rama legends"
+      ],
+      "explore": [
+        "Buxar fort",
+        "Ramrekha ghat",
+        "Battlefield memorial"
+      ],
+      "trivia": "The Battle of Buxar in 1764 helped the British take control of Bengal.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_darbhanga",
       "name": "Darbhanga",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Darbhanga is a district of Bihar.",
+      "description": "The cultural capital of Mithila.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mithila culture",
+        "Makhana",
+        "Raj palaces"
+      ],
+      "explore": [
+        "Darbhanga Raj complex",
+        "Shyama Mai temple",
+        "Lakes"
+      ],
+      "trivia": "Darbhanga is a big centre for makhana (fox nuts).",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_east_champaran",
       "name": "East Champaran",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "East Champaran is a district of Bihar.",
+      "description": "A district where Gandhi began his first satyagraha in India.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Champaran satyagraha",
+        "Kesariya stupa",
+        "Farming"
+      ],
+      "explore": [
+        "Kesariya stupa",
+        "Gandhi memorial at Motihari",
+        "Local markets"
+      ],
+      "trivia": "George Orwell was born in Motihari in 1903.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_gaya_ji",
       "name": "Gaya Ji",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Gaya Ji is a district of Bihar.",
+      "description": "A holy district for Hindus and Buddhists, home to Bodh Gaya.",
       "keywords": [
         "Gaya"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bodh Gaya",
+        "Vishnupad temple",
+        "Tilkut"
+      ],
+      "explore": [
+        "Mahabodhi temple",
+        "Vishnupad temple",
+        "Dungeshwari caves"
+      ],
+      "trivia": "The Buddha attained enlightenment under the Bodhi tree at Bodh Gaya.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_gopalganj",
       "name": "Gopalganj",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Gopalganj is a district of Bihar.",
+      "description": "A district in northwest Bihar with temples and farmland.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Thawe temple",
+        "Farming",
+        "Gandak"
+      ],
+      "explore": [
+        "Thawe Durga temple",
+        "Gandak banks",
+        "Local markets"
+      ],
+      "trivia": "Thawe Bhawani temple draws devotees from Bihar and UP.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_jamui",
       "name": "Jamui",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Jamui is a district of Bihar.",
+      "description": "A district of hills, forests and Jain heritage.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Jain pilgrimage",
+        "Hills",
+        "Forests"
+      ],
+      "explore": [
+        "Kshatriya Kund",
+        "Simultala",
+        "Nagi-Nakti bird sanctuary"
+      ],
+      "trivia": "Jamui is believed by some to be the birthplace of Mahavira.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_jehanabad",
       "name": "Jehanabad",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Jehanabad is a district of Bihar.",
+      "description": "A Magadh district near Gaya with ancient caves.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Barabar caves nearby",
+        "Farming",
+        "History"
+      ],
+      "explore": [
+        "Barabar and Nagarjuni caves",
+        "Local temples",
+        "Rural markets"
+      ],
+      "trivia": "India's oldest surviving rock-cut caves are near Jehanabad.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_kaimur",
       "name": "Kaimur",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Kaimur is a district of Bihar.",
+      "description": "A hilly district with plateaus and waterfalls.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mundeshwari temple",
+        "Kaimur hills",
+        "Waterfalls"
+      ],
+      "explore": [
+        "Mundeshwari temple",
+        "Telhar Kund falls",
+        "Kaimur sanctuary"
+      ],
+      "trivia": "Mundeshwari is thought to be one of India's oldest working temples.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_katihar",
       "name": "Katihar",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Katihar is a district of Bihar.",
+      "description": "A district at the meeting point of several rivers.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rivers",
+        "Makhana",
+        "Railway junction"
+      ],
+      "explore": [
+        "Gogabil lake",
+        "Local markets",
+        "River banks"
+      ],
+      "trivia": "Gogabil is a bird-rich oxbow lake.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_khagaria",
       "name": "Khagaria",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Khagaria is a district of Bihar.",
+      "description": "A river-locked district in the Kosi floodplain.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rivers",
+        "Farming",
+        "Floodplains"
+      ],
+      "explore": [
+        "River banks",
+        "Local fairs",
+        "Villages"
+      ],
+      "trivia": "Khagaria is surrounded by several rivers.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_kishanganj",
       "name": "Kishanganj",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Kishanganj is a district of Bihar.",
+      "description": "Bihar's tea-growing district near Bengal.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tea gardens",
+        "Border district",
+        "Farming"
+      ],
+      "explore": [
+        "Tea gardens",
+        "Local markets",
+        "Rural villages"
+      ],
+      "trivia": "Kishanganj is the only tea-growing district in Bihar.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_lakhisarai",
       "name": "Lakhisarai",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Lakhisarai is a district of Bihar.",
+      "description": "A small district with Buddhist and Hindu ruins.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ashokdham temple",
+        "Buddhist ruins",
+        "Farming"
+      ],
+      "explore": [
+        "Ashokdham",
+        "Lali Pahari ruins",
+        "Local markets"
+      ],
+      "trivia": "Lali Pahari has the remains of an early Buddhist monastery.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_madhepura",
       "name": "Madhepura",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Madhepura is a district of Bihar.",
+      "description": "A Kosi district known for its rail factory.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Electric locomotive factory",
+        "Farming",
+        "Kosi"
+      ],
+      "explore": [
+        "Singheshwar temple",
+        "Local markets",
+        "Villages"
+      ],
+      "trivia": "Madhepura builds powerful electric rail engines.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_madhubani",
       "name": "Madhubani",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Madhubani is a district of Bihar.",
+      "description": "The home of Madhubani painting.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Madhubani art",
+        "Mithila culture",
+        "Makhana"
+      ],
+      "explore": [
+        "Painting villages like Jitwarpur",
+        "Saurath Sabha",
+        "Rajnagar palace"
+      ],
+      "trivia": "Madhubani's railway station is covered in Mithila paintings.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_munger",
       "name": "Munger",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Munger is a district of Bihar.",
+      "description": "A Ganga district with a fort and a yoga school.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bihar School of Yoga",
+        "Munger fort",
+        "Guns"
+      ],
+      "explore": [
+        "Munger fort",
+        "Bihar School of Yoga",
+        "Sitakund"
+      ],
+      "trivia": "Munger's Bihar School of Yoga is known worldwide.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_muzaffarpur",
       "name": "Muzaffarpur",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Muzaffarpur is a district of Bihar.",
+      "description": "The litchi capital of India.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Shahi litchi",
+        "Farming",
+        "Trade"
+      ],
+      "explore": [
+        "Litchi orchards",
+        "Baba Garib Nath temple",
+        "Local markets"
+      ],
+      "trivia": "Muzaffarpur's shahi litchi has a GI tag.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_nalanda",
       "name": "Nalanda",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Nalanda is a district of Bihar.",
+      "description": "A district of the ancient Nalanda university and Rajgir.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Nalanda ruins",
+        "Rajgir",
+        "Pawapuri"
+      ],
+      "explore": [
+        "Nalanda Mahavihara",
+        "Rajgir glass bridge and ropeway",
+        "Pawapuri Jal Mandir"
+      ],
+      "trivia": "Nalanda Mahavihara is a UNESCO World Heritage Site.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_nawada",
       "name": "Nawada",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Nawada is a district of Bihar.",
+      "description": "A Magadh district with hot springs and waterfalls.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kakolat falls",
+        "Hot springs",
+        "Farming"
+      ],
+      "explore": [
+        "Kakolat waterfall",
+        "Local temples",
+        "Rural markets"
+      ],
+      "trivia": "Kakolat falls is a popular summer picnic spot.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_patna",
       "name": "Patna",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Patna is a district of Bihar.",
+      "description": "Bihar's capital, one of the world's oldest cities.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Golghar",
+        "Patna Sahib",
+        "Ancient Pataliputra"
+      ],
+      "explore": [
+        "Takht Sri Patna Sahib",
+        "Golghar",
+        "Bihar Museum"
+      ],
+      "trivia": "Patna was ancient Pataliputra, capital of the Maurya empire.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_purnia",
       "name": "Purnia",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Purnia is a district of Bihar.",
+      "description": "A Kosi district known for farming and its old airfield.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Maize",
+        "Farming",
+        "Kosi plains"
+      ],
+      "explore": [
+        "Puran Devi temple",
+        "Local markets",
+        "Villages"
+      ],
+      "trivia": "Purnia is one of Bihar's biggest maize-growing districts.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_rohtas",
       "name": "Rohtas",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Rohtas is a district of Bihar.",
+      "description": "A district with a huge hill fort and waterfalls.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rohtasgarh fort",
+        "Sher Shah",
+        "Waterfalls"
+      ],
+      "explore": [
+        "Rohtasgarh fort",
+        "Sher Shah's tomb at Sasaram",
+        "Tutla Bhawani falls"
+      ],
+      "trivia": "Sher Shah Suri's tomb stands in a lake at Sasaram.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_saharsa",
       "name": "Saharsa",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Saharsa is a district of Bihar.",
+      "description": "A Kosi district with temples and floodplains.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kosi",
+        "Temples",
+        "Fish"
+      ],
+      "explore": [
+        "Matsyagandha lake",
+        "Ugratara temple",
+        "Local markets"
+      ],
+      "trivia": "Saharsa sits in the Kosi floodplain.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_samastipur",
       "name": "Samastipur",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Samastipur is a district of Bihar.",
+      "description": "A farming district in north Bihar.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Agricultural university",
+        "Railways"
+      ],
+      "explore": [
+        "Vidyapati Dham",
+        "Pusa agricultural university",
+        "Local markets"
+      ],
+      "trivia": "Pusa in Samastipur had one of India's first agricultural research institutes.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_saran",
       "name": "Saran",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Saran is a district of Bihar.",
+      "description": "A district at the meeting of the Ganga, Gandak and Ghaghara.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sonepur Mela",
+        "Rivers",
+        "Farming"
+      ],
+      "explore": [
+        "Sonepur cattle fair",
+        "Harihar Nath temple",
+        "Rivers confluence"
+      ],
+      "trivia": "Sonepur Mela was once Asia's biggest cattle fair.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_sheikhpura",
       "name": "Sheikhpura",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Sheikhpura is a district of Bihar.",
+      "description": "A small district with hills and stone quarries.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Stone",
+        "Farming"
+      ],
+      "explore": [
+        "Local temples",
+        "Hills",
+        "Rural markets"
+      ],
+      "trivia": "It is one of Bihar's smallest districts.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_sheohar",
       "name": "Sheohar",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Sheohar is a district of Bihar.",
+      "description": "Bihar's smallest district by area.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Villages",
+        "Rivers"
+      ],
+      "explore": [
+        "Local temples",
+        "Rural markets",
+        "Villages"
+      ],
+      "trivia": "Sheohar is Bihar's smallest district.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_sitamarhi",
       "name": "Sitamarhi",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Sitamarhi is a district of Bihar.",
+      "description": "Believed to be the birthplace of Sita.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sita's birthplace",
+        "Punaura Dham",
+        "Mithila"
+      ],
+      "explore": [
+        "Punaura Dham",
+        "Janaki Mandir",
+        "Local fairs"
+      ],
+      "trivia": "Sitamarhi is believed to be where Sita was found as a baby.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_siwan",
       "name": "Siwan",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Siwan is a district of Bihar.",
+      "description": "A district in northwest Bihar, home of India's first President.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rajendra Prasad",
+        "Farming",
+        "Remittances"
+      ],
+      "explore": [
+        "Ziradei, Rajendra Prasad's birthplace",
+        "Local temples",
+        "Markets"
+      ],
+      "trivia": "Dr Rajendra Prasad was born at Ziradei in Siwan.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_supaul",
       "name": "Supaul",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Supaul is a district of Bihar.",
+      "description": "A Kosi district on the Nepal border.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kosi barrage",
+        "Farming",
+        "Rivers"
+      ],
+      "explore": [
+        "Kosi barrage",
+        "Local temples",
+        "Villages"
+      ],
+      "trivia": "The Kosi is called Bihar's sorrow for its floods.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_vaishali",
       "name": "Vaishali",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "Vaishali is a district of Bihar.",
+      "description": "One of the world's first republics, with Buddhist sites.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ancient republic",
+        "Ashoka pillar",
+        "Mahavira's birthplace"
+      ],
+      "explore": [
+        "Vaishali Ashoka pillar",
+        "Relic stupa",
+        "Kundalpur"
+      ],
+      "trivia": "Vaishali is often called one of the world's first republics.",
+      "content_status": "editorial"
     },
     {
       "id": "district_bihar_west_champaran",
       "name": "West Champaran",
       "state_id": "bihar",
       "state_name": "Bihar",
-      "description": "West Champaran is a district of Bihar.",
+      "description": "A district with the Valmiki tiger reserve.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Valmiki Tiger Reserve",
+        "Gandak",
+        "Champaran"
+      ],
+      "explore": [
+        "Valmiki Tiger Reserve",
+        "Bhitiharwa Gandhi Ashram",
+        "Lauriya Nandangarh"
+      ],
+      "trivia": "Valmiki is Bihar's only tiger reserve.",
+      "content_status": "editorial"
     }
   ]
 }

@@ -5,198 +5,462 @@
       "name": "Ambala",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Ambala is a district/revenue district of Haryana.",
+      "description": "A twin city of cantonment and old town, known as a hub for scientific instruments.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Scientific instruments",
+        "Cantonment",
+        "Air Force station"
+      ],
+      "explore": [
+        "Ambala cantonment",
+        "Gurdwara Manji Sahib",
+        "Kalka-Shimla route start"
+      ],
+      "trivia": "Ambala makes a large share of India's school science equipment.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_bhiwani",
       "name": "Bhiwani",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Bhiwani is a district/revenue district of Haryana.",
+      "description": "A district that has produced many of India's champion boxers.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Boxing",
+        "Wrestling",
+        "Temples"
+      ],
+      "explore": [
+        "Bhiwani Boxing Club",
+        "Jain temples",
+        "Tosham hill"
+      ],
+      "trivia": "Bhiwani is nicknamed India's mini Cuba for its boxers.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_charkhi_dadri",
       "name": "Charkhi Dadri",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Charkhi Dadri is a district/revenue district of Haryana.",
+      "description": "One of Haryana's newest districts, created in 2016.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Wrestling",
+        "Rural Haryana",
+        "Farming"
+      ],
+      "explore": [
+        "Local temples",
+        "Village akharas",
+        "Rural markets"
+      ],
+      "trivia": "Wrestling champion Geeta Phogat comes from the Charkhi Dadri area.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_faridabad",
       "name": "Faridabad",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Faridabad is a district/revenue district of Haryana.",
+      "description": "An industrial city in the National Capital Region.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Surajkund Crafts Mela",
+        "Industry",
+        "Badkhal Lake"
+      ],
+      "explore": [
+        "Surajkund Crafts Mela",
+        "Raja Nahar Singh Palace",
+        "Aravalli trails"
+      ],
+      "trivia": "The Surajkund Crafts Mela every February showcases crafts from across India and abroad.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_fatehabad",
       "name": "Fatehabad",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Fatehabad is a district/revenue district of Haryana.",
+      "description": "A farming district in western Haryana with ancient roots.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Banawali Harappan site",
+        "Cotton",
+        "Farming"
+      ],
+      "explore": [
+        "Banawali archaeological site",
+        "Local temples",
+        "Rural fairs"
+      ],
+      "trivia": "Banawali in Fatehabad is an important Harappan-era site.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_gurugram",
       "name": "Gurugram",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Gurugram is a district/revenue district of Haryana.",
+      "description": "A business and tech hub just south of Delhi, full of offices and malls.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Cyber City",
+        "Kingdom of Dreams",
+        "Sultanpur bird sanctuary"
+      ],
+      "explore": [
+        "Sultanpur National Park",
+        "Cyber Hub",
+        "Aravalli Biodiversity Park"
+      ],
+      "trivia": "Gurugram was officially renamed from Gurgaon in 2016.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_hisar",
       "name": "Hisar",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Hisar is a district/revenue district of Haryana.",
+      "description": "A large city in western Haryana, known for agriculture research and livestock.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hisar cattle breed",
+        "Agricultural university",
+        "Firoz Shah fort"
+      ],
+      "explore": [
+        "Firoz Shah Palace complex",
+        "Agroha Dham",
+        "Blue Bird Lake"
+      ],
+      "trivia": "Hisar was founded by Sultan Firoz Shah Tughlaq in the 1350s.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_jhajjar",
       "name": "Jhajjar",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Jhajjar is a district/revenue district of Haryana.",
+      "description": "A district near Delhi with a rich wrestling and military tradition.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Wrestling",
+        "Army recruits",
+        "Bird sanctuary"
+      ],
+      "explore": [
+        "Bhindawas Bird Sanctuary",
+        "Gurukul museum",
+        "Old havelis"
+      ],
+      "trivia": "Many soldiers in the Indian Army come from Jhajjar's villages.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_jind",
       "name": "Jind",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Jind is a district/revenue district of Haryana.",
+      "description": "A district with old temples and a princely past.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pandu Pindara",
+        "Rani Talab",
+        "Farming"
+      ],
+      "explore": [
+        "Rani Talab",
+        "Pandu Pindara tirth",
+        "Jayanti Devi temple"
+      ],
+      "trivia": "Jind is said to take its name from the Jayanti Devi temple.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_kaithal",
       "name": "Kaithal",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Kaithal is a district/revenue district of Haryana.",
+      "description": "A town with temples linked to the Mahabharata.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mahabharata sites",
+        "Razia Sultan's tomb",
+        "Rice"
+      ],
+      "explore": [
+        "Gyarah Rudri Shiv Temple",
+        "Razia Sultan's tomb",
+        "Kapil Muni tirth"
+      ],
+      "trivia": "Razia Sultan, Delhi's only woman sultan, is believed to be buried in Kaithal.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_karnal",
       "name": "Karnal",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Karnal is a district/revenue district of Haryana.",
+      "description": "A city on the Grand Trunk Road, known for dairy research and rice.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Basmati rice",
+        "Dairy research",
+        "Karna Lake"
+      ],
+      "explore": [
+        "Karna Lake",
+        "National Dairy Research Institute",
+        "Kalpana Chawla Planetarium"
+      ],
+      "trivia": "Astronaut Kalpana Chawla was born in Karnal.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_kurukshetra",
       "name": "Kurukshetra",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Kurukshetra is a district/revenue district of Haryana.",
+      "description": "The land of the Mahabharata battle and the Bhagavad Gita.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mahabharata",
+        "Brahma Sarovar",
+        "Gita Jayanti"
+      ],
+      "explore": [
+        "Brahma Sarovar",
+        "Jyotisar",
+        "Panorama and Science Centre"
+      ],
+      "trivia": "Jyotisar is believed to be where Krishna spoke the Gita to Arjuna.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_mahendragarh",
       "name": "Mahendragarh",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Mahendragarh is a district/revenue district of Haryana.",
+      "description": "A dry, hilly district in southern Haryana.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Narnaul heritage",
+        "Dhosi hill",
+        "Army tradition"
+      ],
+      "explore": [
+        "Jal Mahal Narnaul",
+        "Dhosi hill",
+        "Birbal ka Chhatta"
+      ],
+      "trivia": "Dhosi hill is linked to the sage Chyavana and Chyawanprash.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_nuh",
       "name": "Nuh",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Nuh is a district/revenue district of Haryana.",
+      "description": "A district in the Mewat region, rich in Meo culture.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Meo culture",
+        "Aravalli hills",
+        "Historic mosques"
+      ],
+      "explore": [
+        "Nuh's old monuments",
+        "Firozpur Jhirka shrines",
+        "Aravalli views"
+      ],
+      "trivia": "Nuh was renamed from Mewat in 2016.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_palwal",
       "name": "Palwal",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Palwal is a district/revenue district of Haryana.",
+      "description": "A district south of Delhi on the old Grand Trunk Road.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gandhi's first arrest site",
+        "Farmland",
+        "Temples"
+      ],
+      "explore": [
+        "Panchwati temple",
+        "Local markets",
+        "Rural Haryana"
+      ],
+      "trivia": "Gandhi was first arrested in India at Palwal railway station in 1919.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_panchkula",
       "name": "Panchkula",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Panchkula is a district/revenue district of Haryana.",
+      "description": "A planned city beside Chandigarh, at the foot of the Shivaliks.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mansa Devi temple",
+        "Morni Hills",
+        "Pinjore Gardens"
+      ],
+      "explore": [
+        "Mata Mansa Devi temple",
+        "Morni Hills",
+        "Pinjore Gardens"
+      ],
+      "trivia": "Haryana's only hill station, Morni Hills, is in Panchkula.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_panipat",
       "name": "Panipat",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Panipat is a district/revenue district of Haryana.",
+      "description": "A historic city of three famous battles and today a textile hub.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Battles of Panipat",
+        "Handloom textiles",
+        "Recycled yarn"
+      ],
+      "explore": [
+        "Panipat Museum",
+        "Kala Amb",
+        "Ibrahim Lodi's tomb"
+      ],
+      "trivia": "Panipat is one of the world's biggest hubs for recycling textiles into yarn.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_rewari",
       "name": "Rewari",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Rewari is a district/revenue district of Haryana.",
+      "description": "An old town known for brassware and a heritage railway shed.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Brassware",
+        "Steam locomotive shed",
+        "Rewari revari sweets"
+      ],
+      "explore": [
+        "Rewari Railway Heritage Museum",
+        "Old havelis",
+        "Brass markets"
+      ],
+      "trivia": "Rewari's steam shed is one of the last places where heritage steam engines are kept running.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_rohtak",
       "name": "Rohtak",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Rohtak is a district/revenue district of Haryana.",
+      "description": "A university town and political centre of Haryana.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Maharshi Dayanand University",
+        "Wrestling",
+        "Tilyar Lake"
+      ],
+      "explore": [
+        "Tilyar Lake",
+        "Asthal Bohar math",
+        "Local markets"
+      ],
+      "trivia": "Rohtak is a big centre for Haryanvi film and music.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_sirsa",
       "name": "Sirsa",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Sirsa is a district/revenue district of Haryana.",
+      "description": "A district on the Rajasthan border known for cotton and dera culture.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Cotton",
+        "Deras",
+        "Ghaggar river"
+      ],
+      "explore": [
+        "Kala Teetar memorial",
+        "Local deras",
+        "Ghaggar plains"
+      ],
+      "trivia": "Sirsa is one of Haryana's largest cotton-growing districts.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_sonipat",
       "name": "Sonipat",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Sonipat is a district/revenue district of Haryana.",
+      "description": "A district near Delhi, home to many new universities.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Universities",
+        "Gohana jalebi",
+        "Farming"
+      ],
+      "explore": [
+        "Gohana for jalebis",
+        "Rai sports school",
+        "Yamuna banks"
+      ],
+      "trivia": "Gohana's giant jalebis are famous across Haryana.",
+      "content_status": "editorial"
     },
     {
       "id": "district_haryana_yamunanagar",
       "name": "Yamunanagar",
       "state_id": "haryana",
       "state_name": "Haryana",
-      "description": "Yamunanagar is a district/revenue district of Haryana.",
+      "description": "An industrial district on the Yamuna, known for plywood.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Plywood",
+        "Kalesar forest",
+        "Adi Badri"
+      ],
+      "explore": [
+        "Kalesar National Park",
+        "Adi Badri",
+        "Hathnikund barrage"
+      ],
+      "trivia": "Yamunanagar is one of India's largest plywood-making centres.",
+      "content_status": "editorial"
     }
   ]
 }

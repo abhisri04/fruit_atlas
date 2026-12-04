@@ -7,6 +7,11 @@ import '../../services/progress_service.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/circular_progress_widget.dart';
 import '../../widgets/empty_state.dart';
+import '../../widgets/log_photo_tile.dart';
+import '../../widgets/share_kit.dart';
+import '../../widgets/category_share_cards.dart';
+import '../../services/india_map_repository.dart';
+import '../../models/count_label.dart';
 
 String drinkLabel(String value) => value
     .split('_')
@@ -70,6 +75,48 @@ class _IndianDrinksPageState extends State<IndianDrinksPage> {
     await load();
   }
 
+  Future<void> _share(IndianDrinksCatalogue data) async {
+    final regions = await IndiaMapRepository.load();
+    if (!mounted) return;
+    final tried = [
+      for (final d in data.drinks)
+        if (progress[d.id]?.tried ?? false) d,
+    ];
+    final states = {
+      for (final d in tried) ...d.originStateIds,
+      for (final d in tried) ...d.associatedStateIds,
+    };
+    final types = {for (final d in tried) d.drinkType}.length;
+    final n = tried.length;
+    await openShareCard(
+      context,
+      title: 'Share my drinks map',
+      fileName: 'my-indian-drinks.png',
+      shareText:
+          "I've tried ${countLabel(n, 'drink')} from across India. Made with TriJar.",
+      empty: n == 0,
+      emptyLabel: 'Try a drink to share',
+      card: (format, branding) => IndiaMapShareCard(
+        format: format,
+        branding: branding,
+        title: 'My Indian Drinks',
+        subtitle: 'Drinks I have tried from across India',
+        theme: themeFor(const Color(0xFF2E8B8B), Icons.local_cafe_outlined),
+        regions: regions,
+        states: states,
+        ratio: data.drinks.isEmpty ? 0 : n / data.drinks.length,
+        ringTitle: '$n ${n == 1 ? 'drink' : 'drinks'} tried',
+        ringDetail: 'from ${states.length} states and UTs',
+        fallback: [for (final d in tried) d.name],
+        stats: [
+          ShareStat('$n', 'Tried'),
+          ShareStat('$types', types == 1 ? 'Kind' : 'Kinds'),
+          ShareStat('${states.length}', 'States & UTs'),
+        ],
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final data = catalogue;
@@ -98,7 +145,17 @@ class _IndianDrinksPageState extends State<IndianDrinksPage> {
       );
     }
     return Scaffold(
-      appBar: AppBar(title: Text(data.category.name)),
+      appBar: AppBar(
+        title: Text(data.category.name),
+        actions: [
+          IconButton(
+            key: const ValueKey('drinks-share'),
+            tooltip: 'Share',
+            icon: const Icon(Icons.ios_share),
+            onPressed: () => _share(data),
+          ),
+        ],
+      ),
       body: RefreshIndicator(
         onRefresh: load,
         child: ListView(
@@ -179,7 +236,7 @@ class _IndianDrinksPageState extends State<IndianDrinksPage> {
               _DrinkEntryCard(
                 icon: drinkTypeIcon(type.id),
                 title: type.label,
-                subtitle: '${typeCounts[type.id]} drinks',
+                subtitle: countLabel(typeCounts[type.id] ?? 0, 'drink'),
                 completed: data.drinks
                     .where(
                       (drink) =>
@@ -528,6 +585,7 @@ class _DrinkDetailPageState extends State<DrinkDetailPage> {
               ),
             ],
           ),
+          if (progress.tried) LogPhotoTile(reference: 'drink:${drink.id}'),
         ],
       ),
     );

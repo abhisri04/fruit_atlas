@@ -5,8 +5,11 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:fruit_atlas/services/global_search_service.dart';
 import 'package:fruit_atlas/services/experience_repository.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
+  setUp(() => SharedPreferences.setMockInitialValues({}));
+
   testWidgets(
     'state search indexes exact names, aliases, and parent challenge',
     (tester) async {
@@ -47,7 +50,7 @@ void main() {
         expect(search.search(name).first.title, name);
         expect(
           search.search(name).map((result) => result.title),
-          contains('Explore All 36 States & UTs of India'),
+          contains('My India Map'),
         );
       }
       expect(search.search('UP').first.title, 'Uttar Pradesh');

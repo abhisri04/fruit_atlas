@@ -5,159 +5,363 @@
       "name": "Chümoukedima",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Chümoukedima is a district of Nagaland.",
+      "description": "A district near Dimapur formed in 2021.",
       "keywords": [
         "Chumoukedima"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Foothills",
+        "Villages",
+        "Waterfalls"
+      ],
+      "explore": [
+        "Triple Falls",
+        "Local villages",
+        "Hill views"
+      ],
+      "trivia": "Chümoukedima has the Triple Falls.",
+      "content_status": "editorial"
     },
     {
       "id": "district_nagaland_dimapur",
       "name": "Dimapur",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Dimapur is a district of Nagaland.",
+      "description": "Nagaland's commercial city.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kachari ruins",
+        "Trade",
+        "Railhead"
+      ],
+      "explore": [
+        "Kachari ruins",
+        "Local markets",
+        "Nagaland Science Centre"
+      ],
+      "trivia": "Dimapur has Nagaland's only railway station.",
+      "content_status": "editorial"
     },
     {
       "id": "district_nagaland_kiphire",
       "name": "Kiphire",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Kiphire is a district of Nagaland.",
+      "description": "A remote district with Mount Saramati.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mount Saramati",
+        "Forests",
+        "Villages"
+      ],
+      "explore": [
+        "Saramati trek",
+        "Local villages",
+        "Forests"
+      ],
+      "trivia": "Saramati is Nagaland's highest peak.",
+      "content_status": "editorial"
     },
     {
       "id": "district_nagaland_kohima",
       "name": "Kohima",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Kohima is a district of Nagaland.",
+      "description": "Nagaland's capital, with a famous war cemetery.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hornbill Festival",
+        "War cemetery",
+        "Angami culture"
+      ],
+      "explore": [
+        "Kohima War Cemetery",
+        "Kisama Heritage Village",
+        "Dzukou valley"
+      ],
+      "trivia": "The Hornbill Festival is held at Kisama every December.",
+      "content_status": "editorial"
     },
     {
       "id": "district_nagaland_longleng",
       "name": "Longleng",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Longleng is a district of Nagaland.",
+      "description": "A district of the Phom people.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Phom culture",
+        "Hills",
+        "Villages"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "Longleng was formed in 2004.",
+      "content_status": "editorial"
     },
     {
       "id": "district_nagaland_meluri",
       "name": "Meluri",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Meluri is a district of Nagaland.",
+      "description": "A district formed in 2021.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Pochury culture",
+        "Villages"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "It was carved out of Phek.",
+      "content_status": "editorial"
     },
     {
       "id": "district_nagaland_mokokchung",
       "name": "Mokokchung",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Mokokchung is a district of Nagaland.",
+      "description": "The cultural heart of the Ao Nagas.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ao culture",
+        "Moatsu festival",
+        "Hills"
+      ],
+      "explore": [
+        "Local villages",
+        "Ungma village",
+        "Hill views"
+      ],
+      "trivia": "Ungma is one of the oldest Ao villages.",
+      "content_status": "editorial"
     },
     {
       "id": "district_nagaland_mon",
       "name": "Mon",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Mon is a district of Nagaland.",
+      "description": "The land of the Konyak Nagas.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Konyak culture",
+        "Longwa village",
+        "Tattoos"
+      ],
+      "explore": [
+        "Longwa village",
+        "Konyak villages",
+        "Aoleang festival"
+      ],
+      "trivia": "Longwa village sits right on the India-Myanmar border.",
+      "content_status": "editorial"
     },
     {
       "id": "district_nagaland_niuland",
       "name": "Niuland",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Niuland is a district of Nagaland.",
+      "description": "A district formed in 2021.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Foothills",
+        "Villages",
+        "Farming"
+      ],
+      "explore": [
+        "Local villages",
+        "Farmland",
+        "Rivers"
+      ],
+      "trivia": "It was carved out of Dimapur.",
+      "content_status": "editorial"
     },
     {
       "id": "district_nagaland_noklak",
       "name": "Noklak",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Noklak is a district of Nagaland.",
+      "description": "A district formed in 2017 near Myanmar.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Khiamniungan culture",
+        "Hills",
+        "Border"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "It was carved out of Tuensang.",
+      "content_status": "editorial"
     },
     {
       "id": "district_nagaland_peren",
       "name": "Peren",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Peren is a district of Nagaland.",
+      "description": "A district with Ntangki National Park.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ntangki",
+        "Zeliang culture",
+        "Forests"
+      ],
+      "explore": [
+        "Ntangki National Park",
+        "Local villages",
+        "Hill views"
+      ],
+      "trivia": "Ntangki is Nagaland's only national park.",
+      "content_status": "editorial"
     },
     {
       "id": "district_nagaland_phek",
       "name": "Phek",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Phek is a district of Nagaland.",
+      "description": "A district known for Chakhesang culture and Shilloi lake.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Shilloi lake",
+        "Chakhesang culture",
+        "Terraces"
+      ],
+      "explore": [
+        "Shilloi lake",
+        "Local villages",
+        "Hill views"
+      ],
+      "trivia": "Shilloi lake is shaped like a footprint.",
+      "content_status": "editorial"
     },
     {
       "id": "district_nagaland_shamator",
       "name": "Shamator",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Shamator is a district of Nagaland.",
+      "description": "A district formed in 2021.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Yimkhiung culture",
+        "Villages"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "It was carved out of Tuensang.",
+      "content_status": "editorial"
     },
     {
       "id": "district_nagaland_tuensang",
       "name": "Tuensang",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Tuensang is a district of Nagaland.",
+      "description": "A large eastern district.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Chang culture",
+        "Villages"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "Tuensang is one of Nagaland's largest districts.",
+      "content_status": "editorial"
     },
     {
       "id": "district_nagaland_tseminyu",
       "name": "Tseminyü",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Tseminyü is a district of Nagaland.",
+      "description": "A district formed in 2021.",
       "keywords": [
         "Tseminyu"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hills",
+        "Rengma culture",
+        "Villages"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Forests"
+      ],
+      "trivia": "It was carved out of Kohima.",
+      "content_status": "editorial"
     },
     {
       "id": "district_nagaland_wokha",
       "name": "Wokha",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Wokha is a district of Nagaland.",
+      "description": "The land of the Lotha Nagas.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Lotha culture",
+        "Amur falcons",
+        "Doyang"
+      ],
+      "explore": [
+        "Doyang reservoir",
+        "Mount Tiyi",
+        "Local villages"
+      ],
+      "trivia": "Wokha's Doyang hosts huge flocks of Amur falcons each autumn.",
+      "content_status": "editorial"
     },
     {
       "id": "district_nagaland_zunheboto",
       "name": "Zünheboto",
       "state_id": "nagaland",
       "state_name": "Nagaland",
-      "description": "Zünheboto is a district of Nagaland.",
+      "description": "The land of the Sumi Nagas.",
       "keywords": [
         "Zunheboto"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sumi culture",
+        "Hills",
+        "Villages"
+      ],
+      "explore": [
+        "Local villages",
+        "Hill views",
+        "Satoi"
+      ],
+      "trivia": "Zünheboto is named after a flowering shrub.",
+      "content_status": "editorial"
     }
   ]
 }

@@ -10,17 +10,17 @@ Catalogue snapshot: 115 active fruits, 112 safe to source, 3 identity holds, 115
 
 | Fruit ID | Current common name | Scientific name | Exact unresolved issue and photo-specific constraint | Photo subject stable? | Photo sourcing |
 |---|---|---|---|---|---|
-| FR048 | Sweet Lime | *Citrus × limettioides* | The Mosambi consumer category remains distinct in the catalogue, but Kew treats this botanical name as a synonym of lemon; the photo target needs a verified horticultural identity. | NO | HOLD PHOTO UNTIL REVIEW |
+| FR048 | Sweet Lime | *Citrus × limettioides* | The Mosambi consumer category remains distinct in the catalogue, but Kew treats this botanical name as a synonym of lemon; the photo target needs a verified horticultural identity. | YES | RESOLVED: PHOTO REVIEWED |
 | FR053 | Cape Gooseberry | *Physalis peruviana* | India-specific cultivation and a suitable physical fruit identity still need evidence; the named species fixes the intended subject. | YES | SAFE TO SOURCE PHOTO NOW |
 | FR057 | Breadfruit | *Artocarpus altilis* | Present-day Indian food use and location need confirmation; the named species fixes the subject. | YES | SAFE TO SOURCE PHOTO NOW |
 | FR059 | Cherimoya | *Annona cherimola* | Meaningful Indian cultivation or consumption needs confirmation; the named species fixes the subject. | YES | SAFE TO SOURCE PHOTO NOW |
 | FR060 | Atemoya | *Annona × atemoya* | Distinct Indian product relevance needs confirmation; the named hybrid fixes the subject, provided the original photo source identifies the hybrid rather than only a parent. | YES | SAFE TO SOURCE PHOTO NOW |
-| FR063 | Indian Persimmon | *Diospyros peregrina* | Indian food use and the name-to-taxon match are unresolved; Indian sources use this common name for D. malabarica and sometimes conflate the two names. | NO | HOLD PHOTO UNTIL REVIEW |
+| FR063 | Indian Persimmon | *Diospyros peregrina* | Indian food use and the name-to-taxon match are unresolved; Indian sources use this common name for D. malabarica and sometimes conflate the two names. | YES | RESOLVED: PHOTO REVIEWED |
 | FR066 | Mahua Fruit | *Madhuca longifolia* | Edible use of the fruit needs separation from the better-documented flower and seed uses; photograph the fruit itself. | YES | SAFE TO SOURCE PHOTO NOW |
 | FR068 | Jujube | *Ziziphus jujuba* | Distinct Indian cultivation or consumption needs confirmation apart from ber (Z. mauritiana); the named species fixes the subject. | YES | SAFE TO SOURCE PHOTO NOW |
 | FR077 | Indian Date Palm | *Phoenix sylvestris* | Food use of the fruit needs verification apart from sap use; photograph the fruit, not sap collection. | YES | SAFE TO SOURCE PHOTO NOW |
 | FR080 | Persian Lime | *Citrus × latifolia* | Distinct Indian cultivation needs verification apart from acid lime; the named hybrid fixes the subject. | YES | SAFE TO SOURCE PHOTO NOW |
-| FR083 | Kaffir Lime | *Citrus hystrix* | Indian fruit use needs verification, and makrut lime imagery must be distinguished from regional Satkara/Hatkora labels that may be mapped into the same taxonomic complex. | NO | HOLD PHOTO UNTIL REVIEW |
+| FR083 | Kaffir Lime | *Citrus hystrix* | Indian fruit use needs verification, and makrut lime imagery must be distinguished from regional Satkara/Hatkora labels that may be mapped into the same taxonomic complex. | YES | RESOLVED: PHOTO REVIEWED |
 | FR085 | Sweet Granadilla | *Passiflora ligularis* | Distinct Indian cultivation and consumer relevance need confirmation; the named species fixes the subject. | YES | SAFE TO SOURCE PHOTO NOW |
 | FR086 | Prickly Pear | *Opuntia ficus-indica* | Meaningful Indian food use of the fruit needs confirmation beyond planting or naturalization; the named species fixes the subject. | YES | SAFE TO SOURCE PHOTO NOW |
 | FR093 | Mango Plum | *Bouea macrophylla* | Meaningful Indian cultivation or food use needs confirmation; the named species fixes the subject despite the broad common name. | YES | SAFE TO SOURCE PHOTO NOW |
@@ -191,3 +191,36 @@ Within each batch, IDs are in ascending canonical order. Process batches in the 
 ## Manifest readiness
 
 `docs/image_sources/fruit_photo_manifest.csv` has one row for each of the 115 active IDs. Its `fruit_id`, `fruit_name`, `scientific_name`, and `image_asset` fields match the catalogue. All photo-source and approval fields remain blank. The manifest is unchanged by this queue.
+
+## Holds resolved (2026-11-30)
+
+- FR048 Sweet Lime: the photo is Mosambi (*Citrus limetta*) at an Indian market, the consumer fruit the record describes. The record keeps *C. × limettioides*; see the Sweet Lime naming decision below.
+- FR063 Indian Persimmon: the photo is labelled *Diospyros peregrina*, the record's own taxon.
+- FR083 Kaffir Lime: the photo is labelled *Citrus hystrix* (makrut lime), the record's own taxon.
+
+### Resolved holds (3 fruits)
+
+| fruit_id | fruit_name | scientific_name | expected image path |
+|---|---|---|---|
+| FR048 | Sweet Lime | *Citrus × limettioides* | `assets/images/fruits/FR048.webp` |
+| FR063 | Indian Persimmon | *Diospyros peregrina* | `assets/images/fruits/FR063.webp` |
+| FR083 | Kaffir Lime | *Citrus hystrix* | `assets/images/fruits/FR083.webp` |
+
+### Added fruits (10 fruits)
+
+| fruit_id | fruit_name | scientific_name | expected image path |
+|---|---|---|---|
+| FR126 | Singhara | *Trapa natans var. bispinosa* | `assets/images/fruits/FR126.webp` |
+| FR127 | Quince | *Cydonia oblonga* | `assets/images/fruits/FR127.webp` |
+| FR128 | Hisalu | *Rubus ellipticus* | `assets/images/fruits/FR128.webp` |
+| FR129 | Pilu | *Salvadora oleoides* | `assets/images/fruits/FR129.webp` |
+| FR130 | Ker | *Capparis decidua* | `assets/images/fruits/FR130.webp` |
+| FR131 | Kusum Fruit | *Schleichera oleosa* | `assets/images/fruits/FR131.webp` |
+| FR132 | Mehal | *Pyrus pashia* | `assets/images/fruits/FR132.webp` |
+| FR133 | Timla | *Ficus auriculata* | `assets/images/fruits/FR133.webp` |
+| FR134 | Egg Fruit | *Pouteria campechiana* | `assets/images/fruits/FR134.webp` |
+| FR135 | Galgal | *Citrus pseudolimon* | `assets/images/fruits/FR135.webp` |
+
+## Sweet Lime naming decision (2026-12-01)
+
+FR048 keeps *Citrus × limettioides*. Indian sources differ: the [National Horticulture Board](https://www.nhb.gov.in/pdf/fruits/citrus/cit013.pdf) lists sweet lime as *C. limettioides* (Punjab, Tamil Nadu) and treats Mosambi as a sweet orange (*C. sinensis*) variety, while an [ICAR Indian Horticulture article](https://epubs.icar.org.in/index.php/IndHort/article/view/114613) calls sweet lime / Mosambi *C. limetta*. The record follows NHB, keeps Mosambi as a search name because most people call it sweet lime, and cites both sources.

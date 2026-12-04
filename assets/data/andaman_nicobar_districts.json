@@ -4,30 +4,66 @@
       "id": "district_andaman_nicobar_nicobar",
       "name": "Nicobar",
       "state_id": "andaman_nicobar",
-      "state_name": "Andaman and Nicobar Islands",
-      "description": "Nicobar is a district of Andaman and Nicobar Islands.",
+      "state_name": "Andaman & Nicobar Islands",
+      "description": "The southern islands, home to the indigenous Nicobarese.",
       "keywords": [
         "Nicobars"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Indira Point",
+        "Indigenous communities",
+        "Forests"
+      ],
+      "explore": [
+        "Great Nicobar (restricted)",
+        "Coastline views",
+        "Local villages"
+      ],
+      "trivia": "Indira Point is the southernmost point of India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andaman_nicobar_north_and_middle_andaman",
       "name": "North and Middle Andaman",
       "state_id": "andaman_nicobar",
-      "state_name": "Andaman and Nicobar Islands",
-      "description": "North and Middle Andaman is a district of Andaman and Nicobar Islands.",
+      "state_name": "Andaman & Nicobar Islands",
+      "description": "A forested district with mangroves and limestone caves.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Baratang",
+        "Diglipur",
+        "Mangroves"
+      ],
+      "explore": [
+        "Baratang limestone caves",
+        "Ross and Smith islands",
+        "Saddle Peak"
+      ],
+      "trivia": "Saddle Peak is the highest point in the Andaman islands.",
+      "content_status": "editorial"
     },
     {
       "id": "district_andaman_nicobar_south_andaman",
       "name": "South Andaman",
       "state_id": "andaman_nicobar",
-      "state_name": "Andaman and Nicobar Islands",
-      "description": "South Andaman is a district of Andaman and Nicobar Islands.",
+      "state_name": "Andaman & Nicobar Islands",
+      "description": "Home to Port Blair and the famous beaches of Havelock.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Cellular Jail",
+        "Havelock",
+        "Coral reefs"
+      ],
+      "explore": [
+        "Cellular Jail",
+        "Radhanagar beach",
+        "Ross Island"
+      ],
+      "trivia": "Port Blair is now officially called Sri Vijaya Puram.",
+      "content_status": "editorial"
     }
   ]
 }

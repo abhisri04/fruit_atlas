@@ -1,0 +1,3255 @@
+{
+  "challenge_id": "world_teas_coffees",
+  "version": 1,
+  "countries": {
+    "AR": {
+      "name": "Argentina",
+      "continent": "South America"
+    },
+    "AT": {
+      "name": "Austria",
+      "continent": "Europe"
+    },
+    "AU": {
+      "name": "Australia",
+      "continent": "Oceania"
+    },
+    "BR": {
+      "name": "Brazil",
+      "continent": "South America"
+    },
+    "CN": {
+      "name": "China",
+      "continent": "Asia"
+    },
+    "CO": {
+      "name": "Colombia",
+      "continent": "South America"
+    },
+    "CU": {
+      "name": "Cuba",
+      "continent": "North America"
+    },
+    "EG": {
+      "name": "Egypt",
+      "continent": "Africa"
+    },
+    "ES": {
+      "name": "Spain",
+      "continent": "Europe"
+    },
+    "ET": {
+      "name": "Ethiopia",
+      "continent": "Africa"
+    },
+    "FR": {
+      "name": "France",
+      "continent": "Europe"
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "continent": "Europe"
+    },
+    "HK": {
+      "name": "Hong Kong",
+      "continent": "Asia"
+    },
+    "IN": {
+      "name": "India",
+      "continent": "Asia"
+    },
+    "IT": {
+      "name": "Italy",
+      "continent": "Europe"
+    },
+    "JM": {
+      "name": "Jamaica",
+      "continent": "North America"
+    },
+    "JP": {
+      "name": "Japan",
+      "continent": "Asia"
+    },
+    "KE": {
+      "name": "Kenya",
+      "continent": "Africa"
+    },
+    "KR": {
+      "name": "South Korea",
+      "continent": "Asia"
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "continent": "Asia"
+    },
+    "MX": {
+      "name": "Mexico",
+      "continent": "North America"
+    },
+    "MY": {
+      "name": "Malaysia",
+      "continent": "Asia"
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "continent": "Asia"
+    },
+    "SG": {
+      "name": "Singapore",
+      "continent": "Asia"
+    },
+    "TH": {
+      "name": "Thailand",
+      "continent": "Asia"
+    },
+    "TR": {
+      "name": "Turkey",
+      "continent": "Asia"
+    },
+    "TW": {
+      "name": "Taiwan",
+      "continent": "Asia"
+    },
+    "VN": {
+      "name": "Vietnam",
+      "continent": "Asia"
+    },
+    "YE": {
+      "name": "Yemen",
+      "continent": "Asia"
+    },
+    "ZA": {
+      "name": "South Africa",
+      "continent": "Africa"
+    }
+  },
+  "tea_styles": [
+    "Black",
+    "Green",
+    "Oolong",
+    "White",
+    "Yellow",
+    "Dark",
+    "Herbal",
+    "Milk tea"
+  ],
+  "coffee_styles": [
+    "Espresso drinks",
+    "Brewed coffee",
+    "Traditional",
+    "Single-origin beans"
+  ],
+  "caffeine": [
+    "None",
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "tastes": [
+    "Floral",
+    "Malty",
+    "Grassy",
+    "Smoky",
+    "Fruity",
+    "Nutty",
+    "Chocolatey",
+    "Earthy",
+    "Spicy",
+    "Creamy",
+    "Bright",
+    "Sweet"
+  ],
+  "finds": [
+    "Easy to find in India",
+    "Order online",
+    "Try on your travels"
+  ],
+  "items": [
+    {
+      "id": "brew_nilgiri",
+      "challenge_id": "world_teas_coffees",
+      "name": "Nilgiri",
+      "category": "Tea",
+      "filter_group": "Black",
+      "about": "A brisk, fragrant black tea from the blue mountains of Tamil Nadu. Lovely iced.",
+      "aliases": [],
+      "howToSteps": [
+        "Pour just-boiled water over the leaves.",
+        "Steep 3 minutes, strain, and add milk only if you like."
+      ],
+      "keywords": [
+        "nilgiri",
+        "tea",
+        "black",
+        "india",
+        "bright",
+        "fruity"
+      ],
+      "metadata": {
+        "Comes from": "Nilgiri hills, Tamil Nadu, India",
+        "Style": "Black",
+        "Caffeine": "High",
+        "Water": "95°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Black",
+        "country": "IN",
+        "region": "Nilgiri hills, Tamil Nadu",
+        "caffeine": "High",
+        "tastes": [
+          "Bright",
+          "Fruity"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 95,
+        "seconds": 180,
+        "amount": "1 tsp leaves per cup (about 2 g)",
+        "steps": [
+          "Pour just-boiled water over the leaves.",
+          "Steep 3 minutes, strain, and add milk only if you like."
+        ],
+        "fact": "Nilgiri bushes are picked all year round, unlike most tea gardens."
+      }
+    },
+    {
+      "id": "brew_kangra_tea",
+      "challenge_id": "world_teas_coffees",
+      "name": "Kangra Tea",
+      "category": "Tea",
+      "filter_group": "Green",
+      "about": "A gentle green and black tea from the Dhauladhar foothills of Himachal.",
+      "aliases": [],
+      "howToSteps": [
+        "Let boiled water cool for 2 minutes.",
+        "Steep 2 minutes and strain."
+      ],
+      "keywords": [
+        "kangra tea",
+        "tea",
+        "green",
+        "india",
+        "grassy",
+        "sweet"
+      ],
+      "metadata": {
+        "Comes from": "Kangra, Himachal Pradesh, India",
+        "Style": "Green",
+        "Caffeine": "Medium",
+        "Water": "80°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Green",
+        "country": "IN",
+        "region": "Kangra, Himachal Pradesh",
+        "caffeine": "Medium",
+        "tastes": [
+          "Grassy",
+          "Sweet"
+        ],
+        "find": "Order online",
+        "temp_c": 80,
+        "seconds": 120,
+        "amount": "1 tsp leaves per cup (about 2 g)",
+        "steps": [
+          "Let boiled water cool for 2 minutes.",
+          "Steep 2 minutes and strain."
+        ],
+        "fact": "Kangra tea has a GI tag and was once sold in Amsterdam and London."
+      }
+    },
+    {
+      "id": "brew_tulsi_tea",
+      "challenge_id": "world_teas_coffees",
+      "name": "Tulsi Tea",
+      "category": "Tea",
+      "filter_group": "Herbal",
+      "about": "Holy basil leaves steeped into a peppery, soothing cup.",
+      "aliases": [
+        "Holy basil tea"
+      ],
+      "howToSteps": [
+        "Pour boiling water over the leaves.",
+        "Steep 5 minutes; add honey and lemon if you like."
+      ],
+      "keywords": [
+        "tulsi tea",
+        "tea",
+        "herbal",
+        "india",
+        "spicy",
+        "floral"
+      ],
+      "metadata": {
+        "Also called": "Holy basil tea",
+        "Comes from": "India",
+        "Style": "Herbal",
+        "Caffeine": "None",
+        "Water": "100°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Herbal",
+        "country": "IN",
+        "region": null,
+        "caffeine": "None",
+        "tastes": [
+          "Spicy",
+          "Floral"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 100,
+        "seconds": 300,
+        "amount": "5 to 6 fresh leaves or 1 tsp dried",
+        "steps": [
+          "Pour boiling water over the leaves.",
+          "Steep 5 minutes; add honey and lemon if you like."
+        ],
+        "fact": "Many Indian homes grow tulsi in the courtyard, so the leaves are always fresh."
+      }
+    },
+    {
+      "id": "brew_longjing",
+      "challenge_id": "world_teas_coffees",
+      "name": "Longjing",
+      "category": "Tea",
+      "filter_group": "Green",
+      "about": "China's most famous green tea: flat, jade leaves that taste toasty and sweet.",
+      "aliases": [
+        "Dragon Well"
+      ],
+      "howToSteps": [
+        "Use water that has cooled to about 80°C.",
+        "Steep 2 minutes. The same leaves give two or three cups."
+      ],
+      "keywords": [
+        "longjing",
+        "tea",
+        "green",
+        "china",
+        "nutty",
+        "grassy"
+      ],
+      "metadata": {
+        "Also called": "Dragon Well",
+        "Comes from": "Hangzhou, Zhejiang, China",
+        "Style": "Green",
+        "Caffeine": "Medium",
+        "Water": "80°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Green",
+        "country": "CN",
+        "region": "Hangzhou, Zhejiang",
+        "caffeine": "Medium",
+        "tastes": [
+          "Nutty",
+          "Grassy"
+        ],
+        "find": "Order online",
+        "temp_c": 80,
+        "seconds": 120,
+        "amount": "1 tsp leaves per cup (about 2 g)",
+        "steps": [
+          "Use water that has cooled to about 80°C.",
+          "Steep 2 minutes. The same leaves give two or three cups."
+        ],
+        "fact": "The leaves are pressed flat by hand in hot woks."
+      }
+    },
+    {
+      "id": "brew_tieguanyin",
+      "challenge_id": "world_teas_coffees",
+      "name": "Tieguanyin",
+      "category": "Tea",
+      "filter_group": "Oolong",
+      "about": "A rolled oolong with an orchid-like scent and a buttery finish.",
+      "aliases": [
+        "Iron Goddess"
+      ],
+      "howToSteps": [
+        "Rinse the leaves with hot water and pour it off.",
+        "Steep 1 minute; steep again and again, a little longer each time."
+      ],
+      "keywords": [
+        "tieguanyin",
+        "tea",
+        "oolong",
+        "china",
+        "floral",
+        "creamy"
+      ],
+      "metadata": {
+        "Also called": "Iron Goddess",
+        "Comes from": "Anxi, Fujian, China",
+        "Style": "Oolong",
+        "Caffeine": "Medium",
+        "Water": "95°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Oolong",
+        "country": "CN",
+        "region": "Anxi, Fujian",
+        "caffeine": "Medium",
+        "tastes": [
+          "Floral",
+          "Creamy"
+        ],
+        "find": "Order online",
+        "temp_c": 95,
+        "seconds": 60,
+        "amount": "1½ tsp rolled leaves per cup",
+        "steps": [
+          "Rinse the leaves with hot water and pour it off.",
+          "Steep 1 minute; steep again and again, a little longer each time."
+        ],
+        "fact": "Its name means 'Iron Goddess of Mercy'."
+      }
+    },
+    {
+      "id": "brew_da_hong_pao",
+      "challenge_id": "world_teas_coffees",
+      "name": "Da Hong Pao",
+      "category": "Tea",
+      "filter_group": "Oolong",
+      "about": "A dark, roasted rock oolong from the Wuyi cliffs, rich and mineral.",
+      "aliases": [
+        "Big Red Robe"
+      ],
+      "howToSteps": [
+        "Rinse the leaves with boiling water.",
+        "Steep 1 minute, many times over."
+      ],
+      "keywords": [
+        "da hong pao",
+        "tea",
+        "oolong",
+        "china",
+        "smoky",
+        "fruity"
+      ],
+      "metadata": {
+        "Also called": "Big Red Robe",
+        "Comes from": "Wuyi mountains, Fujian, China",
+        "Style": "Oolong",
+        "Caffeine": "Medium",
+        "Water": "100°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Oolong",
+        "country": "CN",
+        "region": "Wuyi mountains, Fujian",
+        "caffeine": "Medium",
+        "tastes": [
+          "Smoky",
+          "Fruity"
+        ],
+        "find": "Order online",
+        "temp_c": 100,
+        "seconds": 60,
+        "amount": "1½ tsp leaves per cup",
+        "steps": [
+          "Rinse the leaves with boiling water.",
+          "Steep 1 minute, many times over."
+        ],
+        "fact": "The few original mother bushes are so prized they are no longer picked."
+      }
+    },
+    {
+      "id": "brew_lapsang_souchong",
+      "challenge_id": "world_teas_coffees",
+      "name": "Lapsang Souchong",
+      "category": "Tea",
+      "filter_group": "Black",
+      "about": "Black tea dried over pinewood fires. Smells like a campfire.",
+      "aliases": [],
+      "howToSteps": [
+        "Steep 4 minutes in just-boiled water.",
+        "Try it with a slice of cake."
+      ],
+      "keywords": [
+        "lapsang souchong",
+        "tea",
+        "black",
+        "china",
+        "smoky",
+        "malty"
+      ],
+      "metadata": {
+        "Comes from": "Wuyi mountains, Fujian, China",
+        "Style": "Black",
+        "Caffeine": "High",
+        "Water": "95°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Black",
+        "country": "CN",
+        "region": "Wuyi mountains, Fujian",
+        "caffeine": "High",
+        "tastes": [
+          "Smoky",
+          "Malty"
+        ],
+        "find": "Order online",
+        "temp_c": 95,
+        "seconds": 240,
+        "amount": "1 tsp leaves per cup (about 2 g)",
+        "steps": [
+          "Steep 4 minutes in just-boiled water.",
+          "Try it with a slice of cake."
+        ],
+        "fact": "It's often said to be the first black tea ever made."
+      }
+    },
+    {
+      "id": "brew_keemun",
+      "challenge_id": "world_teas_coffees",
+      "name": "Keemun",
+      "category": "Tea",
+      "filter_group": "Black",
+      "about": "A smooth black tea with hints of cocoa and dried fruit.",
+      "aliases": [],
+      "howToSteps": [
+        "Steep 4 minutes in just-boiled water."
+      ],
+      "keywords": [
+        "keemun",
+        "tea",
+        "black",
+        "china",
+        "malty",
+        "chocolatey"
+      ],
+      "metadata": {
+        "Comes from": "Qimen, Anhui, China",
+        "Style": "Black",
+        "Caffeine": "High",
+        "Water": "95°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Black",
+        "country": "CN",
+        "region": "Qimen, Anhui",
+        "caffeine": "High",
+        "tastes": [
+          "Malty",
+          "Chocolatey"
+        ],
+        "find": "Order online",
+        "temp_c": 95,
+        "seconds": 240,
+        "amount": "1 tsp leaves per cup (about 2 g)",
+        "steps": [
+          "Steep 4 minutes in just-boiled water."
+        ],
+        "fact": "Keemun is one of the teas blended into English Breakfast."
+      }
+    },
+    {
+      "id": "brew_pu_erh",
+      "challenge_id": "world_teas_coffees",
+      "name": "Pu-erh",
+      "category": "Tea",
+      "filter_group": "Dark",
+      "about": "Fermented and aged tea, earthy and smooth. Some cakes are aged for decades.",
+      "aliases": [],
+      "howToSteps": [
+        "Rinse twice with boiling water.",
+        "Steep 30 seconds; repeat many times."
+      ],
+      "keywords": [
+        "pu-erh",
+        "tea",
+        "dark",
+        "china",
+        "earthy",
+        "sweet"
+      ],
+      "metadata": {
+        "Comes from": "Yunnan, China",
+        "Style": "Dark",
+        "Caffeine": "Medium",
+        "Water": "100°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Dark",
+        "country": "CN",
+        "region": "Yunnan",
+        "caffeine": "Medium",
+        "tastes": [
+          "Earthy",
+          "Sweet"
+        ],
+        "find": "Order online",
+        "temp_c": 100,
+        "seconds": 30,
+        "amount": "1 tsp broken from a cake",
+        "steps": [
+          "Rinse twice with boiling water.",
+          "Steep 30 seconds; repeat many times."
+        ],
+        "fact": "Like wine, good pu-erh gets better as it ages."
+      }
+    },
+    {
+      "id": "brew_silver_needle",
+      "challenge_id": "world_teas_coffees",
+      "name": "Silver Needle",
+      "category": "Tea",
+      "filter_group": "White",
+      "about": "Only the downy buds are picked, giving a pale, honeyed cup.",
+      "aliases": [
+        "Baihao Yinzhen"
+      ],
+      "howToSteps": [
+        "Use water at about 80°C.",
+        "Steep 4 minutes; it stays sweet, never bitter."
+      ],
+      "keywords": [
+        "silver needle",
+        "tea",
+        "white",
+        "china",
+        "sweet",
+        "floral"
+      ],
+      "metadata": {
+        "Also called": "Baihao Yinzhen",
+        "Comes from": "Fuding, Fujian, China",
+        "Style": "White",
+        "Caffeine": "Low",
+        "Water": "80°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "White",
+        "country": "CN",
+        "region": "Fuding, Fujian",
+        "caffeine": "Low",
+        "tastes": [
+          "Sweet",
+          "Floral"
+        ],
+        "find": "Order online",
+        "temp_c": 80,
+        "seconds": 240,
+        "amount": "2 tsp buds per cup",
+        "steps": [
+          "Use water at about 80°C.",
+          "Steep 4 minutes; it stays sweet, never bitter."
+        ],
+        "fact": "White tea is the least processed of all: just withered and dried."
+      }
+    },
+    {
+      "id": "brew_white_peony",
+      "challenge_id": "world_teas_coffees",
+      "name": "White Peony",
+      "category": "Tea",
+      "filter_group": "White",
+      "about": "Buds and young leaves together: fuller than Silver Needle, still gentle.",
+      "aliases": [
+        "Bai Mudan"
+      ],
+      "howToSteps": [
+        "Steep 3 minutes at about 85°C."
+      ],
+      "keywords": [
+        "white peony",
+        "tea",
+        "white",
+        "china",
+        "fruity",
+        "sweet"
+      ],
+      "metadata": {
+        "Also called": "Bai Mudan",
+        "Comes from": "China",
+        "Style": "White",
+        "Caffeine": "Low",
+        "Water": "85°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "White",
+        "country": "CN",
+        "region": null,
+        "caffeine": "Low",
+        "tastes": [
+          "Fruity",
+          "Sweet"
+        ],
+        "find": "Order online",
+        "temp_c": 85,
+        "seconds": 180,
+        "amount": "2 tsp leaves per cup",
+        "steps": [
+          "Steep 3 minutes at about 85°C."
+        ],
+        "fact": "Its leaves look like little open flowers in the cup, hence the name."
+      }
+    },
+    {
+      "id": "brew_jasmine_tea",
+      "challenge_id": "world_teas_coffees",
+      "name": "Jasmine Tea",
+      "category": "Tea",
+      "filter_group": "Green",
+      "about": "Green tea layered with fresh jasmine blossoms until it soaks up the scent.",
+      "aliases": [],
+      "howToSteps": [
+        "Steep 2 to 3 minutes at about 80°C."
+      ],
+      "keywords": [
+        "jasmine tea",
+        "tea",
+        "green",
+        "china",
+        "floral",
+        "sweet"
+      ],
+      "metadata": {
+        "Comes from": "China",
+        "Style": "Green",
+        "Caffeine": "Medium",
+        "Water": "80°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Green",
+        "country": "CN",
+        "region": null,
+        "caffeine": "Medium",
+        "tastes": [
+          "Floral",
+          "Sweet"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 80,
+        "seconds": 150,
+        "amount": "1 tsp leaves per cup (about 2 g)",
+        "steps": [
+          "Steep 2 to 3 minutes at about 80°C."
+        ],
+        "fact": "The flowers are added at night, when jasmine opens and smells strongest."
+      }
+    },
+    {
+      "id": "brew_yellow_tea",
+      "challenge_id": "world_teas_coffees",
+      "name": "Yellow Tea",
+      "category": "Tea",
+      "filter_group": "Yellow",
+      "about": "A rare, mellow tea that's 'smothered' while drying, losing green tea's grassiness.",
+      "aliases": [
+        "Junshan Yinzhen"
+      ],
+      "howToSteps": [
+        "Steep 2 to 3 minutes at about 80°C."
+      ],
+      "keywords": [
+        "yellow tea",
+        "tea",
+        "yellow",
+        "china",
+        "sweet",
+        "nutty"
+      ],
+      "metadata": {
+        "Also called": "Junshan Yinzhen",
+        "Comes from": "China",
+        "Style": "Yellow",
+        "Caffeine": "Medium",
+        "Water": "80°C",
+        "Where to find": "Try on your travels"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Yellow",
+        "country": "CN",
+        "region": null,
+        "caffeine": "Medium",
+        "tastes": [
+          "Sweet",
+          "Nutty"
+        ],
+        "find": "Try on your travels",
+        "temp_c": 80,
+        "seconds": 150,
+        "amount": "1 tsp leaves per cup (about 2 g)",
+        "steps": [
+          "Steep 2 to 3 minutes at about 80°C."
+        ],
+        "fact": "It's the rarest of the six tea families."
+      }
+    },
+    {
+      "id": "brew_sencha",
+      "challenge_id": "world_teas_coffees",
+      "name": "Sencha",
+      "category": "Tea",
+      "filter_group": "Green",
+      "about": "Japan's everyday green tea: steamed, bright and a little savoury.",
+      "aliases": [],
+      "howToSteps": [
+        "Let water cool to about 75°C.",
+        "Steep just 1 minute."
+      ],
+      "keywords": [
+        "sencha",
+        "tea",
+        "green",
+        "japan",
+        "grassy",
+        "bright"
+      ],
+      "metadata": {
+        "Comes from": "Japan",
+        "Style": "Green",
+        "Caffeine": "Medium",
+        "Water": "75°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Green",
+        "country": "JP",
+        "region": null,
+        "caffeine": "Medium",
+        "tastes": [
+          "Grassy",
+          "Bright"
+        ],
+        "find": "Order online",
+        "temp_c": 75,
+        "seconds": 60,
+        "amount": "1 tsp leaves per cup (about 2 g)",
+        "steps": [
+          "Let water cool to about 75°C.",
+          "Steep just 1 minute."
+        ],
+        "fact": "Most tea drunk in Japan is sencha."
+      }
+    },
+    {
+      "id": "brew_matcha",
+      "challenge_id": "world_teas_coffees",
+      "name": "Matcha",
+      "category": "Tea",
+      "filter_group": "Green",
+      "about": "Shade-grown leaves stone-ground to powder and whisked into a frothy bowl.",
+      "aliases": [],
+      "howToSteps": [
+        "Sift the powder into a bowl.",
+        "Add water at about 80°C.",
+        "Whisk in a quick 'M' shape until frothy."
+      ],
+      "keywords": [
+        "matcha",
+        "tea",
+        "green",
+        "japan",
+        "grassy",
+        "creamy"
+      ],
+      "metadata": {
+        "Comes from": "Japan",
+        "Style": "Green",
+        "Caffeine": "High",
+        "Water": "80°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Green",
+        "country": "JP",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Grassy",
+          "Creamy"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 80,
+        "seconds": null,
+        "amount": "1 tsp powder in 70 ml water",
+        "steps": [
+          "Sift the powder into a bowl.",
+          "Add water at about 80°C.",
+          "Whisk in a quick 'M' shape until frothy."
+        ],
+        "fact": "Because you drink the whole leaf, matcha has more caffeine than steeped green tea."
+      }
+    },
+    {
+      "id": "brew_gyokuro",
+      "challenge_id": "world_teas_coffees",
+      "name": "Gyokuro",
+      "category": "Tea",
+      "filter_group": "Green",
+      "about": "Shaded for weeks before picking, giving a deep, sweet, brothy cup.",
+      "aliases": [],
+      "howToSteps": [
+        "Use cool water, about 60°C.",
+        "Steep 2 minutes in a small cup and sip slowly."
+      ],
+      "keywords": [
+        "gyokuro",
+        "tea",
+        "green",
+        "japan",
+        "grassy",
+        "sweet"
+      ],
+      "metadata": {
+        "Comes from": "Japan",
+        "Style": "Green",
+        "Caffeine": "High",
+        "Water": "60°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Green",
+        "country": "JP",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Grassy",
+          "Sweet"
+        ],
+        "find": "Order online",
+        "temp_c": 60,
+        "seconds": 120,
+        "amount": "2 tsp leaves in a small cup",
+        "steps": [
+          "Use cool water, about 60°C.",
+          "Steep 2 minutes in a small cup and sip slowly."
+        ],
+        "fact": "Shading boosts the amino acids that make it taste so rich."
+      }
+    },
+    {
+      "id": "brew_genmaicha",
+      "challenge_id": "world_teas_coffees",
+      "name": "Genmaicha",
+      "category": "Tea",
+      "filter_group": "Green",
+      "about": "Green tea mixed with toasted rice, some of it popped like popcorn.",
+      "aliases": [],
+      "howToSteps": [
+        "Steep 3 minutes at about 85°C."
+      ],
+      "keywords": [
+        "genmaicha",
+        "tea",
+        "green",
+        "japan",
+        "nutty",
+        "grassy"
+      ],
+      "metadata": {
+        "Comes from": "Japan",
+        "Style": "Green",
+        "Caffeine": "Low",
+        "Water": "85°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Green",
+        "country": "JP",
+        "region": null,
+        "caffeine": "Low",
+        "tastes": [
+          "Nutty",
+          "Grassy"
+        ],
+        "find": "Order online",
+        "temp_c": 85,
+        "seconds": 180,
+        "amount": "1½ tsp per cup",
+        "steps": [
+          "Steep 3 minutes at about 85°C."
+        ],
+        "fact": "It's nicknamed 'popcorn tea' for the popped rice grains."
+      }
+    },
+    {
+      "id": "brew_hojicha",
+      "challenge_id": "world_teas_coffees",
+      "name": "Hojicha",
+      "category": "Tea",
+      "filter_group": "Green",
+      "about": "Roasted green tea: brown, toasty and gentle enough for the evening.",
+      "aliases": [],
+      "howToSteps": [
+        "Steep 1 minute in hot water."
+      ],
+      "keywords": [
+        "hojicha",
+        "tea",
+        "green",
+        "japan",
+        "nutty",
+        "smoky"
+      ],
+      "metadata": {
+        "Comes from": "Japan",
+        "Style": "Green",
+        "Caffeine": "Low",
+        "Water": "95°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Green",
+        "country": "JP",
+        "region": null,
+        "caffeine": "Low",
+        "tastes": [
+          "Nutty",
+          "Smoky"
+        ],
+        "find": "Order online",
+        "temp_c": 95,
+        "seconds": 60,
+        "amount": "2 tsp per cup",
+        "steps": [
+          "Steep 1 minute in hot water."
+        ],
+        "fact": "Roasting lowers the caffeine, so it's popular after dinner."
+      }
+    },
+    {
+      "id": "brew_oriental_beauty",
+      "challenge_id": "world_teas_coffees",
+      "name": "Oriental Beauty",
+      "category": "Tea",
+      "filter_group": "Oolong",
+      "about": "A honeyed oolong made from leaves nibbled by tiny insects.",
+      "aliases": [
+        "Dongfang Meiren"
+      ],
+      "howToSteps": [
+        "Steep 2 minutes at about 85°C."
+      ],
+      "keywords": [
+        "oriental beauty",
+        "tea",
+        "oolong",
+        "taiwan",
+        "fruity",
+        "sweet"
+      ],
+      "metadata": {
+        "Also called": "Dongfang Meiren",
+        "Comes from": "Taiwan",
+        "Style": "Oolong",
+        "Caffeine": "Medium",
+        "Water": "85°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Oolong",
+        "country": "TW",
+        "region": null,
+        "caffeine": "Medium",
+        "tastes": [
+          "Fruity",
+          "Sweet"
+        ],
+        "find": "Order online",
+        "temp_c": 85,
+        "seconds": 120,
+        "amount": "1½ tsp per cup",
+        "steps": [
+          "Steep 2 minutes at about 85°C."
+        ],
+        "fact": "The bites of leafhoppers start a reaction that gives it a honey taste."
+      }
+    },
+    {
+      "id": "brew_high_mountain_oolong",
+      "challenge_id": "world_teas_coffees",
+      "name": "High Mountain Oolong",
+      "category": "Tea",
+      "filter_group": "Oolong",
+      "about": "Rolled oolong grown in cool clouds above 1,000 metres: creamy and floral.",
+      "aliases": [
+        "Alishan oolong"
+      ],
+      "howToSteps": [
+        "Rinse, then steep 1 minute, many times."
+      ],
+      "keywords": [
+        "high mountain oolong",
+        "tea",
+        "oolong",
+        "taiwan",
+        "floral",
+        "creamy"
+      ],
+      "metadata": {
+        "Also called": "Alishan oolong",
+        "Comes from": "Taiwan",
+        "Style": "Oolong",
+        "Caffeine": "Medium",
+        "Water": "95°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Oolong",
+        "country": "TW",
+        "region": null,
+        "caffeine": "Medium",
+        "tastes": [
+          "Floral",
+          "Creamy"
+        ],
+        "find": "Order online",
+        "temp_c": 95,
+        "seconds": 60,
+        "amount": "1½ tsp per cup",
+        "steps": [
+          "Rinse, then steep 1 minute, many times."
+        ],
+        "fact": "The cool mist slows the leaves' growth and makes them sweeter."
+      }
+    },
+    {
+      "id": "brew_ceylon_tea",
+      "challenge_id": "world_teas_coffees",
+      "name": "Ceylon Tea",
+      "category": "Tea",
+      "filter_group": "Black",
+      "about": "Bright, brisk black tea from Sri Lanka's hill country.",
+      "aliases": [],
+      "howToSteps": [
+        "Steep 3 to 4 minutes in just-boiled water."
+      ],
+      "keywords": [
+        "ceylon tea",
+        "tea",
+        "black",
+        "sri lanka",
+        "bright",
+        "malty"
+      ],
+      "metadata": {
+        "Comes from": "Sri Lanka",
+        "Style": "Black",
+        "Caffeine": "High",
+        "Water": "95°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Black",
+        "country": "LK",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Bright",
+          "Malty"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 95,
+        "seconds": 180,
+        "amount": "1 tsp leaves per cup (about 2 g)",
+        "steps": [
+          "Steep 3 to 4 minutes in just-boiled water."
+        ],
+        "fact": "Sri Lanka switched from coffee to tea after a leaf disease wiped out its coffee in the 1870s."
+      }
+    },
+    {
+      "id": "brew_kenyan_black_tea",
+      "challenge_id": "world_teas_coffees",
+      "name": "Kenyan Black Tea",
+      "category": "Tea",
+      "filter_group": "Black",
+      "about": "Strong, coppery tea that stands up well to milk.",
+      "aliases": [],
+      "howToSteps": [
+        "Steep 3 minutes; add milk and sugar if you like."
+      ],
+      "keywords": [
+        "kenyan black tea",
+        "tea",
+        "black",
+        "kenya",
+        "malty",
+        "bright"
+      ],
+      "metadata": {
+        "Comes from": "Kenya",
+        "Style": "Black",
+        "Caffeine": "High",
+        "Water": "95°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Black",
+        "country": "KE",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Malty",
+          "Bright"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 95,
+        "seconds": 180,
+        "amount": "1 tsp leaves per cup (about 2 g)",
+        "steps": [
+          "Steep 3 minutes; add milk and sugar if you like."
+        ],
+        "fact": "Kenya is one of the world's biggest tea exporters."
+      }
+    },
+    {
+      "id": "brew_english_breakfast",
+      "challenge_id": "world_teas_coffees",
+      "name": "English Breakfast",
+      "category": "Tea",
+      "filter_group": "Black",
+      "about": "A strong blend of black teas made to wake you up and to take milk.",
+      "aliases": [],
+      "howToSteps": [
+        "Steep 4 minutes in just-boiled water.",
+        "Add milk after steeping."
+      ],
+      "keywords": [
+        "english breakfast",
+        "tea",
+        "black",
+        "united kingdom",
+        "malty"
+      ],
+      "metadata": {
+        "Comes from": "United Kingdom",
+        "Style": "Black",
+        "Caffeine": "High",
+        "Water": "95°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Black",
+        "country": "GB",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Malty"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 95,
+        "seconds": 240,
+        "amount": "1 tea bag or 1 tsp per cup",
+        "steps": [
+          "Steep 4 minutes in just-boiled water.",
+          "Add milk after steeping."
+        ],
+        "fact": "There's no single recipe: every blender makes their own."
+      }
+    },
+    {
+      "id": "brew_earl_grey",
+      "challenge_id": "world_teas_coffees",
+      "name": "Earl Grey",
+      "category": "Tea",
+      "filter_group": "Black",
+      "about": "Black tea scented with bergamot, a fragrant citrus.",
+      "aliases": [],
+      "howToSteps": [
+        "Steep 3 minutes; lemon suits it better than milk."
+      ],
+      "keywords": [
+        "earl grey",
+        "tea",
+        "black",
+        "united kingdom",
+        "floral",
+        "bright"
+      ],
+      "metadata": {
+        "Comes from": "United Kingdom",
+        "Style": "Black",
+        "Caffeine": "High",
+        "Water": "95°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Black",
+        "country": "GB",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Floral",
+          "Bright"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 95,
+        "seconds": 180,
+        "amount": "1 tsp leaves per cup (about 2 g)",
+        "steps": [
+          "Steep 3 minutes; lemon suits it better than milk."
+        ],
+        "fact": "It's named after a British prime minister of the 1830s."
+      }
+    },
+    {
+      "id": "brew_turkish_ay",
+      "challenge_id": "world_teas_coffees",
+      "name": "Turkish Çay",
+      "category": "Tea",
+      "filter_group": "Black",
+      "about": "Strong black tea brewed in a double teapot and served in tulip glasses.",
+      "aliases": [
+        "Rize tea"
+      ],
+      "howToSteps": [
+        "Boil water in the bottom pot; put the leaves in the top pot.",
+        "Pour some water over the leaves and let it brew 15 minutes over the steam.",
+        "Pour a little tea into a glass and top up with hot water to taste."
+      ],
+      "keywords": [
+        "turkish çay",
+        "tea",
+        "black",
+        "turkey",
+        "malty",
+        "bright"
+      ],
+      "metadata": {
+        "Also called": "Rize tea",
+        "Comes from": "Turkey",
+        "Style": "Black",
+        "Caffeine": "High",
+        "Water": "100°C",
+        "Where to find": "Try on your travels"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Black",
+        "country": "TR",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Malty",
+          "Bright"
+        ],
+        "find": "Try on your travels",
+        "temp_c": 100,
+        "seconds": 900,
+        "amount": "3 tbsp leaves in the top pot",
+        "steps": [
+          "Boil water in the bottom pot; put the leaves in the top pot.",
+          "Pour some water over the leaves and let it brew 15 minutes over the steam.",
+          "Pour a little tea into a glass and top up with hot water to taste."
+        ],
+        "fact": "Turkey drinks more tea per person than any other country."
+      }
+    },
+    {
+      "id": "brew_yerba_mate",
+      "challenge_id": "world_teas_coffees",
+      "name": "Yerba Mate",
+      "category": "Tea",
+      "filter_group": "Herbal",
+      "about": "A South American holly leaf, sipped from a gourd through a metal straw.",
+      "aliases": [
+        "Mate"
+      ],
+      "howToSteps": [
+        "Tilt the leaves to one side and add a little cool water.",
+        "Insert the straw, then top up with hot water at about 75°C.",
+        "Sip, refill and share."
+      ],
+      "keywords": [
+        "yerba mate",
+        "tea",
+        "herbal",
+        "argentina",
+        "grassy",
+        "earthy"
+      ],
+      "metadata": {
+        "Also called": "Mate",
+        "Comes from": "Argentina",
+        "Style": "Herbal",
+        "Caffeine": "High",
+        "Water": "75°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Herbal",
+        "country": "AR",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Grassy",
+          "Earthy"
+        ],
+        "find": "Order online",
+        "temp_c": 75,
+        "seconds": null,
+        "amount": "Fill the gourd halfway with leaves",
+        "steps": [
+          "Tilt the leaves to one side and add a little cool water.",
+          "Insert the straw, then top up with hot water at about 75°C.",
+          "Sip, refill and share."
+        ],
+        "fact": "Friends pass one gourd around the circle and keep refilling it."
+      }
+    },
+    {
+      "id": "brew_rooibos",
+      "challenge_id": "world_teas_coffees",
+      "name": "Rooibos",
+      "category": "Tea",
+      "filter_group": "Herbal",
+      "about": "A red bush from South Africa that brews into a naturally sweet, caffeine-free cup.",
+      "aliases": [
+        "Red bush tea"
+      ],
+      "howToSteps": [
+        "Steep 5 minutes or longer: it never turns bitter."
+      ],
+      "keywords": [
+        "rooibos",
+        "tea",
+        "herbal",
+        "south africa",
+        "sweet",
+        "nutty"
+      ],
+      "metadata": {
+        "Also called": "Red bush tea",
+        "Comes from": "South Africa",
+        "Style": "Herbal",
+        "Caffeine": "None",
+        "Water": "100°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Herbal",
+        "country": "ZA",
+        "region": null,
+        "caffeine": "None",
+        "tastes": [
+          "Sweet",
+          "Nutty"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 100,
+        "seconds": 300,
+        "amount": "1 tsp per cup",
+        "steps": [
+          "Steep 5 minutes or longer: it never turns bitter."
+        ],
+        "fact": "It only grows in one small region of South Africa's Western Cape."
+      }
+    },
+    {
+      "id": "brew_honeybush",
+      "challenge_id": "world_teas_coffees",
+      "name": "Honeybush",
+      "category": "Tea",
+      "filter_group": "Herbal",
+      "about": "Rooibos's cousin, with a honeyed scent from its yellow flowers.",
+      "aliases": [],
+      "howToSteps": [
+        "Steep 5 minutes in boiling water."
+      ],
+      "keywords": [
+        "honeybush",
+        "tea",
+        "herbal",
+        "south africa",
+        "sweet",
+        "fruity"
+      ],
+      "metadata": {
+        "Comes from": "South Africa",
+        "Style": "Herbal",
+        "Caffeine": "None",
+        "Water": "100°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Herbal",
+        "country": "ZA",
+        "region": null,
+        "caffeine": "None",
+        "tastes": [
+          "Sweet",
+          "Fruity"
+        ],
+        "find": "Order online",
+        "temp_c": 100,
+        "seconds": 300,
+        "amount": "1 tsp per cup",
+        "steps": [
+          "Steep 5 minutes in boiling water."
+        ],
+        "fact": "Its flowers smell of honey, which gives the plant its name."
+      }
+    },
+    {
+      "id": "brew_chamomile",
+      "challenge_id": "world_teas_coffees",
+      "name": "Chamomile",
+      "category": "Tea",
+      "filter_group": "Herbal",
+      "about": "Dried daisy-like flowers that make a calm, apple-scented bedtime cup.",
+      "aliases": [],
+      "howToSteps": [
+        "Steep 5 minutes, covered."
+      ],
+      "keywords": [
+        "chamomile",
+        "tea",
+        "herbal",
+        "egypt",
+        "floral",
+        "sweet"
+      ],
+      "metadata": {
+        "Comes from": "Egypt",
+        "Style": "Herbal",
+        "Caffeine": "None",
+        "Water": "100°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Herbal",
+        "country": "EG",
+        "region": null,
+        "caffeine": "None",
+        "tastes": [
+          "Floral",
+          "Sweet"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 100,
+        "seconds": 300,
+        "amount": "1 tbsp flowers per cup",
+        "steps": [
+          "Steep 5 minutes, covered."
+        ],
+        "fact": "Egypt grows much of the world's chamomile along the Nile."
+      }
+    },
+    {
+      "id": "brew_peppermint_tea",
+      "challenge_id": "world_teas_coffees",
+      "name": "Peppermint Tea",
+      "category": "Tea",
+      "filter_group": "Herbal",
+      "about": "Cooling, clean peppermint leaves. Good after a big meal.",
+      "aliases": [],
+      "howToSteps": [
+        "Steep 5 minutes, covered."
+      ],
+      "keywords": [
+        "peppermint tea",
+        "tea",
+        "herbal",
+        "united kingdom",
+        "bright"
+      ],
+      "metadata": {
+        "Comes from": "United Kingdom",
+        "Style": "Herbal",
+        "Caffeine": "None",
+        "Water": "100°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Herbal",
+        "country": "GB",
+        "region": null,
+        "caffeine": "None",
+        "tastes": [
+          "Bright"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 100,
+        "seconds": 300,
+        "amount": "1 tsp dried or 8 fresh leaves",
+        "steps": [
+          "Steep 5 minutes, covered."
+        ],
+        "fact": "Peppermint is a natural cross between watermint and spearmint."
+      }
+    },
+    {
+      "id": "brew_butterfly_pea_tea",
+      "challenge_id": "world_teas_coffees",
+      "name": "Butterfly Pea Tea",
+      "category": "Tea",
+      "filter_group": "Herbal",
+      "about": "A deep blue flower tea that turns purple when you add lemon.",
+      "aliases": [
+        "Blue tea",
+        "Aparajita tea"
+      ],
+      "howToSteps": [
+        "Steep 5 minutes until deep blue.",
+        "Squeeze in lemon and watch it turn purple."
+      ],
+      "keywords": [
+        "butterfly pea tea",
+        "tea",
+        "herbal",
+        "thailand",
+        "floral",
+        "earthy"
+      ],
+      "metadata": {
+        "Also called": "Blue tea, Aparajita tea",
+        "Comes from": "Thailand",
+        "Style": "Herbal",
+        "Caffeine": "None",
+        "Water": "90°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Herbal",
+        "country": "TH",
+        "region": null,
+        "caffeine": "None",
+        "tastes": [
+          "Floral",
+          "Earthy"
+        ],
+        "find": "Order online",
+        "temp_c": 90,
+        "seconds": 300,
+        "amount": "5 to 6 dried flowers per cup",
+        "steps": [
+          "Steep 5 minutes until deep blue.",
+          "Squeeze in lemon and watch it turn purple."
+        ],
+        "fact": "The colour changes because lemon's acid reacts with the flower's blue pigment."
+      }
+    },
+    {
+      "id": "brew_barley_tea",
+      "challenge_id": "world_teas_coffees",
+      "name": "Barley Tea",
+      "category": "Tea",
+      "filter_group": "Herbal",
+      "about": "Roasted barley brewed into a toasty drink, served cold all summer in Korea.",
+      "aliases": [
+        "Boricha",
+        "Mugicha"
+      ],
+      "howToSteps": [
+        "Simmer the barley for 10 minutes.",
+        "Strain and drink hot or chilled."
+      ],
+      "keywords": [
+        "barley tea",
+        "tea",
+        "herbal",
+        "south korea",
+        "nutty"
+      ],
+      "metadata": {
+        "Also called": "Boricha, Mugicha",
+        "Comes from": "South Korea",
+        "Style": "Herbal",
+        "Caffeine": "None",
+        "Water": "100°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Herbal",
+        "country": "KR",
+        "region": null,
+        "caffeine": "None",
+        "tastes": [
+          "Nutty"
+        ],
+        "find": "Order online",
+        "temp_c": 100,
+        "seconds": 600,
+        "amount": "2 tbsp roasted barley per litre",
+        "steps": [
+          "Simmer the barley for 10 minutes.",
+          "Strain and drink hot or chilled."
+        ],
+        "fact": "Many Korean and Japanese homes keep a jug of it in the fridge instead of water."
+      }
+    },
+    {
+      "id": "brew_yuja_tea",
+      "challenge_id": "world_teas_coffees",
+      "name": "Yuja Tea",
+      "category": "Tea",
+      "filter_group": "Herbal",
+      "about": "A spoonful of citron marmalade stirred into hot water. Great for a sore throat.",
+      "aliases": [
+        "Yuja-cha",
+        "Citron tea"
+      ],
+      "howToSteps": [
+        "Stir the marmalade into hot water.",
+        "Eat the peel at the end."
+      ],
+      "keywords": [
+        "yuja tea",
+        "tea",
+        "herbal",
+        "south korea",
+        "bright",
+        "sweet"
+      ],
+      "metadata": {
+        "Also called": "Yuja-cha, Citron tea",
+        "Comes from": "South Korea",
+        "Style": "Herbal",
+        "Caffeine": "None",
+        "Water": "100°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Herbal",
+        "country": "KR",
+        "region": null,
+        "caffeine": "None",
+        "tastes": [
+          "Bright",
+          "Sweet"
+        ],
+        "find": "Order online",
+        "temp_c": 100,
+        "seconds": null,
+        "amount": "1 tbsp citron marmalade per cup",
+        "steps": [
+          "Stir the marmalade into hot water.",
+          "Eat the peel at the end."
+        ],
+        "fact": "Yuja is a fragrant citrus with very little juice but lots of peel."
+      }
+    },
+    {
+      "id": "brew_hong_kong_milk_tea",
+      "challenge_id": "world_teas_coffees",
+      "name": "Hong Kong Milk Tea",
+      "category": "Tea",
+      "filter_group": "Milk tea",
+      "about": "Strong black tea strained through a cloth 'sock' and mixed with evaporated milk.",
+      "aliases": [],
+      "howToSteps": [
+        "Simmer the tea for 5 minutes.",
+        "Strain through a fine cloth a few times.",
+        "Add evaporated or condensed milk."
+      ],
+      "keywords": [
+        "hong kong milk tea",
+        "tea",
+        "milk tea",
+        "hong kong",
+        "malty",
+        "creamy"
+      ],
+      "metadata": {
+        "Comes from": "Hong Kong",
+        "Style": "Milk tea",
+        "Caffeine": "High",
+        "Water": "100°C",
+        "Where to find": "Try on your travels"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Milk tea",
+        "country": "HK",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Malty",
+          "Creamy"
+        ],
+        "find": "Try on your travels",
+        "temp_c": 100,
+        "seconds": 300,
+        "amount": "2 tbsp strong black tea per cup",
+        "steps": [
+          "Simmer the tea for 5 minutes.",
+          "Strain through a fine cloth a few times.",
+          "Add evaporated or condensed milk."
+        ],
+        "fact": "It's nicknamed 'pantyhose tea' for the cloth strainer."
+      }
+    },
+    {
+      "id": "brew_teh_tarik",
+      "challenge_id": "world_teas_coffees",
+      "name": "Teh Tarik",
+      "category": "Tea",
+      "filter_group": "Milk tea",
+      "about": "'Pulled tea': sweet milk tea poured between two jugs from a height until frothy.",
+      "aliases": [],
+      "howToSteps": [
+        "Brew strong tea and stir in condensed milk.",
+        "Pour back and forth between two jugs from a height until frothy."
+      ],
+      "keywords": [
+        "teh tarik",
+        "tea",
+        "milk tea",
+        "malaysia",
+        "creamy",
+        "sweet"
+      ],
+      "metadata": {
+        "Comes from": "Malaysia",
+        "Style": "Milk tea",
+        "Caffeine": "High",
+        "Water": "100°C",
+        "Where to find": "Try on your travels"
+      },
+      "brew": {
+        "kind": "Tea",
+        "style": "Milk tea",
+        "country": "MY",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Creamy",
+          "Sweet"
+        ],
+        "find": "Try on your travels",
+        "temp_c": 100,
+        "seconds": 180,
+        "amount": "1 tbsp strong black tea per cup",
+        "steps": [
+          "Brew strong tea and stir in condensed milk.",
+          "Pour back and forth between two jugs from a height until frothy."
+        ],
+        "fact": "Teh tarik pullers compete to make the longest, highest pour."
+      }
+    },
+    {
+      "id": "brew_espresso",
+      "challenge_id": "world_teas_coffees",
+      "name": "Espresso",
+      "category": "Coffee",
+      "filter_group": "Espresso drinks",
+      "about": "A small, strong shot pushed through fine coffee under pressure, with golden crema.",
+      "aliases": [],
+      "howToSteps": [
+        "Pack the ground coffee firmly into the basket.",
+        "Pull the shot for about 25 to 30 seconds."
+      ],
+      "keywords": [
+        "espresso",
+        "coffee",
+        "espresso drinks",
+        "italy",
+        "chocolatey",
+        "bright"
+      ],
+      "metadata": {
+        "Comes from": "Italy",
+        "Style": "Espresso drinks",
+        "Caffeine": "High",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Espresso drinks",
+        "country": "IT",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Chocolatey",
+          "Bright"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": null,
+        "seconds": 28,
+        "amount": "18 g finely ground coffee for a double shot",
+        "steps": [
+          "Pack the ground coffee firmly into the basket.",
+          "Pull the shot for about 25 to 30 seconds."
+        ],
+        "fact": "The word means 'pressed out' in Italian."
+      }
+    },
+    {
+      "id": "brew_cappuccino",
+      "challenge_id": "world_teas_coffees",
+      "name": "Cappuccino",
+      "category": "Coffee",
+      "filter_group": "Espresso drinks",
+      "about": "Espresso topped with steamed milk and a thick cap of foam.",
+      "aliases": [],
+      "howToSteps": [
+        "Pull a shot of espresso.",
+        "Steam milk until it doubles with fine foam.",
+        "Pour the milk over the espresso."
+      ],
+      "keywords": [
+        "cappuccino",
+        "coffee",
+        "espresso drinks",
+        "italy",
+        "creamy",
+        "chocolatey"
+      ],
+      "metadata": {
+        "Comes from": "Italy",
+        "Style": "Espresso drinks",
+        "Caffeine": "High",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Espresso drinks",
+        "country": "IT",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Creamy",
+          "Chocolatey"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": null,
+        "seconds": null,
+        "amount": "1 shot espresso, 120 ml milk",
+        "steps": [
+          "Pull a shot of espresso.",
+          "Steam milk until it doubles with fine foam.",
+          "Pour the milk over the espresso."
+        ],
+        "fact": "Italians drink it only in the morning, never after a meal."
+      }
+    },
+    {
+      "id": "brew_caff_latte",
+      "challenge_id": "world_teas_coffees",
+      "name": "Caffè Latte",
+      "category": "Coffee",
+      "filter_group": "Espresso drinks",
+      "about": "Espresso with lots of steamed milk and a thin layer of foam.",
+      "aliases": [],
+      "howToSteps": [
+        "Pull a shot.",
+        "Pour in silky steamed milk."
+      ],
+      "keywords": [
+        "caffè latte",
+        "coffee",
+        "espresso drinks",
+        "italy",
+        "creamy",
+        "sweet"
+      ],
+      "metadata": {
+        "Comes from": "Italy",
+        "Style": "Espresso drinks",
+        "Caffeine": "Medium",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Espresso drinks",
+        "country": "IT",
+        "region": null,
+        "caffeine": "Medium",
+        "tastes": [
+          "Creamy",
+          "Sweet"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": null,
+        "seconds": null,
+        "amount": "1 shot espresso, 200 ml milk",
+        "steps": [
+          "Pull a shot.",
+          "Pour in silky steamed milk."
+        ],
+        "fact": "Ask for just a 'latte' in Italy and you'll get a glass of milk."
+      }
+    },
+    {
+      "id": "brew_macchiato",
+      "challenge_id": "world_teas_coffees",
+      "name": "Macchiato",
+      "category": "Coffee",
+      "filter_group": "Espresso drinks",
+      "about": "Espresso 'stained' with a spoonful of milk foam.",
+      "aliases": [],
+      "howToSteps": [
+        "Pull a shot.",
+        "Spoon a little milk foam on top."
+      ],
+      "keywords": [
+        "macchiato",
+        "coffee",
+        "espresso drinks",
+        "italy",
+        "chocolatey"
+      ],
+      "metadata": {
+        "Comes from": "Italy",
+        "Style": "Espresso drinks",
+        "Caffeine": "High",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Espresso drinks",
+        "country": "IT",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Chocolatey"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": null,
+        "seconds": null,
+        "amount": "1 shot espresso, a spoon of foam",
+        "steps": [
+          "Pull a shot.",
+          "Spoon a little milk foam on top."
+        ],
+        "fact": "Macchiato means 'stained' or 'marked' in Italian."
+      }
+    },
+    {
+      "id": "brew_affogato",
+      "challenge_id": "world_teas_coffees",
+      "name": "Affogato",
+      "category": "Coffee",
+      "filter_group": "Espresso drinks",
+      "about": "A scoop of vanilla ice cream 'drowned' in hot espresso.",
+      "aliases": [],
+      "howToSteps": [
+        "Put a scoop of ice cream in a glass.",
+        "Pour a hot shot over it and eat straight away."
+      ],
+      "keywords": [
+        "affogato",
+        "coffee",
+        "espresso drinks",
+        "italy",
+        "sweet",
+        "creamy"
+      ],
+      "metadata": {
+        "Comes from": "Italy",
+        "Style": "Espresso drinks",
+        "Caffeine": "High",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Espresso drinks",
+        "country": "IT",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Sweet",
+          "Creamy"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": null,
+        "seconds": null,
+        "amount": "1 shot espresso, 1 scoop ice cream",
+        "steps": [
+          "Put a scoop of ice cream in a glass.",
+          "Pour a hot shot over it and eat straight away."
+        ],
+        "fact": "Affogato means 'drowned'. Is it a drink or a dessert? Both."
+      }
+    },
+    {
+      "id": "brew_americano",
+      "challenge_id": "world_teas_coffees",
+      "name": "Americano",
+      "category": "Coffee",
+      "filter_group": "Espresso drinks",
+      "about": "Espresso stretched with hot water into a long black coffee.",
+      "aliases": [],
+      "howToSteps": [
+        "Pour hot water into a cup.",
+        "Pull the espresso on top."
+      ],
+      "keywords": [
+        "americano",
+        "coffee",
+        "espresso drinks",
+        "italy",
+        "bright"
+      ],
+      "metadata": {
+        "Comes from": "Italy",
+        "Style": "Espresso drinks",
+        "Caffeine": "High",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Espresso drinks",
+        "country": "IT",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Bright"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": null,
+        "seconds": null,
+        "amount": "1 to 2 shots espresso, 150 ml hot water",
+        "steps": [
+          "Pour hot water into a cup.",
+          "Pull the espresso on top."
+        ],
+        "fact": "American soldiers in Italy are said to have watered espresso down to taste like home."
+      }
+    },
+    {
+      "id": "brew_moka_pot_coffee",
+      "challenge_id": "world_teas_coffees",
+      "name": "Moka Pot Coffee",
+      "category": "Coffee",
+      "filter_group": "Brewed coffee",
+      "about": "Strong stovetop coffee from the eight-sided aluminium pot found in Italian homes.",
+      "aliases": [],
+      "howToSteps": [
+        "Fill the bottom with hot water up to the valve.",
+        "Add coffee to the basket without pressing.",
+        "Heat gently until it gurgles, then take it off the heat."
+      ],
+      "keywords": [
+        "moka pot coffee",
+        "coffee",
+        "brewed coffee",
+        "italy",
+        "chocolatey",
+        "bright"
+      ],
+      "metadata": {
+        "Comes from": "Italy",
+        "Style": "Brewed coffee",
+        "Caffeine": "High",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Brewed coffee",
+        "country": "IT",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Chocolatey",
+          "Bright"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": null,
+        "seconds": 300,
+        "amount": "Fill the basket level with medium-fine coffee",
+        "steps": [
+          "Fill the bottom with hot water up to the valve.",
+          "Add coffee to the basket without pressing.",
+          "Heat gently until it gurgles, then take it off the heat."
+        ],
+        "fact": "The moka pot was invented in 1933 and barely changed since."
+      }
+    },
+    {
+      "id": "brew_flat_white",
+      "challenge_id": "world_teas_coffees",
+      "name": "Flat White",
+      "category": "Coffee",
+      "filter_group": "Espresso drinks",
+      "about": "A double shot with a small amount of velvety milk: stronger than a latte.",
+      "aliases": [],
+      "howToSteps": [
+        "Pull a double shot.",
+        "Pour in thin, glossy steamed milk."
+      ],
+      "keywords": [
+        "flat white",
+        "coffee",
+        "espresso drinks",
+        "australia",
+        "creamy",
+        "chocolatey"
+      ],
+      "metadata": {
+        "Comes from": "Australia",
+        "Style": "Espresso drinks",
+        "Caffeine": "High",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Espresso drinks",
+        "country": "AU",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Creamy",
+          "Chocolatey"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": null,
+        "seconds": null,
+        "amount": "2 shots espresso, 120 ml milk",
+        "steps": [
+          "Pull a double shot.",
+          "Pour in thin, glossy steamed milk."
+        ],
+        "fact": "Australia and New Zealand both claim to have invented it."
+      }
+    },
+    {
+      "id": "brew_cortado",
+      "challenge_id": "world_teas_coffees",
+      "name": "Cortado",
+      "category": "Coffee",
+      "filter_group": "Espresso drinks",
+      "about": "Espresso 'cut' with an equal amount of warm milk.",
+      "aliases": [],
+      "howToSteps": [
+        "Pull a shot.",
+        "Add the same amount of warm milk."
+      ],
+      "keywords": [
+        "cortado",
+        "coffee",
+        "espresso drinks",
+        "spain",
+        "creamy"
+      ],
+      "metadata": {
+        "Comes from": "Spain",
+        "Style": "Espresso drinks",
+        "Caffeine": "High",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Espresso drinks",
+        "country": "ES",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Creamy"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": null,
+        "seconds": null,
+        "amount": "1 shot espresso, equal warm milk",
+        "steps": [
+          "Pull a shot.",
+          "Add the same amount of warm milk."
+        ],
+        "fact": "Cortado means 'cut' in Spanish."
+      }
+    },
+    {
+      "id": "brew_caf_au_lait",
+      "challenge_id": "world_teas_coffees",
+      "name": "Café au Lait",
+      "category": "Coffee",
+      "filter_group": "Brewed coffee",
+      "about": "Strong brewed coffee and hot milk, half and half, often in a bowl.",
+      "aliases": [],
+      "howToSteps": [
+        "Brew strong coffee.",
+        "Pour coffee and hot milk together into a big cup."
+      ],
+      "keywords": [
+        "café au lait",
+        "coffee",
+        "brewed coffee",
+        "france",
+        "creamy"
+      ],
+      "metadata": {
+        "Comes from": "France",
+        "Style": "Brewed coffee",
+        "Caffeine": "Medium",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Brewed coffee",
+        "country": "FR",
+        "region": null,
+        "caffeine": "Medium",
+        "tastes": [
+          "Creamy"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": null,
+        "seconds": null,
+        "amount": "150 ml strong coffee, 150 ml hot milk",
+        "steps": [
+          "Brew strong coffee.",
+          "Pour coffee and hot milk together into a big cup."
+        ],
+        "fact": "In France it's drunk from a bowl at breakfast, for dunking bread."
+      }
+    },
+    {
+      "id": "brew_french_press_coffee",
+      "challenge_id": "world_teas_coffees",
+      "name": "French Press Coffee",
+      "category": "Coffee",
+      "filter_group": "Brewed coffee",
+      "about": "Coarse coffee steeped in hot water, then pressed: full-bodied and rich.",
+      "aliases": [],
+      "howToSteps": [
+        "Add coffee and water just off the boil.",
+        "Stir and steep 4 minutes.",
+        "Press slowly and pour at once."
+      ],
+      "keywords": [
+        "french press coffee",
+        "coffee",
+        "brewed coffee",
+        "france",
+        "chocolatey",
+        "earthy"
+      ],
+      "metadata": {
+        "Comes from": "France",
+        "Style": "Brewed coffee",
+        "Caffeine": "High",
+        "Water": "94°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Brewed coffee",
+        "country": "FR",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Chocolatey",
+          "Earthy"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 94,
+        "seconds": 240,
+        "amount": "1 tbsp coarse coffee per 100 ml",
+        "steps": [
+          "Add coffee and water just off the boil.",
+          "Stir and steep 4 minutes.",
+          "Press slowly and pour at once."
+        ],
+        "fact": "It's called a cafetière in Britain and a plunger in Australia."
+      }
+    },
+    {
+      "id": "brew_turkish_coffee",
+      "challenge_id": "world_teas_coffees",
+      "name": "Turkish Coffee",
+      "category": "Coffee",
+      "filter_group": "Traditional",
+      "about": "Powder-fine coffee boiled with sugar in a little pot and served unfiltered.",
+      "aliases": [],
+      "howToSteps": [
+        "Stir coffee, sugar and cold water in a small pot.",
+        "Heat slowly until foam rises, without boiling over.",
+        "Pour with its foam and let the grounds settle."
+      ],
+      "keywords": [
+        "turkish coffee",
+        "coffee",
+        "traditional",
+        "turkey",
+        "spicy",
+        "chocolatey"
+      ],
+      "metadata": {
+        "Comes from": "Turkey",
+        "Style": "Traditional",
+        "Caffeine": "High",
+        "Where to find": "Try on your travels"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Traditional",
+        "country": "TR",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Spicy",
+          "Chocolatey"
+        ],
+        "find": "Try on your travels",
+        "temp_c": null,
+        "seconds": 180,
+        "amount": "1 heaped tsp very fine coffee per cup",
+        "steps": [
+          "Stir coffee, sugar and cold water in a small pot.",
+          "Heat slowly until foam rises, without boiling over.",
+          "Pour with its foam and let the grounds settle."
+        ],
+        "fact": "It's on UNESCO's list of the world's cultural heritage."
+      }
+    },
+    {
+      "id": "brew_arabic_coffee",
+      "challenge_id": "world_teas_coffees",
+      "name": "Arabic Coffee",
+      "category": "Coffee",
+      "filter_group": "Traditional",
+      "about": "Light-roast coffee brewed with cardamom, poured in small cups with dates.",
+      "aliases": [
+        "Qahwa"
+      ],
+      "howToSteps": [
+        "Simmer the coffee 10 minutes.",
+        "Add cardamom, rest 2 minutes, and pour without the grounds."
+      ],
+      "keywords": [
+        "arabic coffee",
+        "coffee",
+        "traditional",
+        "saudi arabia",
+        "spicy",
+        "bright"
+      ],
+      "metadata": {
+        "Also called": "Qahwa",
+        "Comes from": "Saudi Arabia",
+        "Style": "Traditional",
+        "Caffeine": "Medium",
+        "Where to find": "Try on your travels"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Traditional",
+        "country": "SA",
+        "region": null,
+        "caffeine": "Medium",
+        "tastes": [
+          "Spicy",
+          "Bright"
+        ],
+        "find": "Try on your travels",
+        "temp_c": null,
+        "seconds": 600,
+        "amount": "2 tbsp light coffee and ½ tsp cardamom per 300 ml",
+        "steps": [
+          "Simmer the coffee 10 minutes.",
+          "Add cardamom, rest 2 minutes, and pour without the grounds."
+        ],
+        "fact": "Pouring it for guests is a sign of welcome across the Gulf."
+      }
+    },
+    {
+      "id": "brew_ethiopian_buna",
+      "challenge_id": "world_teas_coffees",
+      "name": "Ethiopian Buna",
+      "category": "Coffee",
+      "filter_group": "Traditional",
+      "about": "Coffee roasted, ground and brewed fresh in a clay pot, in a ceremony with friends.",
+      "aliases": [
+        "Coffee ceremony"
+      ],
+      "howToSteps": [
+        "Roast the beans in a pan until dark and fragrant.",
+        "Grind and boil in a pot of water.",
+        "Pour three rounds for everyone."
+      ],
+      "keywords": [
+        "ethiopian buna",
+        "coffee",
+        "traditional",
+        "ethiopia",
+        "fruity",
+        "earthy"
+      ],
+      "metadata": {
+        "Also called": "Coffee ceremony",
+        "Comes from": "Ethiopia",
+        "Style": "Traditional",
+        "Caffeine": "High",
+        "Where to find": "Try on your travels"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Traditional",
+        "country": "ET",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Fruity",
+          "Earthy"
+        ],
+        "find": "Try on your travels",
+        "temp_c": null,
+        "seconds": 300,
+        "amount": "2 tbsp freshly ground coffee per 300 ml",
+        "steps": [
+          "Roast the beans in a pan until dark and fragrant.",
+          "Grind and boil in a pot of water.",
+          "Pour three rounds for everyone."
+        ],
+        "fact": "Coffee is said to have been discovered in Ethiopia by a goatherd whose goats danced after eating the berries."
+      }
+    },
+    {
+      "id": "brew_caf_de_olla",
+      "challenge_id": "world_teas_coffees",
+      "name": "Café de Olla",
+      "category": "Coffee",
+      "filter_group": "Traditional",
+      "about": "Coffee simmered in a clay pot with cinnamon and raw cane sugar.",
+      "aliases": [],
+      "howToSteps": [
+        "Simmer water with cinnamon and jaggery.",
+        "Add coffee, rest 5 minutes and strain."
+      ],
+      "keywords": [
+        "café de olla",
+        "coffee",
+        "traditional",
+        "mexico",
+        "spicy",
+        "sweet"
+      ],
+      "metadata": {
+        "Comes from": "Mexico",
+        "Style": "Traditional",
+        "Caffeine": "Medium",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Traditional",
+        "country": "MX",
+        "region": null,
+        "caffeine": "Medium",
+        "tastes": [
+          "Spicy",
+          "Sweet"
+        ],
+        "find": "Order online",
+        "temp_c": null,
+        "seconds": 300,
+        "amount": "2 tbsp coffee, 1 cinnamon stick, 1 tbsp jaggery per 300 ml",
+        "steps": [
+          "Simmer water with cinnamon and jaggery.",
+          "Add coffee, rest 5 minutes and strain."
+        ],
+        "fact": "The clay pot is said to give it an earthy taste."
+      }
+    },
+    {
+      "id": "brew_cafecito",
+      "challenge_id": "world_teas_coffees",
+      "name": "Cafecito",
+      "category": "Coffee",
+      "filter_group": "Traditional",
+      "about": "A tiny, very sweet espresso topped with whipped sugar foam.",
+      "aliases": [
+        "Cuban coffee"
+      ],
+      "howToSteps": [
+        "Brew coffee in a moka pot.",
+        "Whip the first spoonful with sugar until pale.",
+        "Stir in the rest of the coffee."
+      ],
+      "keywords": [
+        "cafecito",
+        "coffee",
+        "traditional",
+        "cuba",
+        "sweet",
+        "chocolatey"
+      ],
+      "metadata": {
+        "Also called": "Cuban coffee",
+        "Comes from": "Cuba",
+        "Style": "Traditional",
+        "Caffeine": "High",
+        "Where to find": "Try on your travels"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Traditional",
+        "country": "CU",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Sweet",
+          "Chocolatey"
+        ],
+        "find": "Try on your travels",
+        "temp_c": null,
+        "seconds": null,
+        "amount": "Moka pot coffee and 2 tsp sugar",
+        "steps": [
+          "Brew coffee in a moka pot.",
+          "Whip the first spoonful with sugar until pale.",
+          "Stir in the rest of the coffee."
+        ],
+        "fact": "The first drops of coffee are whipped with sugar to make the foam."
+      }
+    },
+    {
+      "id": "brew_egg_coffee",
+      "challenge_id": "world_teas_coffees",
+      "name": "Egg Coffee",
+      "category": "Coffee",
+      "filter_group": "Traditional",
+      "about": "Strong coffee under a thick, custard-like layer of whipped egg yolk and condensed milk.",
+      "aliases": [
+        "Cà phê trứng"
+      ],
+      "howToSteps": [
+        "Whisk the yolk and condensed milk until thick and pale.",
+        "Pour hot coffee into a cup and spoon the foam on top."
+      ],
+      "keywords": [
+        "egg coffee",
+        "coffee",
+        "traditional",
+        "vietnam",
+        "creamy",
+        "sweet"
+      ],
+      "metadata": {
+        "Also called": "Cà phê trứng",
+        "Comes from": "Vietnam",
+        "Style": "Traditional",
+        "Caffeine": "High",
+        "Where to find": "Try on your travels"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Traditional",
+        "country": "VN",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Creamy",
+          "Sweet"
+        ],
+        "find": "Try on your travels",
+        "temp_c": null,
+        "seconds": null,
+        "amount": "1 egg yolk, 2 tsp condensed milk, 50 ml strong coffee",
+        "steps": [
+          "Whisk the yolk and condensed milk until thick and pale.",
+          "Pour hot coffee into a cup and spoon the foam on top."
+        ],
+        "fact": "It was invented in Hanoi in the 1940s when milk was scarce."
+      }
+    },
+    {
+      "id": "brew_kopi",
+      "challenge_id": "world_teas_coffees",
+      "name": "Kopi",
+      "category": "Coffee",
+      "filter_group": "Traditional",
+      "about": "Dark-roasted coffee pulled through a cloth sock and sweetened with condensed milk.",
+      "aliases": [],
+      "howToSteps": [
+        "Steep the coffee in hot water.",
+        "Strain through a cloth.",
+        "Stir in condensed milk."
+      ],
+      "keywords": [
+        "kopi",
+        "coffee",
+        "traditional",
+        "singapore",
+        "chocolatey",
+        "sweet"
+      ],
+      "metadata": {
+        "Comes from": "Singapore",
+        "Style": "Traditional",
+        "Caffeine": "High",
+        "Where to find": "Try on your travels"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Traditional",
+        "country": "SG",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Chocolatey",
+          "Sweet"
+        ],
+        "find": "Try on your travels",
+        "temp_c": null,
+        "seconds": 240,
+        "amount": "2 tbsp dark coffee per cup",
+        "steps": [
+          "Steep the coffee in hot water.",
+          "Strain through a cloth.",
+          "Stir in condensed milk."
+        ],
+        "fact": "Ordering has its own language: 'kopi-o' is black, 'kopi-c' has evaporated milk."
+      }
+    },
+    {
+      "id": "brew_cold_brew",
+      "challenge_id": "world_teas_coffees",
+      "name": "Cold Brew",
+      "category": "Coffee",
+      "filter_group": "Brewed coffee",
+      "about": "Coffee steeped in cold water overnight: smooth, low in bitterness.",
+      "aliases": [],
+      "howToSteps": [
+        "Stir the coffee into cold water.",
+        "Leave it in the fridge for 12 to 18 hours.",
+        "Strain and serve over ice."
+      ],
+      "keywords": [
+        "cold brew",
+        "coffee",
+        "brewed coffee",
+        "japan",
+        "chocolatey",
+        "sweet"
+      ],
+      "metadata": {
+        "Comes from": "Japan",
+        "Style": "Brewed coffee",
+        "Caffeine": "High",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Brewed coffee",
+        "country": "JP",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Chocolatey",
+          "Sweet"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": null,
+        "seconds": null,
+        "amount": "1 cup coarse coffee per 4 cups cold water",
+        "steps": [
+          "Stir the coffee into cold water.",
+          "Leave it in the fridge for 12 to 18 hours.",
+          "Strain and serve over ice."
+        ],
+        "fact": "Slow-drip cold coffee towers became a Kyoto speciality."
+      }
+    },
+    {
+      "id": "brew_pour_over",
+      "challenge_id": "world_teas_coffees",
+      "name": "Pour-Over",
+      "category": "Coffee",
+      "filter_group": "Brewed coffee",
+      "about": "Hot water poured slowly in circles over coffee in a paper filter.",
+      "aliases": [
+        "Hand drip"
+      ],
+      "howToSteps": [
+        "Rinse the paper filter.",
+        "Pour a little water to let the coffee bloom for 30 seconds.",
+        "Pour the rest slowly in circles."
+      ],
+      "keywords": [
+        "pour-over",
+        "coffee",
+        "brewed coffee",
+        "japan",
+        "bright",
+        "fruity"
+      ],
+      "metadata": {
+        "Also called": "Hand drip",
+        "Comes from": "Japan",
+        "Style": "Brewed coffee",
+        "Caffeine": "Medium",
+        "Water": "94°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Brewed coffee",
+        "country": "JP",
+        "region": null,
+        "caffeine": "Medium",
+        "tastes": [
+          "Bright",
+          "Fruity"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 94,
+        "seconds": 180,
+        "amount": "15 g medium-fine coffee per 250 ml",
+        "steps": [
+          "Rinse the paper filter.",
+          "Pour a little water to let the coffee bloom for 30 seconds.",
+          "Pour the rest slowly in circles."
+        ],
+        "fact": "Japanese cafés turned the pour-over into an art."
+      }
+    },
+    {
+      "id": "brew_caff_mocha",
+      "challenge_id": "world_teas_coffees",
+      "name": "Caffè Mocha",
+      "category": "Coffee",
+      "filter_group": "Espresso drinks",
+      "about": "Espresso, chocolate and steamed milk.",
+      "aliases": [],
+      "howToSteps": [
+        "Stir chocolate into a hot shot.",
+        "Top with steamed milk."
+      ],
+      "keywords": [
+        "caffè mocha",
+        "coffee",
+        "espresso drinks",
+        "yemen",
+        "chocolatey",
+        "sweet"
+      ],
+      "metadata": {
+        "Comes from": "Yemen",
+        "Style": "Espresso drinks",
+        "Caffeine": "High",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Espresso drinks",
+        "country": "YE",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Chocolatey",
+          "Sweet"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": null,
+        "seconds": null,
+        "amount": "1 shot espresso, 1 tbsp chocolate, 180 ml milk",
+        "steps": [
+          "Stir chocolate into a hot shot.",
+          "Top with steamed milk."
+        ],
+        "fact": "It's named after Mokha, the port in Yemen that once shipped the world's coffee."
+      }
+    },
+    {
+      "id": "brew_einsp_nner",
+      "challenge_id": "world_teas_coffees",
+      "name": "Einspänner",
+      "category": "Coffee",
+      "filter_group": "Traditional",
+      "about": "Strong black coffee in a glass under a tall cap of whipped cream.",
+      "aliases": [
+        "Vienna coffee"
+      ],
+      "howToSteps": [
+        "Pour a double espresso into a glass.",
+        "Top with a thick layer of whipped cream."
+      ],
+      "keywords": [
+        "einspänner",
+        "coffee",
+        "traditional",
+        "austria",
+        "creamy",
+        "sweet"
+      ],
+      "metadata": {
+        "Also called": "Vienna coffee",
+        "Comes from": "Austria",
+        "Style": "Traditional",
+        "Caffeine": "High",
+        "Where to find": "Try on your travels"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Traditional",
+        "country": "AT",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Creamy",
+          "Sweet"
+        ],
+        "find": "Try on your travels",
+        "temp_c": null,
+        "seconds": null,
+        "amount": "Double espresso, whipped cream",
+        "steps": [
+          "Pour a double espresso into a glass.",
+          "Top with a thick layer of whipped cream."
+        ],
+        "fact": "Vienna's coachmen drank it: the cream kept it warm while they waited."
+      }
+    },
+    {
+      "id": "brew_monsoon_malabar",
+      "challenge_id": "world_teas_coffees",
+      "name": "Monsoon Malabar",
+      "category": "Coffee",
+      "filter_group": "Single-origin beans",
+      "about": "Indian beans left open to monsoon winds until they swell, turning mellow and low in acid.",
+      "aliases": [],
+      "howToSteps": [
+        "Brew in a French press or filter."
+      ],
+      "keywords": [
+        "monsoon malabar",
+        "coffee",
+        "single-origin beans",
+        "india",
+        "earthy",
+        "spicy"
+      ],
+      "metadata": {
+        "Comes from": "Malabar coast, Karnataka and Kerala, India",
+        "Style": "Single-origin beans",
+        "Caffeine": "High",
+        "Water": "94°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Single-origin beans",
+        "country": "IN",
+        "region": "Malabar coast, Karnataka and Kerala",
+        "caffeine": "High",
+        "tastes": [
+          "Earthy",
+          "Spicy"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 94,
+        "seconds": 240,
+        "amount": "1 tbsp per 100 ml",
+        "steps": [
+          "Brew in a French press or filter."
+        ],
+        "fact": "It copies the taste of beans that once spent months at sea on sailing ships."
+      }
+    },
+    {
+      "id": "brew_chikmagalur_coffee",
+      "challenge_id": "world_teas_coffees",
+      "name": "Chikmagalur Coffee",
+      "category": "Coffee",
+      "filter_group": "Single-origin beans",
+      "about": "Shade-grown arabica from the hills where coffee first came to India.",
+      "aliases": [],
+      "howToSteps": [
+        "Brew in a French press, filter or pour-over."
+      ],
+      "keywords": [
+        "chikmagalur coffee",
+        "coffee",
+        "single-origin beans",
+        "india",
+        "chocolatey",
+        "spicy"
+      ],
+      "metadata": {
+        "Comes from": "Chikmagalur, Karnataka, India",
+        "Style": "Single-origin beans",
+        "Caffeine": "High",
+        "Water": "94°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Single-origin beans",
+        "country": "IN",
+        "region": "Chikmagalur, Karnataka",
+        "caffeine": "High",
+        "tastes": [
+          "Chocolatey",
+          "Spicy"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 94,
+        "seconds": 240,
+        "amount": "1 tbsp per 100 ml",
+        "steps": [
+          "Brew in a French press, filter or pour-over."
+        ],
+        "fact": "Baba Budan is said to have brought seven coffee beans here from Yemen in the 1600s."
+      }
+    },
+    {
+      "id": "brew_kenya_aa",
+      "challenge_id": "world_teas_coffees",
+      "name": "Kenya AA",
+      "category": "Coffee",
+      "filter_group": "Single-origin beans",
+      "about": "Big, bright Kenyan beans with a blackcurrant tang.",
+      "aliases": [],
+      "howToSteps": [
+        "Brew as a pour-over to taste the fruit."
+      ],
+      "keywords": [
+        "kenya aa",
+        "coffee",
+        "single-origin beans",
+        "kenya",
+        "fruity",
+        "bright"
+      ],
+      "metadata": {
+        "Comes from": "Kenya",
+        "Style": "Single-origin beans",
+        "Caffeine": "High",
+        "Water": "94°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Single-origin beans",
+        "country": "KE",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Fruity",
+          "Bright"
+        ],
+        "find": "Order online",
+        "temp_c": 94,
+        "seconds": 180,
+        "amount": "15 g per 250 ml",
+        "steps": [
+          "Brew as a pour-over to taste the fruit."
+        ],
+        "fact": "AA means the beans are the largest grade."
+      }
+    },
+    {
+      "id": "brew_colombian_coffee",
+      "challenge_id": "world_teas_coffees",
+      "name": "Colombian Coffee",
+      "category": "Coffee",
+      "filter_group": "Single-origin beans",
+      "about": "Smooth, balanced arabica from the Andes, picked by hand on steep slopes.",
+      "aliases": [],
+      "howToSteps": [
+        "Brew any way you like."
+      ],
+      "keywords": [
+        "colombian coffee",
+        "coffee",
+        "single-origin beans",
+        "colombia",
+        "nutty",
+        "chocolatey"
+      ],
+      "metadata": {
+        "Comes from": "Colombia",
+        "Style": "Single-origin beans",
+        "Caffeine": "High",
+        "Water": "94°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Single-origin beans",
+        "country": "CO",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Nutty",
+          "Chocolatey"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 94,
+        "seconds": 240,
+        "amount": "1 tbsp per 100 ml",
+        "steps": [
+          "Brew any way you like."
+        ],
+        "fact": "Colombia's coffee landscape is a UNESCO World Heritage site."
+      }
+    },
+    {
+      "id": "brew_brazilian_santos",
+      "challenge_id": "world_teas_coffees",
+      "name": "Brazilian Santos",
+      "category": "Coffee",
+      "filter_group": "Single-origin beans",
+      "about": "Mild, nutty beans named after Brazil's biggest coffee port.",
+      "aliases": [],
+      "howToSteps": [
+        "Great for espresso and milk drinks."
+      ],
+      "keywords": [
+        "brazilian santos",
+        "coffee",
+        "single-origin beans",
+        "brazil",
+        "nutty",
+        "chocolatey"
+      ],
+      "metadata": {
+        "Comes from": "Brazil",
+        "Style": "Single-origin beans",
+        "Caffeine": "High",
+        "Water": "94°C",
+        "Where to find": "Easy to find in India"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Single-origin beans",
+        "country": "BR",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Nutty",
+          "Chocolatey"
+        ],
+        "find": "Easy to find in India",
+        "temp_c": 94,
+        "seconds": 240,
+        "amount": "1 tbsp per 100 ml",
+        "steps": [
+          "Great for espresso and milk drinks."
+        ],
+        "fact": "Brazil grows about a third of all the world's coffee."
+      }
+    },
+    {
+      "id": "brew_blue_mountain",
+      "challenge_id": "world_teas_coffees",
+      "name": "Blue Mountain",
+      "category": "Coffee",
+      "filter_group": "Single-origin beans",
+      "about": "A rare, mild and sweet coffee grown in Jamaica's misty mountains.",
+      "aliases": [],
+      "howToSteps": [
+        "Brew as a pour-over and drink it black."
+      ],
+      "keywords": [
+        "blue mountain",
+        "coffee",
+        "single-origin beans",
+        "jamaica",
+        "sweet",
+        "bright"
+      ],
+      "metadata": {
+        "Comes from": "Jamaica",
+        "Style": "Single-origin beans",
+        "Caffeine": "High",
+        "Water": "94°C",
+        "Where to find": "Try on your travels"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Single-origin beans",
+        "country": "JM",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Sweet",
+          "Bright"
+        ],
+        "find": "Try on your travels",
+        "temp_c": 94,
+        "seconds": 180,
+        "amount": "15 g per 250 ml",
+        "steps": [
+          "Brew as a pour-over and drink it black."
+        ],
+        "fact": "Much of the crop is shipped to Japan."
+      }
+    },
+    {
+      "id": "brew_yirgacheffe",
+      "challenge_id": "world_teas_coffees",
+      "name": "Yirgacheffe",
+      "category": "Coffee",
+      "filter_group": "Single-origin beans",
+      "about": "Light, floral Ethiopian beans that can taste of jasmine and lemon.",
+      "aliases": [],
+      "howToSteps": [
+        "Brew as a pour-over to keep the flowers."
+      ],
+      "keywords": [
+        "yirgacheffe",
+        "coffee",
+        "single-origin beans",
+        "ethiopia",
+        "floral",
+        "fruity"
+      ],
+      "metadata": {
+        "Comes from": "Ethiopia",
+        "Style": "Single-origin beans",
+        "Caffeine": "High",
+        "Water": "94°C",
+        "Where to find": "Order online"
+      },
+      "brew": {
+        "kind": "Coffee",
+        "style": "Single-origin beans",
+        "country": "ET",
+        "region": null,
+        "caffeine": "High",
+        "tastes": [
+          "Floral",
+          "Fruity"
+        ],
+        "find": "Order online",
+        "temp_c": 94,
+        "seconds": 180,
+        "amount": "15 g per 250 ml",
+        "steps": [
+          "Brew as a pour-over to keep the flowers."
+        ],
+        "fact": "It's grown by small farmers, often in their gardens."
+      }
+    }
+  ]
+}

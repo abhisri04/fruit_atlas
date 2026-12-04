@@ -50,11 +50,11 @@ void main() {
   test(
     'catalogue preserves canonical IDs and resolves every legacy duplicate',
     () {
-      expect(fruits, hasLength(115));
-      expect(raw['fruit_count'], 115);
+      expect(fruits, hasLength(125));
+      expect(raw['fruit_count'], 125);
       expect(raw['variety_count'], 54);
       expect(raw['state_count'], 36);
-      expect(fruits.map((fruit) => fruit.id).toSet(), hasLength(115));
+      expect(fruits.map((fruit) => fruit.id).toSet(), hasLength(125));
       expect(raw['legacy_id_redirects'], FruitIdentity.legacyIdRedirects);
       for (var i = 1; i <= 100; i++) {
         final legacyId = 'FR${i.toString().padLeft(3, '0')}';
@@ -75,7 +75,7 @@ void main() {
           expect(fruits.any((fruit) => fruit.id == legacyId), isTrue);
         }
       }
-      expect(fruits.skip(110).map((fruit) => fruit.id).toList(), [
+      expect(fruits.skip(110).take(5).map((fruit) => fruit.id).toList(), [
         'FR121',
         'FR122',
         'FR123',
@@ -135,7 +135,7 @@ void main() {
     expect(nameOwners, hasLength(labelCount));
     expect(
       fruits.map((fruit) => normalized(fruit.scientificName)).toSet(),
-      hasLength(115),
+      hasLength(125),
     );
     expect(
       (raw['verified_fruit_state_link_count'] as int),
@@ -149,7 +149,15 @@ void main() {
         .where((file) => file.path.toLowerCase().endsWith('.webp'))
         .map((file) => file.uri.pathSegments.last)
         .toSet();
-    expect(actualImages, hasLength(112));
+    // Only fruits with an approved, sourced photo ship one; the rest show
+    // the shared placeholder.
+    final approved = File('docs/image_sources/fruit_photo_manifest.csv')
+        .readAsLinesSync()
+        .skip(1)
+        .where((line) => line.endsWith(',approved'))
+        .map((line) => '${line.split(',').first}.webp')
+        .toSet();
+    expect(actualImages, approved);
     expect(
       actualImages.difference(
         fruits.map((fruit) => '${fruit.id}.webp').toSet(),
@@ -199,7 +207,8 @@ void main() {
         expect(cells['modification_allowed'], 'true');
         expect(
           cells['attribution_required'],
-          cells['license'] == 'CC BY 4.0' ? 'true' : 'false',
+          // CC BY and CC BY-SA photos must be credited.
+          cells['license']!.startsWith('CC BY') ? 'true' : 'false',
         );
         expect(cells['source_file_sha256'], matches(RegExp(r'^[a-f0-9]{64}$')));
         expect(cells['asset_file_sha256'], matches(RegExp(r'^[a-f0-9]{64}$')));
@@ -285,7 +294,14 @@ void main() {
   testWidgets('missing canonical image uses the shared fruit placeholder', (
     tester,
   ) async {
-    final durian = fruits.singleWhere((fruit) => fruit.id == 'FR048');
+    // A fruit whose photo file doesn't exist.
+    const durian = Fruit(
+      id: 'FR999',
+      name: 'Test fruit',
+      scientificName: 'Testus fructus',
+      states: [],
+      varieties: [],
+    );
     await tester.pumpWidget(
       MaterialApp(
         home: Scaffold(

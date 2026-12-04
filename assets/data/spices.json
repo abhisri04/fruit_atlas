@@ -1,0 +1,2334 @@
+{
+  "challenge_id": "world_spices",
+  "version": 1,
+  "countries": {
+    "AF": {
+      "name": "Afghanistan",
+      "continent": "Asia"
+    },
+    "CN": {
+      "name": "China",
+      "continent": "Asia"
+    },
+    "EG": {
+      "name": "Egypt",
+      "continent": "Africa"
+    },
+    "ES": {
+      "name": "Spain",
+      "continent": "Europe"
+    },
+    "ET": {
+      "name": "Ethiopia",
+      "continent": "Africa"
+    },
+    "GR": {
+      "name": "Greece",
+      "continent": "Europe"
+    },
+    "GT": {
+      "name": "Guatemala",
+      "continent": "North America"
+    },
+    "HU": {
+      "name": "Hungary",
+      "continent": "Europe"
+    },
+    "ID": {
+      "name": "Indonesia",
+      "continent": "Asia"
+    },
+    "IN": {
+      "name": "India",
+      "continent": "Asia"
+    },
+    "IR": {
+      "name": "Iran",
+      "continent": "Asia"
+    },
+    "IT": {
+      "name": "Italy",
+      "continent": "Europe"
+    },
+    "JM": {
+      "name": "Jamaica",
+      "continent": "North America"
+    },
+    "LB": {
+      "name": "Lebanon",
+      "continent": "Asia"
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "continent": "Asia"
+    },
+    "MA": {
+      "name": "Morocco",
+      "continent": "Africa"
+    },
+    "MG": {
+      "name": "Madagascar",
+      "continent": "Africa"
+    },
+    "MX": {
+      "name": "Mexico",
+      "continent": "North America"
+    },
+    "NP": {
+      "name": "Nepal",
+      "continent": "Asia"
+    },
+    "PK": {
+      "name": "Pakistan",
+      "continent": "Asia"
+    },
+    "SY": {
+      "name": "Syria",
+      "continent": "Asia"
+    },
+    "TH": {
+      "name": "Thailand",
+      "continent": "Asia"
+    },
+    "TR": {
+      "name": "Turkey",
+      "continent": "Asia"
+    },
+    "VN": {
+      "name": "Vietnam",
+      "continent": "Asia"
+    }
+  },
+  "parts": [
+    "Seed",
+    "Bark",
+    "Root",
+    "Flower",
+    "Pod or berry",
+    "Leaf",
+    "Resin"
+  ],
+  "tastes": [
+    "Warm",
+    "Hot",
+    "Pungent",
+    "Sweet",
+    "Earthy",
+    "Citrusy",
+    "Floral",
+    "Bitter",
+    "Tangy",
+    "Smoky"
+  ],
+  "finds": [
+    "In most Indian kitchens",
+    "Supermarket or online",
+    "Try on your travels"
+  ],
+  "items": [
+    {
+      "id": "spice_cumin",
+      "challenge_id": "world_spices",
+      "name": "Cumin",
+      "category": "Seed",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Cuminum cyminum",
+      "about": "Crackled in hot ghee for tadka, roasted and ground into raita and chaas.",
+      "aliases": [
+        "Jeera"
+      ],
+      "howToSteps": [
+        "Roast whole seeds in a dry pan until they darken a shade, then crush."
+      ],
+      "keywords": [
+        "cumin",
+        "spice",
+        "seed",
+        "jeera"
+      ],
+      "metadata": {
+        "Indian name": "Jeera",
+        "Part of the plant": "Seed",
+        "First came from": "Iran",
+        "Grown in": "India, Syria, Turkey",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Jeera",
+        "part": "Seed",
+        "native": [
+          "IR"
+        ],
+        "grown": [
+          "IN",
+          "SY",
+          "TR"
+        ],
+        "tastes": [
+          "Warm",
+          "Earthy"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "Crackled in hot ghee for tadka, roasted and ground into raita and chaas.",
+        "world": "Mexican chilli con carne and Moroccan spice rubs.",
+        "tip": "Roast whole seeds in a dry pan until they darken a shade, then crush.",
+        "fact": "India grows most of the world's cumin, mostly in Gujarat and Rajasthan.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_coriander_seed",
+      "challenge_id": "world_spices",
+      "name": "Coriander seed",
+      "category": "Seed",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Coriandrum sativum",
+      "about": "Ground into almost every curry powder and sambar powder.",
+      "aliases": [
+        "Dhania"
+      ],
+      "howToSteps": [
+        "Lightly toast before grinding to bring out its lemony scent."
+      ],
+      "keywords": [
+        "coriander seed",
+        "spice",
+        "seed",
+        "dhania"
+      ],
+      "metadata": {
+        "Indian name": "Dhania",
+        "Part of the plant": "Seed",
+        "First came from": "Greece, Turkey",
+        "Grown in": "India, Morocco",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Dhania",
+        "part": "Seed",
+        "native": [
+          "GR",
+          "TR"
+        ],
+        "grown": [
+          "IN",
+          "MA"
+        ],
+        "tastes": [
+          "Citrusy",
+          "Warm"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "Ground into almost every curry powder and sambar powder.",
+        "world": "Belgian wheat beer and Middle Eastern sausages.",
+        "tip": "Lightly toast before grinding to bring out its lemony scent.",
+        "fact": "The leaves and the seeds of the same plant taste completely different.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_fennel",
+      "challenge_id": "world_spices",
+      "name": "Fennel",
+      "category": "Seed",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Foeniculum vulgare",
+      "about": "Chewed after meals, and used in Kashmiri and Bengali cooking.",
+      "aliases": [
+        "Saunf"
+      ],
+      "howToSteps": [
+        "Sugar-coated fennel makes a quick mouth freshener."
+      ],
+      "keywords": [
+        "fennel",
+        "spice",
+        "seed",
+        "saunf"
+      ],
+      "metadata": {
+        "Indian name": "Saunf",
+        "Part of the plant": "Seed",
+        "First came from": "Italy, Greece",
+        "Grown in": "India",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Saunf",
+        "part": "Seed",
+        "native": [
+          "IT",
+          "GR"
+        ],
+        "grown": [
+          "IN"
+        ],
+        "tastes": [
+          "Sweet",
+          "Floral"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "Chewed after meals, and used in Kashmiri and Bengali cooking.",
+        "world": "Italian sausages and fish soups.",
+        "tip": "Sugar-coated fennel makes a quick mouth freshener.",
+        "fact": "Romans believed fennel helped them see more clearly.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_fenugreek",
+      "challenge_id": "world_spices",
+      "name": "Fenugreek",
+      "category": "Seed",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Trigonella foenum-graecum",
+      "about": "A few seeds in tadka for dals, pickles and sambar.",
+      "aliases": [
+        "Methi dana"
+      ],
+      "howToSteps": [
+        "Use only a pinch and don't let it burn, or it turns bitter."
+      ],
+      "keywords": [
+        "fenugreek",
+        "spice",
+        "seed",
+        "methi dana"
+      ],
+      "metadata": {
+        "Indian name": "Methi dana",
+        "Part of the plant": "Seed",
+        "First came from": "Turkey",
+        "Grown in": "India",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Methi dana",
+        "part": "Seed",
+        "native": [
+          "TR"
+        ],
+        "grown": [
+          "IN"
+        ],
+        "tastes": [
+          "Bitter",
+          "Earthy"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "A few seeds in tadka for dals, pickles and sambar.",
+        "world": "Ethiopian berbere and Yemeni hilbeh dip.",
+        "tip": "Use only a pinch and don't let it burn, or it turns bitter.",
+        "fact": "Its maple-syrup smell is used to flavour artificial maple syrup.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_mustard_seed",
+      "challenge_id": "world_spices",
+      "name": "Mustard seed",
+      "category": "Seed",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Brassica juncea",
+      "about": "Popped in hot oil to start South Indian tadka; ground for Bengali kasundi.",
+      "aliases": [
+        "Rai"
+      ],
+      "howToSteps": [
+        "Wait for the seeds to pop before adding anything else."
+      ],
+      "keywords": [
+        "mustard seed",
+        "spice",
+        "seed",
+        "rai"
+      ],
+      "metadata": {
+        "Indian name": "Rai",
+        "Part of the plant": "Seed",
+        "First came from": "India",
+        "Grown in": "India, Nepal",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Rai",
+        "part": "Seed",
+        "native": [
+          "IN"
+        ],
+        "grown": [
+          "IN",
+          "NP"
+        ],
+        "tastes": [
+          "Pungent",
+          "Hot"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "Popped in hot oil to start South Indian tadka; ground for Bengali kasundi.",
+        "world": "French Dijon mustard (from a related seed).",
+        "tip": "Wait for the seeds to pop before adding anything else.",
+        "fact": "Mustard's heat only appears when the crushed seed meets water.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_ajwain",
+      "challenge_id": "world_spices",
+      "name": "Ajwain",
+      "category": "Seed",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Trachyspermum ammi",
+      "about": "In parathas, pakora batter and fried snacks; sipped in hot water for tummy aches.",
+      "aliases": [],
+      "howToSteps": [
+        "Rub it between your palms before adding, to release its oils."
+      ],
+      "keywords": [
+        "ajwain",
+        "spice",
+        "seed",
+        "ajwain"
+      ],
+      "metadata": {
+        "Indian name": "Ajwain",
+        "Part of the plant": "Seed",
+        "First came from": "India, Egypt",
+        "Grown in": "India",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Ajwain",
+        "part": "Seed",
+        "native": [
+          "IN",
+          "EG"
+        ],
+        "grown": [
+          "IN"
+        ],
+        "tastes": [
+          "Pungent",
+          "Bitter"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "In parathas, pakora batter and fried snacks; sipped in hot water for tummy aches.",
+        "world": "Ethiopian and Afghan breads.",
+        "tip": "Rub it between your palms before adding, to release its oils.",
+        "fact": "It tastes like thyme because both contain the same oil, thymol.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_nigella",
+      "challenge_id": "world_spices",
+      "name": "Nigella",
+      "category": "Seed",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Nigella sativa",
+      "about": "Sprinkled on naan, and one of the five seeds of panch phoron.",
+      "aliases": [
+        "Kalonji"
+      ],
+      "howToSteps": [
+        "Toast briefly to take away its raw bitterness."
+      ],
+      "keywords": [
+        "nigella",
+        "spice",
+        "seed",
+        "kalonji"
+      ],
+      "metadata": {
+        "Indian name": "Kalonji",
+        "Part of the plant": "Seed",
+        "First came from": "Turkey, Syria",
+        "Grown in": "India, Egypt",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Kalonji",
+        "part": "Seed",
+        "native": [
+          "TR",
+          "SY"
+        ],
+        "grown": [
+          "IN",
+          "EG"
+        ],
+        "tastes": [
+          "Pungent",
+          "Bitter"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "Sprinkled on naan, and one of the five seeds of panch phoron.",
+        "world": "Turkish and Armenian string cheese.",
+        "tip": "Toast briefly to take away its raw bitterness.",
+        "fact": "Small jars of these seeds were found in Tutankhamun's tomb.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_sesame",
+      "challenge_id": "world_spices",
+      "name": "Sesame",
+      "category": "Seed",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Sesamum indicum",
+      "about": "Til laddoo and til chikki for Makar Sankranti; sesame oil in South Indian cooking.",
+      "aliases": [
+        "Til"
+      ],
+      "howToSteps": [
+        "Toast in a dry pan until golden and nutty-smelling."
+      ],
+      "keywords": [
+        "sesame",
+        "spice",
+        "seed",
+        "til"
+      ],
+      "metadata": {
+        "Indian name": "Til",
+        "Part of the plant": "Seed",
+        "First came from": "India",
+        "Grown in": "India, Ethiopia",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Til",
+        "part": "Seed",
+        "native": [
+          "IN"
+        ],
+        "grown": [
+          "IN",
+          "ET"
+        ],
+        "tastes": [
+          "Earthy",
+          "Sweet"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "Til laddoo and til chikki for Makar Sankranti; sesame oil in South Indian cooking.",
+        "world": "Tahini, hummus and Japanese gomasio.",
+        "tip": "Toast in a dry pan until golden and nutty-smelling.",
+        "fact": "'Open sesame' may come from the way ripe pods burst open.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_poppy_seed",
+      "challenge_id": "world_spices",
+      "name": "Poppy seed",
+      "category": "Seed",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Papaver somniferum",
+      "about": "Ground into creamy pastes for kormas and Bengali posto.",
+      "aliases": [
+        "Khus khus"
+      ],
+      "howToSteps": [
+        "Soak in warm water before grinding to a paste."
+      ],
+      "keywords": [
+        "poppy seed",
+        "spice",
+        "seed",
+        "khus khus"
+      ],
+      "metadata": {
+        "Indian name": "Khus khus",
+        "Part of the plant": "Seed",
+        "First came from": "Turkey",
+        "Grown in": "India, Turkey",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Khus khus",
+        "part": "Seed",
+        "native": [
+          "TR"
+        ],
+        "grown": [
+          "IN",
+          "TR"
+        ],
+        "tastes": [
+          "Earthy",
+          "Sweet"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "Ground into creamy pastes for kormas and Bengali posto.",
+        "world": "Central European poppy-seed cakes and bagels.",
+        "tip": "Soak in warm water before grinding to a paste.",
+        "fact": "In Bengal, aloo posto is a much-loved everyday dish.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_shahi_jeera",
+      "challenge_id": "world_spices",
+      "name": "Shahi jeera",
+      "category": "Seed",
+      "filter_group": "Supermarket or online",
+      "scientific_name": "Bunium persicum",
+      "about": "In biryanis and Kashmiri dishes, for a smoky, sweeter cumin taste.",
+      "aliases": [],
+      "howToSteps": [
+        "Add whole to hot ghee at the start of a biryani."
+      ],
+      "keywords": [
+        "shahi jeera",
+        "spice",
+        "seed",
+        "shahi jeera"
+      ],
+      "metadata": {
+        "Indian name": "Shahi jeera",
+        "Part of the plant": "Seed",
+        "First came from": "Iran, Afghanistan",
+        "Grown in": "India",
+        "Where to find": "Supermarket or online"
+      },
+      "spice": {
+        "local": "Shahi jeera",
+        "part": "Seed",
+        "native": [
+          "IR",
+          "AF"
+        ],
+        "grown": [
+          "IN"
+        ],
+        "tastes": [
+          "Warm",
+          "Smoky"
+        ],
+        "find": "Supermarket or online",
+        "indian": "In biryanis and Kashmiri dishes, for a smoky, sweeter cumin taste.",
+        "world": "Persian rice dishes.",
+        "tip": "Add whole to hot ghee at the start of a biryani.",
+        "fact": "It's darker and thinner than ordinary cumin and grows wild in Kashmir.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_aniseed",
+      "challenge_id": "world_spices",
+      "name": "Aniseed",
+      "category": "Seed",
+      "filter_group": "Supermarket or online",
+      "scientific_name": "Pimpinella anisum",
+      "about": "Sometimes swapped for fennel in sweets.",
+      "aliases": [
+        "Vilayati saunf"
+      ],
+      "howToSteps": [
+        "Use less than fennel: it's stronger."
+      ],
+      "keywords": [
+        "aniseed",
+        "spice",
+        "seed",
+        "vilayati saunf"
+      ],
+      "metadata": {
+        "Indian name": "Vilayati saunf",
+        "Part of the plant": "Seed",
+        "First came from": "Egypt, Greece",
+        "Grown in": "Turkey, Spain",
+        "Where to find": "Supermarket or online"
+      },
+      "spice": {
+        "local": "Vilayati saunf",
+        "part": "Seed",
+        "native": [
+          "EG",
+          "GR"
+        ],
+        "grown": [
+          "TR",
+          "ES"
+        ],
+        "tastes": [
+          "Sweet",
+          "Floral"
+        ],
+        "find": "Supermarket or online",
+        "indian": "Sometimes swapped for fennel in sweets.",
+        "world": "Greek and Turkish sweets and biscuits.",
+        "tip": "Use less than fennel: it's stronger.",
+        "fact": "It's one of the oldest spices traded around the Mediterranean.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_star_anise",
+      "challenge_id": "world_spices",
+      "name": "Star anise",
+      "category": "Pod or berry",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Illicium verum",
+      "about": "Whole in biryanis and garam masala.",
+      "aliases": [
+        "Chakra phool"
+      ],
+      "howToSteps": [
+        "One star is enough for a big pot. Take it out before serving."
+      ],
+      "keywords": [
+        "star anise",
+        "spice",
+        "pod or berry",
+        "chakra phool"
+      ],
+      "metadata": {
+        "Indian name": "Chakra phool",
+        "Part of the plant": "Pod or berry",
+        "First came from": "China, Vietnam",
+        "Grown in": "China, Vietnam",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Chakra phool",
+        "part": "Pod or berry",
+        "native": [
+          "CN",
+          "VN"
+        ],
+        "grown": [
+          "CN",
+          "VN"
+        ],
+        "tastes": [
+          "Sweet",
+          "Warm"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "Whole in biryanis and garam masala.",
+        "world": "Vietnamese pho and Chinese red-cooked pork.",
+        "tip": "One star is enough for a big pot. Take it out before serving.",
+        "fact": "It's the star-shaped fruit of an evergreen tree.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_nutmeg",
+      "challenge_id": "world_spices",
+      "name": "Nutmeg",
+      "category": "Seed",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Myristica fragrans",
+      "about": "Grated into garam masala, kheer and Mughlai gravies.",
+      "aliases": [
+        "Jaiphal"
+      ],
+      "howToSteps": [
+        "Grate fresh, a little at a time."
+      ],
+      "keywords": [
+        "nutmeg",
+        "spice",
+        "seed",
+        "jaiphal"
+      ],
+      "metadata": {
+        "Indian name": "Jaiphal",
+        "Part of the plant": "Seed",
+        "First came from": "Indonesia",
+        "Grown in": "Indonesia, India",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Jaiphal",
+        "part": "Seed",
+        "native": [
+          "ID"
+        ],
+        "grown": [
+          "ID",
+          "IN"
+        ],
+        "tastes": [
+          "Warm",
+          "Sweet"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "Grated into garam masala, kheer and Mughlai gravies.",
+        "world": "Dutch mashed potatoes and Caribbean rum punch.",
+        "tip": "Grate fresh, a little at a time.",
+        "fact": "It once came only from the tiny Banda Islands and was worth fighting wars over.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_mace",
+      "challenge_id": "world_spices",
+      "name": "Mace",
+      "category": "Flower",
+      "filter_group": "Supermarket or online",
+      "scientific_name": "Myristica fragrans",
+      "about": "In biryanis and rich Mughlai curries.",
+      "aliases": [
+        "Javitri"
+      ],
+      "howToSteps": [
+        "Use a single blade, crushed, for a delicate scent."
+      ],
+      "keywords": [
+        "mace",
+        "spice",
+        "flower",
+        "javitri"
+      ],
+      "metadata": {
+        "Indian name": "Javitri",
+        "Part of the plant": "Flower",
+        "First came from": "Indonesia",
+        "Grown in": "Indonesia, India",
+        "Where to find": "Supermarket or online"
+      },
+      "spice": {
+        "local": "Javitri",
+        "part": "Flower",
+        "native": [
+          "ID"
+        ],
+        "grown": [
+          "ID",
+          "IN"
+        ],
+        "tastes": [
+          "Warm",
+          "Floral"
+        ],
+        "find": "Supermarket or online",
+        "indian": "In biryanis and rich Mughlai curries.",
+        "world": "British potted shrimps and doughnuts.",
+        "tip": "Use a single blade, crushed, for a delicate scent.",
+        "fact": "Mace is the red lace that wraps the nutmeg seed.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_green_cardamom",
+      "challenge_id": "world_spices",
+      "name": "Green cardamom",
+      "category": "Pod or berry",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Elettaria cardamomum",
+      "about": "In chai, kheer, halwa and biryani.",
+      "aliases": [
+        "Elaichi"
+      ],
+      "howToSteps": [
+        "Crack the pod open before adding, or grind just the seeds."
+      ],
+      "keywords": [
+        "green cardamom",
+        "spice",
+        "pod or berry",
+        "elaichi"
+      ],
+      "metadata": {
+        "Indian name": "Elaichi",
+        "Part of the plant": "Pod or berry",
+        "First came from": "India",
+        "Grown in": "India, Guatemala, Sri Lanka",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Elaichi",
+        "part": "Pod or berry",
+        "native": [
+          "IN"
+        ],
+        "grown": [
+          "IN",
+          "GT",
+          "LK"
+        ],
+        "tastes": [
+          "Floral",
+          "Sweet"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "In chai, kheer, halwa and biryani.",
+        "world": "Swedish cardamom buns and Arabic coffee.",
+        "tip": "Crack the pod open before adding, or grind just the seeds.",
+        "fact": "It grows wild in the Western Ghats, where it's called the 'queen of spices'.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_black_cardamom",
+      "challenge_id": "world_spices",
+      "name": "Black cardamom",
+      "category": "Pod or berry",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Amomum subulatum",
+      "about": "In rajma, chole, pulao and garam masala.",
+      "aliases": [
+        "Badi elaichi"
+      ],
+      "howToSteps": [
+        "Use whole and remove before eating."
+      ],
+      "keywords": [
+        "black cardamom",
+        "spice",
+        "pod or berry",
+        "badi elaichi"
+      ],
+      "metadata": {
+        "Indian name": "Badi elaichi",
+        "Part of the plant": "Pod or berry",
+        "First came from": "Nepal, India",
+        "Grown in": "India, Nepal",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Badi elaichi",
+        "part": "Pod or berry",
+        "native": [
+          "NP",
+          "IN"
+        ],
+        "grown": [
+          "IN",
+          "NP"
+        ],
+        "tastes": [
+          "Smoky",
+          "Warm"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "In rajma, chole, pulao and garam masala.",
+        "world": "Vietnamese pho in some regions.",
+        "tip": "Use whole and remove before eating.",
+        "fact": "Its smoky taste comes from drying the pods over open fires in Sikkim and Nepal.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_cloves",
+      "challenge_id": "world_spices",
+      "name": "Cloves",
+      "category": "Flower",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Syzygium aromaticum",
+      "about": "Whole in pulao, garam masala and masala chai.",
+      "aliases": [
+        "Laung"
+      ],
+      "howToSteps": [
+        "Two or three are plenty: they're very strong."
+      ],
+      "keywords": [
+        "cloves",
+        "spice",
+        "flower",
+        "laung"
+      ],
+      "metadata": {
+        "Indian name": "Laung",
+        "Part of the plant": "Flower",
+        "First came from": "Indonesia",
+        "Grown in": "Indonesia, Madagascar, India",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Laung",
+        "part": "Flower",
+        "native": [
+          "ID"
+        ],
+        "grown": [
+          "ID",
+          "MG",
+          "IN"
+        ],
+        "tastes": [
+          "Warm",
+          "Pungent"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "Whole in pulao, garam masala and masala chai.",
+        "world": "Studded into Christmas hams and oranges.",
+        "tip": "Two or three are plenty: they're very strong.",
+        "fact": "A clove is the dried, unopened flower bud of a tree.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_true_cinnamon",
+      "challenge_id": "world_spices",
+      "name": "True cinnamon",
+      "category": "Bark",
+      "filter_group": "Supermarket or online",
+      "scientific_name": "Cinnamomum verum",
+      "about": "In biryani, garam masala and desserts.",
+      "aliases": [
+        "Dalchini"
+      ],
+      "howToSteps": [
+        "True cinnamon is thin and papery; break it easily by hand."
+      ],
+      "keywords": [
+        "true cinnamon",
+        "spice",
+        "bark",
+        "dalchini"
+      ],
+      "metadata": {
+        "Indian name": "Dalchini",
+        "Part of the plant": "Bark",
+        "First came from": "Sri Lanka",
+        "Grown in": "Sri Lanka, India",
+        "Where to find": "Supermarket or online"
+      },
+      "spice": {
+        "local": "Dalchini",
+        "part": "Bark",
+        "native": [
+          "LK"
+        ],
+        "grown": [
+          "LK",
+          "IN"
+        ],
+        "tastes": [
+          "Sweet",
+          "Warm"
+        ],
+        "find": "Supermarket or online",
+        "indian": "In biryani, garam masala and desserts.",
+        "world": "Mexican hot chocolate and churros.",
+        "tip": "True cinnamon is thin and papery; break it easily by hand.",
+        "fact": "Sri Lanka grows most of the world's true cinnamon.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_cassia",
+      "challenge_id": "world_spices",
+      "name": "Cassia",
+      "category": "Bark",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Cinnamomum cassia",
+      "about": "The thick, hard 'dalchini' sold in most Indian shops.",
+      "aliases": [
+        "Dalchini"
+      ],
+      "howToSteps": [
+        "Cassia is thicker and hotter than true cinnamon."
+      ],
+      "keywords": [
+        "cassia",
+        "spice",
+        "bark",
+        "dalchini"
+      ],
+      "metadata": {
+        "Indian name": "Dalchini",
+        "Part of the plant": "Bark",
+        "First came from": "China",
+        "Grown in": "China, Vietnam, Indonesia",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Dalchini",
+        "part": "Bark",
+        "native": [
+          "CN"
+        ],
+        "grown": [
+          "CN",
+          "VN",
+          "ID"
+        ],
+        "tastes": [
+          "Sweet",
+          "Hot"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "The thick, hard 'dalchini' sold in most Indian shops.",
+        "world": "Chinese five-spice and American cinnamon rolls.",
+        "tip": "Cassia is thicker and hotter than true cinnamon.",
+        "fact": "Most 'cinnamon' sold around the world is actually cassia.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_indian_bay_leaf",
+      "challenge_id": "world_spices",
+      "name": "Indian bay leaf",
+      "category": "Leaf",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Cinnamomum tamala",
+      "about": "In pulao, biryani and dal tadka.",
+      "aliases": [
+        "Tej patta"
+      ],
+      "howToSteps": [
+        "Add to hot oil at the start, and fish it out before serving."
+      ],
+      "keywords": [
+        "indian bay leaf",
+        "spice",
+        "leaf",
+        "tej patta"
+      ],
+      "metadata": {
+        "Indian name": "Tej patta",
+        "Part of the plant": "Leaf",
+        "First came from": "India",
+        "Grown in": "India, Nepal",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Tej patta",
+        "part": "Leaf",
+        "native": [
+          "IN"
+        ],
+        "grown": [
+          "IN",
+          "NP"
+        ],
+        "tastes": [
+          "Warm",
+          "Sweet"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "In pulao, biryani and dal tadka.",
+        "world": "Indian restaurant curries around the world.",
+        "tip": "Add to hot oil at the start, and fish it out before serving.",
+        "fact": "It's a cousin of cinnamon, not the same plant as the European bay leaf.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_black_pepper",
+      "challenge_id": "world_spices",
+      "name": "Black pepper",
+      "category": "Pod or berry",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Piper nigrum",
+      "about": "In rasam, pepper chicken, garam masala and kadha.",
+      "aliases": [
+        "Kali mirch"
+      ],
+      "howToSteps": [
+        "Grind fresh just before using for the best smell."
+      ],
+      "keywords": [
+        "black pepper",
+        "spice",
+        "pod or berry",
+        "kali mirch"
+      ],
+      "metadata": {
+        "Indian name": "Kali mirch",
+        "Part of the plant": "Pod or berry",
+        "First came from": "India",
+        "Grown in": "Vietnam, India, Indonesia",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Kali mirch",
+        "part": "Pod or berry",
+        "native": [
+          "IN"
+        ],
+        "grown": [
+          "VN",
+          "IN",
+          "ID"
+        ],
+        "tastes": [
+          "Hot",
+          "Pungent"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "In rasam, pepper chicken, garam masala and kadha.",
+        "world": "Italian cacio e pepe and steak au poivre.",
+        "tip": "Grind fresh just before using for the best smell.",
+        "fact": "Pepper from the Malabar coast was once so valuable it was called 'black gold'.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_long_pepper",
+      "challenge_id": "world_spices",
+      "name": "Long pepper",
+      "category": "Pod or berry",
+      "filter_group": "Supermarket or online",
+      "scientific_name": "Piper longum",
+      "about": "In Ayurvedic remedies and some old Indian recipes.",
+      "aliases": [
+        "Pippali"
+      ],
+      "howToSteps": [
+        "Grind and use like black pepper, but less."
+      ],
+      "keywords": [
+        "long pepper",
+        "spice",
+        "pod or berry",
+        "pippali"
+      ],
+      "metadata": {
+        "Indian name": "Pippali",
+        "Part of the plant": "Pod or berry",
+        "First came from": "India",
+        "Grown in": "India",
+        "Where to find": "Supermarket or online"
+      },
+      "spice": {
+        "local": "Pippali",
+        "part": "Pod or berry",
+        "native": [
+          "IN"
+        ],
+        "grown": [
+          "IN"
+        ],
+        "tastes": [
+          "Hot",
+          "Sweet"
+        ],
+        "find": "Supermarket or online",
+        "indian": "In Ayurvedic remedies and some old Indian recipes.",
+        "world": "Indonesian and Moroccan cooking.",
+        "tip": "Grind and use like black pepper, but less.",
+        "fact": "Before chillies reached India, long pepper gave food its heat.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_chilli",
+      "challenge_id": "world_spices",
+      "name": "Chilli",
+      "category": "Pod or berry",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Capsicum annuum",
+      "about": "In almost everything; Kashmiri chilli for colour, Guntur for heat.",
+      "aliases": [
+        "Lal mirch"
+      ],
+      "howToSteps": [
+        "Kashmiri chilli adds colour with little heat."
+      ],
+      "keywords": [
+        "chilli",
+        "spice",
+        "pod or berry",
+        "lal mirch"
+      ],
+      "metadata": {
+        "Indian name": "Lal mirch",
+        "Part of the plant": "Pod or berry",
+        "First came from": "Mexico",
+        "Grown in": "India, China, Mexico",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Lal mirch",
+        "part": "Pod or berry",
+        "native": [
+          "MX"
+        ],
+        "grown": [
+          "IN",
+          "CN",
+          "MX"
+        ],
+        "tastes": [
+          "Hot"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "In almost everything; Kashmiri chilli for colour, Guntur for heat.",
+        "world": "Mexican mole and Korean gochugaru.",
+        "tip": "Kashmiri chilli adds colour with little heat.",
+        "fact": "Chillies only reached India about 500 years ago, with Portuguese traders.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_paprika",
+      "challenge_id": "world_spices",
+      "name": "Paprika",
+      "category": "Pod or berry",
+      "filter_group": "Supermarket or online",
+      "scientific_name": "Capsicum annuum",
+      "about": "Sometimes swapped in for Kashmiri chilli for colour.",
+      "aliases": [],
+      "howToSteps": [
+        "Smoked paprika adds a barbecue taste without a grill."
+      ],
+      "keywords": [
+        "paprika",
+        "spice",
+        "pod or berry"
+      ],
+      "metadata": {
+        "Part of the plant": "Pod or berry",
+        "First came from": "Mexico",
+        "Grown in": "Hungary, Spain",
+        "Where to find": "Supermarket or online"
+      },
+      "spice": {
+        "local": "",
+        "part": "Pod or berry",
+        "native": [
+          "MX"
+        ],
+        "grown": [
+          "HU",
+          "ES"
+        ],
+        "tastes": [
+          "Sweet",
+          "Smoky"
+        ],
+        "find": "Supermarket or online",
+        "indian": "Sometimes swapped in for Kashmiri chilli for colour.",
+        "world": "Hungarian goulash and Spanish chorizo.",
+        "tip": "Smoked paprika adds a barbecue taste without a grill.",
+        "fact": "Hungary made paprika its national spice.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_turmeric",
+      "challenge_id": "world_spices",
+      "name": "Turmeric",
+      "category": "Root",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Curcuma longa",
+      "about": "In dal, sabzi and haldi doodh; used in weddings and prayers too.",
+      "aliases": [
+        "Haldi"
+      ],
+      "howToSteps": [
+        "Add it to hot oil for a few seconds to take away its raw taste."
+      ],
+      "keywords": [
+        "turmeric",
+        "spice",
+        "root",
+        "haldi"
+      ],
+      "metadata": {
+        "Indian name": "Haldi",
+        "Part of the plant": "Root",
+        "First came from": "India",
+        "Grown in": "India",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Haldi",
+        "part": "Root",
+        "native": [
+          "IN"
+        ],
+        "grown": [
+          "IN"
+        ],
+        "tastes": [
+          "Earthy",
+          "Bitter"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "In dal, sabzi and haldi doodh; used in weddings and prayers too.",
+        "world": "Thai curries and Moroccan tagines.",
+        "tip": "Add it to hot oil for a few seconds to take away its raw taste.",
+        "fact": "India grows about three-quarters of the world's turmeric.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_dry_ginger",
+      "challenge_id": "world_spices",
+      "name": "Dry ginger",
+      "category": "Root",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Zingiber officinale",
+      "about": "In masala chai, kadha and saunth chutney.",
+      "aliases": [
+        "Saunth"
+      ],
+      "howToSteps": [
+        "Use about a third as much as fresh ginger."
+      ],
+      "keywords": [
+        "dry ginger",
+        "spice",
+        "root",
+        "saunth"
+      ],
+      "metadata": {
+        "Indian name": "Saunth",
+        "Part of the plant": "Root",
+        "First came from": "India",
+        "Grown in": "India, China",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Saunth",
+        "part": "Root",
+        "native": [
+          "IN"
+        ],
+        "grown": [
+          "IN",
+          "CN"
+        ],
+        "tastes": [
+          "Hot",
+          "Warm"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "In masala chai, kadha and saunth chutney.",
+        "world": "Gingerbread and ginger biscuits.",
+        "tip": "Use about a third as much as fresh ginger.",
+        "fact": "Kerala's dry ginger has been traded for over 2,000 years.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_asafoetida",
+      "challenge_id": "world_spices",
+      "name": "Asafoetida",
+      "category": "Resin",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Ferula assa-foetida",
+      "about": "A pinch in hot oil for dal, sambar and kadhi.",
+      "aliases": [
+        "Hing"
+      ],
+      "howToSteps": [
+        "Fry a tiny pinch in hot oil: its strong smell turns mellow and onion-like."
+      ],
+      "keywords": [
+        "asafoetida",
+        "spice",
+        "resin",
+        "hing"
+      ],
+      "metadata": {
+        "Indian name": "Hing",
+        "Part of the plant": "Resin",
+        "First came from": "Iran, Afghanistan",
+        "Grown in": "India",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Hing",
+        "part": "Resin",
+        "native": [
+          "IR",
+          "AF"
+        ],
+        "grown": [
+          "IN"
+        ],
+        "tastes": [
+          "Pungent",
+          "Earthy"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "A pinch in hot oil for dal, sambar and kadhi.",
+        "world": "Worcestershire sauce.",
+        "tip": "Fry a tiny pinch in hot oil: its strong smell turns mellow and onion-like.",
+        "fact": "India uses about 40% of the world's hing; farmers in Himachal began growing it in 2020.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_saffron",
+      "challenge_id": "world_spices",
+      "name": "Saffron",
+      "category": "Flower",
+      "filter_group": "Supermarket or online",
+      "scientific_name": "Crocus sativus",
+      "about": "In biryani, kheer, shrikhand and kesar milk.",
+      "aliases": [
+        "Kesar"
+      ],
+      "howToSteps": [
+        "Soak a few threads in warm milk for 10 minutes before adding."
+      ],
+      "keywords": [
+        "saffron",
+        "spice",
+        "flower",
+        "kesar"
+      ],
+      "metadata": {
+        "Indian name": "Kesar",
+        "Part of the plant": "Flower",
+        "First came from": "Greece, Iran",
+        "Grown in": "Iran, Spain, India",
+        "Where to find": "Supermarket or online"
+      },
+      "spice": {
+        "local": "Kesar",
+        "part": "Flower",
+        "native": [
+          "GR",
+          "IR"
+        ],
+        "grown": [
+          "IR",
+          "ES",
+          "IN"
+        ],
+        "tastes": [
+          "Floral",
+          "Sweet"
+        ],
+        "find": "Supermarket or online",
+        "indian": "In biryani, kheer, shrikhand and kesar milk.",
+        "world": "Spanish paella and Italian risotto alla Milanese.",
+        "tip": "Soak a few threads in warm milk for 10 minutes before adding.",
+        "fact": "Each flower gives just three threads, picked by hand. Kashmir's saffron has a GI tag.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_vanilla",
+      "challenge_id": "world_spices",
+      "name": "Vanilla",
+      "category": "Pod or berry",
+      "filter_group": "Supermarket or online",
+      "scientific_name": "Vanilla planifolia",
+      "about": "In cakes and ice cream.",
+      "aliases": [],
+      "howToSteps": [
+        "Scrape the seeds from a split pod."
+      ],
+      "keywords": [
+        "vanilla",
+        "spice",
+        "pod or berry"
+      ],
+      "metadata": {
+        "Part of the plant": "Pod or berry",
+        "First came from": "Mexico",
+        "Grown in": "Madagascar, Indonesia",
+        "Where to find": "Supermarket or online"
+      },
+      "spice": {
+        "local": "",
+        "part": "Pod or berry",
+        "native": [
+          "MX"
+        ],
+        "grown": [
+          "MG",
+          "ID"
+        ],
+        "tastes": [
+          "Sweet",
+          "Floral"
+        ],
+        "find": "Supermarket or online",
+        "indian": "In cakes and ice cream.",
+        "world": "French crème brûlée.",
+        "tip": "Scrape the seeds from a split pod.",
+        "fact": "Vanilla comes from an orchid, and each flower is pollinated by hand.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_allspice",
+      "challenge_id": "world_spices",
+      "name": "Allspice",
+      "category": "Pod or berry",
+      "filter_group": "Supermarket or online",
+      "scientific_name": "Pimenta dioica",
+      "about": "Rarely used in India; sometimes swapped for cloves.",
+      "aliases": [],
+      "howToSteps": [
+        "Use whole berries in stews."
+      ],
+      "keywords": [
+        "allspice",
+        "spice",
+        "pod or berry"
+      ],
+      "metadata": {
+        "Part of the plant": "Pod or berry",
+        "First came from": "Jamaica",
+        "Grown in": "Jamaica, Mexico",
+        "Where to find": "Supermarket or online"
+      },
+      "spice": {
+        "local": "",
+        "part": "Pod or berry",
+        "native": [
+          "JM"
+        ],
+        "grown": [
+          "JM",
+          "MX"
+        ],
+        "tastes": [
+          "Warm",
+          "Sweet"
+        ],
+        "find": "Supermarket or online",
+        "indian": "Rarely used in India; sometimes swapped for cloves.",
+        "world": "Jamaican jerk chicken.",
+        "tip": "Use whole berries in stews.",
+        "fact": "It tastes like cinnamon, cloves and nutmeg together, hence the name.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_sumac",
+      "challenge_id": "world_spices",
+      "name": "Sumac",
+      "category": "Pod or berry",
+      "filter_group": "Supermarket or online",
+      "scientific_name": "Rhus coriaria",
+      "about": "Sprinkled on salads and kebabs in some Indian restaurants.",
+      "aliases": [],
+      "howToSteps": [
+        "Sprinkle at the end, uncooked, like lemon."
+      ],
+      "keywords": [
+        "sumac",
+        "spice",
+        "pod or berry"
+      ],
+      "metadata": {
+        "Part of the plant": "Pod or berry",
+        "First came from": "Turkey, Iran",
+        "Grown in": "Turkey, Iran",
+        "Where to find": "Supermarket or online"
+      },
+      "spice": {
+        "local": "",
+        "part": "Pod or berry",
+        "native": [
+          "TR",
+          "IR"
+        ],
+        "grown": [
+          "TR",
+          "IR"
+        ],
+        "tastes": [
+          "Tangy",
+          "Citrusy"
+        ],
+        "find": "Supermarket or online",
+        "indian": "Sprinkled on salads and kebabs in some Indian restaurants.",
+        "world": "Lebanese fattoush salad and za'atar.",
+        "tip": "Sprinkle at the end, uncooked, like lemon.",
+        "fact": "Before lemons reached Europe, Romans used sumac for sourness.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_kokum",
+      "challenge_id": "world_spices",
+      "name": "Kokum",
+      "category": "Pod or berry",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Garcinia indica",
+      "about": "In Konkan fish curries, sol kadhi and kokum sharbat.",
+      "aliases": [],
+      "howToSteps": [
+        "Soak a few dried rinds in water and add the water to curries."
+      ],
+      "keywords": [
+        "kokum",
+        "spice",
+        "pod or berry",
+        "kokum"
+      ],
+      "metadata": {
+        "Indian name": "Kokum",
+        "Part of the plant": "Pod or berry",
+        "First came from": "India",
+        "Grown in": "India",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Kokum",
+        "part": "Pod or berry",
+        "native": [
+          "IN"
+        ],
+        "grown": [
+          "IN"
+        ],
+        "tastes": [
+          "Tangy"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "In Konkan fish curries, sol kadhi and kokum sharbat.",
+        "world": "Only on India's west coast.",
+        "tip": "Soak a few dried rinds in water and add the water to curries.",
+        "fact": "It grows only in the Western Ghats of India.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_amchur",
+      "challenge_id": "world_spices",
+      "name": "Amchur",
+      "category": "Pod or berry",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Mangifera indica",
+      "about": "In chaat masala, chole and stuffed vegetables.",
+      "aliases": [],
+      "howToSteps": [
+        "Add near the end of cooking for a fruity sourness."
+      ],
+      "keywords": [
+        "amchur",
+        "spice",
+        "pod or berry",
+        "amchur"
+      ],
+      "metadata": {
+        "Indian name": "Amchur",
+        "Part of the plant": "Pod or berry",
+        "First came from": "India",
+        "Grown in": "India",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Amchur",
+        "part": "Pod or berry",
+        "native": [
+          "IN"
+        ],
+        "grown": [
+          "IN"
+        ],
+        "tastes": [
+          "Tangy",
+          "Sweet"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "In chaat masala, chole and stuffed vegetables.",
+        "world": "Only in Indian cooking.",
+        "tip": "Add near the end of cooking for a fruity sourness.",
+        "fact": "It's made from sun-dried slices of unripe mango.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_sichuan_pepper",
+      "challenge_id": "world_spices",
+      "name": "Sichuan pepper",
+      "category": "Pod or berry",
+      "filter_group": "Try on your travels",
+      "scientific_name": "Zanthoxylum simulans",
+      "about": "Its Himalayan cousin, timur, is used in Nepali and Uttarakhand chutneys.",
+      "aliases": [
+        "Timur (related)"
+      ],
+      "howToSteps": [
+        "Toast and grind, removing the black seeds."
+      ],
+      "keywords": [
+        "sichuan pepper",
+        "spice",
+        "pod or berry",
+        "timur (related)"
+      ],
+      "metadata": {
+        "Indian name": "Timur (related)",
+        "Part of the plant": "Pod or berry",
+        "First came from": "China",
+        "Grown in": "China, Nepal",
+        "Where to find": "Try on your travels"
+      },
+      "spice": {
+        "local": "Timur (related)",
+        "part": "Pod or berry",
+        "native": [
+          "CN"
+        ],
+        "grown": [
+          "CN",
+          "NP"
+        ],
+        "tastes": [
+          "Citrusy",
+          "Pungent"
+        ],
+        "find": "Try on your travels",
+        "indian": "Its Himalayan cousin, timur, is used in Nepali and Uttarakhand chutneys.",
+        "world": "Chinese mapo tofu and Sichuan hotpot.",
+        "tip": "Toast and grind, removing the black seeds.",
+        "fact": "It makes your lips tingle and go numb rather than burn.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_galangal",
+      "challenge_id": "world_spices",
+      "name": "Galangal",
+      "category": "Root",
+      "filter_group": "Supermarket or online",
+      "scientific_name": "Alpinia galanga",
+      "about": "Used in Northeast Indian cooking.",
+      "aliases": [],
+      "howToSteps": [
+        "Slice thinly; it's tougher than ginger."
+      ],
+      "keywords": [
+        "galangal",
+        "spice",
+        "root"
+      ],
+      "metadata": {
+        "Part of the plant": "Root",
+        "First came from": "Indonesia",
+        "Grown in": "Thailand, Indonesia",
+        "Where to find": "Supermarket or online"
+      },
+      "spice": {
+        "local": "",
+        "part": "Root",
+        "native": [
+          "ID"
+        ],
+        "grown": [
+          "TH",
+          "ID"
+        ],
+        "tastes": [
+          "Citrusy",
+          "Hot"
+        ],
+        "find": "Supermarket or online",
+        "indian": "Used in Northeast Indian cooking.",
+        "world": "Thai tom yum and tom kha soups.",
+        "tip": "Slice thinly; it's tougher than ginger.",
+        "fact": "It's ginger's cousin, with a sharper, piney smell.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_curry_leaves",
+      "challenge_id": "world_spices",
+      "name": "Curry leaves",
+      "category": "Leaf",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Murraya koenigii",
+      "about": "Crackled in tadka for sambar, poha and coconut chutney.",
+      "aliases": [
+        "Kadi patta"
+      ],
+      "howToSteps": [
+        "Use fresh, torn in half; they splutter in hot oil."
+      ],
+      "keywords": [
+        "curry leaves",
+        "spice",
+        "leaf",
+        "kadi patta"
+      ],
+      "metadata": {
+        "Indian name": "Kadi patta",
+        "Part of the plant": "Leaf",
+        "First came from": "India, Sri Lanka",
+        "Grown in": "India, Sri Lanka",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Kadi patta",
+        "part": "Leaf",
+        "native": [
+          "IN",
+          "LK"
+        ],
+        "grown": [
+          "IN",
+          "LK"
+        ],
+        "tastes": [
+          "Citrusy",
+          "Pungent"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "Crackled in tadka for sambar, poha and coconut chutney.",
+        "world": "Sri Lankan curries.",
+        "tip": "Use fresh, torn in half; they splutter in hot oil.",
+        "fact": "Despite the name, the plant has nothing to do with curry powder.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_kasuri_methi",
+      "challenge_id": "world_spices",
+      "name": "Kasuri methi",
+      "category": "Leaf",
+      "filter_group": "In most Indian kitchens",
+      "scientific_name": "Trigonella foenum-graecum",
+      "about": "Crushed over butter chicken, paneer makhani and dal.",
+      "aliases": [],
+      "howToSteps": [
+        "Crush between your palms and add at the very end."
+      ],
+      "keywords": [
+        "kasuri methi",
+        "spice",
+        "leaf",
+        "kasuri methi"
+      ],
+      "metadata": {
+        "Indian name": "Kasuri methi",
+        "Part of the plant": "Leaf",
+        "First came from": "Pakistan",
+        "Grown in": "India, Pakistan",
+        "Where to find": "In most Indian kitchens"
+      },
+      "spice": {
+        "local": "Kasuri methi",
+        "part": "Leaf",
+        "native": [
+          "PK"
+        ],
+        "grown": [
+          "IN",
+          "PK"
+        ],
+        "tastes": [
+          "Bitter",
+          "Earthy"
+        ],
+        "find": "In most Indian kitchens",
+        "indian": "Crushed over butter chicken, paneer makhani and dal.",
+        "world": "Mostly an Indian and Pakistani taste.",
+        "tip": "Crush between your palms and add at the very end.",
+        "fact": "It's named after Kasur, a town in Punjab famous for its fenugreek.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_stone_flower",
+      "challenge_id": "world_spices",
+      "name": "Stone flower",
+      "category": "Leaf",
+      "filter_group": "Supermarket or online",
+      "scientific_name": "Parmotrema perlatum",
+      "about": "In Chettinad chicken, goda masala and some biryanis.",
+      "aliases": [
+        "Dagad phool"
+      ],
+      "howToSteps": [
+        "Fry briefly in oil to release its smoky smell."
+      ],
+      "keywords": [
+        "stone flower",
+        "spice",
+        "leaf",
+        "dagad phool"
+      ],
+      "metadata": {
+        "Indian name": "Dagad phool",
+        "Part of the plant": "Leaf",
+        "First came from": "India",
+        "Grown in": "India",
+        "Where to find": "Supermarket or online"
+      },
+      "spice": {
+        "local": "Dagad phool",
+        "part": "Leaf",
+        "native": [
+          "IN"
+        ],
+        "grown": [
+          "IN"
+        ],
+        "tastes": [
+          "Earthy",
+          "Smoky"
+        ],
+        "find": "Supermarket or online",
+        "indian": "In Chettinad chicken, goda masala and some biryanis.",
+        "world": "Rare outside India.",
+        "tip": "Fry briefly in oil to release its smoky smell.",
+        "fact": "It's not a flower or a plant at all: it's a lichen that grows on rocks.",
+        "blend": null
+      }
+    },
+    {
+      "id": "spice_garam_masala",
+      "challenge_id": "world_spices",
+      "name": "Garam masala",
+      "category": "Blend",
+      "filter_group": "Blend",
+      "about": "A warming North Indian blend, added near the end of cooking.",
+      "aliases": [],
+      "howToSteps": [
+        "Made with: Cumin, Coriander seed, Green cardamom, Black cardamom, Cloves, Cassia, Black pepper, Indian bay leaf, Nutmeg."
+      ],
+      "keywords": [
+        "garam masala",
+        "spice blend",
+        "masala"
+      ],
+      "metadata": {
+        "From": "India",
+        "Spices": "Cumin, Coriander seed, Green cardamom, Black cardamom, Cloves, Cassia, Black pepper, Indian bay leaf, Nutmeg"
+      },
+      "spice": {
+        "local": "",
+        "part": "Blend",
+        "native": [
+          "IN"
+        ],
+        "grown": [
+          "IN"
+        ],
+        "tastes": [],
+        "find": "In most Indian kitchens",
+        "indian": "A warming North Indian blend, added near the end of cooking.",
+        "world": "",
+        "tip": "",
+        "fact": "Every family has its own garam masala recipe.",
+        "blend": [
+          "spice_cumin",
+          "spice_coriander_seed",
+          "spice_green_cardamom",
+          "spice_black_cardamom",
+          "spice_cloves",
+          "spice_cassia",
+          "spice_black_pepper",
+          "spice_indian_bay_leaf",
+          "spice_nutmeg"
+        ]
+      }
+    },
+    {
+      "id": "spice_panch_phoron",
+      "challenge_id": "world_spices",
+      "name": "Panch phoron",
+      "category": "Blend",
+      "filter_group": "Blend",
+      "about": "Five whole seeds fried in oil, from Bengal and Odisha.",
+      "aliases": [],
+      "howToSteps": [
+        "Made with: Fenugreek, Nigella, Cumin, Mustard seed, Fennel."
+      ],
+      "keywords": [
+        "panch phoron",
+        "spice blend",
+        "masala"
+      ],
+      "metadata": {
+        "From": "India",
+        "Spices": "Fenugreek, Nigella, Cumin, Mustard seed, Fennel"
+      },
+      "spice": {
+        "local": "",
+        "part": "Blend",
+        "native": [
+          "IN"
+        ],
+        "grown": [
+          "IN"
+        ],
+        "tastes": [],
+        "find": "In most Indian kitchens",
+        "indian": "Five whole seeds fried in oil, from Bengal and Odisha.",
+        "world": "",
+        "tip": "",
+        "fact": "'Panch phoron' simply means 'five spices'.",
+        "blend": [
+          "spice_fenugreek",
+          "spice_nigella",
+          "spice_cumin",
+          "spice_mustard_seed",
+          "spice_fennel"
+        ]
+      }
+    },
+    {
+      "id": "spice_chaat_masala",
+      "challenge_id": "world_spices",
+      "name": "Chaat masala",
+      "category": "Blend",
+      "filter_group": "Blend",
+      "about": "Tangy, salty street-food sprinkle.",
+      "aliases": [],
+      "howToSteps": [
+        "Made with: Amchur, Cumin, Coriander seed, Black pepper, Asafoetida, Dry ginger."
+      ],
+      "keywords": [
+        "chaat masala",
+        "spice blend",
+        "masala"
+      ],
+      "metadata": {
+        "From": "India",
+        "Spices": "Amchur, Cumin, Coriander seed, Black pepper, Asafoetida, Dry ginger"
+      },
+      "spice": {
+        "local": "",
+        "part": "Blend",
+        "native": [
+          "IN"
+        ],
+        "grown": [
+          "IN"
+        ],
+        "tastes": [],
+        "find": "In most Indian kitchens",
+        "indian": "Tangy, salty street-food sprinkle.",
+        "world": "",
+        "tip": "",
+        "fact": "Its funky smell comes from kala namak, black salt, mixed in.",
+        "blend": [
+          "spice_amchur",
+          "spice_cumin",
+          "spice_coriander_seed",
+          "spice_black_pepper",
+          "spice_asafoetida",
+          "spice_dry_ginger"
+        ]
+      }
+    },
+    {
+      "id": "spice_sambar_powder",
+      "challenge_id": "world_spices",
+      "name": "Sambar powder",
+      "category": "Blend",
+      "filter_group": "Blend",
+      "about": "The roasted, ground base of South Indian sambar.",
+      "aliases": [],
+      "howToSteps": [
+        "Made with: Coriander seed, Cumin, Fenugreek, Chilli, Black pepper, Turmeric, Curry leaves, Asafoetida."
+      ],
+      "keywords": [
+        "sambar powder",
+        "spice blend",
+        "masala"
+      ],
+      "metadata": {
+        "From": "India",
+        "Spices": "Coriander seed, Cumin, Fenugreek, Chilli, Black pepper, Turmeric, Curry leaves, Asafoetida"
+      },
+      "spice": {
+        "local": "",
+        "part": "Blend",
+        "native": [
+          "IN"
+        ],
+        "grown": [
+          "IN"
+        ],
+        "tastes": [],
+        "find": "In most Indian kitchens",
+        "indian": "The roasted, ground base of South Indian sambar.",
+        "world": "",
+        "tip": "",
+        "fact": "Every South Indian kitchen guards its own sambar powder recipe.",
+        "blend": [
+          "spice_coriander_seed",
+          "spice_cumin",
+          "spice_fenugreek",
+          "spice_chilli",
+          "spice_black_pepper",
+          "spice_turmeric",
+          "spice_curry_leaves",
+          "spice_asafoetida"
+        ]
+      }
+    },
+    {
+      "id": "spice_ras_el_hanout",
+      "challenge_id": "world_spices",
+      "name": "Ras el hanout",
+      "category": "Blend",
+      "filter_group": "Blend",
+      "about": "Morocco's 'head of the shop': the spice seller's best mix.",
+      "aliases": [],
+      "howToSteps": [
+        "Made with: Cumin, Coriander seed, True cinnamon, Green cardamom, Nutmeg, Cloves, Dry ginger, Turmeric, Black pepper, Paprika."
+      ],
+      "keywords": [
+        "ras el hanout",
+        "spice blend",
+        "masala"
+      ],
+      "metadata": {
+        "From": "Morocco",
+        "Spices": "Cumin, Coriander seed, True cinnamon, Green cardamom, Nutmeg, Cloves, Dry ginger, Turmeric, Black pepper, Paprika"
+      },
+      "spice": {
+        "local": "",
+        "part": "Blend",
+        "native": [
+          "MA"
+        ],
+        "grown": [
+          "MA"
+        ],
+        "tastes": [],
+        "find": "Supermarket or online",
+        "indian": "Morocco's 'head of the shop': the spice seller's best mix.",
+        "world": "",
+        "tip": "",
+        "fact": "Some versions have more than 20 spices.",
+        "blend": [
+          "spice_cumin",
+          "spice_coriander_seed",
+          "spice_true_cinnamon",
+          "spice_green_cardamom",
+          "spice_nutmeg",
+          "spice_cloves",
+          "spice_dry_ginger",
+          "spice_turmeric",
+          "spice_black_pepper",
+          "spice_paprika"
+        ]
+      }
+    },
+    {
+      "id": "spice_za_atar",
+      "challenge_id": "world_spices",
+      "name": "Za'atar",
+      "category": "Blend",
+      "filter_group": "Blend",
+      "about": "A tangy mix of herbs, sumac and sesame from the Levant.",
+      "aliases": [],
+      "howToSteps": [
+        "Made with: Sumac, Sesame."
+      ],
+      "keywords": [
+        "za'atar",
+        "spice blend",
+        "masala"
+      ],
+      "metadata": {
+        "From": "Lebanon",
+        "Spices": "Sumac, Sesame"
+      },
+      "spice": {
+        "local": "",
+        "part": "Blend",
+        "native": [
+          "LB"
+        ],
+        "grown": [
+          "LB"
+        ],
+        "tastes": [],
+        "find": "Supermarket or online",
+        "indian": "A tangy mix of herbs, sumac and sesame from the Levant.",
+        "world": "",
+        "tip": "",
+        "fact": "It's mixed with olive oil and baked on flatbread for breakfast.",
+        "blend": [
+          "spice_sumac",
+          "spice_sesame"
+        ]
+      }
+    },
+    {
+      "id": "spice_chinese_five_spice",
+      "challenge_id": "world_spices",
+      "name": "Chinese five-spice",
+      "category": "Blend",
+      "filter_group": "Blend",
+      "about": "Sweet, warm and numbing all at once.",
+      "aliases": [],
+      "howToSteps": [
+        "Made with: Star anise, Cloves, Cassia, Sichuan pepper, Fennel."
+      ],
+      "keywords": [
+        "chinese five-spice",
+        "spice blend",
+        "masala"
+      ],
+      "metadata": {
+        "From": "China",
+        "Spices": "Star anise, Cloves, Cassia, Sichuan pepper, Fennel"
+      },
+      "spice": {
+        "local": "",
+        "part": "Blend",
+        "native": [
+          "CN"
+        ],
+        "grown": [
+          "CN"
+        ],
+        "tastes": [],
+        "find": "Supermarket or online",
+        "indian": "Sweet, warm and numbing all at once.",
+        "world": "",
+        "tip": "",
+        "fact": "It aims to balance sweet, sour, bitter, salty and savoury.",
+        "blend": [
+          "spice_star_anise",
+          "spice_cloves",
+          "spice_cassia",
+          "spice_sichuan_pepper",
+          "spice_fennel"
+        ]
+      }
+    },
+    {
+      "id": "spice_berbere",
+      "challenge_id": "world_spices",
+      "name": "Berbere",
+      "category": "Blend",
+      "filter_group": "Blend",
+      "about": "Ethiopia's fiery red blend for stews.",
+      "aliases": [],
+      "howToSteps": [
+        "Made with: Chilli, Fenugreek, Coriander seed, Green cardamom, Dry ginger, Cloves, Black pepper, True cinnamon."
+      ],
+      "keywords": [
+        "berbere",
+        "spice blend",
+        "masala"
+      ],
+      "metadata": {
+        "From": "Ethiopia",
+        "Spices": "Chilli, Fenugreek, Coriander seed, Green cardamom, Dry ginger, Cloves, Black pepper, True cinnamon"
+      },
+      "spice": {
+        "local": "",
+        "part": "Blend",
+        "native": [
+          "ET"
+        ],
+        "grown": [
+          "ET"
+        ],
+        "tastes": [],
+        "find": "Supermarket or online",
+        "indian": "Ethiopia's fiery red blend for stews.",
+        "world": "",
+        "tip": "",
+        "fact": "Doro wat, a chicken stew made with berbere, is Ethiopia's best-known dish.",
+        "blend": [
+          "spice_chilli",
+          "spice_fenugreek",
+          "spice_coriander_seed",
+          "spice_green_cardamom",
+          "spice_dry_ginger",
+          "spice_cloves",
+          "spice_black_pepper",
+          "spice_true_cinnamon"
+        ]
+      }
+    }
+  ]
+}

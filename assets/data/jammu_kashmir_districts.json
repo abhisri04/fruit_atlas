@@ -5,182 +5,422 @@
       "name": "Anantnag",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Anantnag is a district of Jammu & Kashmir.",
+      "description": "A south Kashmir district of springs, saffron and pilgrim routes.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Springs",
+        "Pahalgam",
+        "Martand Sun Temple"
+      ],
+      "explore": [
+        "Pahalgam",
+        "Martand Sun Temple ruins",
+        "Kokernag and Achabal gardens"
+      ],
+      "trivia": "The name Anantnag means countless springs.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_bandipora",
       "name": "Bandipora",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Bandipora is a district of Jammu & Kashmir.",
+      "description": "A north Kashmir district on Wular Lake, gateway to the Gurez valley.",
       "keywords": [
         "Bandipore"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Wular Lake",
+        "Gurez valley",
+        "Habba Khatoon peak"
+      ],
+      "explore": [
+        "Wular Lake",
+        "Gurez valley",
+        "Tragbal pass"
+      ],
+      "trivia": "Wular is one of the largest freshwater lakes in Asia.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_baramulla",
       "name": "Baramulla",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Baramulla is a district of Jammu & Kashmir.",
+      "description": "A large district along the Jhelum, home to Gulmarg.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gulmarg",
+        "Apple orchards",
+        "Uri"
+      ],
+      "explore": [
+        "Gulmarg gondola",
+        "Shrine of Baba Reshi",
+        "Wular edge"
+      ],
+      "trivia": "Gulmarg's gondola is one of the highest cable cars in the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_budgam",
       "name": "Budgam",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Budgam is a district of Jammu & Kashmir.",
+      "description": "A district near Srinagar known for shrines and meadows.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Doodhpathri",
+        "Charar-e-Sharif",
+        "Paddy fields"
+      ],
+      "explore": [
+        "Doodhpathri meadows",
+        "Charar-e-Sharif shrine",
+        "Yusmarg"
+      ],
+      "trivia": "Doodhpathri means valley of milk.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_ganderbal",
       "name": "Ganderbal",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Ganderbal is a district of Jammu & Kashmir.",
+      "description": "A district on the Sindh river, gateway to Sonamarg.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sonamarg",
+        "Kheer Bhawani temple",
+        "Trout"
+      ],
+      "explore": [
+        "Sonamarg",
+        "Kheer Bhawani temple",
+        "Gangabal lakes trek"
+      ],
+      "trivia": "Sonamarg means meadow of gold.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_kulgam",
       "name": "Kulgam",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Kulgam is a district of Jammu & Kashmir.",
+      "description": "A south Kashmir district known for apples and the Aharbal waterfall.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Aharbal waterfall",
+        "Apple orchards",
+        "Kausarnag"
+      ],
+      "explore": [
+        "Aharbal waterfall",
+        "Kausarnag lake trek",
+        "Orchards"
+      ],
+      "trivia": "Aharbal falls on the Veshaw river is one of Kashmir's biggest waterfalls.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_kupwara",
       "name": "Kupwara",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Kupwara is a district of Jammu & Kashmir.",
+      "description": "Kashmir's northernmost district, with forests and the Lolab valley.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Lolab valley",
+        "Forests",
+        "Border areas"
+      ],
+      "explore": [
+        "Lolab valley",
+        "Bangus valley",
+        "Keran sector views"
+      ],
+      "trivia": "The Lolab valley is known as the land of love and beauty in local poetry.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_pulwama",
       "name": "Pulwama",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Pulwama is a district of Jammu & Kashmir.",
+      "description": "The saffron and milk bowl of Kashmir.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Saffron of Pampore",
+        "Dairy",
+        "Apple orchards"
+      ],
+      "explore": [
+        "Pampore saffron fields",
+        "Avantipora temple ruins",
+        "Tral"
+      ],
+      "trivia": "Pampore's saffron fields bloom purple each October.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_shopian",
       "name": "Shopian",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Shopian is a district of Jammu & Kashmir.",
+      "description": "A district famous for its apple orchards on the old Mughal road.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Apples",
+        "Mughal Road",
+        "Peer ki Gali"
+      ],
+      "explore": [
+        "Mughal Road drive",
+        "Peer ki Gali",
+        "Orchards in bloom"
+      ],
+      "trivia": "Shopian is often called the apple town of Kashmir.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_srinagar",
       "name": "Srinagar",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Srinagar is a district of Jammu & Kashmir.",
+      "description": "Kashmir's summer capital, a city of lakes, houseboats and gardens.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Dal Lake",
+        "Shikaras and houseboats",
+        "Mughal gardens"
+      ],
+      "explore": [
+        "Dal Lake shikara ride",
+        "Shalimar Bagh",
+        "Hazratbal shrine"
+      ],
+      "trivia": "Srinagar's floating vegetable market on Dal Lake opens at dawn.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_doda",
       "name": "Doda",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Doda is a district of Jammu & Kashmir.",
+      "description": "A hilly district of the Chenab valley in the Jammu region.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bhaderwah",
+        "Chenab valley",
+        "Rajmah"
+      ],
+      "explore": [
+        "Bhaderwah",
+        "Gupt Ganga temple",
+        "Jai valley"
+      ],
+      "trivia": "Bhaderwah is called mini Kashmir.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_jammu",
       "name": "Jammu",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Jammu is a district of Jammu & Kashmir.",
+      "description": "The winter capital, known as the City of Temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Temples",
+        "Raghunath Temple",
+        "Dogra culture"
+      ],
+      "explore": [
+        "Raghunath Temple",
+        "Bahu Fort",
+        "Mubarak Mandi Palace"
+      ],
+      "trivia": "Jammu is the base for pilgrims heading to Vaishno Devi.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_kathua",
       "name": "Kathua",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Kathua is a district of Jammu & Kashmir.",
+      "description": "A gateway district where J&K meets Punjab and Himachal.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Basohli paintings",
+        "Ranjit Sagar dam",
+        "Gateway"
+      ],
+      "explore": [
+        "Basohli",
+        "Ranjit Sagar lake",
+        "Sarthal meadows"
+      ],
+      "trivia": "Basohli gave its name to a famous school of miniature painting.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_kishtwar",
       "name": "Kishtwar",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Kishtwar is a district of Jammu & Kashmir.",
+      "description": "A remote district of mountains, saffron and sapphires.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Saffron",
+        "Sapphires",
+        "Mountains"
+      ],
+      "explore": [
+        "Kishtwar National Park",
+        "Paddar valley",
+        "Chenab gorges"
+      ],
+      "trivia": "The Paddar valley in Kishtwar was famous for its rare blue sapphires.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_poonch",
       "name": "Poonch",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Poonch is a district of Jammu & Kashmir.",
+      "description": "A border district with forts, meadows and mixed cultures.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Poonch Fort",
+        "Meadows",
+        "Border town"
+      ],
+      "explore": [
+        "Poonch Fort",
+        "Nangali Sahib gurdwara",
+        "Girgan Dhok meadows"
+      ],
+      "trivia": "Poonch was once a princely jagir with its own rulers.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_rajouri",
       "name": "Rajouri",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Rajouri is a district of Jammu & Kashmir.",
+      "description": "A hilly district on the old Mughal route to Kashmir.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mughal road",
+        "Shrines",
+        "Rivers"
+      ],
+      "explore": [
+        "Dehra Gali",
+        "Shahdara Sharif",
+        "Mughal sarais"
+      ],
+      "trivia": "Mughal emperors rested in Rajouri on their way to Kashmir.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_ramban",
       "name": "Ramban",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Ramban is a district of Jammu & Kashmir.",
+      "description": "A district along the Chenab on the Jammu-Srinagar highway.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Chenab river",
+        "Highway tunnels",
+        "Sanasar"
+      ],
+      "explore": [
+        "Sanasar meadows",
+        "Patnitop nearby",
+        "Chenab bridges"
+      ],
+      "trivia": "The Chenani-Nashri tunnel near Ramban is one of India's longest road tunnels.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_reasi",
       "name": "Reasi",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Reasi is a district of Jammu & Kashmir.",
+      "description": "A district on the Chenab, home to the Vaishno Devi shrine.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Vaishno Devi",
+        "Chenab rail bridge",
+        "Shiv Khori"
+      ],
+      "explore": [
+        "Vaishno Devi shrine",
+        "Shiv Khori cave",
+        "Chenab rail bridge"
+      ],
+      "trivia": "The Chenab Rail Bridge near Reasi is the world's highest railway arch bridge.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_samba",
       "name": "Samba",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Samba is a district of Jammu & Kashmir.",
+      "description": "A small district in the Jammu plains, known for its kalari cheese and orchards.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mansar",
+        "Farmland",
+        "Kalari"
+      ],
+      "explore": [
+        "Purmandal temples",
+        "Local farms",
+        "Border villages"
+      ],
+      "trivia": "Purmandal near Samba is called chhota Kashi for its temples.",
+      "content_status": "editorial"
     },
     {
       "id": "district_jammu_kashmir_udhampur",
       "name": "Udhampur",
       "state_id": "jammu_kashmir",
       "state_name": "Jammu & Kashmir",
-      "description": "Udhampur is a district of Jammu & Kashmir.",
+      "description": "A district with hills, temples and the Northern Command HQ.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Patnitop",
+        "Army HQ",
+        "Temples"
+      ],
+      "explore": [
+        "Patnitop",
+        "Krimchi temples",
+        "Mansar Lake"
+      ],
+      "trivia": "Udhampur hosts the Indian Army's Northern Command headquarters.",
+      "content_status": "editorial"
     }
   ]
 }

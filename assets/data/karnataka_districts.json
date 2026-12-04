@@ -5,306 +5,678 @@
       "name": "Bagalkote",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Bagalkote is a district of Karnataka.",
+      "description": "A district with the temple towns of Badami, Aihole and Pattadakal.",
       "keywords": [
         "Bagalkot"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Badami caves",
+        "Pattadakal",
+        "Aihole"
+      ],
+      "explore": [
+        "Badami cave temples",
+        "Pattadakal temples",
+        "Aihole"
+      ],
+      "trivia": "Pattadakal is a UNESCO World Heritage Site.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_ballari",
       "name": "Ballari",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Ballari is a district of Karnataka.",
+      "description": "A district with iron ore and the Sandur hills.",
       "keywords": [
         "Bellary"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Iron ore",
+        "Sandur",
+        "Jeans"
+      ],
+      "explore": [
+        "Ballari fort",
+        "Sandur hills",
+        "Kumaraswamy temple"
+      ],
+      "trivia": "Ballari is a big jeans-making centre.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_belagavi",
       "name": "Belagavi",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Belagavi is a district of Karnataka.",
+      "description": "A border district with forts and a famous sweet.",
       "keywords": [
         "Belgaum"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kunda sweet",
+        "Belgaum fort",
+        "Waterfalls"
+      ],
+      "explore": [
+        "Gokak falls",
+        "Belgaum fort",
+        "Kittur"
+      ],
+      "trivia": "Kittur Rani Chennamma fought the British in 1824.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_bengaluru_rural",
       "name": "Bengaluru Rural",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Bengaluru Rural is a district of Karnataka.",
+      "description": "The countryside around Bengaluru.",
       "keywords": [
         "Bangalore Rural",
         "Bengaluru North"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Nandi Hills nearby",
+        "Farming",
+        "Silk"
+      ],
+      "explore": [
+        "Ghati Subramanya",
+        "Devanahalli fort",
+        "Local farms"
+      ],
+      "trivia": "Tipu Sultan was born in Devanahalli.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_bengaluru_south",
       "name": "Bengaluru South",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Bengaluru South is a district of Karnataka.",
+      "description": "A district south of Bengaluru, formerly Ramanagara.",
       "keywords": [
         "Ramanagara"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ramanagara hills",
+        "Silk cocoon market",
+        "Sholay"
+      ],
+      "explore": [
+        "Ramadevara Betta",
+        "Silk cocoon market",
+        "Channapatna toys"
+      ],
+      "trivia": "Channapatna's lacquered wooden toys have a GI tag.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_bengaluru_urban",
       "name": "Bengaluru Urban",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Bengaluru Urban is a district of Karnataka.",
+      "description": "India's Silicon Valley and the Garden City.",
       "keywords": [
         "Bangalore Urban"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "IT industry",
+        "Lalbagh",
+        "Cubbon Park"
+      ],
+      "explore": [
+        "Lalbagh",
+        "Cubbon Park",
+        "Bangalore Palace"
+      ],
+      "trivia": "Bengaluru is one of the world's biggest tech hubs.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_bidar",
       "name": "Bidar",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Bidar is a district of Karnataka.",
+      "description": "A historic district famous for Bidriware.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bidriware",
+        "Bidar fort",
+        "Sikh shrine"
+      ],
+      "explore": [
+        "Bidar fort",
+        "Gurudwara Nanak Jhira",
+        "Mahmud Gawan madrasa"
+      ],
+      "trivia": "Bidriware inlays silver into blackened metal.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_chamarajanagar",
       "name": "Chamarajanagar",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Chamarajanagar is a district of Karnataka.",
+      "description": "A district with tiger reserves and hill temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bandipur",
+        "BR Hills",
+        "Forests"
+      ],
+      "explore": [
+        "Bandipur National Park",
+        "BR Hills",
+        "Male Mahadeshwara hills"
+      ],
+      "trivia": "Bandipur is one of India's best tiger reserves.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_chikkaballapura",
       "name": "Chikkaballapura",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Chikkaballapura is a district of Karnataka.",
+      "description": "A district with Nandi Hills.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Nandi Hills",
+        "Grapes",
+        "Silk"
+      ],
+      "explore": [
+        "Nandi Hills sunrise",
+        "Bhoga Nandeeshwara temple",
+        "Skandagiri"
+      ],
+      "trivia": "Engineer M. Visvesvaraya was born in this district.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_chikkamagaluru",
       "name": "Chikkamagaluru",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Chikkamagaluru is a district of Karnataka.",
+      "description": "The coffee land of Karnataka.",
       "keywords": [
         "Chikmagalur"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Coffee",
+        "Mullayanagiri",
+        "Hills"
+      ],
+      "explore": [
+        "Mullayanagiri",
+        "Baba Budangiri",
+        "Kudremukh"
+      ],
+      "trivia": "Coffee was first grown in India at Baba Budangiri.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_chitradurga",
       "name": "Chitradurga",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Chitradurga is a district of Karnataka.",
+      "description": "A district with a giant stone fort.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Chitradurga fort",
+        "Onake Obavva",
+        "Windmills"
+      ],
+      "explore": [
+        "Chitradurga fort",
+        "Jogimatti",
+        "Chandravalli caves"
+      ],
+      "trivia": "Onake Obavva defended Chitradurga fort with a pestle.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_dakshina_kannada",
       "name": "Dakshina Kannada",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Dakshina Kannada is a district of Karnataka.",
+      "description": "A coastal district with Mangaluru, temples and beaches.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mangaluru",
+        "Yakshagana",
+        "Temples"
+      ],
+      "explore": [
+        "Panambur beach",
+        "Dharmasthala",
+        "Kukke Subramanya"
+      ],
+      "trivia": "Mangalore tiles were once exported around the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_davanagere",
       "name": "Davanagere",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Davanagere is a district of Karnataka.",
+      "description": "A district known for benne dosa.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Benne dosa",
+        "Cotton",
+        "Education"
+      ],
+      "explore": [
+        "Kondajji lake",
+        "Local temples",
+        "Food streets"
+      ],
+      "trivia": "Davanagere's butter dosa is famous across Karnataka.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_dharwad",
       "name": "Dharwad",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Dharwad is a district of Karnataka.",
+      "description": "A district of music and the famous pedha.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Dharwad pedha",
+        "Hindustani music",
+        "Education"
+      ],
+      "explore": [
+        "Unkal lake",
+        "Sadhanakeri",
+        "Local markets"
+      ],
+      "trivia": "Dharwad has produced many great Hindustani classical singers.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_gadag",
       "name": "Gadag",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Gadag is a district of Karnataka.",
+      "description": "A district of temples and printing.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Lakkundi temples",
+        "Printing",
+        "Music"
+      ],
+      "explore": [
+        "Lakkundi temples",
+        "Veeranarayana temple",
+        "Local markets"
+      ],
+      "trivia": "Lakkundi once had over 100 temples and 100 stepwells.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_hassan",
       "name": "Hassan",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Hassan is a district of Karnataka.",
+      "description": "A district with Belur, Halebidu and Shravanabelagola.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Belur and Halebidu",
+        "Shravanabelagola",
+        "Hoysala art"
+      ],
+      "explore": [
+        "Belur Chennakeshava temple",
+        "Halebidu",
+        "Shravanabelagola"
+      ],
+      "trivia": "Shravanabelagola's Gommateshwara statue is 57 feet tall.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_haveri",
       "name": "Haveri",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Haveri is a district of Karnataka.",
+      "description": "A district known for cardamom garlands and the Byadgi chilli.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Byadgi chilli",
+        "Temples",
+        "Farming"
+      ],
+      "explore": [
+        "Byadgi chilli market",
+        "Local temples",
+        "Markets"
+      ],
+      "trivia": "Byadgi chilli gives colour to dishes across India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_kalaburagi",
       "name": "Kalaburagi",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Kalaburagi is a district of Karnataka.",
+      "description": "A historic district with Sufi shrines and forts.",
       "keywords": [
         "Gulbarga"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Khwaja Bande Nawaz",
+        "Kalaburagi fort",
+        "Toor dal"
+      ],
+      "explore": [
+        "Kalaburagi fort",
+        "Bande Nawaz dargah",
+        "Sharana Basaveshwara temple"
+      ],
+      "trivia": "Kalaburagi is a big toor dal growing area.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_kodagu",
       "name": "Kodagu",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Kodagu is a district of Karnataka.",
+      "description": "A misty hill district of coffee and Kodava culture.",
       "keywords": [
         "Coorg"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Coffee",
+        "Kodava culture",
+        "Waterfalls"
+      ],
+      "explore": [
+        "Abbey falls",
+        "Dubare elephant camp",
+        "Talakaveri"
+      ],
+      "trivia": "The Kaveri river starts at Talakaveri in Kodagu.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_kolar",
       "name": "Kolar",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Kolar is a district of Karnataka.",
+      "description": "A district famous for the old Kolar Gold Fields.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kolar Gold Fields",
+        "Temples",
+        "Silk"
+      ],
+      "explore": [
+        "Kolaramma temple",
+        "Antara Gange",
+        "Kotilingeshwara"
+      ],
+      "trivia": "Kolar Gold Fields once had some of the deepest mines in the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_koppal",
       "name": "Koppal",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Koppal is a district of Karnataka.",
+      "description": "A district near Hampi with ancient rock sites.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Anegundi",
+        "Rock art",
+        "Hills"
+      ],
+      "explore": [
+        "Anegundi",
+        "Anjanadri hill",
+        "Hire Benakal"
+      ],
+      "trivia": "Anjanadri hill is believed to be Hanuman's birthplace.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_mandya",
       "name": "Mandya",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Mandya is a district of Karnataka.",
+      "description": "The sugar bowl of Karnataka.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sugarcane",
+        "KRS dam",
+        "Srirangapatna"
+      ],
+      "explore": [
+        "Srirangapatna",
+        "Ranganathittu bird sanctuary",
+        "KRS dam"
+      ],
+      "trivia": "Tipu Sultan's capital Srirangapatna is in Mandya.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_mysuru",
       "name": "Mysuru",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Mysuru is a district of Karnataka.",
+      "description": "A royal city famous for its palace and Dasara.",
       "keywords": [
         "Mysore"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mysore Palace",
+        "Dasara",
+        "Mysore pak"
+      ],
+      "explore": [
+        "Mysore Palace",
+        "Chamundi Hills",
+        "Brindavan Gardens"
+      ],
+      "trivia": "Mysore Palace is lit with about 100,000 bulbs on Sundays.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_raichur",
       "name": "Raichur",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Raichur is a district of Karnataka.",
+      "description": "A district between the Krishna and Tungabhadra rivers.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Raichur fort",
+        "Rice",
+        "Gold mines"
+      ],
+      "explore": [
+        "Raichur fort",
+        "Hutti gold mines",
+        "Local temples"
+      ],
+      "trivia": "Hutti is India's main working gold mine.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_shivamogga",
       "name": "Shivamogga",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Shivamogga is a district of Karnataka.",
+      "description": "A district of waterfalls and forests.",
       "keywords": [
         "Shimoga"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Jog Falls",
+        "Forests",
+        "Areca"
+      ],
+      "explore": [
+        "Jog Falls",
+        "Agumbe",
+        "Sakrebailu elephant camp"
+      ],
+      "trivia": "Jog Falls is one of India's highest plunge waterfalls.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_tumakuru",
       "name": "Tumakuru",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Tumakuru is a district of Karnataka.",
+      "description": "A district with hills and coconut farms.",
       "keywords": [
         "Tumkur"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Coconut",
+        "Siddaganga",
+        "Devarayanadurga"
+      ],
+      "explore": [
+        "Devarayanadurga",
+        "Siddaganga Mutt",
+        "Madhugiri fort"
+      ],
+      "trivia": "Madhugiri has one of Asia's largest monoliths.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_udupi",
       "name": "Udupi",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Udupi is a district of Karnataka.",
+      "description": "A coastal temple town famous for its food.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Krishna temple",
+        "Udupi cuisine",
+        "Malpe beach"
+      ],
+      "explore": [
+        "Udupi Krishna temple",
+        "Malpe beach",
+        "St Mary's Island"
+      ],
+      "trivia": "Masala dosa is said to come from the Udupi tradition.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_uttara_kannada",
       "name": "Uttara Kannada",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Uttara Kannada is a district of Karnataka.",
+      "description": "A coastal and forest district with Gokarna and Dandeli.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gokarna",
+        "Dandeli",
+        "Yakshagana"
+      ],
+      "explore": [
+        "Gokarna beaches",
+        "Dandeli rafting",
+        "Murudeshwar"
+      ],
+      "trivia": "Murudeshwar has one of the world's tallest Shiva statues.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_vijayanagara",
       "name": "Vijayanagara",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Vijayanagara is a district of Karnataka.",
+      "description": "A district home to Hampi, capital of the Vijayanagara empire.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hampi",
+        "Ruins",
+        "Boulders"
+      ],
+      "explore": [
+        "Hampi ruins",
+        "Virupaksha temple",
+        "Tungabhadra dam"
+      ],
+      "trivia": "Hampi is a UNESCO World Heritage Site.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_vijayapura",
       "name": "Vijayapura",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Vijayapura is a district of Karnataka.",
+      "description": "A district with the Gol Gumbaz.",
       "keywords": [
         "Bijapur"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gol Gumbaz",
+        "Adil Shahi",
+        "Grapes"
+      ],
+      "explore": [
+        "Gol Gumbaz",
+        "Ibrahim Rauza",
+        "Malik-e-Maidan cannon"
+      ],
+      "trivia": "Gol Gumbaz has a whispering gallery that echoes many times.",
+      "content_status": "editorial"
     },
     {
       "id": "district_karnataka_yadgir",
       "name": "Yadgir",
       "state_id": "karnataka",
       "state_name": "Karnataka",
-      "description": "Yadgir is a district of Karnataka.",
+      "description": "A district with an old fort and the Krishna river.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Yadgir fort",
+        "Farming",
+        "Temples"
+      ],
+      "explore": [
+        "Yadgir fort",
+        "Local temples",
+        "River banks"
+      ],
+      "trivia": "Yadgir was formed in 2010.",
+      "content_status": "editorial"
     }
   ]
 }

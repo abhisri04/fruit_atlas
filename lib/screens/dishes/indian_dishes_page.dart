@@ -9,9 +9,14 @@ import '../../services/progress_service.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/achievement_card.dart';
 import '../../widgets/circular_progress_widget.dart';
-import '../../widgets/dish_image.dart';
+import '../../widgets/dish_artwork.dart';
 import '../../widgets/dish_dietary_indicator.dart';
 import '../../widgets/empty_state.dart';
+import '../../widgets/log_photo_tile.dart';
+import '../../widgets/share_kit.dart';
+import '../../widgets/category_share_cards.dart';
+import '../../services/india_map_repository.dart';
+import '../../models/count_label.dart';
 
 typedef DishProgress = Map<String, ItemActionProgress>;
 
@@ -67,6 +72,50 @@ class _IndianDishesPageState extends State<IndianDishesPage> {
     await _load();
   }
 
+  Future<void> _share(IndianDishesCatalogue data) async {
+    final regions = await IndiaMapRepository.load();
+    if (!mounted) return;
+    final tried = [
+      for (final d in data.dishes)
+        if (progress[d.id]?.tried ?? false) d,
+    ];
+    final cooked = data.dishes
+        .where((d) => progress[d.id]?.cooked ?? false)
+        .length;
+    final states = IndianDishesRepository.triedLocationIds(
+      data.dishes,
+      progress,
+    );
+    final n = tried.length;
+    await openShareCard(
+      context,
+      title: 'Share my food map',
+      fileName: 'my-indian-food-map.png',
+      shareText:
+          "I've tasted ${countLabel(n, 'Indian dish', 'Indian dishes')} from ${states.length} states and UTs. Made with TriJar.",
+      empty: n == 0,
+      emptyLabel: 'Taste a dish to share',
+      card: (format, branding) => IndiaMapShareCard(
+        format: format,
+        branding: branding,
+        title: 'My Indian Food Map',
+        subtitle: 'Dishes I have tasted from across India',
+        theme: themeFor(const Color(0xFFD9662B), Icons.ramen_dining_outlined),
+        regions: regions,
+        states: states,
+        ratio: data.dishes.isEmpty ? 0 : n / data.dishes.length,
+        ringTitle: '$n ${n == 1 ? 'dish' : 'dishes'} tasted',
+        ringDetail: 'from ${states.length} states and UTs',
+        fallback: [for (final d in tried) d.name],
+        stats: [
+          ShareStat('$n', 'Tasted'),
+          ShareStat('$cooked', 'Cooked'),
+          ShareStat('${states.length}', 'States & UTs'),
+        ],
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final data = catalogue;
@@ -111,7 +160,17 @@ class _IndianDishesPageState extends State<IndianDishesPage> {
         )
         .length;
     return Scaffold(
-      appBar: AppBar(title: Text(data.category.name)),
+      appBar: AppBar(
+        title: Text(data.category.name),
+        actions: [
+          IconButton(
+            key: const ValueKey('dishes-share'),
+            tooltip: 'Share',
+            icon: const Icon(Icons.ios_share),
+            onPressed: () => _share(data),
+          ),
+        ],
+      ),
       body: RefreshIndicator(
         onRefresh: _load,
         child: ListView(
@@ -153,7 +212,9 @@ class _IndianDishesPageState extends State<IndianDishesPage> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      '$tried / ${data.dishes.length} Tried',
+                      tried == 0
+                          ? '${data.dishes.length} dishes to discover'
+                          : '$tried of ${data.dishes.length} tried',
                       style: const TextStyle(fontWeight: FontWeight.bold),
                     ),
                     const SizedBox(height: 10),
@@ -165,11 +226,16 @@ class _IndianDishesPageState extends State<IndianDishesPage> {
                       borderRadius: BorderRadius.circular(12),
                     ),
                     const SizedBox(height: 10),
-                    Text('$cooked / ${data.dishes.length} Cooked'),
-                    const SizedBox(height: 4),
-                    Text(
-                      '$locationsTried / ${IndiaLocationRegistry.allLocationIds.length} States & UTs explored',
-                    ),
+                    if (cooked > 0) Text('$cooked cooked at home'),
+                    if (locationsTried > 0) ...[
+                      const SizedBox(height: 4),
+                      Text(
+                        'Dishes from $locationsTried '
+                        '${locationsTried == 1 ? 'state or UT' : 'states and UTs'}',
+                      ),
+                    ],
+                    if (tried == 0 && cooked == 0)
+                      const Text('Tick a dish you have tasted to start.'),
                   ],
                 ),
               ),
@@ -604,55 +670,26 @@ class DishQuickActionCard extends StatelessWidget {
           InkWell(
             borderRadius: BorderRadius.circular(12),
             onTap: onTap,
-            child: Row(
+            child: Stack(
               children: [
-                DishImage(
-                  assetPath: dish.imageAsset,
-                  width: 72,
-                  height: 72,
-                  borderRadius: BorderRadius.circular(12),
+                DishArtwork(
+                  dish: dish,
+                  variant: DishArtworkVariant.list,
+                  width: double.infinity,
+                  height:
+                      150 *
+                      MediaQuery.textScalerOf(context).scale(1).clamp(1, 2),
                 ),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Row(
-                        children: [
-                          Expanded(
-                            child: Text(
-                              dish.name,
-                              style: const TextStyle(
-                                color: AppColors.ink,
-                                fontWeight: FontWeight.w700,
-                              ),
-                            ),
-                          ),
-                          if (DishDietaryIndicator.identityFor(
-                                dish.dietaryType,
-                              ) !=
-                              null) ...[
-                            const SizedBox(width: 8),
-                            DishDietaryIndicator(
-                              key: Key('dish-dietary-marker-${dish.id}'),
-                              dietaryType: dish.dietaryType,
-                              compact: true,
-                            ),
-                          ],
-                        ],
-                      ),
-                      const SizedBox(height: 4),
-                      Text(
-                        '${dish.primaryState} | ${_label(dish.dietaryType)} | ${_label(dish.dishType)}',
-                        style: const TextStyle(
-                          color: AppColors.muted,
-                          fontSize: 12,
-                        ),
-                      ),
-                    ],
+                if (DishDietaryIndicator.identityFor(dish.dietaryType) != null)
+                  Positioned(
+                    right: 10,
+                    top: 10,
+                    child: DishDietaryIndicator(
+                      key: Key('dish-dietary-marker-${dish.id}'),
+                      dietaryType: dish.dietaryType,
+                      compact: true,
+                    ),
                   ),
-                ),
-                const Icon(Icons.chevron_right),
               ],
             ),
           ),
@@ -663,10 +700,7 @@ class DishQuickActionCard extends StatelessWidget {
                 child: FilterChip(
                   key: Key('dish-list-tried-${dish.id}'),
                   avatar: const Icon(Icons.check_circle_outline, size: 18),
-                  label: const Text(
-                    'Tried',
-                    style: TextStyle(color: AppColors.ink),
-                  ),
+                  label: const Text('Tried'),
                   selected: progress.tried,
                   onSelected: (_) => onToggle('tried'),
                 ),
@@ -677,10 +711,7 @@ class DishQuickActionCard extends StatelessWidget {
                   child: FilterChip(
                     key: Key('dish-list-cooked-${dish.id}'),
                     avatar: const Icon(Icons.soup_kitchen_outlined, size: 18),
-                    label: const Text(
-                      'Cooked',
-                      style: TextStyle(color: AppColors.ink),
-                    ),
+                    label: const Text('Cooked'),
                     selected: progress.cooked,
                     onSelected: (_) => onToggle('cooked'),
                   ),
@@ -755,8 +786,9 @@ class _DishDetailPageState extends State<DishDetailPage> {
         return ListView(
           padding: const EdgeInsets.only(bottom: 28),
           children: [
-            DishImage(
-              assetPath: dish.imageAsset,
+            DishArtwork(
+              dish: dish,
+              variant: DishArtworkVariant.hero,
               width: double.infinity,
               height: 260,
             ),
@@ -860,16 +892,19 @@ class _DishDetailPageState extends State<DishDetailPage> {
                           (action) => FilterChip(
                             key: Key('dish-action-${action.key}'),
                             avatar: Icon(_actionIcon(action.key), size: 18),
-                            label: Text(
-                              action.label,
-                              style: const TextStyle(color: AppColors.ink),
-                            ),
+                            // No fixed colour: the theme turns it white when selected.
+                            label: Text(action.label),
                             selected: state.hasAction(action.key),
                             onSelected: (_) => _toggle(dish, action.key),
                           ),
                         )
                         .toList(),
                   ),
+                  if (state.tried)
+                    LogPhotoTile(
+                      key: ValueKey('dish-photo-${dish.id}'),
+                      reference: 'dish:${dish.id}',
+                    ),
                   if (widget.dishes.length > 1) ...[
                     const SizedBox(height: 24),
                     const Center(

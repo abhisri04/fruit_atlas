@@ -5,207 +5,483 @@
       "name": "Amritsar",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Amritsar is a district/revenue district of Punjab.",
+      "description": "Punjab's spiritual and cultural heart, close to the Pakistan border and home to Sikhism's holiest shrine.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Golden Temple",
+        "Amritsari kulcha",
+        "Phulkari embroidery"
+      ],
+      "explore": [
+        "Golden Temple at dawn",
+        "Jallianwala Bagh",
+        "Beating Retreat at Attari-Wagah"
+      ],
+      "trivia": "The Golden Temple's community kitchen serves free meals to tens of thousands of people every day.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_barnala",
       "name": "Barnala",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Barnala is a district/revenue district of Punjab.",
+      "description": "A farming district in the Malwa region, carved out of Sangrur in 2006.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Wheat and paddy fields",
+        "Malwa folk culture",
+        "Grain markets"
+      ],
+      "explore": [
+        "Village gurdwaras",
+        "Local mandis at harvest",
+        "Rural Punjabi food"
+      ],
+      "trivia": "Barnala became Punjab's 20th district in 2006.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_bathinda",
       "name": "Bathinda",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Bathinda is a district/revenue district of Punjab.",
+      "description": "One of Punjab's oldest towns, in the cotton belt of the Malwa region.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Qila Mubarak",
+        "Cotton farming",
+        "Thermal power plants"
+      ],
+      "explore": [
+        "Qila Mubarak fort",
+        "Bir Talab zoo",
+        "Takht Sri Damdama Sahib at Talwandi Sabo"
+      ],
+      "trivia": "Qila Mubarak is counted among the oldest surviving forts in India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_faridkot",
       "name": "Faridkot",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Faridkot is a district/revenue district of Punjab.",
+      "description": "A former princely state in southern Punjab named after the Sufi saint Baba Farid.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Baba Farid",
+        "Royal palaces",
+        "Medical university"
+      ],
+      "explore": [
+        "Qila Mubarak Faridkot",
+        "Raj Mahal",
+        "Tilla Baba Farid"
+      ],
+      "trivia": "The town hosts the Baba Sheikh Farid Aagman Purb festival every September.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_fatehgarh_sahib",
       "name": "Fatehgarh Sahib",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Fatehgarh Sahib is a district/revenue district of Punjab.",
+      "description": "A district of deep Sikh history, small in size but big in heritage.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gurdwara Fatehgarh Sahib",
+        "Shaheedi Jor Mela",
+        "Sikh history"
+      ],
+      "explore": [
+        "Gurdwara Fatehgarh Sahib",
+        "Aam Khas Bagh at Sirhind",
+        "Rauza Sharif"
+      ],
+      "trivia": "It marks where the two younger sons of Guru Gobind Singh were martyred in 1704.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_fazilka",
       "name": "Fazilka",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Fazilka is a district/revenue district of Punjab.",
+      "description": "A border district in Punjab's far southwest, known for its kinnow orchards.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kinnow oranges",
+        "Border villages",
+        "Rural crafts"
+      ],
+      "explore": [
+        "Sadiqi border retreat ceremony",
+        "Kinnow orchards",
+        "Old Fazilka clock tower"
+      ],
+      "trivia": "The Sadiqi border post near Fazilka has its own flag-lowering ceremony, like Wagah.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_ferozepur",
       "name": "Ferozepur",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Ferozepur is a district/revenue district of Punjab.",
+      "description": "A historic cantonment town on the Sutlej, near the border with Pakistan.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Anglo-Sikh war history",
+        "Hussainiwala",
+        "Cantonment"
+      ],
+      "explore": [
+        "Hussainiwala National Martyrs Memorial",
+        "Saragarhi Memorial Gurdwara",
+        "Anglo-Sikh War Memorial"
+      ],
+      "trivia": "Bhagat Singh, Rajguru and Sukhdev were cremated at Hussainiwala.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_gurdaspur",
       "name": "Gurdaspur",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Gurdaspur is a district/revenue district of Punjab.",
+      "description": "A northern district between the Ravi and Beas rivers, close to the hills.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sikh shrines",
+        "Kalanaur",
+        "Farmland"
+      ],
+      "explore": [
+        "Gurdwara Dera Baba Nanak",
+        "Kalanaur, where Akbar was crowned",
+        "Keshopur wetland"
+      ],
+      "trivia": "Akbar was crowned emperor at Kalanaur in Gurdaspur in 1556.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_hoshiarpur",
       "name": "Hoshiarpur",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Hoshiarpur is a district/revenue district of Punjab.",
+      "description": "A green district at the foot of the Shivalik hills.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Wood inlay work",
+        "Shivalik foothills",
+        "Toys and crafts"
+      ],
+      "explore": [
+        "Chintpurni route",
+        "Kandi belt villages",
+        "Wood inlay workshops"
+      ],
+      "trivia": "Hoshiarpur is famous for its ivory and now wood inlay craft.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_jalandhar",
       "name": "Jalandhar",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Jalandhar is a district/revenue district of Punjab.",
+      "description": "One of Punjab's oldest cities and a big centre for sports goods.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sports goods",
+        "Devi Talab Mandir",
+        "Harballabh music festival"
+      ],
+      "explore": [
+        "Devi Talab Mandir",
+        "Wonderland theme park",
+        "Sports goods markets"
+      ],
+      "trivia": "Many cricket bats, footballs and hockey sticks used around the world are made in Jalandhar.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_kapurthala",
       "name": "Kapurthala",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Kapurthala is a district/revenue district of Punjab.",
+      "description": "A former princely state with French-style palaces, nicknamed the Paris of Punjab.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Jagatjit Palace",
+        "Moorish Mosque",
+        "Pushpa Gujral Science City"
+      ],
+      "explore": [
+        "Jagatjit Palace",
+        "Moorish Mosque",
+        "Kanjli wetland"
+      ],
+      "trivia": "Kapurthala's Jagatjit Palace was modelled on the Palace of Versailles.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_ludhiana",
       "name": "Ludhiana",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Ludhiana is a district/revenue district of Punjab.",
+      "description": "Punjab's largest city and an industrial hub for hosiery and bicycles.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Woollens and hosiery",
+        "Bicycles",
+        "Punjab Agricultural University"
+      ],
+      "explore": [
+        "Punjab Agricultural University museum",
+        "Lodhi Fort",
+        "Rural Museum"
+      ],
+      "trivia": "Ludhiana makes a large share of India's bicycles.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_malerkotla",
       "name": "Malerkotla",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Malerkotla is a district/revenue district of Punjab.",
+      "description": "Punjab's newest district, formed in 2021 and known for communal harmony.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Haa da Naara history",
+        "Nawab's palace",
+        "Mosques and shrines"
+      ],
+      "explore": [
+        "Mubarak Manzil Palace",
+        "Dargah of Haider Sheikh",
+        "Old bazaars"
+      ],
+      "trivia": "The Nawab of Malerkotla protested the execution of Guru Gobind Singh's sons, which Sikhs still honour.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_mansa",
       "name": "Mansa",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Mansa is a district/revenue district of Punjab.",
+      "description": "A cotton-growing district in the Malwa region.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Cotton farming",
+        "Rural Punjab",
+        "Folk music"
+      ],
+      "explore": [
+        "Village fairs",
+        "Cotton fields",
+        "Local gurdwaras"
+      ],
+      "trivia": "Mansa was carved out of Bathinda district in 1992.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_moga",
       "name": "Moga",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Moga is a district/revenue district of Punjab.",
+      "description": "A Malwa district known for its strong rural and farming life.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Dairy farming",
+        "Malwa culture",
+        "Nestlé's early plant"
+      ],
+      "explore": [
+        "Gurdwara Bhai Rupa",
+        "Village life",
+        "Local dhabas"
+      ],
+      "trivia": "Nestlé set up one of its first Indian factories in Moga in 1961.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_pathankot",
       "name": "Pathankot",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Pathankot is a district/revenue district of Punjab.",
+      "description": "A gateway town where Punjab meets Himachal and Jammu & Kashmir.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gateway to the hills",
+        "Nurpur fort nearby",
+        "Army cantonment"
+      ],
+      "explore": [
+        "Shahpurkandi fort",
+        "Ranjit Sagar dam",
+        "Mukteshwar cave temples"
+      ],
+      "trivia": "Pathankot sits at the meeting point of three states and union territories.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_patiala",
       "name": "Patiala",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Patiala is a district/revenue district of Punjab.",
+      "description": "A royal city known for its palaces, turbans and the Patiala peg.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Patiala salwar",
+        "Qila Mubarak",
+        "Royal heritage"
+      ],
+      "explore": [
+        "Qila Mubarak",
+        "Sheesh Mahal",
+        "Gurdwara Dukh Nivaran Sahib"
+      ],
+      "trivia": "The Patiala peg is said to come from a large drink once served by the Maharaja of Patiala.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_rupnagar",
       "name": "Rupnagar",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Rupnagar is a district/revenue district of Punjab.",
+      "description": "Also called Ropar, a district on the Sutlej with Harappan and Sikh heritage.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Anandpur Sahib",
+        "Harappan site",
+        "Hola Mohalla"
+      ],
+      "explore": [
+        "Takht Sri Kesgarh Sahib",
+        "Virasat-e-Khalsa museum",
+        "Ropar wetland"
+      ],
+      "trivia": "The Khalsa was founded at Anandpur Sahib in this district in 1699.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_sahibzada_ajit_singh_nagar",
       "name": "Sahibzada Ajit Singh Nagar",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Sahibzada Ajit Singh Nagar is a district/revenue district of Punjab.",
+      "description": "Known as Mohali, a fast-growing city next to Chandigarh.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Cricket stadium",
+        "IT parks",
+        "Gurdwara Amb Sahib"
+      ],
+      "explore": [
+        "PCA cricket stadium",
+        "Gurdwara Amb Sahib",
+        "Chappar Chiri memorial"
+      ],
+      "trivia": "The district is named after the eldest son of Guru Gobind Singh.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_sangrur",
       "name": "Sangrur",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Sangrur is a district/revenue district of Punjab.",
+      "description": "A Malwa district and former seat of the Jind princely state.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Banasar garden",
+        "Royal heritage",
+        "Farming"
+      ],
+      "explore": [
+        "Banasar Garden",
+        "Gurdwara Nankiana Sahib",
+        "Royal buildings"
+      ],
+      "trivia": "Sangrur was the capital of the princely state of Jind.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_shahid_bhagat_singh_nagar",
       "name": "Shahid Bhagat Singh Nagar",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Shahid Bhagat Singh Nagar is a district/revenue district of Punjab.",
+      "description": "Known as Nawanshahr, the home district of freedom fighter Bhagat Singh's family.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Khatkar Kalan",
+        "Bhagat Singh memorial",
+        "Doaba farmland"
+      ],
+      "explore": [
+        "Shaheed Bhagat Singh Museum at Khatkar Kalan",
+        "Village life",
+        "Local gurdwaras"
+      ],
+      "trivia": "The district was renamed after Bhagat Singh in 2008.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_sri_muktsar_sahib",
       "name": "Sri Muktsar Sahib",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Sri Muktsar Sahib is a district/revenue district of Punjab.",
+      "description": "A district named after the battle of Khidrana, which Sikhs remember at Maghi.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Maghi Mela",
+        "Gurdwara Darbar Sahib",
+        "Sikh history"
+      ],
+      "explore": [
+        "Gurdwara Tuti Gandhi Sahib",
+        "Maghi Mela in January",
+        "Local markets"
+      ],
+      "trivia": "The 40 Muktas, the liberated ones, are honoured here every January.",
+      "content_status": "editorial"
     },
     {
       "id": "district_punjab_tarn_taran",
       "name": "Tarn Taran",
       "state_id": "punjab",
       "state_name": "Punjab",
-      "description": "Tarn Taran is a district/revenue district of Punjab.",
+      "description": "A Majha district with one of the largest sarovars in the Sikh world.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gurdwara Darbar Sahib Tarn Taran",
+        "Majha culture",
+        "Border villages"
+      ],
+      "explore": [
+        "Gurdwara Darbar Sahib",
+        "Goindwal Sahib",
+        "Harike wetland"
+      ],
+      "trivia": "Tarn Taran was founded by Guru Arjan Dev in the 1590s.",
+      "content_status": "editorial"
     }
   ]
 }

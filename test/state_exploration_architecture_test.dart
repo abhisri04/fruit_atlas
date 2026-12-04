@@ -240,7 +240,7 @@ void main() {
         )
         .map((fruit) => fruit['id'])
         .toSet();
-    expect(canonicalFruitIds, {'FR001', 'FR079', 'FR121'});
+    expect(canonicalFruitIds, {'FR001', 'FR079', 'FR121', 'FR126'});
   });
 
   testWidgets(

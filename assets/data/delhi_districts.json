@@ -5,119 +5,275 @@
       "name": "South East",
       "state_id": "delhi",
       "state_name": "Delhi",
-      "description": "South East is a district/revenue district of Delhi.",
+      "description": "A district of busy neighbourhoods, markets and the Lotus Temple.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Lotus Temple",
+        "Lajpat Nagar market",
+        "Okhla"
+      ],
+      "explore": [
+        "Lotus Temple",
+        "Kalkaji Mandir",
+        "Lajpat Nagar shopping"
+      ],
+      "trivia": "The Lotus Temple is shaped like a lotus with 27 marble petals.",
+      "content_status": "editorial"
     },
     {
       "id": "district_delhi_old_delhi",
       "name": "Old Delhi",
       "state_id": "delhi",
       "state_name": "Delhi",
-      "description": "Old Delhi is a district/revenue district of Delhi.",
+      "description": "The historic walled city of Shahjahanabad, full of lanes, food and Mughal monuments.",
       "keywords": [
         "Shahjahanabad"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Chandni Chowk",
+        "Red Fort",
+        "Street food"
+      ],
+      "explore": [
+        "Red Fort",
+        "Jama Masjid",
+        "Parathe Wali Gali"
+      ],
+      "trivia": "Shahjahanabad was built as Shah Jahan's capital in the 1640s.",
+      "content_status": "editorial"
     },
     {
       "id": "district_delhi_north",
       "name": "North",
       "state_id": "delhi",
       "state_name": "Delhi",
-      "description": "North is a district/revenue district of Delhi.",
+      "description": "A district of colleges, the Ridge and old colonial Delhi.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Delhi University",
+        "Kamla Nagar market",
+        "Northern Ridge"
+      ],
+      "explore": [
+        "Coronation Park",
+        "Northern Ridge forest",
+        "Kamla Nagar food"
+      ],
+      "trivia": "George V's 1911 Delhi Durbar was held at Coronation Park.",
+      "content_status": "editorial"
     },
     {
       "id": "district_delhi_new_delhi",
       "name": "New Delhi",
       "state_id": "delhi",
       "state_name": "Delhi",
-      "description": "New Delhi is a district/revenue district of Delhi.",
+      "description": "India's seat of government, with wide avenues and grand buildings.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rashtrapati Bhavan",
+        "India Gate",
+        "Connaught Place"
+      ],
+      "explore": [
+        "Kartavya Path",
+        "Connaught Place",
+        "National Museum"
+      ],
+      "trivia": "Edwin Lutyens and Herbert Baker designed much of New Delhi in the 1910s and 1920s.",
+      "content_status": "editorial"
     },
     {
       "id": "district_delhi_central",
       "name": "Central",
       "state_id": "delhi",
       "state_name": "Delhi",
-      "description": "Central is a district/revenue district of Delhi.",
+      "description": "The heart of Delhi with Karol Bagh, Paharganj and the old rail hub.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Karol Bagh market",
+        "Paharganj",
+        "Jhandewalan temple"
+      ],
+      "explore": [
+        "Karol Bagh shopping",
+        "Jhandewalan Devi temple",
+        "Paharganj cafes"
+      ],
+      "trivia": "Paharganj has long been a base for backpackers visiting Delhi.",
+      "content_status": "editorial"
     },
     {
       "id": "district_delhi_central_north",
       "name": "Central North",
       "state_id": "delhi",
       "state_name": "Delhi",
-      "description": "Central North is a district/revenue district of Delhi.",
+      "description": "A district around the old city and civil lines area.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Civil Lines",
+        "Old bungalows",
+        "Markets"
+      ],
+      "explore": [
+        "Metcalfe House area",
+        "Old colonial lanes",
+        "Local food"
+      ],
+      "trivia": "Civil Lines was Delhi's first planned colonial area.",
+      "content_status": "editorial"
     },
     {
       "id": "district_delhi_south_west",
       "name": "South West",
       "state_id": "delhi",
       "state_name": "Delhi",
-      "description": "South West is a district/revenue district of Delhi.",
+      "description": "A large district including Dwarka and the airport.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Indira Gandhi International Airport",
+        "Dwarka",
+        "Najafgarh"
+      ],
+      "explore": [
+        "Dwarka sector markets",
+        "Sulabh Toilet Museum",
+        "Najafgarh drain bird spots"
+      ],
+      "trivia": "Delhi's main airport sits in this district.",
+      "content_status": "editorial"
     },
     {
       "id": "district_delhi_outer_north",
       "name": "Outer North",
       "state_id": "delhi",
       "state_name": "Delhi",
-      "description": "Outer North is a district/revenue district of Delhi.",
+      "description": "Delhi's northern edge, with villages and the Yamuna floodplain.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Urban villages",
+        "Farmland",
+        "Narela"
+      ],
+      "explore": [
+        "Yamuna floodplains",
+        "Local village markets",
+        "Bawana area"
+      ],
+      "trivia": "Parts of this district still farm vegetables for the city.",
+      "content_status": "editorial"
     },
     {
       "id": "district_delhi_north_west",
       "name": "North West",
       "state_id": "delhi",
       "state_name": "Delhi",
-      "description": "North West is a district/revenue district of Delhi.",
+      "description": "A big, mixed district with Rohini and Pitampura.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rohini",
+        "Pitampura TV Tower",
+        "Japanese Park"
+      ],
+      "explore": [
+        "Japanese Park",
+        "Adventure Island",
+        "Pitampura markets"
+      ],
+      "trivia": "Delhi's Japanese Park in Rohini is one of the city's largest parks.",
+      "content_status": "editorial"
     },
     {
       "id": "district_delhi_north_east",
       "name": "North East",
       "state_id": "delhi",
       "state_name": "Delhi",
-      "description": "North East is a district/revenue district of Delhi.",
+      "description": "A dense district along the Yamuna's east bank.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Yamuna Vihar",
+        "Local markets",
+        "Signature Bridge views"
+      ],
+      "explore": [
+        "Signature Bridge",
+        "Local bazaars",
+        "Yamuna ghats"
+      ],
+      "trivia": "It is one of the most densely populated districts in India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_delhi_east",
       "name": "East",
       "state_id": "delhi",
       "state_name": "Delhi",
-      "description": "East is a district/revenue district of Delhi.",
+      "description": "A district east of the Yamuna with Akshardham and busy neighbourhoods.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Akshardham",
+        "Laxmi Nagar",
+        "Mayur Vihar"
+      ],
+      "explore": [
+        "Swaminarayan Akshardham",
+        "Sanjay Lake",
+        "Laxmi Nagar market"
+      ],
+      "trivia": "Akshardham's light and water show is one of Delhi's most visited evening shows.",
+      "content_status": "editorial"
     },
     {
       "id": "district_delhi_south",
       "name": "South",
       "state_id": "delhi",
       "state_name": "Delhi",
-      "description": "South is a district/revenue district of Delhi.",
+      "description": "A district of historic monuments and upscale neighbourhoods.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Qutub Minar",
+        "Hauz Khas",
+        "Mehrauli"
+      ],
+      "explore": [
+        "Qutub Minar",
+        "Hauz Khas Village",
+        "Mehrauli Archaeological Park"
+      ],
+      "trivia": "The Qutub Minar is the tallest brick minaret in the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_delhi_west",
       "name": "West",
       "state_id": "delhi",
       "state_name": "Delhi",
-      "description": "West is a district/revenue district of Delhi.",
+      "description": "A district of busy markets and the Rajouri Garden area.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rajouri Garden",
+        "Tilak Nagar food",
+        "Janakpuri"
+      ],
+      "explore": [
+        "Rajouri Garden markets",
+        "Tilak Nagar street food",
+        "Janakpuri District Centre"
+      ],
+      "trivia": "Tilak Nagar is known for its Punjabi street food.",
+      "content_status": "editorial"
     }
   ]
 }

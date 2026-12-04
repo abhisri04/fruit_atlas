@@ -5,686 +5,1586 @@
       "name": "Agra",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Agra is a district of Uttar Pradesh.",
+      "description": "The city of the Taj Mahal and a former Mughal capital.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Taj Mahal",
+        "Agra petha",
+        "Marble inlay"
+      ],
+      "explore": [
+        "Taj Mahal at sunrise",
+        "Agra Fort",
+        "Fatehpur Sikri"
+      ],
+      "trivia": "The Taj Mahal took about 20 years to build.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_aligarh",
       "name": "Aligarh",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Aligarh is a district of Uttar Pradesh.",
+      "description": "A city famous for its university and locks.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Aligarh Muslim University",
+        "Locks",
+        "Brassware"
+      ],
+      "explore": [
+        "AMU campus",
+        "Aligarh fort",
+        "Lock markets"
+      ],
+      "trivia": "Aligarh is known as the lock city of India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_ambedkar_nagar",
       "name": "Ambedkar Nagar",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Ambedkar Nagar is a district of Uttar Pradesh.",
+      "description": "An eastern UP district on the Ghaghara, known for handlooms.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Handlooms",
+        "Kichhauchha Sharif",
+        "Farming"
+      ],
+      "explore": [
+        "Kichhauchha dargah",
+        "Tanda handloom area",
+        "Local markets"
+      ],
+      "trivia": "Tanda in this district is known for its weavers.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_amethi",
       "name": "Amethi",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Amethi is a district of Uttar Pradesh.",
+      "description": "A district in central UP with a long political history.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Politics",
+        "Farming",
+        "Temples"
+      ],
+      "explore": [
+        "Local temples",
+        "Rural markets",
+        "Farmland"
+      ],
+      "trivia": "Amethi became a separate district in 2010.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_amroha",
       "name": "Amroha",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Amroha is a district of Uttar Pradesh.",
+      "description": "A district known for its mangoes and dholak makers.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mangoes",
+        "Dholaks",
+        "Sufi shrines"
+      ],
+      "explore": [
+        "Shah Wilayat dargah",
+        "Mango orchards",
+        "Local markets"
+      ],
+      "trivia": "Amroha is a big centre for making dholak drums.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_auraiya",
       "name": "Auraiya",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Auraiya is a district of Uttar Pradesh.",
+      "description": "A district on the Yamuna in central UP.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Yamuna",
+        "Farming",
+        "Temples"
+      ],
+      "explore": [
+        "Deokali temple",
+        "Yamuna banks",
+        "Local markets"
+      ],
+      "trivia": "Auraiya was carved out of Etawah district in 1997.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_ayodhya",
       "name": "Ayodhya",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Ayodhya is a district of Uttar Pradesh.",
+      "description": "The holy city on the Saryu, believed to be the birthplace of Rama.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ram Mandir",
+        "Saryu ghats",
+        "Deepotsav"
+      ],
+      "explore": [
+        "Ram Mandir",
+        "Hanuman Garhi",
+        "Ram ki Paidi ghats"
+      ],
+      "trivia": "Ayodhya's Deepotsav lights millions of diyas along the Saryu.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_azamgarh",
       "name": "Azamgarh",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Azamgarh is a district of Uttar Pradesh.",
+      "description": "An eastern UP district with a rich literary tradition.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Black pottery of Nizamabad",
+        "Poets",
+        "Shibli Academy"
+      ],
+      "explore": [
+        "Nizamabad pottery village",
+        "Shibli Academy",
+        "Local markets"
+      ],
+      "trivia": "Nizamabad's black clay pottery has a GI tag.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_baghpat",
       "name": "Baghpat",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Baghpat is a district of Uttar Pradesh.",
+      "description": "A district near Delhi on the Yamuna with ancient sites.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sinauli excavation",
+        "Sugarcane",
+        "Farming"
+      ],
+      "explore": [
+        "Sinauli archaeological site",
+        "Pura Mahadev temple",
+        "Yamuna banks"
+      ],
+      "trivia": "Copper-age chariots were found buried at Sinauli in Baghpat.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_bahraich",
       "name": "Bahraich",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Bahraich is a district of Uttar Pradesh.",
+      "description": "A district on the Nepal border with forests and a Sufi shrine.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Katarniaghat",
+        "Syed Salar Masud dargah",
+        "Forests"
+      ],
+      "explore": [
+        "Katarniaghat Wildlife Sanctuary",
+        "Dargah Sharif",
+        "Ghaghara river"
+      ],
+      "trivia": "Katarniaghat has gharials, dolphins and tigers in one sanctuary.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_ballia",
       "name": "Ballia",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Ballia is a district of Uttar Pradesh.",
+      "description": "UP's easternmost district, between the Ganga and Ghaghara.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Freedom struggle",
+        "Dadri fair",
+        "Rivers"
+      ],
+      "explore": [
+        "Dadri Mela",
+        "Bhrigu Ashram",
+        "Ganga banks"
+      ],
+      "trivia": "Ballia briefly declared itself free from British rule in 1942.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_balrampur",
       "name": "Balrampur",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Balrampur is a district of Uttar Pradesh.",
+      "description": "A Terai district near Nepal with Shravasti-linked heritage.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Devipatan temple",
+        "Forests",
+        "Terai"
+      ],
+      "explore": [
+        "Devipatan Shaktipeeth",
+        "Suhelwa sanctuary",
+        "Local markets"
+      ],
+      "trivia": "Devipatan is one of the Shakti Peethas.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_banda",
       "name": "Banda",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Banda is a district of Uttar Pradesh.",
+      "description": "A Bundelkhand district known for the shajar stone and Kalinjar fort.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kalinjar fort",
+        "Shajar stone",
+        "Ken river"
+      ],
+      "explore": [
+        "Kalinjar fort",
+        "Ken river",
+        "Bamdev temple"
+      ],
+      "trivia": "Banda's shajar stone shows tree-like patterns inside.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_barabanki",
       "name": "Barabanki",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Barabanki is a district of Uttar Pradesh.",
+      "description": "A district near Lucknow with a famous Sufi shrine and the Parijat tree.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Dewa Sharif",
+        "Parijat tree",
+        "Farming"
+      ],
+      "explore": [
+        "Dewa Sharif",
+        "Parijat tree at Kintoor",
+        "Local markets"
+      ],
+      "trivia": "The Parijat tree at Kintoor is said to be thousands of years old.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_bareilly",
       "name": "Bareilly",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Bareilly is a district of Uttar Pradesh.",
+      "description": "A city known for its jhumka, surma and furniture.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Jhumka",
+        "Surma",
+        "Cane furniture"
+      ],
+      "explore": [
+        "Ala Hazrat dargah",
+        "Fun City",
+        "Tulsi Math"
+      ],
+      "trivia": "Bareilly's giant jhumka sculpture celebrates a famous Bollywood song.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_basti",
       "name": "Basti",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Basti is a district of Uttar Pradesh.",
+      "description": "An eastern UP district with farming and old shrines.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Makhauda Dham",
+        "Rivers"
+      ],
+      "explore": [
+        "Makhauda Dham",
+        "Chando Tal",
+        "Local markets"
+      ],
+      "trivia": "Makhauda is linked to the Putreshti yagya of King Dasharatha.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_bhadohi",
       "name": "Bhadohi",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Bhadohi is a district of Uttar Pradesh.",
+      "description": "The carpet city of India.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hand-knotted carpets",
+        "Weaving",
+        "Exports"
+      ],
+      "explore": [
+        "Carpet weaving villages",
+        "Sita Samahit Sthal",
+        "Local markets"
+      ],
+      "trivia": "Bhadohi carpets have a GI tag.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_bijnor",
       "name": "Bijnor",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Bijnor is a district of Uttar Pradesh.",
+      "description": "A district on the Ganga with forests and wildlife.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sugarcane",
+        "Amangarh tiger reserve",
+        "Ganga"
+      ],
+      "explore": [
+        "Amangarh Tiger Reserve",
+        "Vidur Kuti",
+        "Ganga barrage"
+      ],
+      "trivia": "Vidur Kuti is believed to be where Vidura lived.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_budaun",
       "name": "Budaun",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Budaun is a district of Uttar Pradesh.",
+      "description": "An old district with Sufi shrines and Mughal-era buildings.",
       "keywords": [
         "Badaun"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sufi shrines",
+        "Jama Masjid",
+        "Farming"
+      ],
+      "explore": [
+        "Jama Masjid Shamsi",
+        "Dargah Sultan-ul-Arifin",
+        "Local markets"
+      ],
+      "trivia": "Budaun's Jama Masjid is one of India's largest old mosques.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_bulandshahr",
       "name": "Bulandshahr",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Bulandshahr is a district of Uttar Pradesh.",
+      "description": "A district between the Ganga and Yamuna known for pottery.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Khurja pottery",
+        "Farming",
+        "Ganga"
+      ],
+      "explore": [
+        "Khurja pottery markets",
+        "Ahar",
+        "Narora ghat"
+      ],
+      "trivia": "Khurja is famous for glazed ceramic pottery.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_chandauli",
       "name": "Chandauli",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Chandauli is a district of Uttar Pradesh.",
+      "description": "The rice bowl of Purvanchal, near Varanasi.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Rice",
+        "Chandraprabha sanctuary",
+        "Farming"
+      ],
+      "explore": [
+        "Chandraprabha sanctuary",
+        "Rajdari and Devdari falls",
+        "Local markets"
+      ],
+      "trivia": "Chandauli is known for its black rice.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_chitrakoot",
       "name": "Chitrakoot",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Chitrakoot is a district of Uttar Pradesh.",
+      "description": "A holy district where Rama is said to have spent his exile.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ramghat",
+        "Kamadgiri",
+        "Mandakini river"
+      ],
+      "explore": [
+        "Ramghat on the Mandakini",
+        "Kamadgiri parikrama",
+        "Gupt Godavari caves"
+      ],
+      "trivia": "Chitrakoot spans both UP and Madhya Pradesh.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_deoria",
       "name": "Deoria",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Deoria is a district of Uttar Pradesh.",
+      "description": "An eastern UP district on the Bihar border.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Temples",
+        "Sugarcane"
+      ],
+      "explore": [
+        "Devraha Baba ashram",
+        "Local temples",
+        "Rural markets"
+      ],
+      "trivia": "Deoria is named after its many temples, or devalayas.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_etah",
       "name": "Etah",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Etah is a district of Uttar Pradesh.",
+      "description": "A western UP district with farming and old forts.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Temples",
+        "Bird sanctuary"
+      ],
+      "explore": [
+        "Patna bird sanctuary",
+        "Local temples",
+        "Rural markets"
+      ],
+      "trivia": "Etah's Patna bird sanctuary hosts thousands of winter birds.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_etawah",
       "name": "Etawah",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Etawah is a district of Uttar Pradesh.",
+      "description": "A district on the Yamuna and Chambal with a lion safari.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Lion safari",
+        "Chambal",
+        "Farming"
+      ],
+      "explore": [
+        "Etawah Safari Park",
+        "National Chambal Sanctuary",
+        "Sumer Singh fort"
+      ],
+      "trivia": "Etawah has a lion safari park.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_farrukhabad",
       "name": "Farrukhabad",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Farrukhabad is a district of Uttar Pradesh.",
+      "description": "A district on the Ganga known for hand-block printing.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Block printing",
+        "Potatoes",
+        "Ganga"
+      ],
+      "explore": [
+        "Block printing workshops",
+        "Sankisa",
+        "Ganga ghats"
+      ],
+      "trivia": "Sankisa is where the Buddha is said to have descended from heaven.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_fatehpur",
       "name": "Fatehpur",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Fatehpur is a district of Uttar Pradesh.",
+      "description": "A district between the Ganga and Yamuna with old temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bhitargaon temple",
+        "Farming",
+        "Rivers"
+      ],
+      "explore": [
+        "Bhitargaon brick temple",
+        "Bawan Imli",
+        "Local markets"
+      ],
+      "trivia": "Bhitargaon's brick temple is one of India's oldest, from the Gupta age.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_firozabad",
       "name": "Firozabad",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Firozabad is a district of Uttar Pradesh.",
+      "description": "The glass city of India.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Glass bangles",
+        "Glassware",
+        "Factories"
+      ],
+      "explore": [
+        "Bangle markets",
+        "Glass workshops",
+        "Local temples"
+      ],
+      "trivia": "Firozabad makes most of India's glass bangles.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_gautam_buddha_nagar",
       "name": "Gautam Buddha Nagar",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Gautam Buddha Nagar is a district of Uttar Pradesh.",
+      "description": "Home to Noida and Greater Noida, a hub for tech and media.",
       "keywords": [
         "Gautam Budh Nagar",
         "Noida"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Noida",
+        "Expressways",
+        "Film City"
+      ],
+      "explore": [
+        "Okhla Bird Sanctuary",
+        "Noida Film City",
+        "Botanical Garden"
+      ],
+      "trivia": "The Buddh International Circuit hosted India's Formula 1 races.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_ghaziabad",
       "name": "Ghaziabad",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Ghaziabad is a district of Uttar Pradesh.",
+      "description": "An industrial city on the edge of Delhi.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Industry",
+        "Gateway to UP",
+        "Hindon"
+      ],
+      "explore": [
+        "Hindon riverfront",
+        "Dudheshwar temple",
+        "City Forest"
+      ],
+      "trivia": "Ghaziabad is called the gateway of Uttar Pradesh.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_ghazipur",
       "name": "Ghazipur",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Ghazipur is a district of Uttar Pradesh.",
+      "description": "A district on the Ganga with poppy history and Lord Cornwallis's tomb.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Opium factory",
+        "Cornwallis tomb",
+        "Ganga"
+      ],
+      "explore": [
+        "Cornwallis tomb",
+        "Ganga ghats",
+        "Local markets"
+      ],
+      "trivia": "Lord Cornwallis died and is buried in Ghazipur.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_gonda",
       "name": "Gonda",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Gonda is a district of Uttar Pradesh.",
+      "description": "A district with ancient heritage and farmland.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Temples",
+        "Swaminarayan birthplace"
+      ],
+      "explore": [
+        "Chhapaiya",
+        "Prithvinath temple",
+        "Local markets"
+      ],
+      "trivia": "Swaminarayan was born at Chhapaiya in Gonda's region.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_gorakhpur",
       "name": "Gorakhpur",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Gorakhpur is a district of Uttar Pradesh.",
+      "description": "A city of the Gorakhnath temple and Gita Press.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gorakhnath temple",
+        "Gita Press",
+        "Railway platform"
+      ],
+      "explore": [
+        "Gorakhnath temple",
+        "Gita Press",
+        "Ramgarh Tal"
+      ],
+      "trivia": "Gorakhpur has one of the longest railway platforms in the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_hamirpur",
       "name": "Hamirpur",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Hamirpur is a district of Uttar Pradesh.",
+      "description": "A Bundelkhand district on the Yamuna and Betwa.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Bundelkhand",
+        "Rivers",
+        "Temples"
+      ],
+      "explore": [
+        "Local temples",
+        "River confluence",
+        "Rural markets"
+      ],
+      "trivia": "Hamirpur sits where the Betwa meets the Yamuna.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_hapur",
       "name": "Hapur",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Hapur is a district of Uttar Pradesh.",
+      "description": "A district near Delhi known for papad and grain trade.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Papad",
+        "Grain markets",
+        "Garhmukteshwar"
+      ],
+      "explore": [
+        "Garhmukteshwar ghats",
+        "Local markets",
+        "Farmland"
+      ],
+      "trivia": "Hapur papad is famous across north India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_hardoi",
       "name": "Hardoi",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Hardoi is a district of Uttar Pradesh.",
+      "description": "A central UP district with old temples and farming.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Temples",
+        "Prahlad legend"
+      ],
+      "explore": [
+        "Prahlad Kund",
+        "Local temples",
+        "Rural markets"
+      ],
+      "trivia": "Hardoi is linked to the legend of Prahlad and Holika.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_hathras",
       "name": "Hathras",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Hathras is a district of Uttar Pradesh.",
+      "description": "A district known for asafoetida and ghee.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Hing",
+        "Ghee",
+        "Temples"
+      ],
+      "explore": [
+        "Dauji temple",
+        "Hing markets",
+        "Local fairs"
+      ],
+      "trivia": "Hathras is one of India's biggest centres for processing hing.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_jalaun",
       "name": "Jalaun",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Jalaun is a district of Uttar Pradesh.",
+      "description": "A Bundelkhand district with the Kalpi heritage town.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kalpi",
+        "Handmade paper",
+        "Yamuna"
+      ],
+      "explore": [
+        "Kalpi fort",
+        "Handmade paper units",
+        "Yamuna banks"
+      ],
+      "trivia": "Kalpi is believed to be the birthplace of Ved Vyasa.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_jaunpur",
       "name": "Jaunpur",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Jaunpur is a district of Uttar Pradesh.",
+      "description": "A historic city known for its mosques and imartis.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Atala Masjid",
+        "Shahi bridge",
+        "Imarti"
+      ],
+      "explore": [
+        "Atala Masjid",
+        "Shahi bridge",
+        "Jaunpur fort"
+      ],
+      "trivia": "Jaunpur was the capital of the Sharqi sultanate.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_jhansi",
       "name": "Jhansi",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Jhansi is a district of Uttar Pradesh.",
+      "description": "The city of Rani Lakshmibai and her fort.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Jhansi Fort",
+        "Rani Lakshmibai",
+        "Bundelkhand"
+      ],
+      "explore": [
+        "Jhansi Fort",
+        "Rani Mahal",
+        "Orchha nearby"
+      ],
+      "trivia": "Rani Lakshmibai fought the British from Jhansi in 1857.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_kannauj",
       "name": "Kannauj",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Kannauj is a district of Uttar Pradesh.",
+      "description": "The perfume city of India.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Attar perfume",
+        "Old capital",
+        "Farming"
+      ],
+      "explore": [
+        "Attar distilleries",
+        "Archaeological museum",
+        "Ganga banks"
+      ],
+      "trivia": "Kannauj still makes attar in copper pots the old way.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_kanpur_dehat",
       "name": "Kanpur Dehat",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Kanpur Dehat is a district of Uttar Pradesh.",
+      "description": "A rural district beside Kanpur city.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Farming",
+        "Rivers",
+        "Temples"
+      ],
+      "explore": [
+        "Local temples",
+        "Rural markets",
+        "River banks"
+      ],
+      "trivia": "It was separated from Kanpur Nagar in 1981.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_kanpur_nagar",
       "name": "Kanpur Nagar",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Kanpur Nagar is a district of Uttar Pradesh.",
+      "description": "An industrial city on the Ganga known for leather.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Leather",
+        "IIT Kanpur",
+        "Mills"
+      ],
+      "explore": [
+        "Ganga ghats",
+        "Allen Forest Zoo",
+        "JK temple"
+      ],
+      "trivia": "Kanpur was once called the Manchester of the East.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_kasganj",
       "name": "Kasganj",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Kasganj is a district of Uttar Pradesh.",
+      "description": "A district in western UP with Soron, a pilgrim town.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Soron",
+        "Ganga",
+        "Farming"
+      ],
+      "explore": [
+        "Soron Shukar Kshetra",
+        "Ganga ghats",
+        "Local markets"
+      ],
+      "trivia": "Soron is believed to be the birthplace of Tulsidas.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_kaushambi",
       "name": "Kaushambi",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Kaushambi is a district of Uttar Pradesh.",
+      "description": "An ancient district with Buddhist ruins near Prayagraj.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kosam ruins",
+        "Buddhist history",
+        "Yamuna"
+      ],
+      "explore": [
+        "Kosam archaeological site",
+        "Prabhosa Jain temple",
+        "Yamuna banks"
+      ],
+      "trivia": "Kaushambi was one of the great cities in the Buddha's time.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_kushinagar",
       "name": "Kushinagar",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Kushinagar is a district of Uttar Pradesh.",
+      "description": "Where the Buddha attained mahaparinirvana.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Mahaparinirvana temple",
+        "Buddhist pilgrims",
+        "Stupas"
+      ],
+      "explore": [
+        "Mahaparinirvana temple",
+        "Ramabhar stupa",
+        "International airport"
+      ],
+      "trivia": "Kushinagar is one of the four main Buddhist pilgrimage sites.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_lakhimpur_kheri",
       "name": "Lakhimpur Kheri",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Lakhimpur Kheri is a district of Uttar Pradesh.",
+      "description": "UP's largest district, home to Dudhwa National Park.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Dudhwa",
+        "Tigers",
+        "Frog temple"
+      ],
+      "explore": [
+        "Dudhwa National Park",
+        "Frog temple at Oel",
+        "Gola Gokarnath"
+      ],
+      "trivia": "Oel has a rare temple built on the back of a frog statue.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_lalitpur",
       "name": "Lalitpur",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Lalitpur is a district of Uttar Pradesh.",
+      "description": "A Bundelkhand district with ancient Deogarh temples.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Deogarh",
+        "Jain temples",
+        "Dams"
+      ],
+      "explore": [
+        "Dashavatara temple Deogarh",
+        "Jain temples",
+        "Rajghat dam"
+      ],
+      "trivia": "Deogarh's Dashavatara temple is one of the oldest stone temples in north India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_lucknow",
       "name": "Lucknow",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Lucknow is a district of Uttar Pradesh.",
+      "description": "UP's capital, the city of nawabs, kebabs and chikankari.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Chikankari",
+        "Kebabs",
+        "Bara Imambara"
+      ],
+      "explore": [
+        "Bara Imambara",
+        "Rumi Darwaza",
+        "Chowk food lanes"
+      ],
+      "trivia": "Bara Imambara has a famous maze called the Bhool Bhulaiya.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_maharajganj",
       "name": "Maharajganj",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Maharajganj is a district of Uttar Pradesh.",
+      "description": "A Terai district on the Nepal border with forests.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sohagi Barwa",
+        "Forests",
+        "Border trade"
+      ],
+      "explore": [
+        "Sohagi Barwa sanctuary",
+        "Local markets",
+        "Rural villages"
+      ],
+      "trivia": "Maharajganj borders Nepal on its north.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_mahoba",
       "name": "Mahoba",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Mahoba is a district of Uttar Pradesh.",
+      "description": "A Bundelkhand district of lakes and Chandela heritage.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Chandela lakes",
+        "Alha-Udal",
+        "Betel leaf"
+      ],
+      "explore": [
+        "Madan Sagar lake",
+        "Chandela temples",
+        "Kirat Sagar"
+      ],
+      "trivia": "Mahoba is famous for the Alha-Udal ballads.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_mainpuri",
       "name": "Mainpuri",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Mainpuri is a district of Uttar Pradesh.",
+      "description": "A district known for tobacco and woodwork.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Tarkashi woodwork",
+        "Farming",
+        "Bird sanctuary"
+      ],
+      "explore": [
+        "Saman bird sanctuary",
+        "Tarkashi workshops",
+        "Local temples"
+      ],
+      "trivia": "Mainpuri's tarkashi inlays brass wire into wood.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_mathura",
       "name": "Mathura",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Mathura is a district of Uttar Pradesh.",
+      "description": "The birthplace of Krishna, full of temples and Holi celebrations.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Krishna Janmabhoomi",
+        "Vrindavan",
+        "Lathmar Holi"
+      ],
+      "explore": [
+        "Krishna Janmabhoomi",
+        "Vrindavan temples",
+        "Barsana Holi"
+      ],
+      "trivia": "Mathura's peda sweets are famous across India.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_mau",
       "name": "Mau",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Mau is a district of Uttar Pradesh.",
+      "description": "An eastern UP district known for handloom saris.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Handloom",
+        "Saris",
+        "Farming"
+      ],
+      "explore": [
+        "Weaving villages",
+        "Local markets",
+        "River banks"
+      ],
+      "trivia": "Mau has thousands of handlooms.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_meerut",
       "name": "Meerut",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Meerut is a district of Uttar Pradesh.",
+      "description": "A city where the 1857 revolt began, now a sports goods hub.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "1857 revolt",
+        "Sports goods",
+        "Scissors"
+      ],
+      "explore": [
+        "Augarnath temple",
+        "Shaheed Smarak",
+        "Hastinapur nearby"
+      ],
+      "trivia": "The 1857 uprising against British rule began in Meerut.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_mirzapur",
       "name": "Mirzapur",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Mirzapur is a district of Uttar Pradesh.",
+      "description": "A district of hills, waterfalls and carpets.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Carpets",
+        "Vindhyachal",
+        "Waterfalls"
+      ],
+      "explore": [
+        "Vindhyachal temple",
+        "Lakhaniya Dari falls",
+        "Chunar fort"
+      ],
+      "trivia": "Chunar sandstone was used for Ashoka's pillars.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_moradabad",
       "name": "Moradabad",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Moradabad is a district of Uttar Pradesh.",
+      "description": "The brass city of India.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Brassware",
+        "Exports",
+        "Handicrafts"
+      ],
+      "explore": [
+        "Brass markets",
+        "Local temples",
+        "Ramganga banks"
+      ],
+      "trivia": "Moradabad exports brass items all over the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_muzaffarnagar",
       "name": "Muzaffarnagar",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Muzaffarnagar is a district of Uttar Pradesh.",
+      "description": "A western UP district famous for jaggery and sugarcane.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Jaggery",
+        "Sugarcane",
+        "Shukratal"
+      ],
+      "explore": [
+        "Shukratal",
+        "Jaggery market",
+        "Local farms"
+      ],
+      "trivia": "Muzaffarnagar has one of the world's largest jaggery markets.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_pilibhit",
       "name": "Pilibhit",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Pilibhit is a district of Uttar Pradesh.",
+      "description": "A Terai district with a tiger reserve and flute makers.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Pilibhit Tiger Reserve",
+        "Bansuri flutes",
+        "Forests"
+      ],
+      "explore": [
+        "Pilibhit Tiger Reserve",
+        "Chuka beach",
+        "Gauri Shankar temple"
+      ],
+      "trivia": "Pilibhit makes most of India's bamboo flutes.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_pratapgarh",
       "name": "Pratapgarh",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Pratapgarh is a district of Uttar Pradesh.",
+      "description": "A district famous for its amla.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Amla",
+        "Bhaktidham",
+        "Farming"
+      ],
+      "explore": [
+        "Bhaktidham Mangarh",
+        "Belha Devi temple",
+        "Local markets"
+      ],
+      "trivia": "Pratapgarh is known as the amla city.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_prayagraj",
       "name": "Prayagraj",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Prayagraj is a district of Uttar Pradesh.",
+      "description": "The city of the Triveni Sangam and the Maha Kumbh.",
       "keywords": [
         "Allahabad"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Triveni Sangam",
+        "Kumbh Mela",
+        "Allahabad University"
+      ],
+      "explore": [
+        "Triveni Sangam",
+        "Anand Bhawan",
+        "Allahabad Fort"
+      ],
+      "trivia": "The Maha Kumbh at Prayagraj is the largest gathering of people in the world.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_raebareli",
       "name": "Raebareli",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Raebareli is a district of Uttar Pradesh.",
+      "description": "A district in central UP with a long political past.",
       "keywords": [
         "Rae Bareli"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Politics",
+        "Farming",
+        "Rail coach factory"
+      ],
+      "explore": [
+        "Dalmau",
+        "Local temples",
+        "Samaspur bird sanctuary"
+      ],
+      "trivia": "Samaspur is a bird sanctuary in Raebareli.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_rampur",
       "name": "Rampur",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Rampur is a district of Uttar Pradesh.",
+      "description": "A former Nawabi state with a famous library and knives.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Raza Library",
+        "Rampuri knife",
+        "Rampur hound"
+      ],
+      "explore": [
+        "Raza Library",
+        "Kothi Khas Bagh",
+        "Local markets"
+      ],
+      "trivia": "Rampur's Raza Library holds rare Persian manuscripts.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_saharanpur",
       "name": "Saharanpur",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Saharanpur is a district of Uttar Pradesh.",
+      "description": "A district famous for wood carving.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Wood carving",
+        "Deoband",
+        "Farming"
+      ],
+      "explore": [
+        "Wood carving markets",
+        "Darul Uloom Deoband",
+        "Shakumbhari Devi"
+      ],
+      "trivia": "Saharanpur's wood carvings are sold worldwide.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_sambhal",
       "name": "Sambhal",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Sambhal is a district of Uttar Pradesh.",
+      "description": "A historic town in western UP.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "History",
+        "Temples and mosques",
+        "Bone crafts"
+      ],
+      "explore": [
+        "Local temples",
+        "Old mosques",
+        "Craft markets"
+      ],
+      "trivia": "Sambhal is famous for horn and bone craft.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_sant_kabir_nagar",
       "name": "Sant Kabir Nagar",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Sant Kabir Nagar is a district of Uttar Pradesh.",
+      "description": "A district where the poet-saint Kabir spent his last days.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kabir",
+        "Maghar",
+        "Farming"
+      ],
+      "explore": [
+        "Maghar Kabir samadhi and mazar",
+        "Bakhira lake",
+        "Local markets"
+      ],
+      "trivia": "At Maghar, Kabir's samadhi and mazar stand side by side.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_shahjahanpur",
       "name": "Shahjahanpur",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Shahjahanpur is a district of Uttar Pradesh.",
+      "description": "A district with a strong freedom-fighter legacy.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kakori martyrs",
+        "Farming",
+        "Shaheed museum"
+      ],
+      "explore": [
+        "Shaheed museum",
+        "Local temples",
+        "Rural markets"
+      ],
+      "trivia": "Ram Prasad Bismil and Ashfaqulla Khan both came from Shahjahanpur.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_shamli",
       "name": "Shamli",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Shamli is a district of Uttar Pradesh.",
+      "description": "A sugarcane district in western UP.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Sugarcane",
+        "Farming",
+        "Rivers"
+      ],
+      "explore": [
+        "Local temples",
+        "Farmland",
+        "Rural markets"
+      ],
+      "trivia": "Shamli was carved out of Muzaffarnagar in 2011.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_shravasti",
       "name": "Shravasti",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Shravasti is a district of Uttar Pradesh.",
+      "description": "An ancient city where the Buddha spent many rainy seasons.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Jetavana",
+        "Buddhist pilgrims",
+        "Jain heritage"
+      ],
+      "explore": [
+        "Jetavana monastery ruins",
+        "Angulimala's stupa",
+        "Sobhnath temple"
+      ],
+      "trivia": "The Buddha spent 24 rainy seasons at Shravasti.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_siddharthnagar",
       "name": "Siddharthnagar",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Siddharthnagar is a district of Uttar Pradesh.",
+      "description": "A district near Nepal with Kapilavastu ruins.",
       "keywords": [
         "Siddharth Nagar"
       ],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Kapilavastu",
+        "Kalanamak rice",
+        "Buddhist history"
+      ],
+      "explore": [
+        "Piprahwa stupa",
+        "Kapilavastu ruins",
+        "Local markets"
+      ],
+      "trivia": "Kalanamak rice from Siddharthnagar is called the Buddha's rice.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_sitapur",
       "name": "Sitapur",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Sitapur is a district of Uttar Pradesh.",
+      "description": "A district with Naimisharanya, a holy forest.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Naimisharanya",
+        "Farming",
+        "Temples"
+      ],
+      "explore": [
+        "Naimisharanya",
+        "Chakra Tirth",
+        "Lalita Devi temple"
+      ],
+      "trivia": "Naimisharanya is where the Puranas are said to have been told.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_sonbhadra",
       "name": "Sonbhadra",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Sonbhadra is a district of Uttar Pradesh.",
+      "description": "UP's southern district with hills, fossils and power plants.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Salkhan fossils",
+        "Power plants",
+        "Vijaygarh fort"
+      ],
+      "explore": [
+        "Salkhan fossil park",
+        "Vijaygarh fort",
+        "Rihand dam"
+      ],
+      "trivia": "Salkhan has fossils over a billion years old.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_sultanpur",
       "name": "Sultanpur",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Sultanpur is a district of Uttar Pradesh.",
+      "description": "A district on the Gomti in central UP.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Gomti river",
+        "Farming",
+        "Bird sanctuary"
+      ],
+      "explore": [
+        "Vijethua Mahavir",
+        "Local temples",
+        "Gomti banks"
+      ],
+      "trivia": "Sultanpur sits on the banks of the Gomti.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_unnao",
       "name": "Unnao",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Unnao is a district of Uttar Pradesh.",
+      "description": "A district between Lucknow and Kanpur.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Leather",
+        "Poets",
+        "Farming"
+      ],
+      "explore": [
+        "Nawabganj bird sanctuary",
+        "Local temples",
+        "Ganga banks"
+      ],
+      "trivia": "Nawabganj bird sanctuary attracts many winter birds.",
+      "content_status": "editorial"
     },
     {
       "id": "district_uttar_pradesh_varanasi",
       "name": "Varanasi",
       "state_id": "uttar_pradesh",
       "state_name": "Uttar Pradesh",
-      "description": "Varanasi is a district of Uttar Pradesh.",
+      "description": "One of the world's oldest living cities, on the Ganga.",
       "keywords": [],
-      "status": "active"
+      "status": "active",
+      "famous_for": [
+        "Ghats",
+        "Banarasi silk",
+        "Ganga aarti"
+      ],
+      "explore": [
+        "Ganga aarti at Dashashwamedh",
+        "Kashi Vishwanath",
+        "Sarnath"
+      ],
+      "trivia": "The Buddha gave his first sermon at Sarnath near Varanasi.",
+      "content_status": "editorial"
     }
   ]
 }
